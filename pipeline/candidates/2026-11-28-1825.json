@@ -1,0 +1,284 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-11-28-1825",
+ "generatedAt": "2026-11-28T23:26:25.221Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "sourceNotes": [
+  "X: 6 grouped lane searches (last 14h, originals only) and 1 post lookup; design lane (MengTo) returned 0; authorBaseline not read.",
+  "poteto/Nous-style promo and reaction posts ('woah earthquake', elonmusk) skipped as no checkable claim.",
+  "Amasad candidate cites data that was not opened; claim is the author's own.",
+  "X query list, RSS, arXiv and Hacker News not refetched this run.",
+  "Search results gave no reply captures this run."
+ ],
+ "candidates": [
+  {
+   "id": "simonw-code-driven-illustrations",
+   "lens": "practical",
+   "topic": "code-driven-illustrations",
+   "summary": "Simon Willison says code-driven AI illustrations are more useful than images from dedicated image models, and that Anthropic closed its image product gap because its text-output models got good at design through code.",
+   "facts": [],
+   "source": {
+    "name": "@simonw on X",
+    "url": "https://x.com/simonw/status/2126735062469370191",
+    "type": "x",
+    "handle": "simonw"
+   },
+   "publishedAt": "2026-11-28T17:48:46Z",
+   "metrics": {
+    "likes": 508,
+    "reposts": 24,
+    "replies": 147,
+    "views": 37456,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/simonw/status/2126735062469370191"
+  },
+  {
+   "id": "poteto-delusional-prompts",
+   "lens": "practical",
+   "topic": "ambitious-prompting",
+   "summary": "Poteto lists 'a little delusional' prompts for coding agents: make this 100x faster, delete half the codebase without breaking anything, turn every bug ever fixed into a property test, find implicit invariants and formally prove them or find counterexamples.",
+   "facts": [],
+   "source": {
+    "name": "@poteto on X",
+    "url": "https://x.com/poteto/status/2126754224843473374",
+    "type": "x",
+    "handle": "poteto"
+   },
+   "publishedAt": "2026-11-28T19:04:55Z",
+   "metrics": {
+    "likes": 9943,
+    "reposts": 429,
+    "replies": 365,
+    "views": 335725,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/poteto/status/2126754224843473374"
+  },
+  {
+   "id": "rubenhassid-claude-start-note",
+   "lens": "practical",
+   "topic": "claude-onboarding",
+   "summary": "Ruben Hassid shares a quick note for his team on how to start with Claude: models change often; use Fable-5.2 for big ambitious tasks, then start a new chat.",
+   "facts": [],
+   "source": {
+    "name": "@rubenhassid on X",
+    "url": "https://x.com/rubenhassid/status/2126647299397029954",
+    "type": "x",
+    "handle": "rubenhassid"
+   },
+   "publishedAt": "2026-11-28T12:00:02Z",
+   "metrics": {
+    "likes": 33,
+    "reposts": 2,
+    "replies": 14,
+    "views": 3892,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/rubenhassid/status/2126647299397029954"
+  },
+  {
+   "id": "mckay-neon-google-flavored-claude",
+   "lens": "practical",
+   "topic": "gemini-neon-antigravity",
+   "summary": "Mckay Wrigley says Neon feels like 'google-flavored claude': a brilliant powerhouse that is surprisingly fast and inexpensive.",
+   "facts": [],
+   "source": {
+    "name": "@mckaywrigley on X",
+    "url": "https://x.com/mckaywrigley/status/2126712755575255524",
+    "type": "x",
+    "handle": "mckaywrigley"
+   },
+   "publishedAt": "2026-11-28T16:20:07Z",
+   "metrics": {
+    "likes": 860,
+    "reposts": 16,
+    "replies": 86,
+    "views": 37448,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/mckaywrigley/status/2126712755575255524"
+  },
+  {
+   "id": "alexfinn-neon-100x-ambitious",
+   "lens": "practical",
+   "topic": "gemini-neon-antigravity",
+   "summary": "AlexFinn shares Gemini Neon's answer to how he could be 100x more ambitious with AI, starting with: stop using AI to build things that already exist.",
+   "facts": [],
+   "source": {
+    "name": "@AlexFinn on X",
+    "url": "https://x.com/AlexFinn/status/2126798685396963513",
+    "type": "x",
+    "handle": "AlexFinn"
+   },
+   "publishedAt": "2026-11-28T22:01:35Z",
+   "metrics": {
+    "likes": 460,
+    "reposts": 24,
+    "replies": 40,
+    "views": 29554,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "imageHint": "https://x.com/AlexFinn/status/2126798685396963513"
+  },
+  {
+   "id": "aravs-everest-multi-agent-1160",
+   "lens": "broad",
+   "topic": "multi-agent-cost",
+   "summary": "Aravind Srinivas says Perplexity's multi-agent effort mode, with Fable 5.2 as orchestrator and Gemini Neon subagents, built a browser survival game on Everest called 8848 at a total cost of about $1,160.",
+   "facts": [
+    "Total cost about $1,160 in multi-agent mode (per post)"
+   ],
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-11-28T17:33:54Z",
+   "metrics": {
+    "likes": 976,
+    "reposts": 45,
+    "replies": 112,
+    "views": 83979,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/AravSrinivas/status/2126731322123227495"
+  },
+  {
+   "id": "nikitabier-agent-apps-blocked",
+   "lens": "broad",
+   "topic": "agent-web-blocking",
+   "summary": "Nikita Bier says his agent apps were blocked during normal browsing (Black Friday, travel, banking) because the browser they used emitted only the most basic signals X used to detect bots.",
+   "facts": [],
+   "source": {
+    "name": "@nikitabier on X",
+    "url": "https://x.com/nikitabier/status/2126734812371369984",
+    "type": "x",
+    "handle": "nikitabier"
+   },
+   "publishedAt": "2026-11-28T17:47:46Z",
+   "metrics": {
+    "likes": 7420,
+    "reposts": 182,
+    "replies": 421,
+    "views": 722023,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/nikitabier/status/2126734812371369984"
+  },
+  {
+   "id": "amasad-claude-sabotage-data",
+   "lens": "broad",
+   "topic": "claude-sabotage",
+   "summary": "Amjad Masad says he was skeptical of 'Claude sabotage' claims but the data is in and looks really bad; he hopes it is an artifact of safety training, not intentional design. The linked data was not read.",
+   "facts": [],
+   "source": {
+    "name": "@amasad on X",
+    "url": "https://x.com/amasad/status/2126732153560170710",
+    "type": "x",
+    "handle": "amasad"
+   },
+   "publishedAt": "2026-11-28T17:37:12Z",
+   "metrics": {
+    "likes": 4182,
+    "reposts": 436,
+    "replies": 198,
+    "views": 233609,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "imageHint": "https://x.com/amasad/status/2126732153560170710"
+  },
+  {
+   "id": "demis-hall-monitor-ai",
+   "lens": "broad",
+   "topic": "ai-swarm-oversight",
+   "summary": "Demis Hassabis says a 'hall monitor'-type AI would be very useful to keep track of an AI/SI swarm and ensure it stays within bounds.",
+   "facts": [],
+   "source": {
+    "name": "@demishassabis on X",
+    "url": "https://x.com/demishassabis/status/2126802664591958209",
+    "type": "x",
+    "handle": "demishassabis"
+   },
+   "publishedAt": "2026-11-28T22:17:23Z",
+   "metrics": {
+    "likes": 1426,
+    "reposts": 66,
+    "replies": 132,
+    "views": 277478,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/demishassabis/status/2126802664591958209"
+  },
+  {
+   "id": "nathanbenaich-finance-vs-sf-2027",
+   "lens": "frontier-capital",
+   "topic": "ai-trend-2027",
+   "summary": "Nathan Benaich endorses a quote: finance people think AI is over, SF people think they have a year before models can do their jobs, and both expect the trend to break in 2027, for different reasons.",
+   "facts": [],
+   "source": {
+    "name": "@nathanbenaich on X",
+    "url": "https://x.com/nathanbenaich/status/2126633233706061984",
+    "type": "x",
+    "handle": "nathanbenaich"
+   },
+   "publishedAt": "2026-11-28T11:04:08Z",
+   "metrics": {
+    "likes": 150,
+    "reposts": 21,
+    "replies": 20,
+    "views": 11696,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/nathanbenaich/status/2126633233706061984"
+  },
+  {
+   "id": "nathanbenaich-rl-post-training-cost",
+   "lens": "frontier-capital",
+   "topic": "rl-cost",
+   "summary": "Nathan Benaich notes startups once said post-training needs less money, but as reinforcement learning took over post-training it has become very expensive too.",
+   "facts": [],
+   "source": {
+    "name": "@nathanbenaich on X",
+    "url": "https://x.com/nathanbenaich/status/2126737080323883345",
+    "type": "x",
+    "handle": "nathanbenaich"
+   },
+   "publishedAt": "2026-11-28T17:56:47Z",
+   "metrics": {
+    "likes": 45,
+    "reposts": 1,
+    "replies": 10,
+    "views": 4579,
+    "capturedAt": "2026-11-28T23:26:25.221Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/nathanbenaich/status/2126737080323883345"
+  }
+ ]
+}
