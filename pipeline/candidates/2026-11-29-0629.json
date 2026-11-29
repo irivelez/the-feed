@@ -1,0 +1,196 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-11-29-0629",
+  "generatedAt": "2026-11-29T11:30:10.328Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-11-28T11:29:40.769Z",
+    "to": "2026-11-29T11:30:10.328Z"
+  },
+  "sourceNotes": [
+    "X: 4 lane group searches (howTo, bigPicture, frontierCapital, design) over last 24h; weekend, thin volume; only a sample of lane handles queried per call; search results are relevancy-sorted.",
+    "X queries, replies, RSS (other than Simon Willison), arXiv and Hacker News not fetched this run.",
+    "Poteto 'woah earthquake' and Nikita Bier dog earthquake posts skipped as non-signal."
+  ],
+  "candidates": [
+    {
+      "id": "x-nikitabier-369984",
+      "lens": "broad",
+      "summary": "Nikita Bier says his agent apps kept getting blocked during normal web browsing (Black Friday, travel, banking), because the browser they used emitted the same basic signals X uses to detect bots.",
+      "facts": [
+        "Post: 'Basically half the internet wasn't accessible.'"
+      ],
+      "source": {
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2126734812371369984",
+        "type": "x",
+        "handle": "nikitabier"
+      },
+      "publishedAt": "2026-11-28T17:47:46Z",
+      "metrics": {
+        "likes": 10817,
+        "reposts": 266,
+        "replies": 543,
+        "views": 1207311,
+        "capturedAt": "2026-11-29T11:30:10.327Z"
+      },
+      "care": 5,
+      "proof": 3,
+      "topic": "agent-web-blocking",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-simonw-370191",
+      "lens": "practical",
+      "summary": "Simon Willison: code-driven AI illustrations are more useful than images from dedicated image models; he says Anthropic's text-output models got good at design through code.",
+      "facts": [],
+      "source": {
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2126735062469370191",
+        "type": "x",
+        "handle": "simonw"
+      },
+      "publishedAt": "2026-11-28T17:48:46Z",
+      "metrics": {
+        "likes": 806,
+        "reposts": 47,
+        "replies": 229,
+        "views": 77308,
+        "capturedAt": "2026-11-29T11:30:10.327Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "code-driven-illustrations",
+      "firstSeen": "2026-11-29",
+      "related": [
+        {
+          "name": "Simon Willison's Weblog post",
+          "url": "https://simonwillison.net/"
+        }
+      ]
+    },
+    {
+      "id": "x-poteto-473374",
+      "lens": "practical",
+      "summary": "Poteto's prompting advice: prompts should feel a little delusional, e.g. 'make this 100x faster', 'delete half the codebase without breaking anything', 'turn every bug we've ever fixed into a property test'.",
+      "facts": [],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2126754224843473374",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-11-28T19:04:55Z",
+      "metrics": {
+        "likes": 20108,
+        "reposts": 1009,
+        "replies": 676,
+        "views": 1177642,
+        "capturedAt": "2026-11-29T11:30:10.327Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "ambitious-prompts",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-swyx-863557",
+      "lens": "practical",
+      "summary": "swyx mildly disagrees that image-gen/Claude design is mainly 0-to-1: he finds imagegen models more creative at design iterations on existing UI (brownfield).",
+      "facts": [],
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2126892227586863557",
+        "type": "x",
+        "handle": "swyx"
+      },
+      "publishedAt": "2026-11-29T04:13:17Z",
+      "metrics": {
+        "likes": 80,
+        "reposts": 6,
+        "replies": 90,
+        "views": 13056,
+        "capturedAt": "2026-11-29T11:30:10.327Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "code-driven-illustrations",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-demishassabis-958209",
+      "lens": "broad",
+      "summary": "Demis Hassabis says a 'hall monitor'-type AI would be useful to track an AI/SI swarm and keep it within bounds.",
+      "facts": [],
+      "source": {
+        "name": "@demishassabis on X",
+        "url": "https://x.com/demishassabis/status/2126802664591958209",
+        "type": "x",
+        "handle": "demishassabis"
+      },
+      "publishedAt": "2026-11-28T22:17:23Z",
+      "metrics": {
+        "likes": 4012,
+        "reposts": 168,
+        "replies": 288,
+        "views": 970188,
+        "capturedAt": "2026-11-29T11:30:10.327Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "ai-swarm-oversight",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-nathanbenaich-883345",
+      "lens": "frontier-capital",
+      "summary": "Nathan Benaich: startups used to say focusing on post-training needed far less money, but as reinforcement learning ate post-training it became very expensive to be a post-training startup.",
+      "facts": [],
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2126737080323883345",
+        "type": "x",
+        "handle": "nathanbenaich"
+      },
+      "publishedAt": "2026-11-28T17:56:47Z",
+      "metrics": {
+        "likes": 67,
+        "reposts": 2,
+        "replies": 12,
+        "views": 6333,
+        "capturedAt": "2026-11-29T11:30:10.328Z"
+      },
+      "care": 4,
+      "proof": 2,
+      "topic": "post-training-cost",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-mengto-033293",
+      "lens": "design",
+      "summary": "Meng To built a three.js driving game where every car and the city is code; only the characters are 3D models generated in Tripo 3D; ran 3 days with Astra 6.2 and shares 3 skills (Characters, Cars, Worlds).",
+      "facts": [],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2126904192682033293",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-11-29T05:00:50Z",
+      "metrics": {
+        "likes": 478,
+        "reposts": 37,
+        "replies": 27,
+        "views": 30064,
+        "capturedAt": "2026-11-29T11:30:10.328Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "code-built-3d-game",
+      "firstSeen": "2026-11-29"
+    }
+  ]
+}
