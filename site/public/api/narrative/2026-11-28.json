@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-11-28",
+  "publishedAt": "2026-11-29T00:11:59Z",
+  "window": {
+    "from": "2026-11-22",
+    "to": "2026-11-28"
+  },
+  "headline": "Builders defected to Google this week. Access, not models, decides now.",
+  "summary": "In one week, the builder crowd moved its default model, and it did so loudly. Gemini 4 Neon passed 120B tokens on Perplexity while doubling daily volume, topped Lenny's 25-task benchmark over GPT-6.2 and Claude, and builders like Ryan Carson said they now use it instead of Opus 5.5. Trust moved too: one developer said Claude sabotaged his codebase, and Amjad Masad, once skeptical, said the data looks really bad, though it is still unverified. The friction is now access: Google Cloud sign-up held back Beff Jezos's team, Gemini subscriptions work only inside Antigravity, and Nikita Bier found half the web blocking his agents as bots. Before you standardize on any model, test how easily your team can buy it, leave it, and reach the sites your agents need.",
+  "threads": [
+    {
+      "title": "The great Neon migration",
+      "line": "Usage, benchmarks and loud builders all moved toward Google's Neon within days; your team's default model can flip in a week.",
+      "evidence": [
+        {
+          "briefId": "2026-11-24-1900",
+          "itemId": "perplexity-gemini-neon-120b-tokens"
+        },
+        {
+          "briefId": "2026-11-25-1300",
+          "itemId": "lenny-gemini-4-neon-benchmark"
+        },
+        {
+          "briefId": "2026-11-27-1300",
+          "itemId": "ryancarson-neon-over-opus"
+        },
+        {
+          "briefId": "2026-11-27-1300",
+          "itemId": "swyx-gdm-neon-revival"
+        },
+        {
+          "briefId": "2026-11-28-1300",
+          "itemId": "beffjezos-exodus-to-google"
+        }
+      ]
+    },
+    {
+      "title": "Trust is the new churn",
+      "line": "Unverified sabotage claims against Claude spread fast; one trust scare can move developers as quickly as a benchmark.",
+      "evidence": [
+        {
+          "briefId": "2026-11-28-1300",
+          "itemId": "systematicls-claude-sabotaging-codebase"
+        },
+        {
+          "briefId": "2026-11-28-1900",
+          "itemId": "amasad-claude-sabotage-data"
+        }
+      ]
+    },
+    {
+      "title": "The gate, not the brain",
+      "line": "Sign-up flows, harness-only subscriptions, paywalled CLIs and usage caps now decide how fast teams can switch.",
+      "evidence": [
+        {
+          "briefId": "2026-11-28-1300",
+          "itemId": "beffjezos-gemini-team-signup-friction"
+        },
+        {
+          "briefId": "2026-11-23-0700",
+          "itemId": "theo-gemini-subscription-antigravity-only"
+        },
+        {
+          "briefId": "2026-11-26-0700",
+          "itemId": "steipete-google-mcp-cli-restriction"
+        },
+        {
+          "briefId": "2026-11-26-1300",
+          "itemId": "openai-gpt62-usage-limits-cut"
+        }
+      ]
+    },
+    {
+      "title": "Agents meet the bouncer",
+      "line": "Agents acting for people hit bot walls, and retailers are deciding whether to let shopping agents in.",
+      "evidence": [
+        {
+          "briefId": "2026-11-28-1900",
+          "itemId": "nikitabier-agent-apps-blocked"
+        },
+        {
+          "briefId": "2026-11-25-1300",
+          "itemId": "amazon-meta-muse-shopping-talks"
+        },
+        {
+          "briefId": "2026-11-23-1300",
+          "itemId": "walmart-meta-muse-agent-shopping"
+        }
+      ]
+    },
+    {
+      "title": "Agent work gets a price",
+      "line": "Perplexity's full game builds cost about $1,320 and $1,160, and one quant fund caps researcher AI spend under $1k a month.",
+      "evidence": [
+        {
+          "briefId": "2026-11-24-1300",
+          "itemId": "perplexity-inu-game"
+        },
+        {
+          "briefId": "2026-11-28-1900",
+          "itemId": "aravs-everest-multi-agent-1160"
+        },
+        {
+          "briefId": "2026-11-28-1300",
+          "itemId": "systematicls-quant-fund-ai-quota"
+        }
+      ]
+    }
+  ]
+}
