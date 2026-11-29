@@ -1,7 +1,41 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-27T12:12:55Z",
+  "updatedAt": "2026-11-29T00:11:06Z",
   "howtos": [
+    {
+      "id": "poteto-delusional-prompts",
+      "dedupeKey": "delusional-ambitious-coding-agent-prompts",
+      "title": "Give coding agents a little delusional targets",
+      "what": "Poteto's four oversized asks for coding agents, from 100x speedups to formally proven invariants.",
+      "kind": "steps",
+      "copy": [
+        "make this 100x faster",
+        "delete half the codebase without breaking anything",
+        "turn every bug we've ever fixed into a property test",
+        "find all implicit invariants, formally prove them or find counterexamples"
+      ],
+      "whenToUse": "When a coding agent handles routine tasks well and you want to test how far it can push a codebase.",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2126754224843473374"
+      },
+      "author": {
+        "name": "Poteto",
+        "handle": "poteto"
+      },
+      "tags": [
+        "prompting",
+        "coding-agents",
+        "testing"
+      ],
+      "quality": 4,
+      "verbatim": true,
+      "briefItem": {
+        "briefId": "2026-11-28-1900",
+        "itemId": "poteto-delusional-prompts"
+      },
+      "addedAt": "2026-11-29T00:11:06Z"
+    },
     {
       "id": "alexfinn-reverse-prompt",
       "dedupeKey": "reverse-prompt-most-ambitious-project",
