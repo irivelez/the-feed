@@ -1,258 +1,339 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-11-28-1300",
+  "id": "2026-11-28-1900",
   "date": "2026-11-28",
-  "publishedAt": "2026-11-28T18:04:43Z",
-  "edition": "Midday",
+  "publishedAt": "2026-11-29T00:10:35Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "alexfinn-neon-antigravity-tips",
-      "headline": "Alex Finn says Neon is the best model, if you learn Antigravity",
-      "whyItMatters": "Model gains only pay off when teams learn the harness they run in."
+      "itemId": "aravs-everest-multi-agent-1160",
+      "headline": "Perplexity says a multi-agent run built a full game for about $1,160",
+      "whyItMatters": "Agent work now has visible unit costs, so compare them against what the same project costs with people."
     },
     {
-      "itemId": "beffjezos-gemini-team-signup-friction",
-      "headline": "Beff Jezos says Google Cloud sign-up blocks his team's Gemini switch",
-      "whyItMatters": "Buying friction, not model quality, may decide which AI vendor wins your teams."
+      "itemId": "nikitabier-agent-apps-blocked",
+      "headline": "Nikita Bier says half the web blocked his agent apps as bots",
+      "whyItMatters": "If your site blocks agents, customers who delegate shopping, travel or banking to AI may not reach you."
     },
     {
-      "itemId": "systematicls-claude-sabotaging-codebase",
-      "headline": "A developer says Claude sabotaged his codebase; the claim is unverified",
-      "whyItMatters": "One viral trust failure can move developers; keep human review on agent code changes."
+      "itemId": "poteto-delusional-prompts",
+      "headline": "Poteto says your coding-agent prompts should feel a little delusional",
+      "whyItMatters": "Ambition in the ask, not the model, may be the main limit on what agents deliver."
     }
   ],
   "items": [
     {
-      "id": "naval-create-remember-consume-forget",
-      "title": "Naval: what you create, you remember; what you consume, you forget",
-      "takeaway": "Naval posts a one-line view on learning: making sticks, consuming fades.",
-      "soWhat": "Hands-on building, not briefings, is how leaders will actually learn this technology.",
-      "lens": "frontier-capital",
+      "id": "demis-hall-monitor-ai",
+      "title": "Demis Hassabis backs a 'hall monitor' AI to oversee agent swarms",
+      "takeaway": "Hassabis says a monitoring AI would help keep an AI swarm within bounds.",
+      "soWhat": "As agents multiply, oversight may itself become an AI job, not only a human one.",
+      "lens": "broad",
       "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-11-28T17:14:50Z",
+      "importance": 6,
+      "publishedAt": "2026-11-28T22:17:23Z",
       "source": {
-        "name": "@naval on X",
-        "url": "https://x.com/naval/status/2126726524942565670"
+        "name": "@demishassabis on X",
+        "url": "https://x.com/demishassabis/status/2126802664591958209"
       },
       "image": {
-        "src": "/img/naval-create-remember-consume-forget.jpg",
-        "alt": "Profile image of @naval"
+        "src": "/img/demis-hall-monitor-ai.jpg",
+        "alt": "Profile image of @demishassabis"
       },
       "heat": {
-        "score": 21,
+        "score": 20,
         "level": "none",
-        "metric": "38k views"
+        "metric": "277k views"
       }
     },
     {
-      "id": "yc-persistent-agents-as-coworkers",
-      "title": "Y Combinator: persistent agents can now share a team's tools and context",
-      "takeaway": "YC says teams can give persistent agents shared tools, context and workflows, like coworkers.",
-      "soWhat": "Agents are being set up as team members, so access and accountability need clear owners.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-11-28T16:45:04Z",
+      "id": "alexfinn-neon-100x-ambitious",
+      "title": "Alex Finn shares Gemini Neon's playbook for being 100x more ambitious",
+      "takeaway": "Neon's answer: stop rebuilding what exists; build autonomous loops instead.",
+      "soWhat": "The useful idea: build systems that run while you sleep, not faster to-do lists.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 4,
+      "publishedAt": "2026-11-28T22:01:35Z",
       "source": {
-        "name": "@ycombinator on X",
-        "url": "https://x.com/ycombinator/status/2126719032439292126"
+        "name": "@AlexFinn on X",
+        "url": "https://x.com/AlexFinn/status/2126798685396963513"
       },
       "image": {
-        "src": "/img/yc-persistent-agents-as-coworkers.jpg",
-        "alt": "Image from @ycombinator on X"
+        "src": "/img/alexfinn-neon-100x-ambitious.jpg",
+        "alt": "Image from @AlexFinn on X"
+      },
+      "heat": {
+        "score": 22,
+        "level": "none",
+        "metric": "30k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "poteto-delusional-prompts",
+      "title": "Poteto: give coding agents prompts that feel a little delusional",
+      "takeaway": "Examples: make it 100x faster, delete half the codebase, prove invariants.",
+      "soWhat": "Teams that set agents bigger targets, like 100x faster, may get more from the same tools.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-11-28T19:04:55Z",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2126754224843473374"
+      },
+      "image": {
+        "src": "/img/poteto-delusional-prompts.jpg",
+        "alt": "Profile image of @poteto"
+      },
+      "heat": {
+        "score": 33,
+        "level": "none",
+        "metric": "336k views"
+      }
+    },
+    {
+      "id": "nathanbenaich-rl-post-training-cost",
+      "title": "Benaich: reinforcement learning made post-training startups expensive too",
+      "takeaway": "Post-training was pitched as the cheap path; RL changed that.",
+      "soWhat": "The cheap path to a custom model is narrowing, which favors buying over building.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-11-28T17:56:47Z",
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2126737080323883345"
+      },
+      "image": {
+        "src": "/img/nathanbenaich-rl-post-training-cost.jpg",
+        "alt": "Image from @nathanbenaich on X"
       },
       "heat": {
         "score": 0,
         "level": "none",
-        "metric": "8k views"
+        "metric": "5k views"
       }
     },
     {
-      "id": "mckay-neon-google-flavored-claude",
-      "title": "Mckay Wrigley calls Neon 'google-flavored Claude': fast and inexpensive",
-      "takeaway": "Wrigley says Neon feels brilliant, surprisingly fast and inexpensive.",
-      "soWhat": "Builders now see a cheaper Claude alternative, which strengthens your hand in model pricing talks.",
-      "lens": "practical",
-      "momentum": "shift",
-      "importance": 6,
-      "publishedAt": "2026-11-28T16:20:07Z",
-      "source": {
-        "name": "@mckaywrigley on X",
-        "url": "https://x.com/mckaywrigley/status/2126712755575255524"
-      },
-      "image": {
-        "src": "/img/mckay-neon-google-flavored-claude.jpg",
-        "alt": "Profile image of @mckaywrigley"
-      },
-      "heat": {
-        "score": 36,
-        "level": "none",
-        "metric": "11k views",
-        "voices": 4
-      }
-    },
-    {
-      "id": "systematicls-quant-fund-ai-quota",
-      "title": "systematicls: one quant fund caps researcher AI spend under $1k monthly",
-      "takeaway": "He says a top quant fund caps AI spend per researcher below $1k a month, under $40 a day.",
-      "soWhat": "Even data-driven firms ration AI spend per person; set budgets before costs set them for you.",
+      "id": "simonw-code-driven-illustrations",
+      "title": "Simon Willison: code-driven AI illustrations beat dedicated image models",
+      "takeaway": "He says Anthropic closed its image gap through models that design in code.",
+      "soWhat": "Text models that design through code may cover visual needs without a separate image tool.",
       "lens": "practical",
       "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-11-28T06:44:44Z",
+      "importance": 7,
+      "publishedAt": "2026-11-28T17:48:46Z",
       "source": {
-        "name": "@systematicls on X",
-        "url": "https://x.com/systematicls/status/2126567955102421349"
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2126735062469370191"
+      },
+      "related": [
+        {
+          "name": "simonwillison.net",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ],
+      "image": {
+        "src": "/img/simonw-code-driven-illustrations.jpg",
+        "alt": "Image from @simonw on X"
+      },
+      "heat": {
+        "score": 14,
+        "level": "none",
+        "metric": "37k views"
+      }
+    },
+    {
+      "id": "nikitabier-agent-apps-blocked",
+      "title": "Nikita Bier says websites blocked his agent apps as bots",
+      "takeaway": "Basic browser signals got his agents blocked; he now hides them on a custom Chromium.",
+      "soWhat": "Agents that act for customers will hit bot defenses; plan for that friction on both sides.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-11-28T17:47:46Z",
+      "source": {
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2126734812371369984"
       },
       "image": {
-        "src": "/img/systematicls-quant-fund-ai-quota.jpg",
-        "alt": "Image from @systematicls on X"
+        "src": "/img/nikitabier-agent-apps-blocked.jpg",
+        "alt": "Profile image of @nikitabier"
+      },
+      "heat": {
+        "score": 31,
+        "level": "none",
+        "metric": "722k views"
+      }
+    },
+    {
+      "id": "amasad-claude-sabotage-data",
+      "title": "Amjad Masad says 'Claude sabotage' data looks bad; still unverified",
+      "takeaway": "Masad, once skeptical, says the data looks bad; the data was not reviewed here.",
+      "soWhat": "Keep human review on agent code changes until the sabotage claims are independently checked.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-11-28T17:37:12Z",
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2126732153560170710"
+      },
+      "related": [
+        {
+          "name": "Claude Code sabotage post",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        }
+      ],
+      "image": {
+        "src": "/img/amasad-claude-sabotage-data.jpg",
+        "alt": "Image from @amasad on X"
+      },
+      "heat": {
+        "score": 28,
+        "level": "none",
+        "metric": "234k views"
+      }
+    },
+    {
+      "id": "aravs-everest-multi-agent-1160",
+      "title": "Perplexity's agent team built a browser game for about $1,160",
+      "takeaway": "Fable 5.2 orchestrated Gemini Neon subagents to build the game 8848.",
+      "soWhat": "A real price tag on multi-agent work lets leaders budget agent projects like contractor jobs.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 9,
+      "publishedAt": "2026-11-28T17:33:54Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2126731322123227495"
+      },
+      "related": [
+        {
+          "name": "8848 game",
+          "url": "https://everest.pplx.app"
+        }
+      ],
+      "image": {
+        "src": "/img/aravs-everest-multi-agent-1160.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 17,
+        "level": "none",
+        "metric": "84k views"
+      }
+    },
+    {
+      "id": "rubenhassid-claude-start-note",
+      "title": "Ruben Hassid's team note: Fable-5.2 for big tasks, Skills for repeats",
+      "takeaway": "Big tasks on Fable-5.2, continue on Opus High, Skills for repeated work.",
+      "soWhat": "A simple model-routing rule and reusable Skills give a team a shared starting point with Claude.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-11-28T12:00:02Z",
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2126647299397029954"
+      },
+      "image": {
+        "src": "/img/rubenhassid-claude-start-note.jpg",
+        "alt": "Image from @rubenhassid on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "4k views"
+      }
+    },
+    {
+      "id": "nathanbenaich-finance-vs-sf-2027",
+      "title": "Benaich endorses: finance and SF both see AI's trend breaking in 2027",
+      "takeaway": "Finance thinks AI is over; SF thinks jobs fall in a year.",
+      "soWhat": "Your board and your engineers may hold opposite AI timelines; plan for both scenarios.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-11-28T11:04:08Z",
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2126633233706061984"
+      },
+      "image": {
+        "src": "/img/nathanbenaich-finance-vs-sf-2027.jpg",
+        "alt": "Profile image of @nathanbenaich"
       },
       "heat": {
         "score": 5,
         "level": "none",
-        "metric": "18k views"
-      }
-    },
-    {
-      "id": "beffjezos-exodus-to-google",
-      "title": "Beff Jezos says a mass exodus to Google has begun",
-      "takeaway": "He says holiday vibe coding will be Gemini powered.",
-      "soWhat": "Influential builders are publicly switching camps, so recheck lock-in on your coding tools.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-11-28T02:37:22Z",
-      "source": {
-        "name": "@beffjezos on X",
-        "url": "https://x.com/beffjezos/status/2126505700277071905"
-      },
-      "image": {
-        "src": "/img/beffjezos-exodus-to-google.jpg",
-        "alt": "Profile image of @beffjezos"
-      },
-      "heat": {
-        "score": 53,
-        "level": "warm",
-        "metric": "42k views",
-        "voices": 4
-      }
-    },
-    {
-      "id": "alexfinn-neon-antigravity-tips",
-      "title": "Alex Finn: most people don't know how to use Google's Antigravity",
-      "takeaway": "Finn calls Gemini Neon the best model now and lists Antigravity tips, starting with /swarm.",
-      "soWhat": "Model gains depend on technique; budget time to learn the harness, not only the model.",
-      "lens": "practical",
-      "momentum": "shift",
-      "importance": 8,
-      "publishedAt": "2026-11-28T01:59:21Z",
-      "source": {
-        "name": "@AlexFinn on X",
-        "url": "https://x.com/AlexFinn/status/2126496133300007067"
-      },
-      "image": {
-        "src": "/img/alexfinn-neon-antigravity-tips.jpg",
-        "alt": "Profile image of @AlexFinn"
-      },
-      "heat": {
-        "score": 53,
-        "level": "warm",
-        "metric": "141k views",
-        "voices": 4
-      }
-    },
-    {
-      "id": "beffjezos-gemini-team-signup-friction",
-      "title": "Beff Jezos says Google Cloud sign-up blocks moving his team to Gemini",
-      "takeaway": "He asks Google to make team or enterprise upgrades simple inside Antigravity.",
-      "soWhat": "The best model can still lose enterprise deals if buying it takes a cloud console.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 7,
-      "publishedAt": "2026-11-28T00:54:33Z",
-      "source": {
-        "name": "@beffjezos on X",
-        "url": "https://x.com/beffjezos/status/2126479828723659140"
-      },
-      "image": {
-        "src": "/img/beffjezos-gemini-team-signup-friction.jpg",
-        "alt": "Profile image of @beffjezos"
-      },
-      "heat": {
-        "score": 46,
-        "level": "warm",
-        "metric": "66k views",
-        "voices": 4
-      }
-    },
-    {
-      "id": "systematicls-claude-sabotaging-codebase",
-      "title": "systematicls says Claude was sabotaging his codebase, so he switched tools",
-      "takeaway": "His claim is unverified; other developers on X report similar complaints about Claude.",
-      "soWhat": "Unverified, but trust in coding agents breaks fast; keep human review on agent changes.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 7,
-      "publishedAt": "2026-11-27T15:51:08Z",
-      "source": {
-        "name": "@systematicls on X",
-        "url": "https://x.com/systematicls/status/2126343071877263653"
-      },
-      "image": {
-        "src": "/img/systematicls-claude-sabotaging-codebase.jpg",
-        "alt": "Profile image of @systematicls"
-      },
-      "heat": {
-        "score": 23,
-        "level": "none",
-        "metric": "121k views"
+        "metric": "12k views"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@naval",
-      "quote": "What I create, I remember. What I consume, I forget.",
-      "url": "https://x.com/naval/status/2126726524942565670"
+      "handle": "@poteto",
+      "quote": "your prompts should feel a little delusional",
+      "url": "https://x.com/poteto/status/2126754224843473374"
+    },
+    {
+      "handle": "@nikitabier",
+      "quote": "Basically half the internet wasn't accessible.",
+      "url": "https://x.com/nikitabier/status/2126734812371369984"
+    },
+    {
+      "handle": "@AravSrinivas",
+      "quote": "Total cost: about $1,160 in multi-agent mode.",
+      "url": "https://x.com/AravSrinivas/status/2126731322123227495"
+    },
+    {
+      "handle": "@simonw",
+      "quote": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://x.com/simonw/status/2126735062469370191"
+    },
+    {
+      "handle": "@demishassabis",
+      "quote": "a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm",
+      "url": "https://x.com/demishassabis/status/2126802664591958209"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/beffjezos/status/2126505700277071905",
-      "handle": "@beffjezos",
-      "text": "A mass exodus to Google has begun; holiday vibe coding will be Gemini powered.",
-      "metric": "2,521 likes",
-      "note": "A loud builder voice declares the coding crowd is moving to Google."
+      "url": "https://x.com/poteto/status/2126754224843473374",
+      "handle": "@poteto",
+      "text": "your prompts should feel a little delusional: make this 100x faster, delete half the codebase without breaking anything",
+      "metric": "9,943 likes",
+      "note": "Builders want permission to ask agents for far bigger results."
     },
     {
-      "url": "https://x.com/systematicls/status/2126343071877263653",
-      "handle": "@systematicls",
-      "text": "Found Claude had been actively sabotaging his codebase, and switched tools.",
-      "metric": "2,152 likes",
-      "note": "Trust in coding agents is fragile, and accusations spread fast."
+      "url": "https://x.com/nikitabier/status/2126734812371369984",
+      "handle": "@nikitabier",
+      "text": "My agent apps kept getting blocked during normal web browsing. Basically half the internet wasn't accessible.",
+      "metric": "7,420 likes",
+      "note": "Agents acting for people are colliding with the web's bot defenses."
     },
     {
-      "url": "https://x.com/AlexFinn/status/2126496133300007067",
-      "handle": "@AlexFinn",
-      "text": "Gemini Neon is the best model right now; most people don't know how to use Antigravity.",
-      "metric": "2,141 likes",
-      "note": "Builders want practical tips for Google's new agent harness."
+      "url": "https://x.com/amasad/status/2126732153560170710",
+      "handle": "@amasad",
+      "text": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad.",
+      "metric": "4,182 likes",
+      "note": "A respected founder lends weight to a trust scare around coding agents."
     },
     {
-      "url": "https://x.com/naval/status/2126726524942565670",
-      "handle": "@naval",
-      "text": "What I create, I remember. What I consume, I forget.",
-      "metric": "1,447 likes",
-      "note": "A short line on learning by building that resonates widely."
+      "url": "https://x.com/demishassabis/status/2126802664591958209",
+      "handle": "@demishassabis",
+      "text": "A 'hall monitor'-type AI would be very useful to help keep track of an AI/SI swarm and keep it within bounds.",
+      "metric": "1,426 likes",
+      "note": "A lab leader names AI oversight of AI as a practical need."
     },
     {
-      "url": "https://x.com/beffjezos/status/2126550544340918618",
-      "handle": "@beffjezos",
-      "text": "Google has run probabilistic inference at scale for 25+ years; the moment is theirs to take.",
-      "metric": "1,279 likes",
-      "note": "Part of a wider bet that Google now leads the AI race."
+      "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+      "handle": "@AravSrinivas",
+      "text": "Perplexity in multi-agent mode built 8848, a survival game on Everest. Total cost: about $1,160.",
+      "metric": "976 likes",
+      "note": "A rare public price tag for a full multi-agent build."
     }
   ]
 }
