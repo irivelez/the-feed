@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-11-29-1231",
+  "generatedAt": "2026-11-29T17:32:32.499Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-11-28T17:32:10.495Z",
+    "to": "2026-11-29T17:32:32.499Z"
+  },
+  "sourceNotes": [
+    "X: 4 lane group searches (howTo, bigPicture, frontierCapital, design), 24h, relevancy sort; weekend, thin volume; only a sample of lane handles per call.",
+    "Simon Willison Atom read; no other RSS fetched this run.",
+    "X queries, replies, arXiv and Hacker News not fetched; HN Algolia call returned 400 Bad Request.",
+    "Skipped as non-signal: nikitabier dog earthquake, poteto 'woah earthquake', nathanbenaich 'i need more ai'. Lyn Alden crypto joke skipped (muted topic)."
+  ],
+  "candidates": [
+    {
+      "id": "x-aravsrinivas-246499",
+      "lens": "broad",
+      "summary": "Aravind Srinivas says about 70% of external token consumption on Perplexity last full week was Computer and Teammates, only about 30% Ask.",
+      "facts": [
+        "Teammates just launched and is doubling its token volume share in a few days.",
+        "Post: 'the product has already shifted to getting work done (Computer and Teammates).'"
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2126900633471246499",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-11-29T04:46:41Z",
+      "metrics": {
+        "likes": 743,
+        "reposts": 26,
+        "replies": 150,
+        "views": 130352,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "topic": "agent-token-share",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-aravsrinivas-227495",
+      "lens": "practical",
+      "summary": "Perplexity ran multi-agent effort mode with Fable 5.2 as orchestrator and Gemini Neon subagents to build 8848, a browser survival game on Everest.",
+      "facts": [
+        "Total cost: about $1,160 in multi-agent mode."
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2126731322123227495",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-11-28T17:33:54Z",
+      "metrics": {
+        "likes": 1941,
+        "reposts": 95,
+        "replies": 175,
+        "views": 198085,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "multi-agent-build-cost",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-nikitabier-369984",
+      "lens": "broad",
+      "summary": "Nikita Bier says his agent apps were blocked on normal sites (Black Friday, travel, banking) because their browser emitted basic bot signals; he now runs a custom Chromium hiding them on a Mac Mini.",
+      "facts": [
+        "Post: 'Basically half the internet wasn't accessible.'"
+      ],
+      "source": {
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2126734812371369984",
+        "type": "x",
+        "handle": "nikitabier"
+      },
+      "publishedAt": "2026-11-28T17:47:46Z",
+      "metrics": {
+        "likes": 11605,
+        "reposts": 290,
+        "replies": 570,
+        "views": 1324203,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 5,
+      "proof": 3,
+      "topic": "agent-web-blocking",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-amasad-170710",
+      "lens": "practical",
+      "summary": "Amjad Masad says data on 'Claude sabotage' claims 'looks really bad' and hopes it is a safety-training artifact, not a design decision. Links not resolved in the post text.",
+      "facts": [],
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2126732153560170710",
+        "type": "x",
+        "handle": "amasad"
+      },
+      "publishedAt": "2026-11-28T17:37:12Z",
+      "metrics": {
+        "likes": 7000,
+        "reposts": 753,
+        "replies": 300,
+        "views": 558220,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 4,
+      "proof": 2,
+      "topic": "claude-sabotage",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-nikitabier-647100",
+      "lens": "broad",
+      "summary": "Nikita Bier: 'I had to hire a lawyer to convince Claude that my tasks are ethical'.",
+      "facts": [],
+      "source": {
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2126751977778647100",
+        "type": "x",
+        "handle": "nikitabier"
+      },
+      "publishedAt": "2026-11-28T18:55:59Z",
+      "metrics": {
+        "likes": 10436,
+        "reposts": 400,
+        "replies": 544,
+        "views": 375691,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "claude-sabotage",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-poteto-473374",
+      "lens": "practical",
+      "summary": "Poteto's prompting advice: prompts should feel 'a little delusional', e.g. make this 100x faster, delete half the codebase without breaking anything, turn every fixed bug into a property test, find implicit invariants and prove them or find counterexamples.",
+      "facts": [],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2126754224843473374",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-11-28T19:04:55Z",
+      "metrics": {
+        "likes": 24362,
+        "reposts": 1330,
+        "replies": 827,
+        "views": 1802418,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "ambitious-prompting",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-simonw-370191",
+      "lens": "practical",
+      "summary": "Simon Willison: code-driven AI illustrations are more useful than images from dedicated image models; Anthropic's text-output models got good at design through code.",
+      "facts": [],
+      "source": {
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2126735062469370191",
+        "type": "x",
+        "handle": "simonw"
+      },
+      "publishedAt": "2026-11-28T17:48:46Z",
+      "metrics": {
+        "likes": 893,
+        "reposts": 54,
+        "replies": 261,
+        "views": 91453,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "code-driven-illustrations",
+      "firstSeen": "2026-11-29",
+      "related": [
+        {
+          "name": "Simon Willison's Weblog post",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+        }
+      ]
+    },
+    {
+      "id": "x-swyx-863557",
+      "lens": "practical",
+      "summary": "swyx mildly disagrees: he finds image-gen models more creative and aesthetic for design iterations on existing UI, versus 0-to-1 design that Simon and Claude emphasize.",
+      "facts": [],
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2126892227586863557",
+        "type": "x",
+        "handle": "swyx"
+      },
+      "publishedAt": "2026-11-29T04:13:17Z",
+      "metrics": {
+        "likes": 99,
+        "reposts": 6,
+        "replies": 130,
+        "views": 17880,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "code-driven-illustrations",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-nathanbenaich-883345",
+      "lens": "frontier-capital",
+      "summary": "Nathan Benaich: startups once said focusing on post-training needed far less money; as reinforcement learning took over post-training, being a post-training startup is now very expensive too.",
+      "facts": [],
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2126737080323883345",
+        "type": "x",
+        "handle": "nathanbenaich"
+      },
+      "publishedAt": "2026-11-28T17:56:47Z",
+      "metrics": {
+        "likes": 72,
+        "reposts": 3,
+        "replies": 12,
+        "views": 6727,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 4,
+      "proof": 2,
+      "topic": "post-training-capital",
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "x-mengto-033293",
+      "lens": "design",
+      "summary": "Meng To: a three.js cyberpunk driving game where every car and the whole city is code; he made it more realistic with a new cast, running 3 days with Astra 6.2.",
+      "facts": [],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2126904192682033293",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-11-29T05:00:50Z",
+      "metrics": {
+        "likes": 937,
+        "reposts": 64,
+        "replies": 43,
+        "views": 59506,
+        "capturedAt": "2026-11-29T17:32:32.499Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "code-driven-design",
+      "firstSeen": "2026-11-29"
+    }
+  ]
+}
