@@ -1,0 +1,332 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-11-30-1827",
+  "generatedAt": "2026-11-30T23:26:36.528Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-11-29T23:26:19.203Z",
+    "to": "2026-11-30T23:26:36.528Z"
+  },
+  "sourceNotes": [
+    "X: 8 lane searches over 24h, relevancy sort, no replies/retweets; metrics from search results. Elon Musk bigPicture results were off-topic political posts, none used. Query searches, replies, authorBaseline not read this run.",
+    "RSS, arXiv and Hacker News not fetched this run.",
+    "frontier-capital: only low-signal posts (Dalio, Benaich, Vitalik) this window, none used."
+  ],
+  "candidates": [
+    {
+      "id": "x-poteto-645003",
+      "lens": "practical",
+      "summary": "Cursor rebuilt from scratch and renamed Grok Build; Poteto says it reuses the same client framework (dune) as Grok Bot and was prototyped by a swarm of agents in Projects.",
+      "facts": [],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2127474814063645003",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-11-30T18:48:16Z",
+      "metrics": {
+        "likes": 6649,
+        "reposts": 267,
+        "replies": 293,
+        "views": 268524,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "topic": "cursor-grok-build",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-mattyp-611049",
+      "lens": "practical",
+      "summary": "Matt P announces Cursor becomes Grok Build, with a name change but, he says, the same ethos.",
+      "facts": [],
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2127471211676611049",
+        "type": "x",
+        "handle": "mattyp"
+      },
+      "publishedAt": "2026-11-30T18:33:58Z",
+      "metrics": {
+        "likes": 3423,
+        "reposts": 206,
+        "replies": 211,
+        "views": 132334,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "cursor-grok-build",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-claudeai-608636",
+      "lens": "practical",
+      "summary": "Claude Projects are in beta on Team and Enterprise plans: give Claude a large job (RFP, code migration), it splits work into threads and runs them in parallel.",
+      "facts": [],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2127510153205608636",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-11-30T21:08:42Z",
+      "metrics": {
+        "likes": 4077,
+        "reposts": 163,
+        "replies": 213,
+        "views": 345534,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "claude-projects-team",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-claudedevs-903626",
+      "lens": "practical",
+      "summary": "Claude Code Projects public beta expanded to Team and Enterprise; an Owner needs to turn it on.",
+      "facts": [],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2127508383783903626",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-11-30T21:01:40Z",
+      "metrics": {
+        "likes": 1442,
+        "reposts": 63,
+        "replies": 90,
+        "views": 162159,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "topic": "claude-projects-team",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-claudedevs-079139",
+      "lens": "practical",
+      "summary": "Claude Security plugin for Claude Code can now run as a GitHub Action: reviews PRs for vulnerabilities, suggests committable fixes, can block the merge.",
+      "facts": [],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-11-30T19:37:44Z",
+      "metrics": {
+        "likes": 3953,
+        "reposts": 254,
+        "replies": 142,
+        "views": 255500,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "claude-security-action",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-langchain-749797",
+      "lens": "practical",
+      "summary": "LangSmith now tracks users of your agent: add a user_id to trace metadata to see which user is behind each trace.",
+      "facts": [],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2127493801572749797",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "publishedAt": "2026-11-30T20:03:43Z",
+      "metrics": {
+        "likes": 28,
+        "reposts": 4,
+        "replies": 5,
+        "views": 3433,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "langsmith-user-tracking",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-darioamodei-145423",
+      "lens": "broad",
+      "summary": "Dario Amodei published part two of 'We Must Pace the Frontier': five principles for AI legislation, including a speed limit on recursive self-improvement.",
+      "facts": [],
+      "source": {
+        "name": "@DarioAmodei on X",
+        "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+        "type": "x",
+        "handle": "DarioAmodei"
+      },
+      "publishedAt": "2026-11-30T13:34:21Z",
+      "metrics": {
+        "likes": 13774,
+        "reposts": 1830,
+        "replies": 3871,
+        "views": 3722621,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "pace-the-frontier",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-sama-216165",
+      "lens": "broad",
+      "summary": "Sam Altman: ChatGPT launched 4 years ago today; says limits are needed on how smart superintelligence can get relative to people, with reservations about the next 4 years.",
+      "facts": [],
+      "source": {
+        "name": "@sama on X",
+        "url": "https://x.com/sama/status/2127481816756216165",
+        "type": "x",
+        "handle": "sama"
+      },
+      "publishedAt": "2026-11-30T19:16:06Z",
+      "metrics": {
+        "likes": 12842,
+        "reposts": 972,
+        "replies": 1048,
+        "views": 581479,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "pace-the-frontier",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-openai-702200",
+      "lens": "broad",
+      "summary": "OpenAI proposes two principles for placing limits on superintelligence so people remain in control of the future.",
+      "facts": [],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2127474840118702200",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-11-30T18:48:23Z",
+      "metrics": {
+        "likes": 3170,
+        "reposts": 304,
+        "replies": 638,
+        "views": 600526,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "topic": "pace-the-frontier",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-davidsacks-557835",
+      "lens": "broad",
+      "summary": "David Sacks quotes Dario's essay claim that the regulatory regime applies only to frontier companies and disputes it.",
+      "facts": [],
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2127475954708557835",
+        "type": "x",
+        "handle": "DavidSacks"
+      },
+      "publishedAt": "2026-11-30T18:52:48Z",
+      "metrics": {
+        "likes": 3304,
+        "reposts": 586,
+        "replies": 236,
+        "views": 197866,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "pace-the-frontier",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-sundarpichai-130380",
+      "lens": "broad",
+      "summary": "Sundar Pichai confirms temporary Google account lockdowns were caused by automated account security signals, not Antigravity usage.",
+      "facts": [],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2127253022636130380",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "publishedAt": "2026-11-30T04:06:57Z",
+      "metrics": {
+        "likes": 17960,
+        "reposts": 991,
+        "replies": 1355,
+        "views": 1749242,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "topic": "google-account-bans",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-anthropicai-339339",
+      "lens": "broad",
+      "summary": "Anthropic released theoretical papers on lattice cryptography, part of its work evaluating its models.",
+      "facts": [],
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+        "type": "x",
+        "handle": "AnthropicAI"
+      },
+      "publishedAt": "2026-11-30T23:01:32Z",
+      "metrics": {
+        "likes": 3149,
+        "reposts": 626,
+        "replies": 314,
+        "views": 142920,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "anthropic-lattice-crypto",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-mengto-581622",
+      "lens": "design",
+      "summary": "Meng To added the Suno connector to Claude Code and gave each corner of his 3D apartment its own song in one chat.",
+      "facts": [],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2127432679012581622",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-11-30T16:00:51Z",
+      "metrics": {
+        "likes": 23,
+        "reposts": 0,
+        "replies": 8,
+        "views": 3627,
+        "capturedAt": "2026-11-30T23:26:36.528Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "claude-code-suno-design",
+      "firstSeen": "2026-11-30"
+    }
+  ]
+}
