@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-11-30",
+  "publishedAt": "2026-11-30T12:59:13Z",
+  "window": {
+    "from": "2026-11-23",
+    "to": "2026-11-30"
+  },
+  "headline": "Agents now burn most of the tokens. Who is managing them?",
+  "summary": "The center of gravity moved from asking AI questions to assigning it work. At Perplexity, about 70% of external tokens last full week went to agents rather than answers, Teammates automations grew 27x in three weeks, and over Thanksgiving automation runs beat human messages. Builders are staffing up the same way: Y Combinator describes persistent agents that share a team's tools and context like coworkers, and Perplexity has one model audit another's code for hidden bugs. That makes management the bottleneck, not intelligence. Guillermo Rauch says allocating tokens well is the skill that now matters, Demis Hassabis backs a monitoring AI to keep swarms in bounds, and one quant fund caps researcher AI spend under $1k a month. Before your agents multiply, decide who sets their limits, who checks their output, and what each one may spend.",
+  "threads": [
+    {
+      "title": "Answers are the old interface",
+      "line": "Agents, not chat, now take most of the tokens. Budget for work done, not questions asked.",
+      "evidence": [
+        {
+          "briefId": "2026-11-29-1300",
+          "itemId": "aravs-perplexity-70pct-agent-tokens"
+        },
+        {
+          "briefId": "2026-11-28-0700",
+          "itemId": "aravs-teammates-automations-27x"
+        },
+        {
+          "briefId": "2026-11-27-0700",
+          "itemId": "aravind-teammates-doubling"
+        },
+        {
+          "briefId": "2026-11-28-0700",
+          "itemId": "aravs-perplexity-teammates-spend"
+        }
+      ]
+    },
+    {
+      "title": "Hire agents like coworkers",
+      "line": "Persistent agents now get shared tools, memory and roles. Onboard them where your team is bottlenecked.",
+      "evidence": [
+        {
+          "briefId": "2026-11-28-1300",
+          "itemId": "yc-persistent-agents-as-coworkers"
+        },
+        {
+          "briefId": "2026-11-27-1300",
+          "itemId": "aravind-chief-of-staff-teammate"
+        },
+        {
+          "briefId": "2026-11-26-1300",
+          "itemId": "nous-hermes-obsidian-connector"
+        },
+        {
+          "briefId": "2026-11-27-1900",
+          "itemId": "octop-managed-agents"
+        }
+      ]
+    },
+    {
+      "title": "Someone must watch the swarm",
+      "line": "Oversight is becoming its own layer: AIs monitoring AIs, models auditing code, sandboxes tested for escapes.",
+      "evidence": [
+        {
+          "briefId": "2026-11-28-1900",
+          "itemId": "demis-hall-monitor-ai"
+        },
+        {
+          "briefId": "2026-11-29-1900",
+          "itemId": "aravs-teammate-neon-audits-claude-code"
+        },
+        {
+          "briefId": "2026-11-24-1900",
+          "itemId": "anthropic-siren-sandbox-escape-eval"
+        },
+        {
+          "briefId": "2026-11-23-1900",
+          "itemId": "claude-ship-beta"
+        }
+      ]
+    },
+    {
+      "title": "Tokens are the new headcount",
+      "line": "Allocating compute is now a management skill. Spend caps and rate limits already decide what teams can attempt.",
+      "evidence": [
+        {
+          "briefId": "2026-11-30-0700",
+          "itemId": "rauchg-token-allocation-metric"
+        },
+        {
+          "briefId": "2026-11-28-1300",
+          "itemId": "systematicls-quant-fund-ai-quota"
+        },
+        {
+          "briefId": "2026-11-30-0700",
+          "itemId": "garrytan-neon-swarm-rate-limits"
+        },
+        {
+          "briefId": "2026-11-26-1300",
+          "itemId": "openai-gpt62-usage-limits-cut"
+        }
+      ]
+    }
+  ]
+}
