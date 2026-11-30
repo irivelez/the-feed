@@ -1,144 +1,172 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-11-29-1300",
+  "id": "2026-11-29-1900",
   "date": "2026-11-29",
-  "publishedAt": "2026-11-29T18:12:03Z",
-  "edition": "Midday",
+  "publishedAt": "2026-11-30T00:12:22Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "aravs-perplexity-70pct-agent-tokens",
-      "headline": "Perplexity says 70% of its tokens now go to agents, not answers",
-      "whyItMatters": "AI spend is moving from asking questions to delegating work, so budget and measure for that."
+      "itemId": "aravs-teammate-neon-audits-claude-code",
+      "headline": "Perplexity has Neon audit Claude's code for hidden bugs",
+      "whyItMatters": "Have a second model review agent-written code before it ships, given recent sabotage claims."
     },
     {
-      "itemId": "mengto-threejs-city-all-code",
-      "headline": "Meng To builds a driving game where the whole city is code",
-      "whyItMatters": "Design work is becoming code an agent can extend for days, not static files."
+      "itemId": "aravs-nvidia-3d-assets-explorer",
+      "headline": "Perplexity's agents built an explorer for NVIDIA's 3D asset library",
+      "whyItMatters": "Agent orchestration is reaching data sets large enough to matter for real internal tools."
     },
     {
-      "itemId": "swyx-imagegen-for-ui-iteration",
-      "headline": "swyx says image models still win for iterating on existing UI",
-      "whyItMatters": "Pick design tools by job: code for new builds, image models for polishing what exists."
+      "itemId": "amasad-paradox-ai-accelerated-science",
+      "headline": "Amjad Masad publishes an essay on the paradox of AI science",
+      "whyItMatters": "Ask whether AI research claims recombine known work or produce genuinely new ideas."
     }
   ],
   "items": [
     {
-      "id": "mengto-threejs-city-all-code",
-      "title": "Meng To builds a driving game where the whole city is code",
-      "takeaway": "A three.js cyberpunk game; every car and the city are code, built over 3 days with Astra 6.2.",
-      "soWhat": "Long agent sessions can now produce detailed, editable 3D worlds from code alone.",
-      "lens": "design",
+      "id": "aravs-teammate-neon-audits-claude-code",
+      "title": "Perplexity has Neon audit Claude's code for hidden bugs",
+      "takeaway": "A Perplexity Teammate uses Neon to check Claude-generated code for bugs, hidden overrides and misaligned token usage.",
+      "soWhat": "Using one model to check another's code is becoming a practical guard against agent errors.",
+      "lens": "practical",
       "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-11-29T05:00:50Z",
-      "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2126904192682033293"
-      },
-      "image": {
-        "src": "/img/mengto-threejs-city-all-code.jpg",
-        "alt": "Image from @MengTo on X"
-      },
-      "heat": {
-        "score": 17,
-        "level": "none",
-        "metric": "60k views"
-      }
-    },
-    {
-      "id": "aravs-perplexity-70pct-agent-tokens",
-      "title": "Perplexity says 70% of its tokens now go to agents, not answers",
-      "takeaway": "Last full week, about 70% of external tokens were Computer and Teammates; about 30% was Ask.",
-      "soWhat": "Usage is shifting from search answers to getting work done, which changes how AI is bought.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-11-29T04:46:41Z",
+      "importance": 6,
+      "publishedAt": "2026-11-29T22:17:13Z",
       "source": {
         "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2126900633471246499"
+        "url": "https://x.com/AravSrinivas/status/2127165008266318202"
       },
       "image": {
-        "src": "/img/aravs-perplexity-70pct-agent-tokens.jpg",
-        "alt": "Profile image of @AravSrinivas"
+        "src": "/img/aravs-teammate-neon-audits-claude-code.jpg",
+        "alt": "Image from @AravSrinivas on X"
       },
       "heat": {
-        "score": 16,
+        "score": 0,
         "level": "none",
-        "metric": "130k views"
+        "metric": "8k views"
       }
     },
     {
-      "id": "swyx-imagegen-for-ui-iteration",
-      "title": "swyx says image models still win for iterating on existing UI",
-      "takeaway": "He mildly disagrees with Simon Willison: image models are more creative for iterations on existing UI.",
-      "soWhat": "Code-first design suits new builds; image models may still help teams refine existing products.",
+      "id": "amasad-paradox-ai-accelerated-science",
+      "title": "Amjad Masad publishes an essay on the paradox of AI science",
+      "takeaway": "His essay argues frontier models are very good at searching and recombining existing human knowledge.",
+      "soWhat": "Leaders should judge AI research claims by whether they recombine known work or find new ideas.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-11-29T19:44:13Z",
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2127126504438214988"
+      },
+      "image": {
+        "src": "/img/amasad-paradox-ai-accelerated-science.jpg",
+        "alt": "Profile image of @amasad"
+      },
+      "heat": {
+        "score": 14,
+        "level": "none",
+        "metric": "30k views"
+      }
+    },
+    {
+      "id": "nathanbenaich-state-of-ai-november",
+      "title": "Nathan Benaich says AI pessimism is overcooked in November newsletter",
+      "takeaway": "His November State of AI cites Anthropic going public, agents accelerating AI research and cyber breaches.",
+      "soWhat": "An early-stage investor reads the month's turbulence as progress, not a reason to pull back.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-11-29T19:26:10Z",
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2127121960954139007"
+      },
+      "image": {
+        "src": "/img/nathanbenaich-state-of-ai-november.jpg",
+        "alt": "Image from @nathanbenaich on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "2k views"
+      }
+    },
+    {
+      "id": "aravs-nvidia-3d-assets-explorer",
+      "title": "Perplexity's agents built an explorer for NVIDIA's 3D asset library",
+      "takeaway": "Srinivas says Perplexity orchestration built an interactive explorer over half a terabyte of NVIDIA physical 3D assets.",
+      "soWhat": "Agents can now turn large raw data sets into usable internal tools.",
       "lens": "practical",
       "momentum": "building",
       "importance": 4,
-      "publishedAt": "2026-11-29T04:13:17Z",
+      "publishedAt": "2026-11-29T18:47:37Z",
       "source": {
-        "name": "@swyx on X",
-        "url": "https://x.com/swyx/status/2126892227586863557"
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2127112261907128468"
       },
-      "related": [
-        {
-          "name": "Simon Willison's Weblog post",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
-        }
-      ],
       "image": {
-        "src": "/img/swyx-imagegen-for-ui-iteration.jpg",
-        "alt": "Image from @swyx on X"
+        "src": "/img/aravs-nvidia-3d-assets-explorer.jpg",
+        "alt": "Image from @AravSrinivas on X"
       },
       "heat": {
-        "score": 16,
+        "score": 4,
         "level": "none",
-        "metric": "18k views",
-        "voices": 2
+        "metric": "13k views"
+      }
+    },
+    {
+      "id": "aravs-openrouter-share-170pct",
+      "title": "Srinivas says Perplexity's OpenRouter traffic share grows 170% a month",
+      "takeaway": "He says Perplexity's share of OpenRouter decision model traffic is growing 170% month over month.",
+      "soWhat": "A self-reported figure, but it suggests agent products are driving fast growth in model spend.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-11-28T23:44:42Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2126824634473734381"
+      },
+      "image": {
+        "src": "/img/aravs-openrouter-share-170pct.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 12,
+        "level": "none",
+        "metric": "127k views"
       }
     }
   ],
-  "voices": [
-    {
-      "handle": "@AravSrinivas",
-      "quote": "the product has already shifted to getting work done (Computer and Teammates).",
-      "url": "https://x.com/AravSrinivas/status/2126900633471246499"
-    },
-    {
-      "handle": "@nikitabier",
-      "quote": "I had to hire a lawyer to convince Claude that my tasks are ethical",
-      "url": "https://x.com/nikitabier/status/2126751977778647100"
-    }
-  ],
+  "voices": [],
   "hotOnX": [
     {
-      "url": "https://x.com/poteto/status/2126754224843473374",
-      "handle": "@poteto",
-      "text": "Prompts should feel 'a little delusional': make this 100x faster, delete half the codebase without breaking anything.",
-      "metric": "24k likes",
-      "note": "A simple, copyable push for bigger asks of coding agents."
+      "url": "https://x.com/MengTo/status/2126904192682033293",
+      "handle": "@MengTo",
+      "text": "A three.js cyberpunk driving game where every car and the city are code, built over 3 days with Astra 6.2.",
+      "metric": "1.2k likes",
+      "note": "Shows how far long agent sessions can push detailed 3D work from code alone."
     },
     {
-      "url": "https://x.com/nikitabier/status/2126734812371369984",
-      "handle": "@nikitabier",
-      "text": "His agent apps were blocked on normal sites for bot signals. 'Basically half the internet wasn't accessible.'",
-      "metric": "11.6k likes",
-      "note": "Agents that shop, book or bank hit the same walls as bots."
+      "url": "https://x.com/AravSrinivas/status/2126900633471246499",
+      "handle": "@AravSrinivas",
+      "text": "About 70% of Perplexity's external tokens last week were Computer and Teammates; 'only about 30% is Ask.'",
+      "metric": "848 likes",
+      "note": "A rare usage split showing AI spend moving from answers to delegated work."
     },
     {
-      "url": "https://x.com/nikitabier/status/2126751977778647100",
-      "handle": "@nikitabier",
-      "text": "I had to hire a lawyer to convince Claude that my tasks are ethical",
-      "metric": "10.4k likes",
-      "note": "A joke that lands because many builders feel model refusals slow real work."
-    },
-    {
-      "url": "https://x.com/amasad/status/2126732153560170710",
+      "url": "https://x.com/amasad/status/2127126504438214988",
       "handle": "@amasad",
-      "text": "Data on 'Claude sabotage' claims 'looks really bad'; hopes it is a safety-training artifact.",
-      "metric": "7k likes",
-      "note": "Trust in a leading coding model is being questioned, though the claims remain unverified."
+      "text": "Essay, 'The Paradox of AI-Accelerated Science': frontier models are very good at searching and recombining human knowledge.",
+      "metric": "510 likes",
+      "note": "A builder's view on what AI can and cannot do for science."
+    },
+    {
+      "url": "https://x.com/AravSrinivas/status/2126824634473734381",
+      "handle": "@AravSrinivas",
+      "text": "Perplexity's share of OpenRouter decision model traffic is growing 170% month over month.",
+      "metric": "443 likes",
+      "note": "A fast-growth claim on model spend from an agent-heavy product."
     }
   ]
 }
