@@ -1,0 +1,390 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-11-30-0634",
+  "generatedAt": "2026-11-30T11:34:14.875Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-11-29T11:34:14.875Z",
+    "to": "2026-11-30T11:34:14.875Z"
+  },
+  "sourceNotes": [
+    "X: 4 lane group searches (howTo, bigPicture, frontierCapital, design) over 24h, relevancy sort, no replies/retweets, sampled lane handles; plus 4 query searches (Claude Code workflow, multi-agent orchestration, Claude Skills, loop engineering): all low-engagement noise, none used; X search has no like filter.",
+    "RSS fetched: Simon Willison, Verge, OpenAI (latest Nov 24), Lenny, Stratechery, One Useful Thing (latest Nov 9), Gary Marcus (latest Nov 24), Mitchell Hashimoto (latest Nov 6), Metaplanet Google News, MIT Tech Review (nothing agent-relevant), Benedict Evans (latest Sep 3). Dwarkesh Patel feed returned HTTP 500. Hacker News Algolia call returned non-JSON; arXiv not fetched. Replies and authorBaseline not read this run.",
+    "Skipped as non-signal: Geoffrey Huntley travel posts, Alex Finn 2027 list, Rauch uisdk (no detail), Dalio blind-spots quote, Tavi Costa Hecla silver (muted price topic)."
+  ],
+  "candidates": [
+    {
+      "id": "x-sundarpichai-130380",
+      "lens": "broad",
+      "summary": "Sundar Pichai confirms the temporary Google account lockdowns were caused by automated account security signals, not Antigravity usage, and says SMS verification expands starting tomorrow.",
+      "facts": [
+        "Post: 'Starting tomorrow, we’re expanding the usage of SMS verification in situations like this.'"
+      ],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2127253022636130380",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "publishedAt": "2026-11-30T04:06:57Z",
+      "metrics": {
+        "likes": 14258,
+        "reposts": 791,
+        "replies": 1023,
+        "views": 1080567,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "topic": "google-account-bans",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-theo-130061",
+      "lens": "practical",
+      "summary": "Theo says the Google team is working on fixes for the random Google account bans and he trusts them to get it right.",
+      "facts": [],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2127166262900130061",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-11-29T22:22:12Z",
+      "metrics": {
+        "likes": 2918,
+        "reposts": 46,
+        "replies": 136,
+        "views": 187800,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "google-account-bans",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-theo-578580",
+      "lens": "practical",
+      "summary": "Theo: 'I give up. You can call T3 Code a harness.'",
+      "facts": [],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2127339634900578580",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-11-30T09:51:07Z",
+      "metrics": {
+        "likes": 1485,
+        "reposts": 16,
+        "replies": 244,
+        "views": 68457,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "t3-code-harness",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-ryancarson-770464",
+      "lens": "practical",
+      "summary": "Ryan Carson says his team at HelloUntangle switched from Opus 5.5 to Neon for 100% of engineering for the past 7 days, in Devin.",
+      "facts": [],
+      "source": {
+        "name": "@ryancarson on X",
+        "url": "https://x.com/ryancarson/status/2127318855466770464",
+        "type": "x",
+        "handle": "ryancarson"
+      },
+      "publishedAt": "2026-11-30T08:28:33Z",
+      "metrics": {
+        "likes": 185,
+        "reposts": 4,
+        "replies": 21,
+        "views": 10018,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-garrytan-036375",
+      "lens": "broad",
+      "summary": "Garry Tan says he switched his agent swarm to Neon but is hitting rate limits even on the enterprise key.",
+      "facts": [],
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2127257333114036375",
+        "type": "x",
+        "handle": "garrytan"
+      },
+      "publishedAt": "2026-11-30T04:24:05Z",
+      "metrics": {
+        "likes": 734,
+        "reposts": 9,
+        "replies": 111,
+        "views": 76751,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-aravsrinivas-318202",
+      "lens": "practical",
+      "summary": "Aravind Srinivas says Perplexity built a Teammate that uses Neon to audit code generated by Claude for bugs, hidden overrides and misaligned token usage.",
+      "facts": [],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2127165008266318202",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-11-29T22:17:13Z",
+      "metrics": {
+        "likes": 197,
+        "reposts": 9,
+        "replies": 74,
+        "views": 28685,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-poteto-690606",
+      "lens": "practical",
+      "summary": "Poteto: adding 'empirical(ly)' to prompts is a cheat code, e.g. 'be empirical', 'prove empirically'.",
+      "facts": [],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2127183911050690606",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-11-29T23:32:20Z",
+      "metrics": {
+        "likes": 6524,
+        "reposts": 237,
+        "replies": 249,
+        "views": 248948,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "prompt-empirical",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-rauchg-713936",
+      "lens": "broad",
+      "summary": "Guillermo Rauch argues puzzle-solving ability is commoditizing and the metric to optimize is how well one allocates tokens (capital) and distributes the value they create.",
+      "facts": [
+        "Post: 'it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create.'"
+      ],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2127185069630713936",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-11-29T23:36:56Z",
+      "metrics": {
+        "likes": 1744,
+        "reposts": 111,
+        "replies": 205,
+        "views": 91724,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "token-allocation",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-simonw-618540",
+      "lens": "practical",
+      "summary": "Simon Willison appeared on a conversation covering coding agents, vibe game development, AI-assisted security research and recursive self-improvement.",
+      "facts": [],
+      "source": {
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2127200261739618540",
+        "type": "x",
+        "handle": "simonw"
+      },
+      "publishedAt": "2026-11-30T00:37:18Z",
+      "metrics": {
+        "likes": 247,
+        "reposts": 18,
+        "replies": 100,
+        "views": 23769,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "willison-lenny",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "rss-willison-lenny-podcast",
+      "lens": "practical",
+      "summary": "Simon Willison posted his Lenny's Podcast appearance, titled 'Coding is solved—now what do we do?'.",
+      "facts": [
+        "Also on Lenny's Newsletter, published 2026-11-29."
+      ],
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-11-29T23:58:09Z",
+      "care": 3,
+      "proof": 4,
+      "topic": "willison-lenny",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "rss-willison-code-illustrations",
+      "lens": "design",
+      "summary": "Simon Willison post: 'Code-driven AI illustrations are more useful than images from dedicated image models'.",
+      "facts": [],
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-11-28T17:45:40Z",
+      "care": 3,
+      "proof": 3,
+      "topic": "code-driven-illustrations",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "rss-lenny-neon-benchmark",
+      "lens": "practical",
+      "summary": "Lenny's Newsletter post: 'Gemini 4 Neon beat GPT-6.2 and Claude in my 25-task AI benchmark'.",
+      "facts": [
+        "Title states a 25-task benchmark."
+      ],
+      "source": {
+        "name": "Lenny Rachitsky",
+        "url": "https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude",
+        "type": "rss"
+      },
+      "publishedAt": "2026-11-25T13:04:21Z",
+      "care": 4,
+      "proof": 3,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "rss-stratechery-agentic-commerce",
+      "lens": "broad",
+      "summary": "Stratechery post titled 'Agentic Commerce and Cart Construction'.",
+      "facts": [],
+      "source": {
+        "name": "Ben Thompson (Stratechery)",
+        "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-11-30T11:00:00Z",
+      "care": 4,
+      "proof": 3,
+      "topic": "agentic-commerce",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "rss-verge-jensen-testify",
+      "lens": "broad",
+      "summary": "The Verge reports Jensen Huang is scheduled to testify before Congress this week.",
+      "facts": [],
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "type": "rss"
+      },
+      "publishedAt": "2026-11-29T21:43:48Z",
+      "care": 4,
+      "proof": 3,
+      "topic": "nvidia-jensen",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "rss-metaplanet-msci",
+      "lens": "frontier-capital",
+      "summary": "Crypto Briefing and others report MSCI is removing Strategy and Metaplanet from its indexes, effective December 1, with a combined 895,000 BTC held.",
+      "facts": [
+        "Headline: 'Strategy, Metaplanet exit MSCI indexes while holding 895,000 BTC combined' (Crypto Briefing)."
+      ],
+      "source": {
+        "name": "Metaplanet news (Google News)",
+        "url": "https://news.google.com/rss/search?q=Metaplanet&hl=en-US&gl=US&ceid=US:en",
+        "type": "rss"
+      },
+      "publishedAt": "2026-11-30T11:04:06Z",
+      "care": 2,
+      "proof": 2,
+      "topic": "metaplanet-msci",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-nathanbenaich-139007",
+      "lens": "frontier-capital",
+      "summary": "Nathan Benaich says his November State of AI newsletter is out and that he thinks AI pessimism is overcooked, citing Jensen fired and rehired, Anthropic going public, agents accelerating AI research and piling-up cyber breaches.",
+      "facts": [],
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2127121960954139007",
+        "type": "x",
+        "handle": "nathanbenaich"
+      },
+      "publishedAt": "2026-11-29T19:26:10Z",
+      "metrics": {
+        "likes": 32,
+        "reposts": 2,
+        "replies": 3,
+        "views": 2821,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "state-of-ai-nov",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "x-mengto-710285",
+      "lens": "design",
+      "summary": "Meng To says he flew one camera through 8 of his three.js worlds for $0.68 using Vivix W1.2, giving it first and last frames of each clip.",
+      "facts": [],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2127357072467710285",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-11-30T11:00:25Z",
+      "metrics": {
+        "likes": 26,
+        "reposts": 7,
+        "replies": 12,
+        "views": 2124,
+        "capturedAt": "2026-11-30T11:34:14.875Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "vivix-w12",
+      "firstSeen": "2026-11-30"
+    }
+  ]
+}
