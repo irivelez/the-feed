@@ -1,294 +1,332 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-11-30-1900",
-  "date": "2026-11-30",
-  "publishedAt": "2026-12-01T00:08:10Z",
-  "edition": "Evening",
+  "id": "2026-12-01-0700",
+  "date": "2026-12-01",
+  "publishedAt": "2026-12-01T12:08:14Z",
+  "edition": "Morning",
   "top3": [
     {
-      "itemId": "claude-projects-team-enterprise",
-      "headline": "Claude Projects reach Team and Enterprise, running big jobs in parallel",
-      "whyItMatters": "Large jobs like RFPs and code migrations can now be split across parallel agent threads at work."
+      "itemId": "poteto-grok-build-multiplayer-rewrite",
+      "headline": "Grok Build rewrite ran in one shared project with about 30 people",
+      "whyItMatters": "Large rebuilds can now run as one shared agent workspace for a whole team."
     },
     {
-      "itemId": "claude-security-github-action",
-      "headline": "Claude Security now reviews pull requests and can block risky merges",
-      "whyItMatters": "Security review moves into the merge gate, so agent-written code gets checked before it ships."
+      "itemId": "perplexity-141-agent-hours",
+      "headline": "Top Perplexity staff use 141 agent hours a week, up 8x",
+      "whyItMatters": "Agent hours per employee is emerging as a way to measure real AI adoption."
     },
     {
-      "itemId": "openai-limits-on-superintelligence",
-      "headline": "OpenAI proposes two principles to limit superintelligence",
-      "whyItMatters": "Two leading labs now publicly back limits, so expect rules to shape the next four years."
+      "itemId": "sundar-agy-account-security-fixes",
+      "headline": "Sundar Pichai promises account security and support fixes for Antigravity",
+      "whyItMatters": "Developer lockouts reached the CEO, so platform trust is now a priority to watch."
     }
   ],
   "items": [
     {
-      "id": "anthropic-lattice-cryptography-papers",
-      "title": "Anthropic publishes theoretical papers on lattice cryptography",
-      "takeaway": "Part of model evaluation work; Anthropic says there are no practical consequences for today's security systems.",
-      "soWhat": "Labs are testing models on hard security math; no action needed on current encryption yet.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-11-30T23:01:32Z",
-      "source": {
-        "name": "@AnthropicAI on X",
-        "url": "https://x.com/AnthropicAI/status/2127538548119339339"
-      },
-      "image": {
-        "src": "/img/anthropic-lattice-cryptography-papers.jpg",
-        "alt": "@AnthropicAI on X: Anthropic publishes theoretical papers on lattice cryptography"
-      },
-      "heat": {
-        "score": 27,
-        "level": "none",
-        "metric": "143k views"
-      }
-    },
-    {
-      "id": "claude-projects-team-enterprise",
-      "title": "Claude Projects beta opens to Team and Enterprise plans",
-      "takeaway": "Claude splits a large job into threads and runs them in parallel. An Owner must turn it on in Organization settings.",
-      "soWhat": "Teams can hand agents whole projects, but an admin must switch it on first.",
-      "lens": "practical",
-      "momentum": "shift",
-      "importance": 9,
-      "publishedAt": "2026-11-30T21:08:42Z",
-      "source": {
-        "name": "@claudeai on X",
-        "url": "https://x.com/claudeai/status/2127510153205608636"
-      },
-      "related": [
-        {
-          "name": "@ClaudeDevs on X",
-          "url": "https://x.com/ClaudeDevs/status/2127508383783903626"
-        },
-        {
-          "name": "Claude admin settings",
-          "url": "https://claude.ai/admin-settings/projects"
-        }
-      ],
-      "image": {
-        "src": "/img/claude-projects-team-enterprise.jpg",
-        "alt": "Image from @claudeai on X"
-      },
-      "heat": {
-        "score": 37,
-        "level": "none",
-        "metric": "346k views",
-        "voices": 2
-      }
-    },
-    {
-      "id": "langsmith-tracks-agent-users",
-      "title": "LangSmith now shows which user is behind each agent trace",
-      "takeaway": "Add a user_id to trace metadata to group charts by user, such as cost per user.",
-      "soWhat": "Per-user cost of an agent becomes measurable, which pricing and budgets need.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-11-30T20:03:43Z",
-      "source": {
-        "name": "LangSmith docs",
-        "url": "https://docs.langchain.com/langsmith/users#track-users"
-      },
-      "related": [
-        {
-          "name": "@LangChain on X",
-          "url": "https://x.com/LangChain/status/2127493801572749797"
-        }
-      ],
-      "image": {
-        "src": "/img/langsmith-tracks-agent-users.jpg",
-        "alt": "Image from LangSmith docs"
-      }
-    },
-    {
-      "id": "claude-security-github-action",
-      "title": "Claude Security plugin runs as a GitHub Action",
-      "takeaway": "It reviews pull requests for vulnerabilities, suggests committable fixes and can block the merge.",
-      "soWhat": "Automated security review can now sit in every pull request, not in a later audit.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 8,
-      "publishedAt": "2026-11-30T19:37:44Z",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
-      },
-      "image": {
-        "src": "/img/claude-security-github-action.jpg",
-        "alt": "Image from @ClaudeDevs on X"
-      },
-      "heat": {
-        "score": 27,
-        "level": "none",
-        "metric": "256k views"
-      }
-    },
-    {
-      "id": "sacks-disputes-frontier-threshold",
-      "title": "David Sacks says Anthropic's frontier threshold reaches smaller firms",
-      "takeaway": "He says sample legislation uses 10^25 FLOPs, while today's frontier models train on about 10^27.",
-      "soWhat": "Where the compute line is drawn decides whether rules hit only big labs or everyone.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-11-30T18:52:48Z",
-      "source": {
-        "name": "@DavidSacks on X",
-        "url": "https://x.com/DavidSacks/status/2127475954708557835"
-      },
-      "image": {
-        "src": "/img/sacks-disputes-frontier-threshold.jpg",
-        "alt": "Image from @DavidSacks on X"
-      },
-      "heat": {
-        "score": 57,
-        "level": "warm",
-        "metric": "198k views",
-        "voices": 4
-      }
-    },
-    {
-      "id": "openai-limits-on-superintelligence",
-      "title": "OpenAI proposes two principles for limits on superintelligence",
-      "takeaway": "OpenAI says people must remain in control. Sam Altman marked ChatGPT's fourth birthday with the same call for limits.",
-      "soWhat": "Both OpenAI and Anthropic now argue for limits, a shift leaders should plan around.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 9,
-      "publishedAt": "2026-11-30T18:48:23Z",
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-      },
-      "related": [
-        {
-          "name": "@OpenAI on X",
-          "url": "https://x.com/OpenAI/status/2127474840118702200"
-        },
-        {
-          "name": "@sama on X",
-          "url": "https://x.com/sama/status/2127481816756216165"
-        }
-      ],
-      "image": {
-        "src": "/img/openai-limits-on-superintelligence.jpg",
-        "alt": "Image from OpenAI"
-      }
-    },
-    {
-      "id": "cursor-becomes-grok-build",
-      "title": "Cursor is renamed Grok Build and rebuilt from scratch",
-      "takeaway": "The team says it still offers a choice of models. Poteto says agents in Projects built the rewrite in about six weeks.",
-      "soWhat": "A major coding tool now sits inside a lab, yet still lets teams choose models.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 8,
-      "publishedAt": "2026-11-30T18:33:58Z",
-      "source": {
-        "name": "@mattyp on X",
-        "url": "https://x.com/mattyp/status/2127471211676611049"
-      },
-      "related": [
-        {
-          "name": "@poteto on X",
-          "url": "https://x.com/poteto/status/2127474814063645003"
-        }
-      ],
-      "image": {
-        "src": "/img/cursor-becomes-grok-build.jpg",
-        "alt": "Image from @mattyp on X"
-      },
-      "heat": {
-        "score": 36,
-        "level": "none",
-        "metric": "132k views",
-        "voices": 2
-      }
-    },
-    {
-      "id": "mengto-suno-claude-code-songs",
-      "title": "Meng To makes songs for a 3D room from Claude Code",
-      "takeaway": "He added the Suno connector to Claude Code and asked for a song per room corner in one chat.",
-      "soWhat": "Connectors let one chat drive creative tools, from code to music, without switching apps.",
+      "id": "mengto-village-builder-skills",
+      "title": "Meng To builds a village game in 3 days, open-sources skills",
+      "takeaway": "Built in code with Astra 6.2, Tripo 3D, ElevenLabs and the Earshot skill.",
+      "soWhat": "Reusable design skills let one person ship a polished 3D product in days.",
       "lens": "design",
-      "momentum": "new",
-      "importance": 3,
-      "publishedAt": "2026-11-30T16:00:51Z",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-01T08:00:57Z",
       "source": {
         "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2127432679012581622"
+        "url": "https://x.com/MengTo/status/2127674297443623209"
       },
       "image": {
-        "src": "/img/mengto-suno-claude-code-songs.jpg",
+        "src": "/img/mengto-village-builder-skills.jpg",
         "alt": "Image from @MengTo on X"
       },
       "heat": {
-        "score": 0,
+        "score": 10,
         "level": "none",
-        "metric": "4k views"
+        "metric": "12k views"
+      }
+    },
+    {
+      "id": "poteto-grok-build-multiplayer-rewrite",
+      "title": "Grok Build rewrite ran in one shared project with about 30 people",
+      "takeaway": "Poteto says the rewrite was almost all done in a single multiplayer project.",
+      "soWhat": "Big rebuilds can run as one shared agent workspace, not separate branches per engineer.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-01T04:52:27Z",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2127626859857002670"
+      },
+      "image": {
+        "src": "/img/poteto-grok-build-multiplayer-rewrite.jpg",
+        "alt": "Image from @poteto on X"
+      },
+      "heat": {
+        "score": 28,
+        "level": "none",
+        "metric": "71k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "theo-t3-code-antigravity-tos",
+      "title": "Antigravity terms now allow T3 Code's multi-harness use",
+      "takeaway": "Theo says Google's Antigravity terms of service now permit T3 Code's multi-harness capabilities.",
+      "soWhat": "Teams can run third-party coding harnesses on Antigravity with less policy risk.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-01T03:35:02Z",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2127607375725224359"
+      },
+      "image": {
+        "src": "/img/theo-t3-code-antigravity-tos.jpg",
+        "alt": "Profile image of @theo"
+      },
+      "heat": {
+        "score": 34,
+        "level": "none",
+        "metric": "98k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "sundar-agy-account-security-fixes",
+      "title": "Sundar Pichai promises account security and support fixes for Antigravity",
+      "takeaway": "He thanked the team for clarifying a step for AGY developers and met to set priorities.",
+      "soWhat": "Google is treating developer lockouts as a CEO-level problem; watch for concrete fixes.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-01T03:32:30Z",
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2127606738878874103"
+      },
+      "image": {
+        "src": "/img/sundar-agy-account-security-fixes.jpg",
+        "alt": "Profile image of @sundarpichai"
+      },
+      "heat": {
+        "score": 40,
+        "level": "warm",
+        "metric": "362k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "vitalik-fhe-lattice-predictions",
+      "title": "Vitalik Buterin makes optimistic, non-consensus calls on encrypted computing",
+      "takeaway": "Predictions on fully homomorphic encryption and obfuscation after recent lattice news.",
+      "soWhat": "Computing on encrypted data may arrive sooner than consensus expects, if he is right.",
+      "lens": "frontier-capital",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-01T02:12:01Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2127586485075665160"
+      },
+      "related": [
+        {
+          "name": "ethresear.ch",
+          "url": "https://ethresear.ch/t/some-non-consensus-optimistic-predictions-on-the-future-of-fhe-and-obfuscation-given-recent-lattice-news/26316"
+        }
+      ],
+      "image": {
+        "src": "/img/vitalik-fhe-lattice-predictions.jpg",
+        "alt": "Image from @VitalikButerin on X"
+      },
+      "heat": {
+        "score": 27,
+        "level": "none",
+        "metric": "130k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "perplexity-teammates-hardware-work",
+      "title": "Srinivas says Perplexity Teammates can now handle hardware engineering tasks",
+      "takeaway": "Design hardware, order parts, debug firmware and set up telemetry logging.",
+      "soWhat": "Persistent agents are moving from software tasks into physical engineering work.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-01T01:41:41Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2127578853849903555"
+      },
+      "image": {
+        "src": "/img/perplexity-teammates-hardware-work.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 8,
+        "level": "none",
+        "metric": "23k views"
+      }
+    },
+    {
+      "id": "perplexity-141-agent-hours",
+      "title": "Top Perplexity staff use 141 agent hours a week, up 8x",
+      "takeaway": "The 90th percentile employee figure grows 28% week over week, Srinivas says.",
+      "soWhat": "Agent hours per employee is becoming a metric leaders can track for AI adoption.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 8,
+      "publishedAt": "2026-11-30T22:59:09Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2127537949768372703"
+      },
+      "image": {
+        "src": "/img/perplexity-141-agent-hours.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 11,
+        "level": "none",
+        "metric": "51k views"
+      }
+    },
+    {
+      "id": "poteto-high-output-management-agents",
+      "title": "Poteto: High Output Management teaches how to manage agents",
+      "takeaway": "A classic management book offered as a guide to running agents.",
+      "soWhat": "Managing agents looks like managing people, so existing management skills transfer.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-11-30T22:09:38Z",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2127525487660683349"
+      },
+      "image": {
+        "src": "/img/poteto-high-output-management-agents.jpg",
+        "alt": "Image from @poteto on X"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "216k views"
+      }
+    },
+    {
+      "id": "steipete-grok-build-brand-doubts",
+      "title": "Steinberger calls the Cursor to Grok Build rename puzzling",
+      "takeaway": "He says the Grok brand reads as low-guardrails, not a serious enterprise product.",
+      "soWhat": "Brand fit can matter to enterprise buyers as much as the product itself.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-11-30T21:42:17Z",
+      "source": {
+        "name": "@steipete on X",
+        "url": "https://x.com/steipete/status/2127518604203864384"
+      },
+      "image": {
+        "src": "/img/steipete-grok-build-brand-doubts.jpg",
+        "alt": "Profile image of @steipete"
+      },
+      "heat": {
+        "score": 40,
+        "level": "warm",
+        "metric": "538k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "hassabis-human-oversight-standards",
+      "title": "Hassabis backs human oversight and dynamic AI safety standards",
+      "takeaway": "He called the Prime Minister's statement important and said he will work with governments.",
+      "soWhat": "Lab leaders keep endorsing oversight rules, so expect standards to reach buyers.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-11-30T21:12:23Z",
+      "source": {
+        "name": "@demishassabis on X",
+        "url": "https://x.com/demishassabis/status/2127511081652568507"
+      },
+      "image": {
+        "src": "/img/hassabis-human-oversight-standards.jpg",
+        "alt": "Profile image of @demishassabis"
+      },
+      "heat": {
+        "score": 33,
+        "level": "none",
+        "metric": "150k views",
+        "voices": 2
       }
     }
   ],
   "voices": [
     {
-      "handle": "@sama",
-      "quote": "We must proceed with some limits that ensure people remain in control.",
-      "url": "https://x.com/sama/status/2127481816756216165"
+      "handle": "@AravSrinivas",
+      "quote": "Acceleration from agents is what differentiates a real AI native company.",
+      "url": "https://x.com/AravSrinivas/status/2127537949768372703"
     },
     {
-      "handle": "@DavidSacks",
-      "quote": "That’s not a 2× gap. It’s a 100× gap.",
-      "url": "https://x.com/DavidSacks/status/2127475954708557835"
+      "handle": "@poteto",
+      "quote": "you can learn a lot about managing agents by reading High Output Management",
+      "url": "https://x.com/poteto/status/2127525487660683349"
     },
     {
-      "handle": "@mattyp",
-      "quote": "Next, our name is changing, but our ethos is not.",
-      "url": "https://x.com/mattyp/status/2127471211676611049"
+      "handle": "@steipete",
+      "quote": "Cursor-> Grok Build rename is a puzzling move.",
+      "url": "https://x.com/steipete/status/2127518604203864384"
     },
     {
-      "handle": "@OpenAI",
-      "quote": "People must remain in control of the future.",
-      "url": "https://x.com/OpenAI/status/2127474840118702200"
+      "handle": "@demishassabis",
+      "quote": "As AI progress accelerates, human oversight and dynamic safety & security standards are critical to manage potential risks while unlocking AI’s incredible potential.",
+      "url": "https://x.com/demishassabis/status/2127511081652568507"
+    },
+    {
+      "handle": "@MengTo",
+      "quote": "I made a cozy village builder in 3 days where you can hunt, farm, manage resources and build a castle.",
+      "url": "https://x.com/MengTo/status/2127674297443623209"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/sundarpichai/status/2127253022636130380",
-      "handle": "@sundarpichai",
-      "text": "Temporary Google account lockdowns came from automated security signals, not Antigravity usage.",
-      "metric": "18k likes",
-      "note": "Builders locked out of Google accounts want a clear cause."
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "handle": "@AnthropicAI",
+      "text": "Anthropic released theoretical papers on lattice cryptography, tied to its model evaluation work.",
+      "metric": "39k likes",
+      "note": "Lattice math underpins modern encryption, so security people are watching closely."
     },
     {
-      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
-      "handle": "@DarioAmodei",
-      "text": "Part two of 'We Must Pace the Frontier': five principles for AI legislation.",
-      "metric": "13.8k likes",
-      "note": "A lab leader asking for limits on his own industry draws wide debate."
-    },
-    {
-      "url": "https://x.com/sama/status/2127481816756216165",
+      "url": "https://x.com/sama/status/2127475421830852976",
       "handle": "@sama",
-      "text": "ChatGPT launched 4 years ago today. We must proceed with some limits that ensure people remain in control.",
-      "metric": "12.8k likes",
-      "note": "OpenAI's chief now echoes calls for limits on smarter-than-human AI."
+      "text": "We need limits on how smart superintelligence can get relative to people; these limits can increase over time.",
+      "metric": "10.8k likes",
+      "note": "OpenAI's chief puts a ceiling on AI capability up for public debate."
     },
     {
-      "url": "https://x.com/poteto/status/2127474814063645003",
+      "url": "https://x.com/sundarpichai/status/2127606738878874103",
+      "handle": "@sundarpichai",
+      "text": "Met with the team today to prioritize more improvements across account security, processes and support.",
+      "metric": "6.9k likes",
+      "note": "Developers locked out of Google accounts want proof of fixes."
+    },
+    {
+      "url": "https://x.com/steipete/status/2127518604203864384",
+      "handle": "@steipete",
+      "text": "Cursor-> Grok Build rename is a puzzling move.",
+      "metric": "6.7k likes",
+      "note": "The rename raises questions about enterprise trust in a key coding tool."
+    },
+    {
+      "url": "https://x.com/poteto/status/2127525487660683349",
       "handle": "@poteto",
-      "text": "We rewrote Cursor from scratch, with a swarm of agents in Projects building the proof of concept.",
-      "metric": "6.6k likes",
-      "note": "A proof that agent swarms can rebuild a major product in weeks."
-    },
-    {
-      "url": "https://x.com/claudeai/status/2127510153205608636",
-      "handle": "@claudeai",
-      "text": "Projects are now in beta on Team and Enterprise plans.",
-      "metric": "4.1k likes",
-      "note": "Parallel agent work arrives for business plans."
+      "text": "you can learn a lot about managing agents by reading High Output Management",
+      "metric": "5.4k likes",
+      "note": "A simple frame for leaders learning to run agent teams."
     }
   ]
 }
