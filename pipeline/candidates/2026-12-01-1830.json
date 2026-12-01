@@ -1,0 +1,278 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-01-1830",
+  "generatedAt": "2026-12-01T23:30:05.327Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-11-30T23:30:05.327Z",
+    "to": "2026-12-01T23:30:05.327Z"
+  },
+  "sourceNotes": [
+    "X: lane searches over 24h, relevancy sort, no replies/retweets; metrics from search results. Query searches, replies, authorBaseline not read this run.",
+    "RSS: Simon Willison and One Useful Thing OK; Dwarkesh RSS HTTP 500; other feeds, arXiv not fetched. Hacker News Algolia call returned 400.",
+    "Noisy: elonmusk (politics/memes), ThePrimeagen and amasad (non-AI posts) dominated lane results; frontier-capital low signal."
+  ],
+  "candidates": [
+    {
+      "id": "x-theo-224359",
+      "lens": "practical",
+      "summary": "Theo says T3 Code's multi-harness capabilities are now allowed under the Antigravity terms of service.",
+      "facts": [],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2127607375725224359",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-01T03:35:02Z",
+      "metrics": {
+        "likes": 4089,
+        "reposts": 86,
+        "replies": 154,
+        "views": 141985,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 5,
+      "proof": 3,
+      "topic": "t3-antigravity-tos",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-mattyp-391603",
+      "lens": "practical",
+      "summary": "Matt (mattyp) says the Cursor desktop app was rewritten from scratch as Grok Build; switching chats is 10x faster.",
+      "facts": [],
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2127806788263391603",
+        "type": "x",
+        "handle": "mattyp"
+      },
+      "publishedAt": "2026-12-01T16:47:25Z",
+      "metrics": {
+        "likes": 2019,
+        "reposts": 92,
+        "replies": 136,
+        "views": 172861,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "cursor-grok-build",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-poteto-002670",
+      "lens": "practical",
+      "summary": "Poteto says the Grok Build team's rewrite was almost all done in a single multiplayer project with about 30 people collaborating.",
+      "facts": [],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2127626859857002670",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-12-01T04:52:27Z",
+      "metrics": {
+        "likes": 1783,
+        "reposts": 59,
+        "replies": 104,
+        "views": 105345,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "cursor-grok-build",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-poteto-088770",
+      "lens": "practical",
+      "summary": "Poteto says Grok bot gets more efficient: users can ask their bot to convert routines to event-based ones so it only wakes when needed.",
+      "facts": [],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2127826975704088770",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-12-01T18:07:38Z",
+      "metrics": {
+        "likes": 2417,
+        "reposts": 77,
+        "replies": 296,
+        "views": 122542,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "bot-event-routines",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-claudedevs-736748",
+      "lens": "practical",
+      "summary": "Claude as the trusted issuer for auto-connect is now generally available on Team and Enterprise plans; plugin builders can add support so teams connect automatically at login.",
+      "facts": [],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-01T18:55:27Z",
+      "metrics": {
+        "likes": 1339,
+        "reposts": 74,
+        "replies": 76,
+        "views": 167576,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "claude-auto-connect",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-lynaldencontact-309675",
+      "lens": "frontier-capital",
+      "summary": "Lyn Alden says the Social Security trust is expected to deplete fast, according to its own data.",
+      "facts": [],
+      "source": {
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2127875241326309675",
+        "type": "x",
+        "handle": "LynAldenContact"
+      },
+      "publishedAt": "2026-12-01T21:19:26Z",
+      "metrics": {
+        "likes": 1620,
+        "reposts": 196,
+        "replies": 188,
+        "views": 87249,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "social-security-trust",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-vitalikbuterin-665160",
+      "lens": "frontier-capital",
+      "summary": "Vitalik Buterin posts non-consensus optimistic predictions and prescriptions on the future of FHE and obfuscation after recent lattice news.",
+      "facts": [],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2127586485075665160",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-01T02:12:01Z",
+      "metrics": {
+        "likes": 1206,
+        "reposts": 149,
+        "replies": 172,
+        "views": 192089,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "vitalik-fhe",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-googledeepmind-851867",
+      "lens": "broad",
+      "summary": "Google DeepMind releases CellGemma, a new open model built on Gemma 4 that predicts how human cells react to medicines.",
+      "facts": [],
+      "source": {
+        "name": "@GoogleDeepMind on X",
+        "url": "https://x.com/GoogleDeepMind/status/2127810443485851867",
+        "type": "x",
+        "handle": "GoogleDeepMind"
+      },
+      "publishedAt": "2026-12-01T17:01:57Z",
+      "metrics": {
+        "likes": 11034,
+        "reposts": 1316,
+        "replies": 319,
+        "views": 543638,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "cellgemma",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-sundarpichai-012413",
+      "lens": "broad",
+      "summary": "Sundar Pichai: CellGemma, an open foundation model for cell response to medicines; 1M+ simulations run with academic partners.",
+      "facts": [],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2127810568619012413",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "publishedAt": "2026-12-01T17:02:27Z",
+      "metrics": {
+        "likes": 20781,
+        "reposts": 2726,
+        "replies": 696,
+        "views": 866468,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "cellgemma",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "x-mengto-623209",
+      "lens": "design",
+      "summary": "MengTo built a village-builder game in 3 days in code with Astra 6.2, Tripo 3D for characters, ElevenLabs for music and the Earshot skill for sound.",
+      "facts": [],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2127674297443623209",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-01T08:00:57Z",
+      "metrics": {
+        "likes": 1022,
+        "reposts": 55,
+        "replies": 57,
+        "views": 42014,
+        "capturedAt": "2026-12-01T23:30:05.327Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "mengto-village-builder",
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "rss-mollick-org-ai-gap",
+      "lens": "broad",
+      "summary": "Ethan Mollick: at companies that adopted AI aggressively, teams of two or three people have become 10 to 100 times more productive and are causing organizational strain and infighting.",
+      "facts": [
+        "Post titled 'The Organizational AI Gap', subtitle 'Single-player AIs in a multiplayer world'."
+      ],
+      "source": {
+        "name": "One Useful Thing (Ethan Mollick)",
+        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+        "type": "rss"
+      },
+      "publishedAt": "2026-11-30T22:03:20Z",
+      "care": 4,
+      "proof": 3,
+      "topic": "org-ai-gap",
+      "firstSeen": "2026-12-01"
+    }
+  ]
+}
