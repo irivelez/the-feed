@@ -1,39 +1,73 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-11-30T12:06:38Z",
-  "runId": "2026-11-30-0634",
+  "updatedAt": "2026-12-01T00:08:40Z",
+  "runId": "2026-11-30-1827",
   "howtos": [
     {
-      "id": "poteto-add-empirically-to-prompts",
-      "dedupeKey": "add-empirical-to-prompts",
-      "title": "Add 'empirically' to your agent prompts",
-      "what": "Poteto's one-word prompt tweak: ask the model to be empirical or prove things empirically.",
+      "id": "langchain-langsmith-track-agent-users",
+      "dedupeKey": "langsmith-track-users-user-id-metadata",
+      "title": "Track agent users in LangSmith",
+      "what": "Add a user_id to trace metadata to see traces, cost and spend per user of your agent.",
       "kind": "steps",
       "copy": [
-        "be empirical",
-        "prove empirically"
+        "Add a user_id to your trace metadata",
+        "See which user is behind every trace",
+        "Group any chart by user, like cost per user",
+        "Open the Users page to see each user's traces and spend"
       ],
-      "whenToUse": "When an agent asserts things without checking and you want it to test claims against evidence.",
+      "whenToUse": "When you run an agent for many users and need per-user cost or debugging.",
       "source": {
-        "name": "@poteto on X",
-        "url": "https://x.com/poteto/status/2127183911050690606"
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2127493801572749797"
       },
       "author": {
-        "name": "Poteto",
-        "handle": "poteto"
+        "name": "LangChain",
+        "handle": "LangChain"
       },
       "tags": [
-        "prompting",
-        "coding-agents",
-        "verification"
+        "observability",
+        "agents",
+        "cost"
       ],
       "quality": 3,
       "verbatim": true,
       "briefItem": {
-        "briefId": "2026-11-30-0700",
-        "itemId": "poteto-empirical-prompts"
+        "briefId": "2026-11-30-1900",
+        "itemId": "langsmith-tracks-agent-users"
       },
-      "addedAt": "2026-11-30T12:06:38Z"
+      "addedAt": "2026-12-01T00:08:40Z"
+    },
+    {
+      "id": "claudedevs-enable-claude-code-projects-org",
+      "dedupeKey": "enable-claude-code-projects-team-enterprise",
+      "title": "Turn on Claude Code Projects for your org",
+      "what": "An Owner enables the Projects beta so Claude can split large jobs into parallel threads.",
+      "kind": "steps",
+      "copy": [
+        "An Owner opens Organization settings > Projects",
+        "Turn on Project coordinator"
+      ],
+      "whenToUse": "When your Team or Enterprise org wants to try Claude Code Projects for large, parallel jobs.",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2127508383783903626"
+      },
+      "author": {
+        "name": "Claude Devs",
+        "handle": "ClaudeDevs"
+      },
+      "tags": [
+        "claude-code",
+        "multi-agent",
+        "admin"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-11-30-1900",
+        "itemId": "claude-projects-team-enterprise"
+      },
+      "addedAt": "2026-12-01T00:08:40Z"
     }
   ]
 }
