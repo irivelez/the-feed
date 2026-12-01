@@ -1,0 +1,294 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-11-30-1900",
+  "date": "2026-11-30",
+  "publishedAt": "2026-12-01T00:08:10Z",
+  "edition": "Evening",
+  "top3": [
+    {
+      "itemId": "claude-projects-team-enterprise",
+      "headline": "Claude Projects reach Team and Enterprise, running big jobs in parallel",
+      "whyItMatters": "Large jobs like RFPs and code migrations can now be split across parallel agent threads at work."
+    },
+    {
+      "itemId": "claude-security-github-action",
+      "headline": "Claude Security now reviews pull requests and can block risky merges",
+      "whyItMatters": "Security review moves into the merge gate, so agent-written code gets checked before it ships."
+    },
+    {
+      "itemId": "openai-limits-on-superintelligence",
+      "headline": "OpenAI proposes two principles to limit superintelligence",
+      "whyItMatters": "Two leading labs now publicly back limits, so expect rules to shape the next four years."
+    }
+  ],
+  "items": [
+    {
+      "id": "anthropic-lattice-cryptography-papers",
+      "title": "Anthropic publishes theoretical papers on lattice cryptography",
+      "takeaway": "Part of model evaluation work; Anthropic says there are no practical consequences for today's security systems.",
+      "soWhat": "Labs are testing models on hard security math; no action needed on current encryption yet.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-11-30T23:01:32Z",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2127538548119339339"
+      },
+      "image": {
+        "src": "/img/anthropic-lattice-cryptography-papers.jpg",
+        "alt": "@AnthropicAI on X: Anthropic publishes theoretical papers on lattice cryptography"
+      },
+      "heat": {
+        "score": 27,
+        "level": "none",
+        "metric": "143k views"
+      }
+    },
+    {
+      "id": "claude-projects-team-enterprise",
+      "title": "Claude Projects beta opens to Team and Enterprise plans",
+      "takeaway": "Claude splits a large job into threads and runs them in parallel. An Owner must turn it on in Organization settings.",
+      "soWhat": "Teams can hand agents whole projects, but an admin must switch it on first.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-11-30T21:08:42Z",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2127510153205608636"
+      },
+      "related": [
+        {
+          "name": "@ClaudeDevs on X",
+          "url": "https://x.com/ClaudeDevs/status/2127508383783903626"
+        },
+        {
+          "name": "Claude admin settings",
+          "url": "https://claude.ai/admin-settings/projects"
+        }
+      ],
+      "image": {
+        "src": "/img/claude-projects-team-enterprise.jpg",
+        "alt": "Image from @claudeai on X"
+      },
+      "heat": {
+        "score": 37,
+        "level": "none",
+        "metric": "346k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "langsmith-tracks-agent-users",
+      "title": "LangSmith now shows which user is behind each agent trace",
+      "takeaway": "Add a user_id to trace metadata to group charts by user, such as cost per user.",
+      "soWhat": "Per-user cost of an agent becomes measurable, which pricing and budgets need.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-11-30T20:03:43Z",
+      "source": {
+        "name": "LangSmith docs",
+        "url": "https://docs.langchain.com/langsmith/users#track-users"
+      },
+      "related": [
+        {
+          "name": "@LangChain on X",
+          "url": "https://x.com/LangChain/status/2127493801572749797"
+        }
+      ],
+      "image": {
+        "src": "/img/langsmith-tracks-agent-users.jpg",
+        "alt": "Image from LangSmith docs"
+      }
+    },
+    {
+      "id": "claude-security-github-action",
+      "title": "Claude Security plugin runs as a GitHub Action",
+      "takeaway": "It reviews pull requests for vulnerabilities, suggests committable fixes and can block the merge.",
+      "soWhat": "Automated security review can now sit in every pull request, not in a later audit.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-11-30T19:37:44Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
+      },
+      "image": {
+        "src": "/img/claude-security-github-action.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 27,
+        "level": "none",
+        "metric": "256k views"
+      }
+    },
+    {
+      "id": "sacks-disputes-frontier-threshold",
+      "title": "David Sacks says Anthropic's frontier threshold reaches smaller firms",
+      "takeaway": "He says sample legislation uses 10^25 FLOPs, while today's frontier models train on about 10^27.",
+      "soWhat": "Where the compute line is drawn decides whether rules hit only big labs or everyone.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-11-30T18:52:48Z",
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2127475954708557835"
+      },
+      "image": {
+        "src": "/img/sacks-disputes-frontier-threshold.jpg",
+        "alt": "Image from @DavidSacks on X"
+      },
+      "heat": {
+        "score": 57,
+        "level": "warm",
+        "metric": "198k views",
+        "voices": 4
+      }
+    },
+    {
+      "id": "openai-limits-on-superintelligence",
+      "title": "OpenAI proposes two principles for limits on superintelligence",
+      "takeaway": "OpenAI says people must remain in control. Sam Altman marked ChatGPT's fourth birthday with the same call for limits.",
+      "soWhat": "Both OpenAI and Anthropic now argue for limits, a shift leaders should plan around.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 9,
+      "publishedAt": "2026-11-30T18:48:23Z",
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      },
+      "related": [
+        {
+          "name": "@OpenAI on X",
+          "url": "https://x.com/OpenAI/status/2127474840118702200"
+        },
+        {
+          "name": "@sama on X",
+          "url": "https://x.com/sama/status/2127481816756216165"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-limits-on-superintelligence.jpg",
+        "alt": "Image from OpenAI"
+      }
+    },
+    {
+      "id": "cursor-becomes-grok-build",
+      "title": "Cursor is renamed Grok Build and rebuilt from scratch",
+      "takeaway": "The team says it still offers a choice of models. Poteto says agents in Projects built the rewrite in about six weeks.",
+      "soWhat": "A major coding tool now sits inside a lab, yet still lets teams choose models.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-11-30T18:33:58Z",
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2127471211676611049"
+      },
+      "related": [
+        {
+          "name": "@poteto on X",
+          "url": "https://x.com/poteto/status/2127474814063645003"
+        }
+      ],
+      "image": {
+        "src": "/img/cursor-becomes-grok-build.jpg",
+        "alt": "Image from @mattyp on X"
+      },
+      "heat": {
+        "score": 36,
+        "level": "none",
+        "metric": "132k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "mengto-suno-claude-code-songs",
+      "title": "Meng To makes songs for a 3D room from Claude Code",
+      "takeaway": "He added the Suno connector to Claude Code and asked for a song per room corner in one chat.",
+      "soWhat": "Connectors let one chat drive creative tools, from code to music, without switching apps.",
+      "lens": "design",
+      "momentum": "new",
+      "importance": 3,
+      "publishedAt": "2026-11-30T16:00:51Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2127432679012581622"
+      },
+      "image": {
+        "src": "/img/mengto-suno-claude-code-songs.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "4k views"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@sama",
+      "quote": "We must proceed with some limits that ensure people remain in control.",
+      "url": "https://x.com/sama/status/2127481816756216165"
+    },
+    {
+      "handle": "@DavidSacks",
+      "quote": "That’s not a 2× gap. It’s a 100× gap.",
+      "url": "https://x.com/DavidSacks/status/2127475954708557835"
+    },
+    {
+      "handle": "@mattyp",
+      "quote": "Next, our name is changing, but our ethos is not.",
+      "url": "https://x.com/mattyp/status/2127471211676611049"
+    },
+    {
+      "handle": "@OpenAI",
+      "quote": "People must remain in control of the future.",
+      "url": "https://x.com/OpenAI/status/2127474840118702200"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/sundarpichai/status/2127253022636130380",
+      "handle": "@sundarpichai",
+      "text": "Temporary Google account lockdowns came from automated security signals, not Antigravity usage.",
+      "metric": "18k likes",
+      "note": "Builders locked out of Google accounts want a clear cause."
+    },
+    {
+      "url": "https://x.com/DarioAmodei/status/2127395811915145423",
+      "handle": "@DarioAmodei",
+      "text": "Part two of 'We Must Pace the Frontier': five principles for AI legislation.",
+      "metric": "13.8k likes",
+      "note": "A lab leader asking for limits on his own industry draws wide debate."
+    },
+    {
+      "url": "https://x.com/sama/status/2127481816756216165",
+      "handle": "@sama",
+      "text": "ChatGPT launched 4 years ago today. We must proceed with some limits that ensure people remain in control.",
+      "metric": "12.8k likes",
+      "note": "OpenAI's chief now echoes calls for limits on smarter-than-human AI."
+    },
+    {
+      "url": "https://x.com/poteto/status/2127474814063645003",
+      "handle": "@poteto",
+      "text": "We rewrote Cursor from scratch, with a swarm of agents in Projects building the proof of concept.",
+      "metric": "6.6k likes",
+      "note": "A proof that agent swarms can rebuild a major product in weeks."
+    },
+    {
+      "url": "https://x.com/claudeai/status/2127510153205608636",
+      "handle": "@claudeai",
+      "text": "Projects are now in beta on Team and Enterprise plans.",
+      "metric": "4.1k likes",
+      "note": "Parallel agent work arrives for business plans."
+    }
+  ]
+}
