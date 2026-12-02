@@ -1,151 +1,205 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-01-1900",
-  "date": "2026-12-01",
-  "publishedAt": "2026-12-02T00:06:26Z",
-  "edition": "Evening",
+  "id": "2026-12-02-0700",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T12:13:42Z",
+  "edition": "Morning",
   "top3": [
     {
-      "itemId": "mollick-organizational-ai-gap",
-      "headline": "Small AI-heavy teams are 10 to 100 times more productive, says Mollick",
-      "whyItMatters": "The bottleneck shifts from tools to how your organization absorbs uneven gains."
+      "itemId": "openai-gpt-62-cyber",
+      "headline": "OpenAI launches GPT-6.2 Cyber with up to $25M in AWS credits",
+      "whyItMatters": "Stronger AI security tools are arriving fast, so check your own exposure before attackers do."
     },
     {
-      "itemId": "claude-auto-connect-team-enterprise",
-      "headline": "Claude auto-connect goes GA on Team and Enterprise plans",
-      "whyItMatters": "Plugins that connect at login remove a setup step that slows company-wide rollout."
+      "itemId": "rauchg-amazon-open-weights-gateway",
+      "headline": "Amazon's open-weights US model is coming to Vercel AI Gateway",
+      "whyItMatters": "Big Tech open models push prices down and give you more hosting choices."
     },
     {
-      "itemId": "poteto-event-based-bot-routines",
-      "headline": "Grok bot users can switch routines to wake only on events",
-      "whyItMatters": "Always-on agents get cheaper when they wake only for real events."
+      "itemId": "swyx-gemini-neon-performance",
+      "headline": "swyx says Gemini Neon is the best performance engineer he has seen",
+      "whyItMatters": "Code speed fixes may become a cheap agent task rather than a specialist hire."
     }
   ],
   "items": [
     {
-      "id": "lynalden-social-security-trust-depletion",
-      "title": "Lyn Alden says Social Security's trust is set to deplete fast",
-      "takeaway": "Lyn Alden says the Social Security trust is expected to deplete fast, citing its own data.",
-      "soWhat": "If public pension funding tightens, long-range tax and savings assumptions deserve a second look.",
-      "lens": "frontier-capital",
+      "id": "perplexity-decider-openrouter",
+      "title": "Perplexity Decider is now available on OpenRouter",
+      "takeaway": "Srinivas says Decider is on OpenRouter, Perplexity's request share there is growing, and a cookbook covers routing by model capability.",
+      "soWhat": "Routing each task to the right model is becoming a standard way to control AI spend.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-02T06:59:57Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128021334957711737"
+      },
+      "related": [
+        {
+          "name": "Routing cookbook post",
+          "url": "https://x.com/AravSrinivas/status/2127993628396335137"
+        }
+      ],
+      "image": {
+        "src": "/img/perplexity-decider-openrouter.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "10k views"
+      }
+    },
+    {
+      "id": "openai-gpt-62-cyber",
+      "title": "OpenAI launches GPT-6.2 Cyber, a model for cybersecurity work",
+      "takeaway": "OpenAI says GPT-6.2 Cyber has unprecedented security capabilities and offers up to $25 million in AWS credits for essential services.",
+      "soWhat": "Attackers and defenders will both get stronger tools, so security budgets and audits need a fresh look.",
+      "lens": "broad",
       "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-01T21:19:26Z",
+      "importance": 9,
+      "publishedAt": "2026-12-02T00:26:28Z",
       "source": {
-        "name": "@LynAldenContact on X",
-        "url": "https://x.com/LynAldenContact/status/2127875241326309675"
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2127922309256388620"
       },
       "image": {
-        "src": "/img/lynalden-social-security-trust-depletion.jpg",
-        "alt": "Image from @LynAldenContact on X"
+        "src": "/img/openai-gpt-62-cyber.jpg",
+        "alt": "Image from @OpenAI on X"
       },
       "heat": {
-        "score": 21,
+        "score": 33,
         "level": "none",
-        "metric": "87k views"
+        "metric": "362k views",
+        "voices": 2
       }
     },
     {
-      "id": "claude-auto-connect-team-enterprise",
-      "title": "Claude auto-connect is generally available on Team and Enterprise",
-      "takeaway": "Claude as trusted issuer for auto-connect is GA; plugin builders can add support so teams connect at login.",
-      "soWhat": "Teams can get plugins connected at login, removing a setup step that slows rollout.",
+      "id": "swyx-gemini-neon-performance",
+      "title": "swyx calls Gemini Neon the best performance engineer he has seen",
+      "takeaway": "swyx says Neon is fast and thorough at speed work; he used a 'find speed issues' prompt, then a fix prompt.",
+      "soWhat": "Performance tuning, once specialist work, may become a quick agent task worth piloting.",
       "lens": "practical",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-01T18:55:27Z",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2127839008151736748"
-      },
-      "image": {
-        "src": "/img/claude-auto-connect-team-enterprise.jpg",
-        "alt": "Image from @ClaudeDevs on X"
-      },
-      "heat": {
-        "score": 19,
-        "level": "none",
-        "metric": "168k views"
-      }
-    },
-    {
-      "id": "poteto-event-based-bot-routines",
-      "title": "Grok bot users can switch routines to wake only on events",
-      "takeaway": "Users can ask their bot to convert routines to event-based ones so it only wakes when needed.",
-      "soWhat": "Event-based agents spend compute only when something happens, cutting the cost of always-on automation.",
-      "lens": "practical",
-      "momentum": "building",
+      "momentum": "shift",
       "importance": 6,
-      "publishedAt": "2026-12-01T18:07:38Z",
+      "publishedAt": "2026-12-01T19:47:02Z",
       "source": {
-        "name": "@poteto on X",
-        "url": "https://x.com/poteto/status/2127826975704088770"
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2127851987467444559"
       },
       "image": {
-        "src": "/img/poteto-event-based-bot-routines.jpg",
-        "alt": "Image from @poteto on X"
+        "src": "/img/swyx-gemini-neon-performance.jpg",
+        "alt": "Image from @swyx on X"
       },
       "heat": {
         "score": 23,
         "level": "none",
-        "metric": "123k views"
+        "metric": "46k views",
+        "voices": 2
       }
     },
     {
-      "id": "mollick-organizational-ai-gap",
-      "title": "Mollick says tiny AI-powered teams are straining the companies around them",
-      "takeaway": "At aggressive AI adopters, teams of two or three are 10 to 100 times more productive, causing strain and infighting.",
-      "soWhat": "AI gains in a few teams create friction, so leaders must redesign how work flows between teams.",
+      "id": "rauchg-amazon-open-weights-gateway",
+      "title": "Amazon's open-weights US model is coming to Vercel AI Gateway",
+      "takeaway": "Rauch says an open-weights US model trained and served by Amazon is coming to the gateway.",
+      "soWhat": "Another major US open model widens choices for firms that want control over cost and hosting.",
       "lens": "broad",
-      "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-11-30T22:03:20Z",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-01T19:33:34Z",
       "source": {
-        "name": "One Useful Thing",
-        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2127848599102857551"
       },
       "image": {
-        "src": "/img/mollick-organizational-ai-gap.jpg",
-        "alt": "Image from One Useful Thing"
+        "src": "/img/rauchg-amazon-open-weights-gateway.jpg",
+        "alt": "Profile image of @rauchg"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "25k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "spawn-agent-identities-review",
+      "title": "Spawn gives each AI agent its own identity so reviews stay honest",
+      "takeaway": "On a16z, Spawn's Jacob Sansbury says one Claude won't flag another Claude's bad work, so each agent gets its own identity.",
+      "soWhat": "If agents review agents, give each a distinct identity so errors get flagged, not excused.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-01T18:00:34Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2127825196933603382"
+      },
+      "related": [
+        {
+          "name": "Spawn ships with no human code review",
+          "url": "https://x.com/a16z/status/2127870497828512199"
+        }
+      ],
+      "image": {
+        "src": "/img/spawn-agent-identities-review.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 1,
+        "level": "none",
+        "metric": "21k views"
       }
     }
   ],
-  "voices": [],
+  "voices": [
+    {
+      "handle": "@amasad",
+      "quote": "Diffusion above all else, relentless cost optimization, and monetization through infrastructure.",
+      "url": "https://x.com/amasad/status/2127942418897191188"
+    },
+    {
+      "handle": "@garrytan",
+      "quote": "Gemini Neon is A+++",
+      "url": "https://x.com/garrytan/status/2127914838685061517"
+    }
+  ],
   "hotOnX": [
     {
-      "url": "https://x.com/sundarpichai/status/2127810568619012413",
-      "handle": "@sundarpichai",
-      "text": "CellGemma, an open foundation model for how cells respond to medicines; 1M+ simulations run with academic partners.",
-      "metric": "20.8k likes",
-      "note": "An open biology model from Google lowers the bar for drug-response research."
+      "url": "https://x.com/demishassabis/status/2127850794989109276",
+      "handle": "@demishassabis",
+      "text": "CellGemma is accelerating cancer therapy research and is released to researchers under an open Apache license.",
+      "metric": "6.9k likes",
+      "note": "An open biology model could speed drug research well beyond the big labs."
     },
     {
-      "url": "https://x.com/theo/status/2127607375725224359",
-      "handle": "@theo",
-      "text": "T3 Code's multi-harness capabilities are now allowed under the Antigravity terms of service.",
-      "metric": "4.1k likes",
-      "note": "Developers wanted clarity on which third-party tools Antigravity terms permit."
+      "url": "https://x.com/garrytan/status/2127914838685061517",
+      "handle": "@garrytan",
+      "text": "Gemini Neon is A+++",
+      "metric": "2.8k likes",
+      "note": "A top investor's blunt endorsement adds to Neon's momentum with builders."
     },
     {
-      "url": "https://x.com/poteto/status/2127826975704088770",
-      "handle": "@poteto",
-      "text": "Ask your bot to convert routines to event-based ones so it only wakes when needed.",
+      "url": "https://x.com/amasad/status/2127942418897191188",
+      "handle": "@amasad",
+      "text": "Amazon in open weights makes sense: diffusion above all, relentless cost optimization, monetization through infrastructure.",
       "metric": "2.4k likes",
-      "note": "Agent running costs are a live concern for teams automating daily work."
+      "note": "Explains why a cloud giant would give its models away."
     },
     {
-      "url": "https://x.com/mattyp/status/2127806788263391603",
-      "handle": "@mattyp",
-      "text": "The Cursor desktop app was rewritten from scratch as Grok Build; switching chats is 10x faster.",
-      "metric": "2.0k likes",
-      "note": "Users are judging the rebrand on whether the rebuilt app feels faster."
+      "url": "https://x.com/OpenAI/status/2127922309256388620",
+      "handle": "@OpenAI",
+      "text": "GPT-6.2 Cyber: unprecedented cybersecurity capabilities, more efficient token use, up to $25M in AWS credits.",
+      "metric": "2.2k likes",
+      "note": "Frontier cyber capability changes every company's security planning."
     },
     {
-      "url": "https://x.com/poteto/status/2127626859857002670",
-      "handle": "@poteto",
-      "text": "The Grok Build rewrite was almost all done in one multiplayer project with about 30 people.",
-      "metric": "1.8k likes",
-      "note": "Shows how a large team can build together inside one shared agent workspace."
+      "url": "https://x.com/theo/status/2127889004981096866",
+      "handle": "@theo",
+      "text": "New video on Google account bans tied to Antigravity and what they mean for T3 Code.",
+      "metric": "1.0k likes",
+      "note": "Developers worry tool choices could cost them their Google accounts."
     }
   ]
 }
