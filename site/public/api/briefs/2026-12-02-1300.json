@@ -1,0 +1,328 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-02-1300",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T18:06:23Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "claude-managed-agents-bedrock",
+      "headline": "Claude Managed Agents arrive on Amazon Bedrock in public preview",
+      "whyItMatters": "Agents can now run inside your AWS security controls, removing a common reason to delay pilots."
+    },
+    {
+      "itemId": "gemini-4-live",
+      "headline": "Google launches Gemini 4 Live, over 3x faster than before",
+      "whyItMatters": "Voice agents that serve customers in many languages are now quick enough to test."
+    },
+    {
+      "itemId": "amazon-ergo-open-weights",
+      "headline": "Amazon releases Ergo, a fast, low-cost open-weights model",
+      "whyItMatters": "Another big open model adds price pressure, so revisit what you pay per AI task."
+    }
+  ],
+  "items": [
+    {
+      "id": "gemini-4-live",
+      "title": "Google launches Gemini 4 Live, over 3x faster voice AI",
+      "takeaway": "Pichai says Gemini 4 Live answers in 0.39s; Live Translate covers 70+ languages.",
+      "soWhat": "Real-time voice agents for support and sales across languages are now fast enough to pilot.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-02T17:14:46Z",
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2128176058906399018"
+      },
+      "related": [
+        {
+          "name": "Google DeepMind announcement",
+          "url": "https://x.com/GoogleDeepMind/status/2128176059686248660"
+        }
+      ],
+      "image": {
+        "src": "/img/gemini-4-live.jpg",
+        "alt": "Image from @sundarpichai on X"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "45k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "perplexity-computer-multiagent",
+      "title": "Perplexity says multiagent mode is growing fast in usage revenue",
+      "takeaway": "Srinivas says it combines Neon, Opus and Fable for tasks like siting a 100MW data center.",
+      "soWhat": "Several models cross-checking one hard task is becoming something customers pay for.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-02T17:11:24Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128175211971502504"
+      },
+      "image": {
+        "src": "/img/perplexity-computer-multiagent.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "4k views"
+      }
+    },
+    {
+      "id": "claude-managed-agents-bedrock",
+      "title": "Claude Managed Agents arrive on Amazon Bedrock in public preview",
+      "takeaway": "Agents run under your existing AWS IAM policies and audit logs; tools like bash run in your account.",
+      "soWhat": "AWS shops can trial Anthropic's agents inside current security controls, cutting a common approval blocker.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-02T16:42:54Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2128168040353407364"
+      },
+      "image": {
+        "src": "/img/claude-managed-agents-bedrock.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 16,
+        "level": "none",
+        "metric": "61k views"
+      }
+    },
+    {
+      "id": "gstack-eval-loops",
+      "title": "Garry Tan trims his coding agent setup with eval-based loops",
+      "takeaway": "Tan says gstack now keeps only what produces better outcomes with frontier models.",
+      "soWhat": "Test your agent setup against results and cut what doesn't help; more tooling isn't better.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 4,
+      "publishedAt": "2026-12-02T16:42:50Z",
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2128168023462982010"
+      },
+      "image": {
+        "src": "/img/gstack-eval-loops.jpg",
+        "alt": "Image from @garrytan on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "5k views"
+      }
+    },
+    {
+      "id": "langsmith-agent-record",
+      "title": "LangSmith now organizes everything around one record per agent",
+      "takeaway": "Each agent record has a named owner, a unique ID and a type that sets its dashboard and evals.",
+      "soWhat": "Every agent in production should have a named human owner; this makes that the default.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-02T16:06:50Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2128158960603501013"
+      },
+      "image": {
+        "src": "/img/langsmith-agent-record.jpg",
+        "alt": "Image from @LangChain on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "2k views"
+      }
+    },
+    {
+      "id": "mengto-image-to-code",
+      "title": "Meng To uses image-to-code to build landing pages without slop",
+      "takeaway": "He pairs Seedream 5.0 Pro references with Seedream 5.5 PNG layers and shares his prompt rules.",
+      "soWhat": "Teams can direct AI design with concrete rules, like an 11px font minimum, instead of vague taste.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-02T15:07:59Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2128144151061639516"
+      },
+      "image": {
+        "src": "/img/mengto-image-to-code.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "5k views"
+      }
+    },
+    {
+      "id": "openai-dots-all-plans",
+      "title": "OpenAI's Dots agents now come with every paid ChatGPT plan",
+      "takeaway": "Dots are included in Plus, Pro, Business and Enterprise worldwide, including the EU and UK.",
+      "soWhat": "OpenAI's agents now reach most paying users, Europe included, so expect staff to use them.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-02T14:39:16Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128136924430991456"
+      },
+      "image": {
+        "src": "/img/openai-dots-all-plans.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 33,
+        "level": "none",
+        "metric": "831k views"
+      }
+    },
+    {
+      "id": "devin-bots-token-usage",
+      "title": "Ryan Carson says token use fell 60-70% after Devin Bots launched",
+      "takeaway": "Carson says his team's token usage is down about 60-70% since Devin launched Bots.",
+      "soWhat": "Shared, persistent agents may cut AI spend; ask vendors for usage data before adding seats.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-02T14:29:33Z",
+      "source": {
+        "name": "@ryancarson on X",
+        "url": "https://x.com/ryancarson/status/2128134479390580777"
+      },
+      "image": {
+        "src": "/img/devin-bots-token-usage.jpg",
+        "alt": "Profile image of @ryancarson"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "7k views"
+      }
+    },
+    {
+      "id": "metaplanet-superplanet",
+      "title": "Metaplanet takes 92% of Superplanet, listing on Nasdaq Dec 3",
+      "takeaway": "Gerovich says Metaplanet put in 2,100 BTC and $2.5M, with a five-year lockup.",
+      "soWhat": "Gerovich's bet: listings in Tokyo and New York open more capital than one company alone.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-02T13:06:51Z",
+      "source": {
+        "name": "@gerovich on X",
+        "url": "https://x.com/gerovich/status/2128113668173041962"
+      },
+      "image": {
+        "src": "/img/metaplanet-superplanet.jpg",
+        "alt": "Profile image of @gerovich"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "102k views"
+      }
+    },
+    {
+      "id": "amazon-ergo-open-weights",
+      "title": "Amazon releases Ergo, an open-weights model pitched as fast and cheap",
+      "takeaway": "Amazon's page calls Ergo fast and cost-effective; it drew 1,712 points on Hacker News.",
+      "soWhat": "A low-cost US open model from a hyperscaler gives you more leverage on price and hosting.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-02T12:00:00Z",
+      "source": {
+        "name": "Amazon",
+        "url": "https://www.aboutamazon.com/amazon-ergo"
+      },
+      "related": [
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50718402"
+        }
+      ],
+      "image": {
+        "src": "/img/amazon-ergo-open-weights.jpg",
+        "alt": "Image from Amazon"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@ryancarson",
+      "quote": "Our token usage is down about 60-70% since @DevinAI launched Bots.",
+      "url": "https://x.com/ryancarson/status/2128134479390580777"
+    },
+    {
+      "handle": "@garrytan",
+      "quote": "I use eval-based loops to trim it down to just what results in better outcomes with frontier models",
+      "url": "https://x.com/garrytan/status/2128168023462982010"
+    },
+    {
+      "handle": "@AravSrinivas",
+      "quote": "a natural place for multiple agents working in parallel and cross checking each other to shine.",
+      "url": "https://x.com/AravSrinivas/status/2128175211971502504"
+    },
+    {
+      "handle": "@LangChain",
+      "quote": "Owner: A named person responsible for the agent",
+      "url": "https://x.com/LangChain/status/2128158960603501013"
+    },
+    {
+      "handle": "@MengTo",
+      "quote": "Image-to-code is kind of a cheat code for anti-slop landing pages.",
+      "url": "https://x.com/MengTo/status/2128144151061639516"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/OpenAI/status/2128136924430991456",
+      "handle": "@OpenAI",
+      "text": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide. Yes, even for the EU, the UK...",
+      "metric": "9.8k likes",
+      "note": "Europe usually waits for OpenAI features; this time it does not."
+    },
+    {
+      "url": "https://x.com/sundarpichai/status/2128176058906399018",
+      "handle": "@sundarpichai",
+      "text": "Today we're launching Gemini 4 Live + Gemini 4 Live Translate.",
+      "metric": "1.2k likes",
+      "note": "Sub-second voice AI in 70+ languages makes live agents feel natural."
+    },
+    {
+      "url": "https://x.com/gerovich/status/2128113668173041962",
+      "handle": "@gerovich",
+      "text": "Metaplanet has closed its investment in Super League, now Superplanet, Inc. Superplanet starts trading on Nasdaq as $SUPA on Dec 3.",
+      "metric": "1.1k likes",
+      "note": "A Tokyo bitcoin treasury firm now has a Nasdaq listing too."
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2128168040353407364",
+      "handle": "@ClaudeDevs",
+      "text": "You can now build with Claude Managed Agents on Amazon Bedrock, in public preview.",
+      "metric": "792 likes",
+      "note": "Builders on AWS can run Claude agents without leaving their own account."
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+      "handle": "@GoogleDeepMind",
+      "text": "We're releasing two new Gemini Audio models: Gemini 4 Live and Gemini 4 Live Translate.",
+      "metric": "442 likes",
+      "note": "Faster voice and translation models widen what voice agents can handle."
+    }
+  ]
+}
