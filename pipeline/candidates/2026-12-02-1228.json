@@ -1,0 +1,343 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-02-1228",
+ "generatedAt": "2026-12-02T17:27:48.028Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-02T11:28:00Z",
+  "to": "2026-12-02T17:27:48.028Z"
+ },
+ "sourceNotes": [
+  "Four X lane searches (howTo, bigPicture, frontier-capital, design) from 11:28Z; X query lane, replies and authorBaseline not read (rate budget).",
+  "Frontier-capital lane: only Metaplanet/Superplanet this window. Design lane: MengTo only.",
+  "RSS checked for freshness: Simon Willison, The Verge AI, OpenAI Blog, Lenny's, One Useful Thing returned 200; Dwarkesh, arXiv, Atlantic, Gary Marcus, Mitchell Hashimoto, MIT Tech Review, Benedict Evans, Stratechery feed, Metaplanet Google News not fetched.",
+  "Hacker News Algolia worked this run (points>200, last 24h)."
+ ],
+ "candidates": [
+  {
+   "id": "claude-managed-agents-bedrock",
+   "lens": "practical",
+   "summary": "ClaudeDevs: Claude Managed Agents are available on Amazon Bedrock in public preview. Agents run with the customer's existing IAM policies, audit logs and infra; built-in tools like bash and file editing run in the customer's own AWS account.",
+   "facts": [],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2128168040353407364",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-02T16:42:54Z",
+   "metrics": {
+    "likes": 792,
+    "reposts": 44,
+    "replies": 69,
+    "views": 60554,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "topic": "claude-managed-agents-bedrock",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "gemini-4-live-sundar",
+   "lens": "broad",
+   "summary": "Sundar Pichai: Gemini 4 Live launched with Gemini 4 Live Translate. Gemini 4 Live is over 3x faster (0.39s time to first audio) than Gemini 3.8 Live and reaches 79.6% on Tau Voice v2 with high thinking. Live Translate supports 70+ languages.",
+   "facts": [],
+   "source": {
+    "name": "@sundarpichai on X",
+    "url": "https://x.com/sundarpichai/status/2128176058906399018",
+    "type": "x",
+    "handle": "sundarpichai"
+   },
+   "publishedAt": "2026-12-02T17:14:46Z",
+   "metrics": {
+    "likes": 1159,
+    "reposts": 99,
+    "replies": 83,
+    "views": 45487,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "gemini-4-live",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "gemini-4-live-deepmind",
+   "lens": "broad",
+   "summary": "Google DeepMind released two Gemini audio models: Gemini 4 Live (fast voice conversations, optional thinking) and Gemini 4 Live Translate (spoken translation across 70+ languages).",
+   "facts": [],
+   "source": {
+    "name": "@GoogleDeepMind on X",
+    "url": "https://x.com/GoogleDeepMind/status/2128176059686248660",
+    "type": "x",
+    "handle": "GoogleDeepMind"
+   },
+   "publishedAt": "2026-12-02T17:14:46Z",
+   "metrics": {
+    "likes": 442,
+    "reposts": 42,
+    "replies": 26,
+    "views": 14511,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "gemini-4-live",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "devin-bots-token-usage",
+   "lens": "practical",
+   "summary": "Ryan Carson: token usage is down about 60-70% since Devin launched Bots.",
+   "facts": [],
+   "source": {
+    "name": "@ryancarson on X",
+    "url": "https://x.com/ryancarson/status/2128134479390580777",
+    "type": "x",
+    "handle": "ryancarson"
+   },
+   "publishedAt": "2026-12-02T14:29:33Z",
+   "metrics": {
+    "likes": 82,
+    "reposts": 4,
+    "replies": 12,
+    "views": 6548,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "devin-bots",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "perplexity-computer-multiagent",
+   "lens": "broad",
+   "summary": "Aravind Srinivas: multiagent mode on Perplexity Computer is growing fast in usage-based revenue; it combines Neon, Opus and Fable models for high-stakes tasks such as selecting 100MW data center sites.",
+   "facts": [],
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2128175211971502504",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-02T17:11:24Z",
+   "metrics": {
+    "likes": 21,
+    "reposts": 0,
+    "replies": 11,
+    "views": 4180,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "perplexity-computer-multiagent",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "gstack-eval-loops",
+   "lens": "practical",
+   "summary": "Garry Tan: gstack, his personal coding agent setup, is now trimmed with eval-based loops to keep only what produces better outcomes with frontier models.",
+   "facts": [],
+   "source": {
+    "name": "@garrytan on X",
+    "url": "https://x.com/garrytan/status/2128168023462982010",
+    "type": "x",
+    "handle": "garrytan"
+   },
+   "publishedAt": "2026-12-02T16:42:50Z",
+   "metrics": {
+    "likes": 44,
+    "reposts": 2,
+    "replies": 24,
+    "views": 5047,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "gstack-eval-loops",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "openai-dots-all-plans",
+   "lens": "broad",
+   "summary": "OpenAI: Dots are now included in Plus, Pro, Business and Enterprise plans worldwide, including the EU, UK, Iceland, Norway, Switzerland and Liechtenstein; rolling out in ChatGPT.",
+   "facts": [],
+   "source": {
+    "name": "@OpenAI on X",
+    "url": "https://x.com/OpenAI/status/2128136924430991456",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "publishedAt": "2026-12-02T14:39:16Z",
+   "metrics": {
+    "likes": 9825,
+    "reposts": 818,
+    "replies": 777,
+    "views": 830837,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "openai-dots",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "langsmith-agent-record",
+   "lens": "practical",
+   "summary": "LangChain: the new LangSmith is built around one agent record, with environments and traces grouped under it. Each record has an owner (named person), a globally unique ID and more.",
+   "facts": [],
+   "source": {
+    "name": "@LangChain on X",
+    "url": "https://x.com/LangChain/status/2128158960603501013",
+    "type": "x",
+    "handle": "LangChain"
+   },
+   "publishedAt": "2026-12-02T16:06:50Z",
+   "metrics": {
+    "likes": 19,
+    "reposts": 0,
+    "replies": 5,
+    "views": 2131,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "langsmith-agent-record",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "metaplanet-superplanet",
+   "lens": "frontier-capital",
+   "summary": "Simon Gerovich (Metaplanet): Metaplanet closed its investment in Super League, now Superplanet, Inc., contributing 2,100 BTC and $2.5M cash for about 92.2% of common stock (5-year lockup). Superplanet trades on Nasdaq as $SUPA from Dec 3.",
+   "facts": [],
+   "source": {
+    "name": "@gerovich on X",
+    "url": "https://x.com/gerovich/status/2128113668173041962",
+    "type": "x",
+    "handle": "gerovich"
+   },
+   "publishedAt": "2026-12-02T13:06:51Z",
+   "metrics": {
+    "likes": 1101,
+    "reposts": 130,
+    "replies": 93,
+    "views": 102438,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "metaplanet-superplanet",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "mengto-image-to-code",
+   "lens": "design",
+   "summary": "Meng To: image-to-code works for anti-slop landing pages. He used Seedream 5.0 Pro for design references and Seedream 5.5 for transparent PNG layers, and shared prompts: min font size 11px, oversized hero/footer headings, three concepts per hero, layered foreground/middle/background PNGs.",
+   "facts": [],
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2128144151061639516",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-02T15:07:59Z",
+   "metrics": {
+    "likes": 82,
+    "reposts": 3,
+    "replies": 12,
+    "views": 4982,
+    "capturedAt": "2026-12-02T17:27:48.028Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "image-to-code-design",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "amazon-ergo-open-weights",
+   "lens": "broad",
+   "summary": "Amazon announced Ergo, described on its page as a fast, cost-effective open-weights model. Hacker News front page, 1712 points.",
+   "facts": [
+    "HN points: 1712"
+   ],
+   "source": {
+    "name": "Amazon / Hacker News",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50718402"
+    }
+   ],
+   "publishedAt": "2026-12-02T12:00:00Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "amazon-ergo",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "simonw-code-driven-illustrations",
+   "lens": "design",
+   "summary": "Simon Willison argues code-driven AI illustrations are more useful than images from image models; 400 points on Hacker News.",
+   "facts": [
+    "HN points: 400"
+   ],
+   "source": {
+    "name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "type": "rss"
+   },
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50724017"
+    }
+   ],
+   "publishedAt": "2026-11-28T12:00:00Z",
+   "care": 3,
+   "proof": 3,
+   "topic": "code-driven-illustrations",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "atproto-spaces-beta",
+   "lens": "broad",
+   "summary": "AT Protocol announced its private data protocol, Spaces, is in public beta.",
+   "facts": [
+    "HN points: 387"
+   ],
+   "source": {
+    "name": "AT Protocol blog",
+    "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+    "type": "blog"
+   },
+   "publishedAt": "2026-12-01T21:53:09Z",
+   "care": 2,
+   "proof": 3,
+   "topic": "atproto-spaces",
+   "firstSeen": "2026-12-02"
+  },
+  {
+   "id": "verge-jensen-huang-congress",
+   "lens": "broad",
+   "summary": "The Verge headline: 'Will Congress hunt Jensen Huang for sport?' (AI politics, Nvidia CEO and Trump). Headline only.",
+   "facts": [],
+   "source": {
+    "name": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-02T12:00:00Z",
+   "care": 2,
+   "proof": 2,
+   "topic": "nvidia-huang-politics",
+   "firstSeen": "2026-12-02"
+  }
+ ]
+}
