@@ -1,73 +1,71 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-01T00:08:40Z",
-  "runId": "2026-11-30-1827",
+  "updatedAt": "2026-12-02T12:14:15Z",
+  "runId": "2026-12-02-0630",
   "howtos": [
     {
-      "id": "langchain-langsmith-track-agent-users",
-      "dedupeKey": "langsmith-track-users-user-id-metadata",
-      "title": "Track agent users in LangSmith",
-      "what": "Add a user_id to trace metadata to see traces, cost and spend per user of your agent.",
+      "id": "swyx-find-speed-issues-then-fix",
+      "dedupeKey": "two-prompt-find-then-fix-speed-issues",
+      "title": "Find speed issues, then fix them, in two prompts",
+      "what": "Ask a strong coding model to find speed issues first, then prompt it to fix what it found.",
       "kind": "steps",
       "copy": [
-        "Add a user_id to your trace metadata",
-        "See which user is behind every trace",
-        "Group any chart by user, like cost per user",
-        "Open the Users page to see each user's traces and spend"
+        "Prompt the model: \"find speed issues\"",
+        "Follow with a prompt asking it to fix them"
       ],
-      "whenToUse": "When you run an agent for many users and need per-user cost or debugging.",
+      "whenToUse": "When an app feels slow and you want a quick performance pass from a coding agent.",
       "source": {
-        "name": "@LangChain on X",
-        "url": "https://x.com/LangChain/status/2127493801572749797"
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2127851987467444559"
       },
       "author": {
-        "name": "LangChain",
-        "handle": "LangChain"
+        "name": "swyx",
+        "handle": "swyx"
       },
       "tags": [
-        "observability",
-        "agents",
-        "cost"
+        "performance",
+        "prompts",
+        "coding-agents"
       ],
-      "quality": 3,
-      "verbatim": true,
+      "quality": 2,
+      "verbatim": false,
       "briefItem": {
-        "briefId": "2026-11-30-1900",
-        "itemId": "langsmith-tracks-agent-users"
+        "briefId": "2026-12-02-0700",
+        "itemId": "swyx-gemini-neon-performance"
       },
-      "addedAt": "2026-12-01T00:08:40Z"
+      "addedAt": "2026-12-02T12:14:15Z"
     },
     {
-      "id": "claudedevs-enable-claude-code-projects-org",
-      "dedupeKey": "enable-claude-code-projects-team-enterprise",
-      "title": "Turn on Claude Code Projects for your org",
-      "what": "An Owner enables the Projects beta so Claude can split large jobs into parallel threads.",
+      "id": "spawn-distinct-agent-identities",
+      "dedupeKey": "distinct-identity-per-agent-for-review",
+      "title": "Give each agent its own identity for honest review",
+      "what": "Stop agents excusing each other's bad work by giving every agent a distinct identity, per Spawn on a16z.",
       "kind": "steps",
       "copy": [
-        "An Owner opens Organization settings > Projects",
-        "Turn on Project coordinator"
+        "Give every agent its own identity instead of running them all as 'Claude'",
+        "Let the distinct agents review and flag each other's work"
       ],
-      "whenToUse": "When your Team or Enterprise org wants to try Claude Code Projects for large, parallel jobs.",
+      "whenToUse": "When agents check other agents' output and bad work is slipping through.",
       "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2127508383783903626"
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2127825196933603382"
       },
       "author": {
-        "name": "Claude Devs",
-        "handle": "ClaudeDevs"
+        "name": "a16z",
+        "handle": "a16z"
       },
       "tags": [
-        "claude-code",
         "multi-agent",
-        "admin"
+        "code-review",
+        "agents"
       ],
       "quality": 3,
       "verbatim": false,
       "briefItem": {
-        "briefId": "2026-11-30-1900",
-        "itemId": "claude-projects-team-enterprise"
+        "briefId": "2026-12-02-0700",
+        "itemId": "spawn-agent-identities-review"
       },
-      "addedAt": "2026-12-01T00:08:40Z"
+      "addedAt": "2026-12-02T12:14:15Z"
     }
   ]
 }

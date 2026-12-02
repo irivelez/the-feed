@@ -1,7 +1,71 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-01T00:08:40Z",
+  "updatedAt": "2026-12-02T12:14:15Z",
   "howtos": [
+    {
+      "id": "spawn-distinct-agent-identities",
+      "dedupeKey": "distinct-identity-per-agent-for-review",
+      "title": "Give each agent its own identity for honest review",
+      "what": "Stop agents excusing each other's bad work by giving every agent a distinct identity, per Spawn on a16z.",
+      "kind": "steps",
+      "copy": [
+        "Give every agent its own identity instead of running them all as 'Claude'",
+        "Let the distinct agents review and flag each other's work"
+      ],
+      "whenToUse": "When agents check other agents' output and bad work is slipping through.",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2127825196933603382"
+      },
+      "author": {
+        "name": "a16z",
+        "handle": "a16z"
+      },
+      "tags": [
+        "multi-agent",
+        "code-review",
+        "agents"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-02-0700",
+        "itemId": "spawn-agent-identities-review"
+      },
+      "addedAt": "2026-12-02T12:14:15Z"
+    },
+    {
+      "id": "swyx-find-speed-issues-then-fix",
+      "dedupeKey": "two-prompt-find-then-fix-speed-issues",
+      "title": "Find speed issues, then fix them, in two prompts",
+      "what": "Ask a strong coding model to find speed issues first, then prompt it to fix what it found.",
+      "kind": "steps",
+      "copy": [
+        "Prompt the model: \"find speed issues\"",
+        "Follow with a prompt asking it to fix them"
+      ],
+      "whenToUse": "When an app feels slow and you want a quick performance pass from a coding agent.",
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2127851987467444559"
+      },
+      "author": {
+        "name": "swyx",
+        "handle": "swyx"
+      },
+      "tags": [
+        "performance",
+        "prompts",
+        "coding-agents"
+      ],
+      "quality": 2,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-02-0700",
+        "itemId": "swyx-gemini-neon-performance"
+      },
+      "addedAt": "2026-12-02T12:14:15Z"
+    },
     {
       "id": "langchain-langsmith-track-agent-users",
       "dedupeKey": "langsmith-track-users-user-id-metadata",
