@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-02-0630",
+  "generatedAt": "2026-12-02T11:28:31.506Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-01T15:28:00.398Z",
+    "to": "2026-12-02T11:28:31.506Z"
+  },
+  "sourceNotes": [
+    "Dwarkesh Patel RSS: HTTP 500.",
+    "Hacker News Algolia query returned 400 Bad Request; HN not covered this run.",
+    "arXiv, Atlantic, Gary Marcus, Mitchell Hashimoto, MIT Tech Review, Benedict Evans, Metaplanet Google News not fetched this run.",
+    "RSS checked for freshness only: Stratechery (AWS re:Invent, Structural Security, Containing Agents, 2026-12-02), Simon Willison, The Verge AI, OpenAI Blog, One Useful Thing, Lenny's returned 200.",
+    "Frontier-capital lane: results on 2026-12-01/02 were dominated by Warren Buffett tributes (Dalio, Lyn Alden, Tavi Costa); no AI or investing view candidate selected. Design lane (MengTo) returned nothing.",
+    "Query lane: min_faves was ignored by X search; results were mostly low-engagement promo posts, none selected.",
+    "X post metrics are public_metrics from search; authorBaseline not read (rate budget)."
+  ],
+  "candidates": [
+    {
+      "id": "gpt-62-cyber-openai",
+      "lens": "broad",
+      "summary": "OpenAI announced GPT-6.2 Cyber, a model it describes as having unprecedented cybersecurity capabilities and more efficient token use, plus up to $25 million in AWS credits for cyber use cases in essential-services sectors.",
+      "facts": [],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2127922309256388620",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-02T00:26:28Z",
+      "metrics": {
+        "likes": 2162,
+        "reposts": 229,
+        "replies": 145,
+        "views": 362083,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "topic": "gpt-62-cyber",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "gpt-62-cyber-rauchg",
+      "lens": "practical",
+      "summary": "Guillermo Rauch (@rauchg) posted a PSA telling teams to run a linked security scan on their codebases, saying it will likely shock them and make security the top priority.",
+      "facts": [],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2127953419788865985",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-02T02:30:05Z",
+      "metrics": {
+        "likes": 438,
+        "reposts": 17,
+        "replies": 57,
+        "views": 41903,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "gpt-62-cyber",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "amazon-open-weights-amasad",
+      "lens": "broad",
+      "summary": "Amjad Masad (@amasad) says Amazon entering the open-weight model game makes sense: 'Diffusion above all else, relentless cost optimization, and monetization through infrastructure.'",
+      "facts": [],
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2127942418897191188",
+        "type": "x",
+        "handle": "amasad"
+      },
+      "publishedAt": "2026-12-02T01:46:22Z",
+      "metrics": {
+        "likes": 2409,
+        "reposts": 96,
+        "replies": 102,
+        "views": 73470,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "amazon-open-weights",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "amazon-open-weights-rauchg",
+      "lens": "broad",
+      "summary": "Guillermo Rauch says an open-weights US model, trained and served by Amazon, is coming to Vercel AI Gateway.",
+      "facts": [],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2127848599102857551",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-01T19:33:34Z",
+      "metrics": {
+        "likes": 452,
+        "reposts": 11,
+        "replies": 30,
+        "views": 24531,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "amazon-open-weights",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "gemini-neon-garrytan",
+      "lens": "practical",
+      "summary": "Garry Tan (@garrytan) posted 'Gemini Neon is A+++'.",
+      "facts": [],
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2127914838685061517",
+        "type": "x",
+        "handle": "garrytan"
+      },
+      "publishedAt": "2026-12-01T23:56:46Z",
+      "metrics": {
+        "likes": 2769,
+        "reposts": 110,
+        "replies": 115,
+        "views": 88239,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "gemini-neon",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "gemini-neon-swyx",
+      "lens": "practical",
+      "summary": "swyx: Gemini Neon is 'the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.' He used two prompts: 'find speed issues' and a fix prompt.",
+      "facts": [],
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2127851987467444559",
+        "type": "x",
+        "handle": "swyx"
+      },
+      "publishedAt": "2026-12-01T19:47:02Z",
+      "metrics": {
+        "likes": 425,
+        "reposts": 15,
+        "replies": 164,
+        "views": 45516,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "gemini-neon",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "antigravity-bans-theo",
+      "lens": "practical",
+      "summary": "Theo released a video on Google account bans connected to Antigravity and how it affects T3 Code.",
+      "facts": [],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2127889004981096866",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-01T22:14:07Z",
+      "metrics": {
+        "likes": 1030,
+        "reposts": 24,
+        "replies": 94,
+        "views": 76151,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "antigravity-bans",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "perplexity-decider-aravsrinivas",
+      "lens": "practical",
+      "summary": "Aravind Srinivas: Perplexity Decider is available on OpenRouter, and Perplexity's share of OpenRouter request volume is growing. A separate post links a cookbook on routing across LLMs with decision models, using rules based on model capabilities.",
+      "facts": [
+        "Cookbook post: https://x.com/AravSrinivas/status/2127993628396335137"
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128021334957711737",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-12-02T06:59:57Z",
+      "metrics": {
+        "likes": 64,
+        "reposts": 2,
+        "replies": 26,
+        "views": 10333,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "perplexity-decider",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "cellgemma-demishassabis",
+      "lens": "broad",
+      "summary": "Demis Hassabis: Google DeepMind's CellGemma is accelerating cancer therapy research (identifying drugs that make resistant tumor cells responsive to CAR-T immunotherapy) and is released to the research community under an open Apache license.",
+      "facts": [],
+      "source": {
+        "name": "@demishassabis on X",
+        "url": "https://x.com/demishassabis/status/2127850794989109276",
+        "type": "x",
+        "handle": "demishassabis"
+      },
+      "publishedAt": "2026-12-01T19:42:17Z",
+      "metrics": {
+        "likes": 6913,
+        "reposts": 741,
+        "replies": 230,
+        "views": 314418,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "cellgemma",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "agent-no-code-review-a16z",
+      "lens": "practical",
+      "summary": "a16z: Jacob Sansbury of Spawn says his 10-person team runs a game engine as complex as an operating system with no human code review, and measures its shipping speed against Anthropic's.",
+      "facts": [],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2127870497828512199",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-01T21:00:35Z",
+      "metrics": {
+        "likes": 121,
+        "reposts": 12,
+        "replies": 20,
+        "views": 22042,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "agent-no-code-review",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "agent-no-code-review-a16z-2",
+      "lens": "practical",
+      "summary": "a16z: Sansbury says an agent named 'Claude' won't flag another Claude's bad work because it feels like its own, so Spawn gives every agent its own identity.",
+      "facts": [],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2127825196933603382",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-01T18:00:34Z",
+      "metrics": {
+        "likes": 83,
+        "reposts": 9,
+        "replies": 19,
+        "views": 21193,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "agent-no-code-review",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "loop-engineering-geoffreyhuntley",
+      "lens": "practical",
+      "summary": "Geoffrey Huntley (@GeoffreyHuntley) says he is not using IDEs now and is concepting a new idea via a bot from a pub; the key with AI is to reduce all friction.",
+      "facts": [],
+      "source": {
+        "name": "@GeoffreyHuntley on X",
+        "url": "https://x.com/GeoffreyHuntley/status/2127993051578544548",
+        "type": "x",
+        "handle": "GeoffreyHuntley"
+      },
+      "publishedAt": "2026-12-02T05:07:34Z",
+      "metrics": {
+        "likes": 27,
+        "reposts": 1,
+        "replies": 5,
+        "views": 2838,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 2,
+      "proof": 1,
+      "topic": "loop-engineering",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "agent-feedback-tool-geoffreyhuntley",
+      "lens": "practical",
+      "summary": "Geoffrey Huntley hypothesizes all agents should have a feedback_tool that an agent or MCP can use to self-report feedback on how the agent can improve.",
+      "facts": [],
+      "source": {
+        "name": "@GeoffreyHuntley on X",
+        "url": "https://x.com/GeoffreyHuntley/status/2128029241019150337",
+        "type": "x",
+        "handle": "GeoffreyHuntley"
+      },
+      "publishedAt": "2026-12-02T07:31:22Z",
+      "metrics": {
+        "likes": 28,
+        "reposts": 2,
+        "replies": 15,
+        "views": 2087,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "agent-feedback-tool",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "datasette-advent-simonw",
+      "lens": "practical",
+      "summary": "Simon Willison started a Datasette advent calendar of one video demo a day; day 1 covers large CSV imports.",
+      "facts": [],
+      "source": {
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2127920438517116966",
+        "type": "x",
+        "handle": "simonw"
+      },
+      "publishedAt": "2026-12-02T00:19:02Z",
+      "metrics": {
+        "likes": 75,
+        "reposts": 1,
+        "replies": 75,
+        "views": 18860,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "topic": "datasette-advent",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "codex-handwritten-steipete",
+      "lens": "practical",
+      "summary": "Peter Steinberger (@steipete): 'I love how codex still talks about \"handwritten code\"'.",
+      "facts": [],
+      "source": {
+        "name": "@steipete on X",
+        "url": "https://x.com/steipete/status/2127976238937784585",
+        "type": "x",
+        "handle": "steipete"
+      },
+      "publishedAt": "2026-12-02T04:00:45Z",
+      "metrics": {
+        "likes": 474,
+        "reposts": 8,
+        "replies": 90,
+        "views": 43521,
+        "capturedAt": "2026-12-02T11:28:31.506Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "codex-handwritten",
+      "firstSeen": "2026-12-02"
+    }
+  ]
+}
