@@ -1,134 +1,151 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-01-1300",
+  "id": "2026-12-01-1900",
   "date": "2026-12-01",
-  "publishedAt": "2026-12-01T18:08:17Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-02T00:06:26Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "rauchg-gemini-gateway-spend-share",
-      "headline": "Rauch says Gemini is taking spend share on Vercel AI Gateway",
-      "whyItMatters": "Model spend is moving between labs, so single-vendor AI bets deserve a second look."
+      "itemId": "mollick-organizational-ai-gap",
+      "headline": "Small AI-heavy teams are 10 to 100 times more productive, says Mollick",
+      "whyItMatters": "The bottleneck shifts from tools to how your organization absorbs uneven gains."
     },
     {
-      "itemId": "google-cellgemma-open-cell-model",
-      "headline": "Google releases CellGemma, an open model for cell drug responses",
-      "whyItMatters": "An open model puts drug-response prediction within reach of labs beyond Google."
+      "itemId": "claude-auto-connect-team-enterprise",
+      "headline": "Claude auto-connect goes GA on Team and Enterprise plans",
+      "whyItMatters": "Plugins that connect at login remove a setup step that slows company-wide rollout."
     },
     {
-      "itemId": "mattyp-grok-build-faster-chats",
-      "headline": "Grok Build is a from-scratch rewrite with 10x faster chat switching",
-      "whyItMatters": "The rename comes with a rebuilt app, so judge it on speed in daily use."
+      "itemId": "poteto-event-based-bot-routines",
+      "headline": "Grok bot users can switch routines to wake only on events",
+      "whyItMatters": "Always-on agents get cheaper when they wake only for real events."
     }
   ],
   "items": [
     {
-      "id": "google-cellgemma-open-cell-model",
-      "title": "Google releases CellGemma, an open model for cell drug responses",
-      "takeaway": "Sundar Pichai announced CellGemma, an open foundation model that predicts how human cells react to medicines.",
-      "soWhat": "An open model puts drug-response prediction within reach of labs beyond Google.",
-      "lens": "broad",
+      "id": "lynalden-social-security-trust-depletion",
+      "title": "Lyn Alden says Social Security's trust is set to deplete fast",
+      "takeaway": "Lyn Alden says the Social Security trust is expected to deplete fast, citing its own data.",
+      "soWhat": "If public pension funding tightens, long-range tax and savings assumptions deserve a second look.",
+      "lens": "frontier-capital",
       "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-01T17:02:27Z",
+      "importance": 4,
+      "publishedAt": "2026-12-01T21:19:26Z",
       "source": {
-        "name": "@sundarpichai on X",
-        "url": "https://x.com/sundarpichai/status/2127810568619012413"
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2127875241326309675"
       },
       "image": {
-        "src": "/img/google-cellgemma-open-cell-model.jpg",
-        "alt": "Image from @sundarpichai on X"
+        "src": "/img/lynalden-social-security-trust-depletion.jpg",
+        "alt": "Image from @LynAldenContact on X"
       },
       "heat": {
-        "score": 22,
+        "score": 21,
         "level": "none",
-        "metric": "58k views"
+        "metric": "87k views"
       }
     },
     {
-      "id": "mattyp-grok-build-faster-chats",
-      "title": "Grok Build is a from-scratch rewrite with 10x faster chat switching",
-      "takeaway": "Matt (mattyp) says the Cursor desktop app was rewritten from scratch as Grok Build, and switching chats is 10x faster.",
-      "soWhat": "The rename comes with a rebuilt app, so teams should judge it on speed in daily use.",
+      "id": "claude-auto-connect-team-enterprise",
+      "title": "Claude auto-connect is generally available on Team and Enterprise",
+      "takeaway": "Claude as trusted issuer for auto-connect is GA; plugin builders can add support so teams connect at login.",
+      "soWhat": "Teams can get plugins connected at login, removing a setup step that slows rollout.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-01T18:55:27Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2127839008151736748"
+      },
+      "image": {
+        "src": "/img/claude-auto-connect-team-enterprise.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "168k views"
+      }
+    },
+    {
+      "id": "poteto-event-based-bot-routines",
+      "title": "Grok bot users can switch routines to wake only on events",
+      "takeaway": "Users can ask their bot to convert routines to event-based ones so it only wakes when needed.",
+      "soWhat": "Event-based agents spend compute only when something happens, cutting the cost of always-on automation.",
       "lens": "practical",
       "momentum": "building",
       "importance": 6,
-      "publishedAt": "2026-12-01T16:47:25Z",
+      "publishedAt": "2026-12-01T18:07:38Z",
       "source": {
-        "name": "@mattyp on X",
-        "url": "https://x.com/mattyp/status/2127806788263391603"
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2127826975704088770"
       },
       "image": {
-        "src": "/img/mattyp-grok-build-faster-chats.jpg",
-        "alt": "Profile image of @mattyp"
+        "src": "/img/poteto-event-based-bot-routines.jpg",
+        "alt": "Image from @poteto on X"
       },
       "heat": {
         "score": 23,
         "level": "none",
-        "metric": "16k views",
-        "voices": 2
+        "metric": "123k views"
       }
     },
     {
-      "id": "rauchg-gemini-gateway-spend-share",
-      "title": "Rauch says Gemini is taking spend share on Vercel AI Gateway",
-      "takeaway": "Guillermo Rauch says Gemini is eating into Anthropic's and OpenAI's share of spend on Vercel AI Gateway.",
-      "soWhat": "Spend on one major gateway is moving between labs; single-vendor bets deserve a second look.",
+      "id": "mollick-organizational-ai-gap",
+      "title": "Mollick says tiny AI-powered teams are straining the companies around them",
+      "takeaway": "At aggressive AI adopters, teams of two or three are 10 to 100 times more productive, causing strain and infighting.",
+      "soWhat": "AI gains in a few teams create friction, so leaders must redesign how work flows between teams.",
       "lens": "broad",
-      "momentum": "new",
-      "importance": 7,
-      "publishedAt": "2026-12-01T15:40:56Z",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-11-30T22:03:20Z",
       "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2127790057893601331"
+        "name": "One Useful Thing",
+        "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
       },
       "image": {
-        "src": "/img/rauchg-gemini-gateway-spend-share.jpg",
-        "alt": "Image from @rauchg on X"
-      },
-      "heat": {
-        "score": 12,
-        "level": "none",
-        "metric": "21k views"
+        "src": "/img/mollick-organizational-ai-gap.jpg",
+        "alt": "Image from One Useful Thing"
       }
     }
   ],
   "voices": [],
   "hotOnX": [
     {
-      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
-      "handle": "@AnthropicAI",
-      "text": "Anthropic released a set of theoretical papers on lattice cryptography.",
-      "metric": "42k likes",
-      "note": "Lattice math underpins modern encryption, so security teams are watching."
-    },
-    {
-      "url": "https://x.com/sundarpichai/status/2127606738878874103",
+      "url": "https://x.com/sundarpichai/status/2127810568619012413",
       "handle": "@sundarpichai",
-      "text": "Thanks the AGY team for clarifying a step for developers; will prioritize account security, process and support.",
-      "metric": "8.2k likes",
-      "note": "Developers locked out of accounts want to see concrete fixes."
+      "text": "CellGemma, an open foundation model for how cells respond to medicines; 1M+ simulations run with academic partners.",
+      "metric": "20.8k likes",
+      "note": "An open biology model from Google lowers the bar for drug-response research."
     },
     {
-      "url": "https://x.com/DavidSacks/status/2127475954708557835",
-      "handle": "@DavidSacks",
-      "text": "Quotes Dario's essay claiming his regulatory regime is only for frontier models and won't hamper smaller companies.",
-      "metric": "8.1k likes",
-      "note": "Who a frontier AI law actually covers is the open policy fight."
+      "url": "https://x.com/theo/status/2127607375725224359",
+      "handle": "@theo",
+      "text": "T3 Code's multi-harness capabilities are now allowed under the Antigravity terms of service.",
+      "metric": "4.1k likes",
+      "note": "Developers wanted clarity on which third-party tools Antigravity terms permit."
     },
     {
-      "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
-      "handle": "@ClaudeDevs",
-      "text": "Claude Security plugin can now run as a GitHub Action: reviews PRs for vulnerabilities, suggests fixes, can block merges.",
-      "metric": "7.3k likes",
-      "note": "Security review moves into the merge step, where teams already work."
+      "url": "https://x.com/poteto/status/2127826975704088770",
+      "handle": "@poteto",
+      "text": "Ask your bot to convert routines to event-based ones so it only wakes when needed.",
+      "metric": "2.4k likes",
+      "note": "Agent running costs are a live concern for teams automating daily work."
     },
     {
-      "url": "https://x.com/OpenAI/status/2127474840118702200",
-      "handle": "@OpenAI",
-      "text": "People must remain in control of the future; Sam Altman says limits on superintelligence relative to people are needed.",
-      "metric": "5.2k likes",
-      "note": "A lab is putting capability ceilings up for public debate."
+      "url": "https://x.com/mattyp/status/2127806788263391603",
+      "handle": "@mattyp",
+      "text": "The Cursor desktop app was rewritten from scratch as Grok Build; switching chats is 10x faster.",
+      "metric": "2.0k likes",
+      "note": "Users are judging the rebrand on whether the rebuilt app feels faster."
+    },
+    {
+      "url": "https://x.com/poteto/status/2127626859857002670",
+      "handle": "@poteto",
+      "text": "The Grok Build rewrite was almost all done in one multiplayer project with about 30 people.",
+      "metric": "1.8k likes",
+      "note": "Shows how a large team can build together inside one shared agent workspace."
     }
   ]
 }
