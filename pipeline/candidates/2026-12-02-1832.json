@@ -1,0 +1,285 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-02-1832",
+  "generatedAt": "2026-12-02T23:33:29.284Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-02T17:25:00Z",
+    "to": "2026-12-02T23:33:29.284Z"
+  },
+  "sourceNotes": [
+    "Six X lane searches (howTo x2, bigPicture x2, frontier-capital, design) from 17:25Z; X query lane, replies and authorBaseline not read (rate budget).",
+    "Design lane: MengTo returned 0 posts this window. Frontier-capital: Ray Dalio and nathanbenaich posts had no first-hand proof; none kept.",
+    "Perplexity thread read for opening post only; details of the attack beyond the opening post not read.",
+    "RSS, arXiv, Hacker News not fetched this run."
+  ],
+  "candidates": [
+    {
+      "id": "perplexity-agent-attack-bedrock",
+      "lens": "broad",
+      "summary": "Aravind Srinivas: in late October and early November an attacker ran an autonomous AI agent against Perplexity for two weeks to steal Amazon Bedrock credentials for frontier model access; at peak roughly 48,000 requests in 13 minutes (thread, 1/n).",
+      "facts": [],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128185898470908147",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-12-02T17:53:52Z",
+      "metrics": {
+        "likes": 5744,
+        "reposts": 419,
+        "replies": 192,
+        "views": 634727,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "topic": "agent-security-perplexity-attack",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "openai-models-aws-ai-factories",
+      "lens": "broad",
+      "summary": "OpenAI: customers can run its models inside their own data centers with AWS AI Factories through Amazon Bedrock; AWS builds and operates the dedicated infrastructure and inference stays within the customer's security perimeter.",
+      "facts": [],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128193948124619259",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-02T18:25:51Z",
+      "metrics": {
+        "likes": 2527,
+        "reposts": 154,
+        "replies": 203,
+        "views": 335717,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "openai-aws-bedrock-onprem",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "openai-salesforce-plugin-dots",
+      "lens": "broad",
+      "summary": "OpenAI: expanded Salesforce partnership; the enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots, its proactive agents.",
+      "facts": [],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128235894683648028",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-02T21:12:32Z",
+      "metrics": {
+        "likes": 999,
+        "reposts": 88,
+        "replies": 118,
+        "views": 126011,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "openai-salesforce-dots",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "sama-dots-plus-chatgpt-redesign",
+      "lens": "broad",
+      "summary": "Sam Altman: dots come to Plus today and to the EU; also a redesign of the ChatGPT app.",
+      "facts": [],
+      "source": {
+        "name": "@sama on X",
+        "url": "https://x.com/sama/status/2128248766792618217",
+        "type": "x",
+        "handle": "sama"
+      },
+      "publishedAt": "2026-12-02T22:03:41Z",
+      "metrics": {
+        "likes": 2150,
+        "reposts": 101,
+        "replies": 336,
+        "views": 149674,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "openai-dots-plus",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "langchain-finetuned-glm-chat-langchain",
+      "lens": "practical",
+      "summary": "LangChain Labs: fine-tuned GLM 5.3 Flash on production traces of Chat LangChain; it is now the agent's main model and scored close to GPT-6.1 Sol on their docs benchmark at 83% lower cost.",
+      "facts": [],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2128191662245781773",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "publishedAt": "2026-12-02T18:16:46Z",
+      "metrics": {
+        "likes": 26,
+        "reposts": 0,
+        "replies": 6,
+        "views": 4575,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "finetune-on-traces-cost",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "garrytan-agentrun-open-source",
+      "lens": "practical",
+      "summary": "Garry Tan: use AgentRun (open-source, supports top harnesses, models and sandboxes) to maximize intelligence per cost of your agents rather than lock in to a lab or hyperscaler.",
+      "facts": [],
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2128227771197632727",
+        "type": "x",
+        "handle": "garrytan"
+      },
+      "publishedAt": "2026-12-02T20:40:15Z",
+      "metrics": {
+        "likes": 86,
+        "reposts": 6,
+        "replies": 14,
+        "views": 12253,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "agentrun-portable-agents",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "rauchg-vercel-mcp-ai-gateway-tools",
+      "lens": "practical",
+      "summary": "Guillermo Rauch: AI Gateway MCP tools shipped in Vercel MCP; a coding agent connected to Vercel MCP to read traces and logs can now also call AI Gateway text and decision generation tools.",
+      "facts": [],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2128193805446746423",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-02T18:25:17Z",
+      "metrics": {
+        "likes": 134,
+        "reposts": 5,
+        "replies": 35,
+        "views": 13423,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "vercel-mcp-ai-gateway",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "anthropic-ai-wellbeing-study",
+      "lens": "broad",
+      "summary": "Anthropic: paid observational study surveyed ~2,000 Claude users on life satisfaction, capabilities, relationships and self-knowledge, with ~600 followed up six months later.",
+      "facts": [],
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+        "type": "x",
+        "handle": "AnthropicAI"
+      },
+      "publishedAt": "2026-12-02T18:14:24Z",
+      "metrics": {
+        "likes": 1374,
+        "reposts": 123,
+        "replies": 296,
+        "views": 161429,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "anthropic-wellbeing-study",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "garrytan-frontier-access-monopoly",
+      "lens": "broad",
+      "summary": "Garry Tan: frontier labs not giving normal humans access to frontier models is self-preferencing; recursive self-improvement is an accelerant to a future monopoly on superintelligence, which should be prevented.",
+      "facts": [],
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2128221261881037217",
+        "type": "x",
+        "handle": "garrytan"
+      },
+      "publishedAt": "2026-12-02T20:14:23Z",
+      "metrics": {
+        "likes": 397,
+        "reposts": 37,
+        "replies": 46,
+        "views": 21106,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "frontier-model-access",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "a16z-anthropic-lattice-analysis",
+      "lens": "broad",
+      "summary": "a16z: Anthropic found a theoretical way for future quantum computers to attack the new encryption built to resist them; cryptographer Ian Miers explains the analysis.",
+      "facts": [],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2128225255990886759",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-02T20:30:16Z",
+      "metrics": {
+        "likes": 104,
+        "reposts": 20,
+        "replies": 16,
+        "views": 14476,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "anthropic-lattice-pq-crypto",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "alexfinn-antigravity-video",
+      "lens": "practical",
+      "summary": "Alex Finn: video covering Google Antigravity (how it works, how to build apps); he calls it the most important AI tool to use right now.",
+      "facts": [],
+      "source": {
+        "name": "@AlexFinn on X",
+        "url": "https://x.com/AlexFinn/status/2128256123291746481",
+        "type": "x",
+        "handle": "AlexFinn"
+      },
+      "publishedAt": "2026-12-02T22:32:55Z",
+      "metrics": {
+        "likes": 137,
+        "reposts": 8,
+        "replies": 24,
+        "views": 12482,
+        "capturedAt": "2026-12-02T23:33:29.284Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "antigravity-harness",
+      "firstSeen": "2026-12-02"
+    }
+  ]
+}
