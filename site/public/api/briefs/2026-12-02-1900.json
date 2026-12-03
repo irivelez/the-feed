@@ -1,0 +1,269 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-02-1900",
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-03T00:10:41Z",
+  "edition": "Evening",
+  "top3": [
+    {
+      "itemId": "perplexity-agent-attack-bedrock",
+      "headline": "An autonomous AI agent attacked Perplexity for two weeks",
+      "whyItMatters": "Agent-driven attacks are here; treat model access keys as high-value assets now."
+    },
+    {
+      "itemId": "openai-models-aws-ai-factories",
+      "headline": "OpenAI models can now run inside customers' own data centers",
+      "whyItMatters": "Data that could not leave your walls no longer rules out OpenAI models."
+    },
+    {
+      "itemId": "langchain-finetuned-glm-chat-langchain",
+      "headline": "LangChain cuts agent costs 83% with a model tuned on its traces",
+      "whyItMatters": "Agent logs are an asset: they can train cheaper models that do the same job."
+    }
+  ],
+  "items": [
+    {
+      "id": "openai-salesforce-plugin-dots",
+      "title": "OpenAI and Salesforce bring sales workflows into ChatGPT and dots",
+      "takeaway": "An enhanced Salesforce plugin covers sales, marketing and revenue operations work in ChatGPT and dots, OpenAI's proactive agents.",
+      "soWhat": "Revenue teams may soon hand CRM tasks to agents inside the chat tool they already use.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-02T21:12:32Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128235894683648028"
+      },
+      "image": {
+        "src": "/img/openai-salesforce-plugin-dots.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 18,
+        "level": "none",
+        "metric": "126k views"
+      }
+    },
+    {
+      "id": "garrytan-agentrun-open-source",
+      "title": "Garry Tan backs open-source AgentRun to avoid agent lock-in",
+      "takeaway": "Tan says AgentRun supports the top harnesses, models and sandboxes, so teams can chase intelligence per dollar.",
+      "soWhat": "Keeping agents portable across models gives you leverage as vendors compete on price.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-02T20:40:15Z",
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2128227771197632727"
+      },
+      "image": {
+        "src": "/img/garrytan-agentrun-open-source.jpg",
+        "alt": "Image from @garrytan on X"
+      },
+      "heat": {
+        "score": 1,
+        "level": "none",
+        "metric": "12k views"
+      }
+    },
+    {
+      "id": "garrytan-frontier-access-monopoly",
+      "title": "Garry Tan says labs withholding frontier models is self-preferencing",
+      "takeaway": "Tan argues self-improving AI could speed a monopoly on superintelligence, and the public should get frontier models.",
+      "soWhat": "Whether labs keep their best models in-house will shape who gets the strongest AI first.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-02T20:14:23Z",
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2128221261881037217"
+      },
+      "image": {
+        "src": "/img/garrytan-frontier-access-monopoly.jpg",
+        "alt": "Profile image of @garrytan"
+      },
+      "heat": {
+        "score": 11,
+        "level": "none",
+        "metric": "21k views"
+      }
+    },
+    {
+      "id": "openai-models-aws-ai-factories",
+      "title": "OpenAI models can now run in customers' own data centers via AWS",
+      "takeaway": "AWS builds and runs dedicated AI Factories through Amazon Bedrock; inference stays inside the customer's security perimeter.",
+      "soWhat": "Regulated firms that kept data on-site can now consider OpenAI models without sending it out.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-02T18:25:51Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128193948124619259"
+      },
+      "image": {
+        "src": "/img/openai-models-aws-ai-factories.jpg",
+        "alt": "Profile image of @OpenAI"
+      },
+      "heat": {
+        "score": 24,
+        "level": "none",
+        "metric": "336k views"
+      }
+    },
+    {
+      "id": "rauchg-vercel-mcp-ai-gateway-tools",
+      "title": "Vercel MCP lets coding agents call AI Gateway models directly",
+      "takeaway": "Rauch says an agent connected to Vercel MCP for traces and logs can now also generate text, images and decisions.",
+      "soWhat": "Coding agents can use extra models as tools without engineers wiring up separate API calls.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-02T18:25:17Z",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2128193805446746423"
+      },
+      "image": {
+        "src": "/img/rauchg-vercel-mcp-ai-gateway-tools.jpg",
+        "alt": "Profile image of @rauchg"
+      },
+      "heat": {
+        "score": 4,
+        "level": "none",
+        "metric": "13k views"
+      }
+    },
+    {
+      "id": "langchain-finetuned-glm-chat-langchain",
+      "title": "LangChain swaps in a fine-tuned small model at 83% lower cost",
+      "takeaway": "LangChain tuned GLM 5.3 Flash on Chat LangChain's production traces; it scored close to GPT-6.1 Sol on their docs benchmark.",
+      "soWhat": "Your own agent logs can train a cheaper model that matches a frontier one on your task.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-02T18:16:46Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2128191662245781773"
+      },
+      "image": {
+        "src": "/img/langchain-finetuned-glm-chat-langchain.jpg",
+        "alt": "Profile image of @LangChain"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "5k views"
+      }
+    },
+    {
+      "id": "anthropic-ai-wellbeing-study",
+      "title": "Anthropic tracks how Claude use relates to users' wellbeing over time",
+      "takeaway": "A paid observational study surveyed about 2,000 Claude users, then followed up with about 600 six months later.",
+      "soWhat": "Evidence on AI and wellbeing will shape how employers and regulators judge everyday AI use.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-02T18:14:24Z",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2128191064435802542"
+      },
+      "image": {
+        "src": "/img/anthropic-ai-wellbeing-study.jpg",
+        "alt": "Image from @AnthropicAI on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "161k views"
+      }
+    },
+    {
+      "id": "perplexity-agent-attack-bedrock",
+      "title": "An AI agent attacked Perplexity for two weeks to steal cloud keys",
+      "takeaway": "Srinivas says the agent targeted Amazon Bedrock credentials for frontier model access, peaking near 48,000 requests in 13 minutes.",
+      "soWhat": "Attackers now run agents nonstop, so model access keys need the protection of payment systems.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-02T17:53:52Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128185898470908147"
+      },
+      "image": {
+        "src": "/img/perplexity-agent-attack-bedrock.jpg",
+        "alt": "Profile image of @AravSrinivas"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "635k views"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@AravSrinivas",
+      "quote": "At its peak, it sent roughly 48,000 requests in 13 minutes.",
+      "url": "https://x.com/AravSrinivas/status/2128185898470908147"
+    },
+    {
+      "handle": "@garrytan",
+      "quote": "RSI is an accelerant to a future monopoly on superintelligence, and this is a world we should prevent",
+      "url": "https://x.com/garrytan/status/2128221261881037217"
+    },
+    {
+      "handle": "@LangChain",
+      "quote": "It scored close to GPT-6.1 Sol on our docs benchmark at 83% lower cost.",
+      "url": "https://x.com/LangChain/status/2128191662245781773"
+    },
+    {
+      "handle": "@rauchg",
+      "quote": "if your coding agent is connected to our MCP to read traces and logs, it can now also generate images.",
+      "url": "https://x.com/rauchg/status/2128193805446746423"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/AravSrinivas/status/2128185898470908147",
+      "handle": "@AravSrinivas",
+      "text": "An attacker ran an autonomous AI agent against Perplexity for two weeks trying to steal Amazon Bedrock credentials.",
+      "metric": "5.7k likes",
+      "note": "A named company describing an agent-run attack makes the threat concrete."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2128193948124619259",
+      "handle": "@OpenAI",
+      "text": "Customers can now run our models inside their own data centers with AWS AI Factories through Amazon Bedrock.",
+      "metric": "2.5k likes",
+      "note": "OpenAI models on-premises opens doors for banks, governments and hospitals."
+    },
+    {
+      "url": "https://x.com/sama/status/2128248766792618217",
+      "handle": "@sama",
+      "text": "Dots come to Plus today, and to the EU. Also a redesign of the ChatGPT app.",
+      "metric": "2.2k likes",
+      "note": "Proactive agents reach the cheapest paid tier and Europe on the same day."
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2128191064435802542",
+      "handle": "@AnthropicAI",
+      "text": "How is AI use connected to people's wellbeing? A paid study of ~2,000 Claude users, with ~600 followed up six months later.",
+      "metric": "1.4k likes",
+      "note": "People want evidence, not opinions, on what daily AI use does to them."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2128235894683648028",
+      "handle": "@OpenAI",
+      "text": "The enhanced Salesforce plugin brings sales, marketing and revenue operations workflows to ChatGPT and dots.",
+      "metric": "999 likes",
+      "note": "CRM work moving into ChatGPT tests how far agents go in sales teams."
+    }
+  ]
+}
