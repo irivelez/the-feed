@@ -1,0 +1,123 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-02",
+  "publishedAt": "2026-12-03T00:11:43Z",
+  "window": {
+    "from": "2026-11-26",
+    "to": "2026-12-02"
+  },
+  "headline": "Agents now run inside your walls, and attackers run them too",
+  "summary": "This week the frontier moved inside the company. Claude Managed Agents now run on Amazon Bedrock under a customer's own IAM policies, and OpenAI models can run in a customer's data center through AWS AI Factories. The keys to those models became a target: Perplexity says an autonomous agent spent two weeks trying to steal its Bedrock credentials, peaking near 48,000 requests in 13 minutes. Capable models also keep getting cheaper, from Amazon's open-weights Ergo to LangChain matching a frontier model at 83% lower cost with a small model tuned on its own traces. Agents already do much of the work: about 70% of Perplexity's external tokens go to agents, and Mollick says small AI-heavy teams are 10 to 100 times more productive. Before your next agent pilot, decide where it runs, guard its model keys like payment credentials, and test whether your own logs could train a cheaper model.",
+  "threads": [
+    {
+      "title": "The frontier moves in-house",
+      "line": "Top models now run inside your own cloud account or data center, so security review stops being the excuse to wait.",
+      "evidence": [
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "claude-managed-agents-bedrock"
+        },
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "openai-models-aws-ai-factories"
+        },
+        {
+          "briefId": "2026-12-02-0700",
+          "itemId": "openai-gpt-62-cyber"
+        }
+      ]
+    },
+    {
+      "title": "Agents on both sides",
+      "line": "Attackers now run agents for weeks at a time; defenders answer with agents that review code, monitor swarms and check each other.",
+      "evidence": [
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "perplexity-agent-attack-bedrock"
+        },
+        {
+          "briefId": "2026-11-30-1900",
+          "itemId": "claude-security-github-action"
+        },
+        {
+          "briefId": "2026-12-02-0700",
+          "itemId": "spawn-agent-identities-review"
+        },
+        {
+          "briefId": "2026-11-28-1900",
+          "itemId": "demis-hall-monitor-ai"
+        }
+      ]
+    },
+    {
+      "title": "Intelligence gets cheaper",
+      "line": "Open weights, routing and small tuned models push prices down. Staying portable now pays more than staying loyal.",
+      "evidence": [
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "amazon-ergo-open-weights"
+        },
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "langchain-finetuned-glm-chat-langchain"
+        },
+        {
+          "briefId": "2026-12-01-1300",
+          "itemId": "rauchg-gemini-gateway-spend-share"
+        },
+        {
+          "briefId": "2026-12-02-0700",
+          "itemId": "perplexity-decider-openrouter"
+        },
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "devin-bots-token-usage"
+        }
+      ]
+    },
+    {
+      "title": "Answers are the old interface",
+      "line": "Agent work, not chat, takes most of the tokens, and small AI-heavy teams are outrunning the organizations around them.",
+      "evidence": [
+        {
+          "briefId": "2026-11-29-1300",
+          "itemId": "aravs-perplexity-70pct-agent-tokens"
+        },
+        {
+          "briefId": "2026-12-01-0700",
+          "itemId": "perplexity-141-agent-hours"
+        },
+        {
+          "briefId": "2026-12-01-1900",
+          "itemId": "mollick-organizational-ai-gap"
+        },
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "openai-dots-all-plans"
+        }
+      ]
+    },
+    {
+      "title": "Labs ask for brakes",
+      "line": "Anthropic and OpenAI back legal limits on frontier AI, while critics warn that withheld models concentrate power.",
+      "evidence": [
+        {
+          "briefId": "2026-11-30-1300",
+          "itemId": "amodei-pace-frontier-legislation-principles"
+        },
+        {
+          "briefId": "2026-11-30-1900",
+          "itemId": "openai-limits-on-superintelligence"
+        },
+        {
+          "briefId": "2026-11-30-1900",
+          "itemId": "sacks-disputes-frontier-threshold"
+        },
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "garrytan-frontier-access-monopoly"
+        }
+      ]
+    }
+  ]
+}

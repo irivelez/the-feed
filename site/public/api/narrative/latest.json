@@ -1,61 +1,105 @@
 {
   "schemaVersion": "1.0",
-  "id": "2026-11-30",
-  "publishedAt": "2026-12-01T00:09:13Z",
+  "id": "2026-12-02",
+  "publishedAt": "2026-12-03T00:11:43Z",
   "window": {
-    "from": "2026-11-23",
-    "to": "2026-11-30"
+    "from": "2026-11-26",
+    "to": "2026-12-02"
   },
-  "headline": "Agents do the work now. The labs are asking for brakes.",
-  "summary": "The center of gravity moved from asking AI questions to assigning it work. At Perplexity, about 70% of external tokens last full week went to agents rather than answers, and Teammates automations grew 27x in three weeks. That makes management the bottleneck: Guillermo Rauch says allocating tokens well is the skill that now matters, and Demis Hassabis backs a monitoring AI to keep swarms in bounds. The labs now want limits written into law: Dario Amodei proposes a speed limit on recursive self-improvement, OpenAI proposes limits on superintelligence, and David Sacks argues the proposed threshold would reach far smaller companies. Before your agents multiply, decide who sets their limits, who checks their output and what each may spend, and watch where lawmakers draw the compute line.",
+  "headline": "Agents now run inside your walls, and attackers run them too",
+  "summary": "This week the frontier moved inside the company. Claude Managed Agents now run on Amazon Bedrock under a customer's own IAM policies, and OpenAI models can run in a customer's data center through AWS AI Factories. The keys to those models became a target: Perplexity says an autonomous agent spent two weeks trying to steal its Bedrock credentials, peaking near 48,000 requests in 13 minutes. Capable models also keep getting cheaper, from Amazon's open-weights Ergo to LangChain matching a frontier model at 83% lower cost with a small model tuned on its own traces. Agents already do much of the work: about 70% of Perplexity's external tokens go to agents, and Mollick says small AI-heavy teams are 10 to 100 times more productive. Before your next agent pilot, decide where it runs, guard its model keys like payment credentials, and test whether your own logs could train a cheaper model.",
   "threads": [
     {
+      "title": "The frontier moves in-house",
+      "line": "Top models now run inside your own cloud account or data center, so security review stops being the excuse to wait.",
+      "evidence": [
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "claude-managed-agents-bedrock"
+        },
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "openai-models-aws-ai-factories"
+        },
+        {
+          "briefId": "2026-12-02-0700",
+          "itemId": "openai-gpt-62-cyber"
+        }
+      ]
+    },
+    {
+      "title": "Agents on both sides",
+      "line": "Attackers now run agents for weeks at a time; defenders answer with agents that review code, monitor swarms and check each other.",
+      "evidence": [
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "perplexity-agent-attack-bedrock"
+        },
+        {
+          "briefId": "2026-11-30-1900",
+          "itemId": "claude-security-github-action"
+        },
+        {
+          "briefId": "2026-12-02-0700",
+          "itemId": "spawn-agent-identities-review"
+        },
+        {
+          "briefId": "2026-11-28-1900",
+          "itemId": "demis-hall-monitor-ai"
+        }
+      ]
+    },
+    {
+      "title": "Intelligence gets cheaper",
+      "line": "Open weights, routing and small tuned models push prices down. Staying portable now pays more than staying loyal.",
+      "evidence": [
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "amazon-ergo-open-weights"
+        },
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "langchain-finetuned-glm-chat-langchain"
+        },
+        {
+          "briefId": "2026-12-01-1300",
+          "itemId": "rauchg-gemini-gateway-spend-share"
+        },
+        {
+          "briefId": "2026-12-02-0700",
+          "itemId": "perplexity-decider-openrouter"
+        },
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "devin-bots-token-usage"
+        }
+      ]
+    },
+    {
       "title": "Answers are the old interface",
-      "line": "Agents, not chat, now take most of the tokens. Budget for work done, not questions asked.",
+      "line": "Agent work, not chat, takes most of the tokens, and small AI-heavy teams are outrunning the organizations around them.",
       "evidence": [
         {
           "briefId": "2026-11-29-1300",
           "itemId": "aravs-perplexity-70pct-agent-tokens"
         },
         {
-          "briefId": "2026-11-28-0700",
-          "itemId": "aravs-teammates-automations-27x"
+          "briefId": "2026-12-01-0700",
+          "itemId": "perplexity-141-agent-hours"
         },
         {
-          "briefId": "2026-11-27-0700",
-          "itemId": "aravind-teammates-doubling"
+          "briefId": "2026-12-01-1900",
+          "itemId": "mollick-organizational-ai-gap"
         },
         {
-          "briefId": "2026-11-28-0700",
-          "itemId": "aravs-perplexity-teammates-spend"
-        }
-      ]
-    },
-    {
-      "title": "Someone must watch the swarm",
-      "line": "Oversight is becoming its own layer: AIs monitoring AIs, models auditing code, sandboxes tested for escapes.",
-      "evidence": [
-        {
-          "briefId": "2026-11-28-1900",
-          "itemId": "demis-hall-monitor-ai"
-        },
-        {
-          "briefId": "2026-11-29-1900",
-          "itemId": "aravs-teammate-neon-audits-claude-code"
-        },
-        {
-          "briefId": "2026-11-24-1900",
-          "itemId": "anthropic-siren-sandbox-escape-eval"
-        },
-        {
-          "briefId": "2026-11-23-1900",
-          "itemId": "claude-ship-beta"
+          "briefId": "2026-12-02-1300",
+          "itemId": "openai-dots-all-plans"
         }
       ]
     },
     {
       "title": "Labs ask for brakes",
-      "line": "Anthropic and OpenAI now back legal limits on frontier AI. Where the compute line falls decides who gets regulated.",
+      "line": "Anthropic and OpenAI back legal limits on frontier AI, while critics warn that withheld models concentrate power.",
       "evidence": [
         {
           "briefId": "2026-11-30-1300",
@@ -68,28 +112,10 @@
         {
           "briefId": "2026-11-30-1900",
           "itemId": "sacks-disputes-frontier-threshold"
-        }
-      ]
-    },
-    {
-      "title": "Tokens are the new headcount",
-      "line": "Allocating compute is now a management skill. Spend caps and rate limits already decide what teams can attempt.",
-      "evidence": [
-        {
-          "briefId": "2026-11-30-0700",
-          "itemId": "rauchg-token-allocation-metric"
         },
         {
-          "briefId": "2026-11-28-1300",
-          "itemId": "systematicls-quant-fund-ai-quota"
-        },
-        {
-          "briefId": "2026-11-30-0700",
-          "itemId": "garrytan-neon-swarm-rate-limits"
-        },
-        {
-          "briefId": "2026-11-26-1300",
-          "itemId": "openai-gpt62-usage-limits-cut"
+          "briefId": "2026-12-02-1900",
+          "itemId": "garrytan-frontier-access-monopoly"
         }
       ]
     }
