@@ -1,0 +1,331 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-03-1233",
+  "generatedAt": "2026-12-03T17:33:49.141Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-03T03:33:27.677Z",
+    "to": "2026-12-03T17:33:49.141Z"
+  },
+  "sourceNotes": [
+    "X lane searches only (6 calls, last 14h, original posts only); X query lane, replies, authorBaseline, RSS, arXiv and Hacker News not fetched this run.",
+    "Many posts are link-only or truncated reads; summaries use only what was read. Nathan Benaich and ThePrimeagen posts were low-signal and skipped."
+  ],
+  "candidates": [
+    {
+      "id": "claude-apple-watch",
+      "lens": "practical",
+      "summary": "Claude is now on Apple Watch: start a voice conversation from the wrist or continue a recent one. Available on all plans; requires updating the Claude app on iPhone.",
+      "facts": [],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2128507514912407674",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-12-03T15:11:51Z",
+      "metrics": {
+        "likes": 9777,
+        "reposts": 518,
+        "replies": 466,
+        "views": 557046,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "claude-apple-watch",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "theo-neon-benchmark",
+      "lens": "practical",
+      "summary": "Theo tried to make T3 Code's mobile apps open threads 50% faster. Opus tapped out at 8% improvement; Fable reached ~20%, then 30% when told to be bolder; Gemini 4 Neon ran 12 hours and returned an 86% improvement.",
+      "facts": [],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2128344768203927826",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-03T04:25:10Z",
+      "metrics": {
+        "likes": 7173,
+        "reposts": 216,
+        "replies": 407,
+        "views": 270335,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "theo-gemini-app-carbon",
+      "lens": "practical",
+      "summary": "Theo: the Google Gemini app now officially supports Gemini 4 Carbon.",
+      "facts": [],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2128449616471523590",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-03T11:21:47Z",
+      "metrics": {
+        "likes": 2677,
+        "reposts": 47,
+        "replies": 145,
+        "views": 141248,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "gemini-4-carbon",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "swyx-backend-magic-words",
+      "lens": "practical",
+      "summary": "swyx lists 'magic words for better backend': effect-ts, audit log, local-first, cloudflare, feature flag, gemini neon, observability, context layer, event-sourced, authn vs authz, durable objects, chaos engineering, anomaly detection (list truncated in the read).",
+      "facts": [],
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2128495811449491895",
+        "type": "x",
+        "handle": "swyx"
+      },
+      "publishedAt": "2026-12-03T14:25:21Z",
+      "metrics": {
+        "likes": 760,
+        "reposts": 31,
+        "replies": 106,
+        "views": 31269,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "backend-magic-words",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "langchain-agent-evals-course",
+      "lens": "practical",
+      "summary": "LangChain launched a free Academy course, Improving Agents with Evals: building a loop of continuous improvement with agent evals in LangSmith.",
+      "facts": [],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2128519641387401321",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "publishedAt": "2026-12-03T16:00:03Z",
+      "metrics": {
+        "likes": 40,
+        "reposts": 6,
+        "replies": 2,
+        "views": 2983,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "topic": "langchain-evals",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "garrytan-capy-model-agnostic",
+      "lens": "practical",
+      "summary": "Garry Tan says he uses Capy, where all threads are model agnostic and can talk to one another to coordinate; he calls it a software factory agent.",
+      "facts": [],
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2128533036425961500",
+        "type": "x",
+        "handle": "garrytan"
+      },
+      "publishedAt": "2026-12-03T16:53:16Z",
+      "metrics": {
+        "likes": 53,
+        "reposts": 4,
+        "replies": 19,
+        "views": 6315,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "capy-software-factory",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pq-crypto-joint-statement",
+      "lens": "broad",
+      "summary": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle on the transition to post-quantum cryptography, strongly supporting US government guidance urging organizations to move.",
+      "facts": [],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128337212819357795",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-03T03:55:08Z",
+      "metrics": {
+        "likes": 14239,
+        "reposts": 2328,
+        "replies": 820,
+        "views": 4066608,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "topic": "post-quantum-crypto",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "medgemma-2",
+      "lens": "broad",
+      "summary": "Google released MedGemma 2, an open healthcare model built on Gemma 4, for developers building apps that pull from authorized medical records, evaluate clinical scores and answer questions grounded in clinical guidelines.",
+      "facts": [],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2128536733155479702",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "publishedAt": "2026-12-03T17:07:58Z",
+      "metrics": {
+        "likes": 1126,
+        "reposts": 100,
+        "replies": 105,
+        "views": 55876,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "medgemma-2",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "perplexity-ergo-orchestrator",
+      "lens": "broad",
+      "summary": "Aravind Srinivas: Ergo is available on Perplexity's Orchestrator API; he calls it America's best open weights model with a 1M token context window, good for coding.",
+      "facts": [],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128530392869425664",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-12-03T16:42:46Z",
+      "metrics": {
+        "likes": 84,
+        "reposts": 8,
+        "replies": 29,
+        "views": 8023,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "perplexity-ergo",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "a16z-pangram-human-input",
+      "lens": "broad",
+      "summary": "a16z on Pangram, an AI detector with a stated false positive rate of one in 10,000: when AI can generate all content, verifiable human input becomes the scarce resource.",
+      "facts": [],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2128513411751498116",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-03T15:35:17Z",
+      "metrics": {
+        "likes": 79,
+        "reposts": 6,
+        "replies": 8,
+        "views": 12085,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "pangram-human-input",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "lynalden-crypto-value-accrual",
+      "lens": "frontier-capital",
+      "summary": "Lyn Alden resurfaces her piece from a year ago arguing most cryptos won't structurally accrue value.",
+      "facts": [],
+      "source": {
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2128340836580516142",
+        "type": "x",
+        "handle": "LynAldenContact"
+      },
+      "publishedAt": "2026-12-03T04:09:32Z",
+      "metrics": {
+        "likes": 1147,
+        "reposts": 89,
+        "replies": 67,
+        "views": 116217,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "crypto-value-accrual",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "tavicosta-gold-money",
+      "lens": "frontier-capital",
+      "summary": "Tavi Costa quotes J.P. Morgan: 'Gold is money. Everything else is credit.'",
+      "facts": [],
+      "source": {
+        "name": "@TaviCosta on X",
+        "url": "https://x.com/TaviCosta/status/2128485059254722669",
+        "type": "x",
+        "handle": "TaviCosta"
+      },
+      "publishedAt": "2026-12-03T13:42:38Z",
+      "metrics": {
+        "likes": 446,
+        "reposts": 54,
+        "replies": 28,
+        "views": 16638,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "gold-money",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "mengto-landing-page-tutorial",
+      "lens": "design",
+      "summary": "Meng To published a full 31-minute tutorial on how he made a landing page.",
+      "facts": [],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2128485987714244793",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-03T13:46:19Z",
+      "metrics": {
+        "likes": 70,
+        "reposts": 3,
+        "replies": 9,
+        "views": 4610,
+        "capturedAt": "2026-12-03T17:33:49.141Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "topic": "mengto-landing-tutorial",
+      "firstSeen": "2026-12-03"
+    }
+  ]
+}
