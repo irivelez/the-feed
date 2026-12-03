@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-03-1833",
+  "generatedAt": "2026-12-03T23:35:06.667Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-03T17:05:06.668Z",
+    "to": "2026-12-03T23:35:06.667Z"
+  },
+  "sourceNotes": [
+    "X lane searches only (9 calls, last 6.5h, original posts only); X query lane, replies, authorBaseline, RSS, arXiv and Hacker News not fetched this run.",
+    "Design lane (MengTo) returned 0 posts. Many posts are link-only; summaries use only text read. Tavi Costa gold post is link-only and low proof."
+  ],
+  "candidates": [
+    {
+      "id": "claude-personal-finance-claudeai",
+      "lens": "practical",
+      "summary": "Anthropic: Personal Finance in Claude has rolled out in beta to 100% of Pro, Max and Ultra users in the US.",
+      "facts": [],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2128554320027066723",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-12-03T18:17:51Z",
+      "metrics": {
+        "likes": 6338,
+        "reposts": 260,
+        "replies": 304,
+        "views": 491205,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "claude-personal-finance",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "anthropic-terraform-claudedevs",
+      "lens": "practical",
+      "summary": "Anthropic Terraform provider is in public beta: define Claude Managed Agents, workspaces and members as code, version them, and review changes with terraform plan. Provider: anthropics/anthropic.",
+      "facts": [],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-03T22:43:27Z",
+      "metrics": {
+        "likes": 1267,
+        "reposts": 68,
+        "replies": 52,
+        "views": 88154,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "topic": "anthropic-terraform",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "poteto-text-liability-poteto",
+      "lens": "practical",
+      "summary": "Poteto: most unstructured text in a codebase is a liability; run evals, since it can hurt model performance; make things obvious in code so no text is needed.",
+      "facts": [],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2128593148456898836",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-12-03T20:52:08Z",
+      "metrics": {
+        "likes": 2530,
+        "reposts": 75,
+        "replies": 140,
+        "views": 134132,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 4,
+      "proof": 2,
+      "topic": "poteto-text-liability",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "hermes-openshell-nousresearch",
+      "lens": "practical",
+      "summary": "Nous Research: OpenShell plugin runs Hermes Agent inside an NVIDIA OpenShell sandbox, in beta on Windows 11, macOS and Linux. OpenShell is open source under the CNCF.",
+      "facts": [],
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2128613249595699212",
+        "type": "x",
+        "handle": "NousResearch"
+      },
+      "publishedAt": "2026-12-03T22:12:01Z",
+      "metrics": {
+        "likes": 235,
+        "reposts": 15,
+        "replies": 26,
+        "views": 19416,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "hermes-openshell",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "medgemma-2-sundarpichai",
+      "lens": "broad",
+      "summary": "Google: MedGemma 2, its most advanced open model for healthcare, built on Gemma 4; lets developers build apps that pull from authorized medical records, evaluate clinical scores and answer questions grounded in guidelines.",
+      "facts": [],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2128536733155479702",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "publishedAt": "2026-12-03T17:07:58Z",
+      "metrics": {
+        "likes": 4029,
+        "reposts": 387,
+        "replies": 250,
+        "views": 219712,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "medgemma-2",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "nikita-ai-software-rewrite-nikitabier",
+      "lens": "broad",
+      "summary": "Nikita Bier: people are vastly underestimating AI's impact on the economy and internet; virtually all public-facing software will need rewriting given intelligence is now basically free.",
+      "facts": [],
+      "source": {
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2128572701606367281",
+        "type": "x",
+        "handle": "nikitabier"
+      },
+      "publishedAt": "2026-12-03T19:30:53Z",
+      "metrics": {
+        "likes": 3623,
+        "reposts": 245,
+        "replies": 344,
+        "views": 179603,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "nikita-ai-software-rewrite",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "post-quantum-migration-nikitabier",
+      "lens": "broad",
+      "summary": "Nikita Bier joined Starknet as an advisor to prepare consumers for a post-quantum transition, citing recent disclosures about potential vulnerabilities in cryptography.",
+      "facts": [],
+      "source": {
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2128539378649641145",
+        "type": "x",
+        "handle": "nikitabier"
+      },
+      "publishedAt": "2026-12-03T17:18:28Z",
+      "metrics": {
+        "likes": 3834,
+        "reposts": 286,
+        "replies": 668,
+        "views": 494732,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "post-quantum-migration",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "post-quantum-migration-rauchg",
+      "lens": "broad",
+      "summary": "Guillermo Rauch wrote a field guide on the cryptographic 'apocalypse' and its impact on web, data, auth and cryptocurrencies, and open sourced a tool to check post-quantum web readiness.",
+      "facts": [],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2128588951602811012",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-03T20:35:27Z",
+      "metrics": {
+        "likes": 917,
+        "reposts": 139,
+        "replies": 72,
+        "views": 149108,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "post-quantum-migration",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "openai-frontier-for-all-openai",
+      "lens": "broad",
+      "summary": "OpenAI Foundation is committing $100 million to Frontier for All, to help nonprofits implement AI, with OpenAI experts and engineers working alongside them.",
+      "facts": [],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128580034936087028",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-03T20:00:02Z",
+      "metrics": {
+        "likes": 1744,
+        "reposts": 126,
+        "replies": 180,
+        "views": 175559,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "openai-frontier-for-all",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "perplexity-computer-spells-aravsrinivas",
+      "lens": "broad",
+      "summary": "Aravind Srinivas: Perplexity Computer built 'Spells', a first-person spell-casting browser game, on Multiagent effort. Total cost: about $1610.",
+      "facts": [],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128546562112663878",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-12-03T17:47:01Z",
+      "metrics": {
+        "likes": 307,
+        "reposts": 17,
+        "replies": 59,
+        "views": 23872,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "perplexity-computer-spells",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "muse-launch-alexandr-wang",
+      "lens": "broad",
+      "summary": "Alexandr Wang announced Muse is live in Brazil (launch post).",
+      "facts": [],
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2128536818081755305",
+        "type": "x",
+        "handle": "alexandr_wang"
+      },
+      "publishedAt": "2026-12-03T17:08:18Z",
+      "metrics": {
+        "likes": 2117,
+        "reposts": 114,
+        "replies": 187,
+        "views": 102398,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "muse-launch",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "post-quantum-migration-tavicosta",
+      "lens": "frontier-capital",
+      "summary": "Tavi Costa: 'Gold just completed its quantum-resistant storage software update' (satirical-style post, link only).",
+      "facts": [],
+      "source": {
+        "name": "@TaviCosta on X",
+        "url": "https://x.com/TaviCosta/status/2128594652173644045",
+        "type": "x",
+        "handle": "TaviCosta"
+      },
+      "publishedAt": "2026-12-03T20:58:07Z",
+      "metrics": {
+        "likes": 1165,
+        "reposts": 93,
+        "replies": 49,
+        "views": 24269,
+        "capturedAt": "2026-12-03T23:35:06.667Z"
+      },
+      "care": 2,
+      "proof": 1,
+      "topic": "post-quantum-migration",
+      "firstSeen": "2026-12-03"
+    }
+  ]
+}
