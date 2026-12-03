@@ -1,259 +1,241 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-03-0700",
+  "id": "2026-12-03-1300",
   "date": "2026-12-03",
-  "publishedAt": "2026-12-03T12:04:50Z",
-  "edition": "Morning",
+  "publishedAt": "2026-12-03T18:06:21Z",
+  "edition": "Midday",
   "top3": [
     {
-      "itemId": "pq-crypto-joint-statement",
-      "headline": "Eight tech giants back a fast move to post-quantum encryption",
-      "whyItMatters": "Rival labs and clouds agree: plan your encryption upgrade now, not later."
+      "itemId": "medgemma-2",
+      "headline": "Google releases MedGemma 2, an open model for healthcare apps",
+      "whyItMatters": "Health teams get an open base for tools grounded in records and clinical guidelines."
     },
     {
-      "itemId": "openai-models-back-in-cursor-build",
-      "headline": "OpenAI models, including Astra, return to Grok Build",
-      "whyItMatters": "Grok Build users keep OpenAI models, but non-Grok use may now cost extra credits."
+      "itemId": "claude-apple-watch",
+      "headline": "Claude is now on Apple Watch, on every plan",
+      "whyItMatters": "AI assistants are moving onto wearables, closer to work done away from desks."
     },
     {
-      "itemId": "claude-on-prem-aws-ai-factories",
-      "headline": "Claude can now run in customers' own data centers via AWS",
-      "whyItMatters": "On-site data rules no longer block Claude for banks, governments and hospitals."
+      "itemId": "perplexity-ergo-orchestrator",
+      "headline": "Ergo open-weights model lands on Perplexity's Orchestrator API",
+      "whyItMatters": "Another long-context open model is one API call away, widening options beyond closed labs."
     }
   ],
   "items": [
     {
-      "id": "theo-fable-vs-opus-t3-mobile",
-      "title": "Theo tests models on making T3 Code mobile threads 50% faster",
-      "takeaway": "Opus stopped at 8%, Fable reached about 20%, then 30% after a push before calling more infeasible.",
-      "soWhat": "Agents still stall well short of hard performance goals, so set targets and check the results.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-03T04:25:10Z",
-      "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2128344768203927826"
-      },
-      "image": {
-        "src": "/img/theo-fable-vs-opus-t3-mobile.jpg",
-        "alt": "Image from @theo on X"
-      },
-      "heat": {
-        "score": 28,
-        "level": "none",
-        "metric": "177k views"
-      }
-    },
-    {
-      "id": "eastdakota-post-quantum-urgent",
-      "title": "Cloudflare's Prince says a briefing makes post-quantum moves urgent",
-      "takeaway": "Prince says Cloudflare was briefed on something big but cannot share details, and calls the standards 'maybe post-AI'.",
-      "soWhat": "Security leaders should treat encryption upgrades as near-term work, not a distant plan.",
+      "id": "medgemma-2",
+      "title": "Google releases MedGemma 2, an open healthcare model built on Gemma 4",
+      "takeaway": "Built for apps that pull from authorized medical records, evaluate clinical scores and answer from clinical guidelines.",
+      "soWhat": "Health teams can test an open model on records and guidelines before paying for a closed one.",
       "lens": "broad",
       "momentum": "building",
       "importance": 7,
-      "publishedAt": "2026-12-03T03:25:12Z",
+      "publishedAt": "2026-12-03T17:07:58Z",
       "source": {
-        "name": "@eastdakota on X",
-        "url": "https://x.com/eastdakota/status/2128329678633287903"
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2128536733155479702"
       },
       "image": {
-        "src": "/img/eastdakota-post-quantum-urgent.jpg",
-        "alt": "Image from @eastdakota on X"
+        "src": "/img/medgemma-2.jpg",
+        "alt": "Image from @sundarpichai on X"
       },
       "heat": {
-        "score": 61,
-        "level": "warm",
-        "metric": "6.9M views",
-        "voices": 3
-      }
-    },
-    {
-      "id": "pq-crypto-joint-statement",
-      "title": "Eight tech giants back a fast move to post-quantum encryption",
-      "takeaway": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back US guidance to adopt NIST algorithms.",
-      "soWhat": "Rare joint backing from rival labs and clouds signals encryption upgrades should start now.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 9,
-      "publishedAt": "2026-12-03T03:18:54Z",
-      "source": {
-        "name": "@AnthropicAI on X",
-        "url": "https://x.com/AnthropicAI/status/2128328091781226844"
-      },
-      "image": {
-        "src": "/img/pq-crypto-joint-statement.jpg",
-        "alt": "@AnthropicAI on X: Eight tech giants back a fast move to post-quantum encryption"
-      },
-      "heat": {
-        "score": 65,
-        "level": "warm",
-        "metric": "17.4M views",
-        "voices": 3
-      }
-    },
-    {
-      "id": "theo-nongrok-models-cursor-credits",
-      "title": "Grok Build plans no longer include OpenAI, Claude or Gemini models",
-      "takeaway": "Theo says non-Grok models now require paid credits on top of a Grok Build subscription.",
-      "soWhat": "Teams on Grok Build should recheck costs if they rely on Claude, GPT or Gemini models.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-03T02:10:10Z",
-      "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2128310795385840058"
-      },
-      "image": {
-        "src": "/img/theo-nongrok-models-cursor-credits.jpg",
-        "alt": "Image from @theo on X"
-      },
-      "heat": {
-        "score": 31,
+        "score": 18,
         "level": "none",
-        "metric": "104k views",
-        "voices": 2
+        "metric": "56k views"
       }
     },
     {
-      "id": "vitalik-open-science-crypto",
-      "title": "Vitalik Buterin asks for open results, not vague crypto hints",
-      "takeaway": "Buterin says last week's cryptography news would have gone better as openly published results, not 'vagueposting'.",
-      "soWhat": "Hints without papers make it hard to judge real risk to encryption.",
-      "lens": "frontier-capital",
+      "id": "perplexity-ergo-orchestrator",
+      "title": "Perplexity adds the Ergo open-weights model to its Orchestrator API",
+      "takeaway": "Aravind Srinivas calls Ergo America's best open-weights model, with a 1M-token context window and good for coding.",
+      "soWhat": "Another long-context open model is one API call away, widening options beyond closed labs.",
+      "lens": "broad",
       "momentum": "building",
       "importance": 5,
-      "publishedAt": "2026-12-03T00:23:52Z",
+      "publishedAt": "2026-12-03T16:42:46Z",
       "source": {
-        "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2128284044098220408"
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128530392869425664"
       },
       "image": {
-        "src": "/img/vitalik-open-science-crypto.jpg",
-        "alt": "Profile image of @VitalikButerin"
+        "src": "/img/perplexity-ergo-orchestrator.jpg",
+        "alt": "Image from @AravSrinivas on X"
       },
       "heat": {
-        "score": 59,
-        "level": "warm",
-        "metric": "1.8M views",
-        "voices": 3
+        "score": 2,
+        "level": "none",
+        "metric": "8k views"
       }
     },
     {
-      "id": "claude-on-prem-aws-ai-factories",
-      "title": "Claude can now run in customers' own data centers via AWS",
-      "takeaway": "Through AWS AI Factories in approved regions, prompts and outputs stay on-site while AWS builds and runs the hardware.",
-      "soWhat": "Firms that cannot send data out can now consider Claude, matching OpenAI's similar move.",
-      "lens": "broad",
+      "id": "langchain-agent-evals-course",
+      "title": "LangChain launches a free course on improving agents with evals",
+      "takeaway": "The LangChain Academy course teaches a continuous-improvement loop built on agent evals in LangSmith.",
+      "soWhat": "Teams shipping agents need an evaluation loop, and this is a free way to train one.",
+      "lens": "practical",
       "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-03T00:10:14Z",
+      "importance": 4,
+      "publishedAt": "2026-12-03T16:00:03Z",
       "source": {
-        "name": "@claudeai on X",
-        "url": "https://x.com/claudeai/status/2128280613883162826"
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2128519641387401321"
       },
       "image": {
-        "src": "/img/claude-on-prem-aws-ai-factories.jpg",
+        "src": "/img/langchain-agent-evals-course.jpg",
+        "alt": "Image from @LangChain on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "3k views"
+      }
+    },
+    {
+      "id": "a16z-pangram-human-input",
+      "title": "a16z argues verifiable human input becomes scarce as AI writes more",
+      "takeaway": "It points to Pangram, an AI detector with a stated false positive rate of one in 10,000.",
+      "soWhat": "If proof of human work becomes scarce, expect detection to enter hiring, publishing and review.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-03T15:35:17Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2128513411751498116"
+      },
+      "image": {
+        "src": "/img/a16z-pangram-human-input.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "12k views"
+      }
+    },
+    {
+      "id": "claude-apple-watch",
+      "title": "Claude arrives on Apple Watch for voice conversations",
+      "takeaway": "Start a voice chat from the wrist or continue a recent one; all plans, after updating the iPhone app.",
+      "soWhat": "Assistants keep moving to always-on devices, so expect staff to use them away from the desk.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-03T15:11:51Z",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2128507514912407674"
+      },
+      "image": {
+        "src": "/img/claude-apple-watch.jpg",
         "alt": "Image from @claudeai on X"
       },
       "heat": {
-        "score": 30,
+        "score": 33,
         "level": "none",
-        "metric": "701k views"
+        "metric": "557k views"
       }
     },
     {
-      "id": "lynalden-overnight-repos",
-      "title": "Lyn Alden says repo figures are overnight, not cumulative",
-      "takeaway": "The $23B, $42B and $34B repos were each put in and taken out; the latest is under $3B.",
-      "soWhat": "Headline liquidity numbers can mislead when read as running totals.",
-      "lens": "frontier-capital",
+      "id": "mengto-landing-page-tutorial",
+      "title": "Meng To publishes a 31-minute tutorial on building a landing page",
+      "takeaway": "A full walkthrough of how he made one landing page, start to finish.",
+      "soWhat": "Design leads get a complete worked example to compare with their own team's process.",
+      "lens": "design",
       "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-02T23:52:24Z",
+      "importance": 3,
+      "publishedAt": "2026-12-03T13:46:19Z",
       "source": {
-        "name": "@LynAldenContact on X",
-        "url": "https://x.com/LynAldenContact/status/2128276126019826080"
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2128485987714244793"
       },
       "image": {
-        "src": "/img/lynalden-overnight-repos.jpg",
-        "alt": "Image from @LynAldenContact on X"
+        "src": "/img/mengto-landing-page-tutorial.jpg",
+        "alt": "Image from @MengTo on X"
       },
       "heat": {
-        "score": 22,
+        "score": 0,
         "level": "none",
-        "metric": "175k views"
+        "metric": "5k views"
       }
     },
     {
-      "id": "openai-models-back-in-cursor-build",
-      "title": "OpenAI models, including Astra, return to Grok Build",
-      "takeaway": "OpenAI says a new agreement with SpaceX brings its models, including Astra, to Build, formerly Cursor.",
-      "soWhat": "Teams using Grok Build keep access to OpenAI's top models instead of switching tools.",
+      "id": "theo-gemini-app-carbon",
+      "title": "Gemini app now officially supports Gemini 4 Carbon, says Theo",
+      "takeaway": "Theo reports that Google's Gemini app now officially offers the Gemini 4 Carbon model.",
+      "soWhat": "Google keeps shipping Gemini 4 variants fast, so check which one your teams actually use.",
       "lens": "practical",
       "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-02T23:49:08Z",
+      "importance": 4,
+      "publishedAt": "2026-12-03T11:21:47Z",
       "source": {
-        "name": "@OpenAI on X",
-        "url": "https://x.com/OpenAI/status/2128275305320399293"
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2128449616471523590"
       },
       "image": {
-        "src": "/img/openai-models-back-in-cursor-build.jpg",
-        "alt": "Profile image of @OpenAI"
+        "src": "/img/theo-gemini-app-carbon.jpg",
+        "alt": "Image from @theo on X"
       },
       "heat": {
-        "score": 48,
-        "level": "warm",
-        "metric": "2.2M views",
-        "voices": 2
+        "score": 23,
+        "level": "none",
+        "metric": "141k views"
+      }
+    },
+    {
+      "id": "lynalden-crypto-value-accrual",
+      "title": "Lyn Alden: most cryptocurrencies won't structurally accrue value",
+      "takeaway": "She resurfaced her piece from a year ago making that argument.",
+      "soWhat": "A respected macro voice still sees little lasting value in most tokens, a useful check on hype.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 3,
+      "publishedAt": "2026-12-03T04:09:32Z",
+      "source": {
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2128340836580516142"
+      },
+      "image": {
+        "src": "/img/lynalden-crypto-value-accrual.jpg",
+        "alt": "Image from lynalden.com"
+      },
+      "heat": {
+        "score": 18,
+        "level": "none",
+        "metric": "116k views"
       }
     }
   ],
-  "voices": [
-    {
-      "handle": "@eastdakota",
-      "quote": "Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet.",
-      "url": "https://x.com/eastdakota/status/2128329678633287903"
-    }
-  ],
+  "voices": [],
   "hotOnX": [
     {
-      "url": "https://x.com/AnthropicAI/status/2128328091781226844",
-      "handle": "@AnthropicAI",
-      "text": "Joint statement from eight tech firms backing US guidance to move to NIST post-quantum algorithms.",
-      "metric": "48.6k likes",
-      "note": "Rival labs and clouds speaking together on encryption is rare."
-    },
-    {
-      "url": "https://x.com/eastdakota/status/2128329678633287903",
-      "handle": "@eastdakota",
-      "text": "Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet.",
-      "metric": "24.3k likes",
-      "note": "An unexplained briefing has people guessing what threat is coming."
-    },
-    {
-      "url": "https://x.com/OpenAI/status/2128275305320399293",
+      "url": "https://x.com/OpenAI/status/2128337212819357795",
       "handle": "@OpenAI",
-      "text": "A new agreement with SpaceX brings OpenAI models, including Astra, to Build (formerly Cursor).",
-      "metric": "20.2k likes",
-      "note": "Developers feared losing OpenAI models after the Grok Build rename."
+      "text": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle on moving to post-quantum crypto.",
+      "metric": "14.2k likes",
+      "note": "Eight rivals speaking with one voice on encryption is rare."
     },
     {
-      "url": "https://x.com/VitalikButerin/status/2128284044098220408",
-      "handle": "@VitalikButerin",
-      "text": "Last week's cryptography news would have gone better as open science, not 'vagueposting'.",
-      "metric": "19.7k likes",
-      "note": "Many want proof behind the quantum and AI warnings."
-    },
-    {
-      "url": "https://x.com/claudeai/status/2128280613883162826",
+      "url": "https://x.com/claudeai/status/2128507514912407674",
       "handle": "@claudeai",
-      "text": "Claude is now available on premises through AWS AI Factories in approved geographies.",
-      "metric": "6.3k likes",
-      "note": "On-premises access opens Claude to regulated industries."
+      "text": "Claude is now on Apple Watch: start a voice conversation from the wrist or continue a recent one.",
+      "metric": "9.8k likes",
+      "note": "Wearable access puts Claude into more moments of the working day."
+    },
+    {
+      "url": "https://x.com/theo/status/2128344768203927826",
+      "handle": "@theo",
+      "text": "Goal: T3 Code threads 50% faster. Opus hit 8%, Fable 30%, Gemini 4 Neon ran 12 hours and hit 86%.",
+      "metric": "7.2k likes",
+      "note": "A rare side-by-side of models on one real engineering goal."
+    },
+    {
+      "url": "https://x.com/theo/status/2128449616471523590",
+      "handle": "@theo",
+      "text": "The Gemini app now officially supports Gemini 4 Carbon.",
+      "metric": "2.7k likes",
+      "note": "Developers are tracking every new Gemini 4 variant closely."
     }
   ]
 }
