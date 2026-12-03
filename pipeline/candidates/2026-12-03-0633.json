@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-03-0633",
+  "generatedAt": "2026-12-03T11:34:12.481Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-02T23:34:12.481Z",
+    "to": "2026-12-03T11:34:12.481Z"
+  },
+  "sourceNotes": [
+    "X lane searches only (howTo x3, bigPicture x3, frontierCapital x1, design x1) over the last 12h; 8 calls. Design: MengTo returned 0 posts. X query lane, replies and authorBaseline not read (rate/time budget).",
+    "Lane posts read from the 'text' field, so long posts may show only their opening; summaries use only what was read. Joint statement beyond the opening not read; Lyn Alden's repo chart not viewed.",
+    "RSS, arXiv, Hacker News not fetched this run."
+  ],
+  "candidates": [
+    {
+      "id": "pq-crypto-joint-statement",
+      "lens": "broad",
+      "summary": "Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle on the transition to post-quantum cryptography, strongly supporting US government guidance urging organizations to move to the NIST algorithms.",
+      "facts": [],
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+        "type": "x",
+        "handle": "AnthropicAI"
+      },
+      "publishedAt": "2026-12-03T03:18:54Z",
+      "metrics": {
+        "likes": 48601,
+        "reposts": 9095,
+        "replies": 2990,
+        "views": 17428108,
+        "capturedAt": "2026-12-03T11:34:12.481Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "topic": "post-quantum-crypto",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "eastdakota-post-quantum-urgent",
+      "lens": "broad",
+      "summary": "Matthew Prince (Cloudflare): 'Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet.' Says it is urgent to move encrypted systems to post-quantum standards, 'maybe more appropriately called post-AI'.",
+      "facts": [],
+      "source": {
+        "name": "@eastdakota on X",
+        "url": "https://x.com/eastdakota/status/2128329678633287903",
+        "type": "x",
+        "handle": "eastdakota"
+      },
+      "publishedAt": "2026-12-03T03:25:12Z",
+      "metrics": {
+        "likes": 24322,
+        "reposts": 4097,
+        "replies": 1962,
+        "views": 6886210,
+        "capturedAt": "2026-12-03T11:34:12.481Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "post-quantum-crypto",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "vitalik-open-science-crypto",
+      "lens": "frontier-capital",
+      "summary": "Vitalik Buterin: the last week of cryptography announcements would have gone better if results were published directly in an open-science way rather than 'vagueposting'.",
+      "facts": [],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2128284044098220408",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-03T00:23:52Z",
+      "metrics": {
+        "likes": 19736,
+        "reposts": 2813,
+        "replies": 847,
+        "views": 1777972,
+        "capturedAt": "2026-12-03T11:34:12.481Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "post-quantum-crypto",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "openai-models-back-in-cursor-build",
+      "lens": "practical",
+      "summary": "OpenAI: OpenAI and SpaceX reached a new agreement that brings OpenAI models, including Astra, to Build (formerly Cursor).",
+      "facts": [],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128275305320399293",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-02T23:49:08Z",
+      "metrics": {
+        "likes": 20214,
+        "reposts": 1289,
+        "replies": 1065,
+        "views": 2224906,
+        "capturedAt": "2026-12-03T11:34:12.481Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "cursor-build-model-access",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "theo-nongrok-models-cursor-credits",
+      "lens": "practical",
+      "summary": "Theo: non-Grok models are no longer included in Cursor (Grok Build) subscriptions; OpenAI, Claude and Gemini models require paying for credit.",
+      "facts": [],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2128310795385840058",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-03T02:10:10Z",
+      "metrics": {
+        "likes": 1756,
+        "reposts": 21,
+        "replies": 195,
+        "views": 104370,
+        "capturedAt": "2026-12-03T11:34:12.481Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "cursor-build-model-access",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "claude-on-prem-aws-ai-factories",
+      "lens": "broad",
+      "summary": "Claude is now available on premises through AWS AI Factories in approved geographies. Organizations can run Claude in their own data centers so prompts and outputs stay there; AWS builds and runs the infrastructure.",
+      "facts": [],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2128280613883162826",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-12-03T00:10:14Z",
+      "metrics": {
+        "likes": 6270,
+        "reposts": 579,
+        "replies": 294,
+        "views": 700670,
+        "capturedAt": "2026-12-03T11:34:12.481Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "claude-on-prem",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "theo-fable-vs-opus-t3-mobile",
+      "lens": "practical",
+      "summary": "Theo asked models to make T3 Code's mobile apps open threads 50% faster: Opus tapped out at 8%, Fable reached about 20%, and after being told to try crazier things stopped at 30%, saying more improvement was not feasible.",
+      "facts": [],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2128344768203927826",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-03T04:25:10Z",
+      "metrics": {
+        "likes": 5408,
+        "reposts": 152,
+        "replies": 318,
+        "views": 177287,
+        "capturedAt": "2026-12-03T11:34:12.481Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "model-perf-optimization-agents",
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "lynalden-overnight-repos",
+      "lens": "frontier-capital",
+      "summary": "Lyn Alden: the repo figures are overnight repos, not cumulative: $23B put in and taken out, then $42B, then $34B, now under $3B.",
+      "facts": [],
+      "source": {
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2128276126019826080",
+        "type": "x",
+        "handle": "LynAldenContact"
+      },
+      "publishedAt": "2026-12-02T23:52:24Z",
+      "metrics": {
+        "likes": 2134,
+        "reposts": 147,
+        "replies": 81,
+        "views": 175307,
+        "capturedAt": "2026-12-03T11:34:12.481Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "overnight-repos",
+      "firstSeen": "2026-12-03"
+    }
+  ]
+}
