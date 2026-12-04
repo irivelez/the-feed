@@ -1,7 +1,72 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-02T12:14:15Z",
+  "updatedAt": "2026-12-04T18:14:24Z",
   "howtos": [
+    {
+      "id": "stranger-audit-loop",
+      "dedupeKey": "three-agent-stranger-audit-loop-on-plan",
+      "title": "Run three agents in a stranger audit loop on a plan",
+      "what": "Three Claude agents audit one plan in a loop to surface gaps, mistakes, errors and overengineering.",
+      "kind": "steps",
+      "copy": [
+        "Write your plan",
+        "Run 3 Claude Opus 5.5 agents in a stranger audit loop on the plan",
+        "Have them find gaps, mistakes and errors, and flag any overengineering"
+      ],
+      "whenToUse": "Before building from a plan, when you want independent checks for gaps and overengineering.",
+      "source": {
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2128644648168280151"
+      },
+      "author": {
+        "name": "kloss_xyz",
+        "handle": "kloss_xyz"
+      },
+      "tags": [
+        "multi-agent",
+        "planning",
+        "code-review"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-04-1300",
+        "itemId": "stranger-audit-loop"
+      },
+      "addedAt": "2026-12-04T18:14:24Z"
+    },
+    {
+      "id": "netem-property-tests",
+      "dedupeKey": "agent-netem-property-based-testing",
+      "title": "Prompt an agent to test with netem and property tests",
+      "what": "Have an agent combine netem with property-based tests to find bugs.",
+      "kind": "steps",
+      "copy": [
+        "Prompt your agent to use netem together with property-based tests",
+        "Let it run and collect the bugs it finds"
+      ],
+      "whenToUse": "When hunting bugs that only appear under unreliable network conditions.",
+      "source": {
+        "name": "@GeoffreyHuntley on X",
+        "url": "https://x.com/GeoffreyHuntley/status/2128653314648920532"
+      },
+      "author": {
+        "name": "Geoffrey Huntley",
+        "handle": "GeoffreyHuntley"
+      },
+      "tags": [
+        "testing",
+        "agents",
+        "prompting"
+      ],
+      "quality": 2,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-04-1300",
+        "itemId": "netem-property-tests"
+      },
+      "addedAt": "2026-12-04T18:14:24Z"
+    },
     {
       "id": "spawn-distinct-agent-identities",
       "dedupeKey": "distinct-identity-per-agent-for-review",

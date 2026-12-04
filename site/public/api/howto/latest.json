@@ -1,71 +1,72 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-02T12:14:15Z",
-  "runId": "2026-12-02-0630",
+  "updatedAt": "2026-12-04T18:14:24Z",
+  "runId": "2026-12-04-1300",
   "howtos": [
     {
-      "id": "swyx-find-speed-issues-then-fix",
-      "dedupeKey": "two-prompt-find-then-fix-speed-issues",
-      "title": "Find speed issues, then fix them, in two prompts",
-      "what": "Ask a strong coding model to find speed issues first, then prompt it to fix what it found.",
+      "id": "stranger-audit-loop",
+      "dedupeKey": "three-agent-stranger-audit-loop-on-plan",
+      "title": "Run three agents in a stranger audit loop on a plan",
+      "what": "Three Claude agents audit one plan in a loop to surface gaps, mistakes, errors and overengineering.",
       "kind": "steps",
       "copy": [
-        "Prompt the model: \"find speed issues\"",
-        "Follow with a prompt asking it to fix them"
+        "Write your plan",
+        "Run 3 Claude Opus 5.5 agents in a stranger audit loop on the plan",
+        "Have them find gaps, mistakes and errors, and flag any overengineering"
       ],
-      "whenToUse": "When an app feels slow and you want a quick performance pass from a coding agent.",
+      "whenToUse": "Before building from a plan, when you want independent checks for gaps and overengineering.",
       "source": {
-        "name": "@swyx on X",
-        "url": "https://x.com/swyx/status/2127851987467444559"
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2128644648168280151"
       },
       "author": {
-        "name": "swyx",
-        "handle": "swyx"
-      },
-      "tags": [
-        "performance",
-        "prompts",
-        "coding-agents"
-      ],
-      "quality": 2,
-      "verbatim": false,
-      "briefItem": {
-        "briefId": "2026-12-02-0700",
-        "itemId": "swyx-gemini-neon-performance"
-      },
-      "addedAt": "2026-12-02T12:14:15Z"
-    },
-    {
-      "id": "spawn-distinct-agent-identities",
-      "dedupeKey": "distinct-identity-per-agent-for-review",
-      "title": "Give each agent its own identity for honest review",
-      "what": "Stop agents excusing each other's bad work by giving every agent a distinct identity, per Spawn on a16z.",
-      "kind": "steps",
-      "copy": [
-        "Give every agent its own identity instead of running them all as 'Claude'",
-        "Let the distinct agents review and flag each other's work"
-      ],
-      "whenToUse": "When agents check other agents' output and bad work is slipping through.",
-      "source": {
-        "name": "@a16z on X",
-        "url": "https://x.com/a16z/status/2127825196933603382"
-      },
-      "author": {
-        "name": "a16z",
-        "handle": "a16z"
+        "name": "kloss_xyz",
+        "handle": "kloss_xyz"
       },
       "tags": [
         "multi-agent",
-        "code-review",
-        "agents"
+        "planning",
+        "code-review"
       ],
       "quality": 3,
       "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-02-0700",
-        "itemId": "spawn-agent-identities-review"
+        "briefId": "2026-12-04-1300",
+        "itemId": "stranger-audit-loop"
       },
-      "addedAt": "2026-12-02T12:14:15Z"
+      "addedAt": "2026-12-04T18:14:24Z"
+    },
+    {
+      "id": "netem-property-tests",
+      "dedupeKey": "agent-netem-property-based-testing",
+      "title": "Prompt an agent to test with netem and property tests",
+      "what": "Have an agent combine netem with property-based tests to find bugs.",
+      "kind": "steps",
+      "copy": [
+        "Prompt your agent to use netem together with property-based tests",
+        "Let it run and collect the bugs it finds"
+      ],
+      "whenToUse": "When hunting bugs that only appear under unreliable network conditions.",
+      "source": {
+        "name": "@GeoffreyHuntley on X",
+        "url": "https://x.com/GeoffreyHuntley/status/2128653314648920532"
+      },
+      "author": {
+        "name": "Geoffrey Huntley",
+        "handle": "GeoffreyHuntley"
+      },
+      "tags": [
+        "testing",
+        "agents",
+        "prompting"
+      ],
+      "quality": 2,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-04-1300",
+        "itemId": "netem-property-tests"
+      },
+      "addedAt": "2026-12-04T18:14:24Z"
     }
   ]
 }
