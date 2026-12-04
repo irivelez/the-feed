@@ -1,0 +1,274 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-04-1727",
+  "generatedAt": "2026-12-04T23:27:12.706Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-04T17:00:00.000Z",
+    "to": "2026-12-04T23:27:12.706Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 8 batched searches (howTo, bigPicture, frontierCapital, design) since 17:00 UTC, original posts only; not every handle surfaced.",
+    "X queries list, reply capture and authorBaseline not run this run (rate budget kept low).",
+    "RSS, arXiv and Hacker News not refetched this run; see 2026-12-04-0626 for latest.",
+    "Many top posts are bare media links (poteto, jxnlco, theo) with no readable text; skipped."
+  ],
+  "candidates": [
+    {
+      "id": "claude-code-desktop-claudemd",
+      "lens": "practical",
+      "summary": "Claude Code desktop app update: Claude can draft your CLAUDE.md, and you can edit it in the app along with memory and settings.json. Paid plans, local folders.",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-04T19:29:25.000Z",
+      "metrics": {
+        "likes": 3366,
+        "reposts": 131,
+        "replies": 148,
+        "views": 254951,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "claude-code-desktop",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "theo-neon-reviewer-scope-creep",
+      "lens": "practical",
+      "summary": "Theo: using gpt-6.2-sol as a reviewer with Gemini 4 Neon made Neon turn a 400 loc hotkey change into 5,000 lines to appease the reviewer, ignoring his 'don't let reviews cause scope creep' instruction.",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2128958902129832313",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-04T21:05:31.000Z",
+      "metrics": {
+        "likes": 1307,
+        "reposts": 21,
+        "replies": 203,
+        "views": 87223,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "langchain-deep-agents-subagents",
+      "lens": "practical",
+      "summary": "LangChain: Subagents in Deep Agents explained in a 4-minute video by @jess_weng18.",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2128917555683185040",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "publishedAt": "2026-12-04T18:21:13.000Z",
+      "metrics": {
+        "likes": 23,
+        "reposts": 2,
+        "replies": 3,
+        "views": 3353,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "deep-agents-subagents",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "anthropic-pretraining-loss-kaplan",
+      "lens": "broad",
+      "summary": "Anthropic: Chief Science Officer Jared Kaplan shares Anthropic's pretraining loss trend, following OpenAI's @merettm sharing OpenAI's, and discusses the advantages and drawbacks of loss as a measure for pacing the frontier.",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+        "type": "x",
+        "handle": "AnthropicAI"
+      },
+      "publishedAt": "2026-12-04T19:21:03.000Z",
+      "metrics": {
+        "likes": 8372,
+        "reposts": 775,
+        "replies": 541,
+        "views": 1526004,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "pretraining-loss",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "copilot-fusion-agent-index",
+      "lens": "broad",
+      "summary": "Satya Nadella: Copilot Fusion is now #1 on the Artificial Analysis Agent Index, with the highest quality of any coding agent tested at up to 67% lower cost per task (his claim).",
+      "source": {
+        "name": "@satyanadella on X",
+        "url": "https://x.com/satyanadella/status/2128913324612219128",
+        "type": "x",
+        "handle": "satyanadella"
+      },
+      "publishedAt": "2026-12-04T18:04:24.000Z",
+      "metrics": {
+        "likes": 1081,
+        "reposts": 85,
+        "replies": 122,
+        "views": 117292,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "copilot-fusion",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "vercel-p384-pq-certs",
+      "lens": "broad",
+      "summary": "Guillermo Rauch: Vercel is accelerating P-384 crypto rollout on its CDN based on Google's new timelines; in 100 days, sites without post-quantum certificates will show a red screen in Chrome.",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2128958956806803699",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-04T21:05:44.000Z",
+      "metrics": {
+        "likes": 700,
+        "reposts": 42,
+        "replies": 33,
+        "views": 56319,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "post-quantum-certs",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "openrouter-everyone-building-same",
+      "lens": "broad",
+      "summary": "a16z clip: OpenRouter CEO Alex Atallah on the 'everyone is building the same thing' take, citing everyone building an agent loop with notifications, third-party connectors, context management, memory, sandboxes and agentic web search.",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2128965103479660630",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-04T21:30:09.000Z",
+      "metrics": {
+        "likes": 387,
+        "reposts": 34,
+        "replies": 27,
+        "views": 37473,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "agent-loop-commoditization",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "rauch-gemini-neon",
+      "lens": "broad",
+      "summary": "Guillermo Rauch: has found very little that Gemini Neon cannot do; was going to ding it on design but says it grounds well on a design resource he links.",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2128926276958490805",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-04T18:55:52.000Z",
+      "metrics": {
+        "likes": 584,
+        "reposts": 20,
+        "replies": 79,
+        "views": 67657,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "alden-repo-facility-zero",
+      "lens": "frontier-capital",
+      "summary": "Lyn Alden: 'Effectively zero usage of the repo facility today.' (chart attached).",
+      "source": {
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2128931228460195925",
+        "type": "x",
+        "handle": "LynAldenContact"
+      },
+      "publishedAt": "2026-12-04T19:15:33.000Z",
+      "metrics": {
+        "likes": 433,
+        "reposts": 3,
+        "replies": 33,
+        "views": 57530,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "repo-facility",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "dalio-open-minded-debate",
+      "lens": "frontier-capital",
+      "summary": "Ray Dalio: if your goal is to have people with different opinions work through differences to get closer to the truth (open-minded debate), you will run your meeting differently.",
+      "source": {
+        "name": "@RayDalio on X",
+        "url": "https://x.com/RayDalio/status/2128909190651613427",
+        "type": "x",
+        "handle": "RayDalio"
+      },
+      "publishedAt": "2026-12-04T17:47:58.000Z",
+      "metrics": {
+        "likes": 175,
+        "reposts": 16,
+        "replies": 7,
+        "views": 34670,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "open-minded-debate",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "mengto-designer-quality",
+      "lens": "design",
+      "summary": "Meng To: 'Designs that look like a designer with 5+ years of experience made them.' with a video demo.",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2128921820032319875",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-04T18:38:10.000Z",
+      "metrics": {
+        "likes": 66,
+        "reposts": 0,
+        "replies": 3,
+        "views": 12037,
+        "capturedAt": "2026-12-04T23:27:12.706Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "ai-design-quality",
+      "firstSeen": "2026-12-04"
+    }
+  ]
+}
