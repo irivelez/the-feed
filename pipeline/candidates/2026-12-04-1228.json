@@ -1,0 +1,318 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-04-1228",
+  "generatedAt": "2026-12-04T17:29:02.478Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-03T23:30:00.000Z",
+    "to": "2026-12-04T17:29:02.478Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 8 batched searches (howTo, bigPicture, frontierCapital, design) since 23:30 UTC, original posts only; not every handle surfaced.",
+    "X queries list, reply capture and authorBaseline not run this run (rate budget kept low).",
+    "RSS, arXiv and Hacker News not refetched this run; see 2026-12-04-0626 for latest.",
+    "beffjezos floods the broad lane (20+ posts/window): noisy. Metaplanet posts are mostly Japanese duplicates of English notices."
+  ],
+  "candidates": [
+    {
+      "id": "langsmith-agent-platform",
+      "lens": "practical",
+      "summary": "LangChain: the new LangSmith Agent Platform governs agents wherever they run, for any platform that supports OTLP. A connected agent is registered alongside the ones engineers built and measured the same way.",
+      "facts": [
+        "Works with any platform that supports OTLP"
+      ],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2128883672396738849",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "publishedAt": "2026-12-04T16:06:34.000Z",
+      "metrics": {
+        "likes": 12,
+        "reposts": 2,
+        "replies": 5,
+        "views": 2515,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/LangChain/status/2128883672396738849",
+      "topic": "langsmith-agent-platform",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "stranger-audit-loop",
+      "lens": "practical",
+      "summary": "kloss_xyz: run 3 Claude Opus 5.5 agents in a stranger audit loop on your plan to find gaps, mistakes and errors; sometimes also overengineering. Same with Claude Fable 5.2, which gets there a bit faster.",
+      "facts": [
+        "Technique: 3 agents audit one plan in a loop"
+      ],
+      "source": {
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2128644648168280151",
+        "type": "x",
+        "handle": "kloss_xyz"
+      },
+      "publishedAt": "2026-12-04T00:16:47.000Z",
+      "metrics": {
+        "likes": 25,
+        "reposts": 0,
+        "replies": 11,
+        "views": 2860,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/kloss_xyz/status/2128644648168280151",
+      "topic": "stranger-audit-loop",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "netem-property-tests",
+      "lens": "practical",
+      "summary": "GeoffreyHuntley: prompt an agent to use netem with property-based tests to find bugs; he asks people to reply with what they find.",
+      "facts": [
+        "Technique: agent + netem + property-based tests"
+      ],
+      "source": {
+        "name": "@GeoffreyHuntley on X",
+        "url": "https://x.com/GeoffreyHuntley/status/2128653314648920532",
+        "type": "x",
+        "handle": "GeoffreyHuntley"
+      },
+      "publishedAt": "2026-12-04T00:51:13.000Z",
+      "metrics": {
+        "likes": 202,
+        "reposts": 9,
+        "replies": 11,
+        "views": 13783,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/GeoffreyHuntley/status/2128653314648920532",
+      "topic": "netem-property-tests",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "kunchen-multi-claude-accounts",
+      "lens": "practical",
+      "summary": "kunchenguid: 100+ improvements per day since Monday's launch, including native support for multiple Claude accounts and a built-in formal verification runbook.",
+      "facts": [
+        "100+ improvements per day on average since the Monday launch"
+      ],
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2128646244713284053",
+        "type": "x",
+        "handle": "kunchenguid"
+      },
+      "publishedAt": "2026-12-04T00:23:07.000Z",
+      "metrics": {
+        "likes": 165,
+        "reposts": 6,
+        "replies": 22,
+        "views": 9089,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "imageHint": "https://x.com/kunchenguid/status/2128646244713284053",
+      "topic": "kunchen-multi-claude-accounts",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "ai-cryptography-rumor",
+      "lens": "broad",
+      "summary": "Elon Musk on the AI cryptography vulnerability rumors: no immediate risk to your bank account or cryptocurrency.",
+      "facts": [
+        "Post has 30,029 likes and about 2.8M views at capture"
+      ],
+      "source": {
+        "name": "@elonmusk on X",
+        "url": "https://x.com/elonmusk/status/2128796425622552680",
+        "type": "x",
+        "handle": "elonmusk"
+      },
+      "publishedAt": "2026-12-04T10:19:53.000Z",
+      "metrics": {
+        "likes": 30029,
+        "reposts": 4877,
+        "replies": 2724,
+        "views": 2829922,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 4,
+      "proof": 2,
+      "imageHint": "https://x.com/elonmusk/status/2128796425622552680",
+      "topic": "ai-cryptography-rumor",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "ai-cryptography-rumor-amasad",
+      "lens": "broad",
+      "summary": "Amjad Masad: Replit-hosted apps now come with post-quantum encryption by default.",
+      "facts": [
+        "Default for Replit-hosted apps"
+      ],
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2128710373033619560",
+        "type": "x",
+        "handle": "amasad"
+      },
+      "publishedAt": "2026-12-04T04:37:57.000Z",
+      "metrics": {
+        "likes": 711,
+        "reposts": 49,
+        "replies": 73,
+        "views": 32880,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "imageHint": "https://x.com/amasad/status/2128710373033619560",
+      "topic": "ai-cryptography-rumor",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "ai-cryptography-rumor-a16z",
+      "lens": "broad",
+      "summary": "a16z shares cryptographer Ian Miers on reading the next AI cryptography rumor: this will not be the last time AI labs produce results or rumors about results.",
+      "facts": [
+        "Quote is from a16z's post text, truncated there"
+      ],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2128644249776439393",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-04T00:15:12.000Z",
+      "metrics": {
+        "likes": 60,
+        "reposts": 8,
+        "replies": 4,
+        "views": 23877,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/a16z/status/2128644249776439393",
+      "topic": "ai-cryptography-rumor",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "ai-cryptography-rumor-beffjezos",
+      "lens": "broad",
+      "summary": "Beff Jezos: word on the street is the issue affects post-quantum encryption, not RSA, so earlier Cloudflare posts may have been misdirection. Unverified rumor.",
+      "facts": [
+        "Presented as hearsay by the author"
+      ],
+      "source": {
+        "name": "@beffjezos on X",
+        "url": "https://x.com/beffjezos/status/2128685755648381355",
+        "type": "x",
+        "handle": "beffjezos"
+      },
+      "publishedAt": "2026-12-04T03:00:07.000Z",
+      "metrics": {
+        "likes": 207,
+        "reposts": 19,
+        "replies": 26,
+        "views": 14070,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 2,
+      "proof": 1,
+      "imageHint": "https://x.com/beffjezos/status/2128685755648381355",
+      "topic": "ai-cryptography-rumor",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "gemma-4-open-models",
+      "lens": "broad",
+      "summary": "Google AI weekly recap: CellGemma (open model predicting how human cells react to medicines) and MedGemma 2 (open healthcare model), both built on Gemma 4, plus Gemini 4 Live and Live Translate.",
+      "facts": [
+        "CellGemma and MedGemma 2 built on Gemma 4"
+      ],
+      "source": {
+        "name": "@GoogleAI on X",
+        "url": "https://x.com/GoogleAI/status/2128874428620505359",
+        "type": "x",
+        "handle": "GoogleAI"
+      },
+      "publishedAt": "2026-12-04T15:29:51.000Z",
+      "metrics": {
+        "likes": 225,
+        "reposts": 15,
+        "replies": 43,
+        "views": 20280,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://x.com/GoogleAI/status/2128874428620505359",
+      "topic": "gemma-4-open-models",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "metaplanet-capital-allocation-revision",
+      "lens": "frontier-capital",
+      "summary": "Metaplanet posted a notice of partial revision of its capital allocation policy (Japanese post; English notice posted alongside), plus changes to how Bitcoin holdings and mNAV are calculated.",
+      "facts": [
+        "Notice titles only; no figures read"
+      ],
+      "source": {
+        "name": "@Metaplanet on X",
+        "url": "https://x.com/Metaplanet/status/2128691562561577452",
+        "type": "x",
+        "handle": "Metaplanet"
+      },
+      "publishedAt": "2026-12-04T03:23:12.000Z",
+      "metrics": {
+        "likes": 77,
+        "reposts": 5,
+        "replies": 13,
+        "views": 22341,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "imageHint": "https://x.com/Metaplanet/status/2128691562561577452",
+      "topic": "metaplanet-capital-allocation-revision",
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "mengto-astra-three-landing",
+      "lens": "design",
+      "summary": "MengTo: mixed image layers and three.js for a cyberpunk landing page with a relit PNG portrait on hover and ripple-shader hair, built with Astra 6.2.",
+      "facts": [
+        "Tool named: Astra 6.2"
+      ],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2128894056982052890",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-04T16:47:50.000Z",
+      "metrics": {
+        "likes": 11,
+        "reposts": 0,
+        "replies": 6,
+        "views": 1600,
+        "capturedAt": "2026-12-04T17:29:02.478Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "imageHint": "https://x.com/MengTo/status/2128894056982052890",
+      "topic": "mengto-astra-three-landing",
+      "firstSeen": "2026-12-04"
+    }
+  ]
+}
