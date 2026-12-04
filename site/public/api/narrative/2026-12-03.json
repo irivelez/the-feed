@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-03",
+  "publishedAt": "2026-12-04T00:13:07Z",
+  "window": {
+    "from": "2026-11-27",
+    "to": "2026-12-03"
+  },
+  "headline": "Agents move inside your walls just as encryption starts to age",
+  "summary": "Two clocks started this week, and both run through your security team. Claude and OpenAI models can now run in customers' own data centers through AWS AI Factories, and Anthropic's new Terraform provider lets teams manage Claude agents as code. In the same days, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed a fast move to post-quantum encryption, and Cloudflare's Prince called the move urgent. Attackers already run agents too: Perplexity says one spent two weeks trying to steal its Bedrock credentials. Meanwhile capable models keep getting cheaper, and about 70% of Perplexity's external tokens now go to agents. This quarter, decide where your agents run, guard their keys like payment credentials, and ask for a post-quantum readiness check of your public sites.",
+  "threads": [
+    {
+      "title": "The frontier moves in-house",
+      "line": "Top models now run in your own data center and agents ship as code, so security review stops being the reason to wait.",
+      "evidence": [
+        {
+          "briefId": "2026-12-03-0700",
+          "itemId": "claude-on-prem-aws-ai-factories"
+        },
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "openai-models-aws-ai-factories"
+        },
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "claude-managed-agents-bedrock"
+        },
+        {
+          "briefId": "2026-12-03-1900",
+          "itemId": "anthropic-terraform-provider"
+        }
+      ]
+    },
+    {
+      "title": "The encryption clock",
+      "line": "Eight rivals agree post-quantum upgrades should start now; the cost of waiting falls on whoever still runs old crypto.",
+      "evidence": [
+        {
+          "briefId": "2026-12-03-0700",
+          "itemId": "pq-crypto-joint-statement"
+        },
+        {
+          "briefId": "2026-12-03-0700",
+          "itemId": "eastdakota-post-quantum-urgent"
+        },
+        {
+          "briefId": "2026-12-03-1900",
+          "itemId": "rauchg-post-quantum-field-guide"
+        },
+        {
+          "briefId": "2026-12-03-0700",
+          "itemId": "vitalik-open-science-crypto"
+        },
+        {
+          "briefId": "2026-11-30-1900",
+          "itemId": "anthropic-lattice-cryptography-papers"
+        }
+      ]
+    },
+    {
+      "title": "Agents on both sides",
+      "line": "Attackers run agents for weeks at a time; defenders answer with agents that review code and check each other.",
+      "evidence": [
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "perplexity-agent-attack-bedrock"
+        },
+        {
+          "briefId": "2026-11-30-1900",
+          "itemId": "claude-security-github-action"
+        },
+        {
+          "briefId": "2026-12-02-0700",
+          "itemId": "spawn-agent-identities-review"
+        },
+        {
+          "briefId": "2026-12-03-1900",
+          "itemId": "hermes-openshell-sandbox"
+        }
+      ]
+    },
+    {
+      "title": "Intelligence gets cheaper",
+      "line": "Open weights, routing and small tuned models push prices down. Staying portable now pays more than staying loyal.",
+      "evidence": [
+        {
+          "briefId": "2026-12-02-1300",
+          "itemId": "amazon-ergo-open-weights"
+        },
+        {
+          "briefId": "2026-12-02-1900",
+          "itemId": "langchain-finetuned-glm-chat-langchain"
+        },
+        {
+          "briefId": "2026-12-01-1300",
+          "itemId": "rauchg-gemini-gateway-spend-share"
+        },
+        {
+          "briefId": "2026-12-03-1300",
+          "itemId": "perplexity-ergo-orchestrator"
+        }
+      ]
+    },
+    {
+      "title": "Answers are the old interface",
+      "line": "Agent work, not chat, takes most of the tokens, and small AI-heavy teams are outrunning the organizations around them.",
+      "evidence": [
+        {
+          "briefId": "2026-11-29-1300",
+          "itemId": "aravs-perplexity-70pct-agent-tokens"
+        },
+        {
+          "briefId": "2026-12-01-0700",
+          "itemId": "perplexity-141-agent-hours"
+        },
+        {
+          "briefId": "2026-12-01-1900",
+          "itemId": "mollick-organizational-ai-gap"
+        },
+        {
+          "briefId": "2026-12-03-1900",
+          "itemId": "perplexity-computer-spells-game"
+        }
+      ]
+    }
+  ]
+}
