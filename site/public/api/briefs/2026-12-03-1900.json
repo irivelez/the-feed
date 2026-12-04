@@ -1,0 +1,255 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-03-1900",
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-04T00:12:09Z",
+  "edition": "Evening",
+  "top3": [
+    {
+      "itemId": "anthropic-terraform-provider",
+      "headline": "Anthropic's Terraform provider puts Claude agents under infrastructure as code",
+      "whyItMatters": "Agent setups can now be versioned and reviewed like any other production change."
+    },
+    {
+      "itemId": "rauchg-post-quantum-field-guide",
+      "headline": "Guillermo Rauch maps the post-quantum risk and ships a readiness checker",
+      "whyItMatters": "Leaders get a concrete way to test their web exposure ahead of the crypto migration."
+    },
+    {
+      "itemId": "claude-personal-finance-beta",
+      "headline": "Claude's Personal Finance beta reaches all paid US users",
+      "whyItMatters": "AI assistants are moving into money decisions, a high-trust area for any consumer brand."
+    }
+  ],
+  "items": [
+    {
+      "id": "anthropic-terraform-provider",
+      "title": "Anthropic launches a Terraform provider for Claude Managed Agents",
+      "takeaway": "Public beta: define agents, workspaces and members as code, version them, and review with terraform plan.",
+      "soWhat": "Agent configuration can now pass the same review and audit gates as your other infrastructure.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 8,
+      "publishedAt": "2026-12-03T22:43:27Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2128621163396088106"
+      },
+      "image": {
+        "src": "/img/anthropic-terraform-provider.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "88k views"
+      }
+    },
+    {
+      "id": "hermes-openshell-sandbox",
+      "title": "Nous Research runs Hermes Agent inside NVIDIA's OpenShell sandbox",
+      "takeaway": "A beta plugin for Windows 11, macOS and Linux; OpenShell is open source under the CNCF.",
+      "soWhat": "Open sandboxes for agents are maturing, which lowers the risk of letting agents run code.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-03T22:12:01Z",
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2128613249595699212"
+      },
+      "image": {
+        "src": "/img/hermes-openshell-sandbox.jpg",
+        "alt": "Image from @NousResearch on X"
+      },
+      "heat": {
+        "score": 7,
+        "level": "none",
+        "metric": "19k views"
+      }
+    },
+    {
+      "id": "poteto-text-is-liability",
+      "title": "Poteto: most unstructured text in a codebase is a liability",
+      "takeaway": "Run evals because such text can hurt model performance; make code obvious so no text is needed.",
+      "soWhat": "Teams stuffing repos with agent instructions should measure whether that text helps at all.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-03T20:52:08Z",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2128593148456898836"
+      },
+      "image": {
+        "src": "/img/poteto-text-is-liability.jpg",
+        "alt": "Profile image of @poteto"
+      },
+      "heat": {
+        "score": 23,
+        "level": "none",
+        "metric": "134k views"
+      }
+    },
+    {
+      "id": "rauchg-post-quantum-field-guide",
+      "title": "Guillermo Rauch publishes a post-quantum field guide and readiness tool",
+      "takeaway": "Covers impact on web, data, auth and crypto, plus an open source post-quantum readiness checker.",
+      "soWhat": "Ask your teams for a post-quantum readiness check of public sites and auth this quarter.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-03T20:35:27Z",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2128588951602811012"
+      },
+      "related": [
+        {
+          "name": "@nikitabier on X",
+          "url": "https://x.com/nikitabier/status/2128539378649641145"
+        }
+      ],
+      "image": {
+        "src": "/img/rauchg-post-quantum-field-guide.jpg",
+        "alt": "Image from @rauchg on X"
+      },
+      "heat": {
+        "score": 38,
+        "level": "none",
+        "metric": "149k views",
+        "voices": 3
+      }
+    },
+    {
+      "id": "openai-frontier-for-all",
+      "title": "OpenAI Foundation commits $100 million to help nonprofits adopt AI",
+      "takeaway": "Frontier for All pairs nonprofits with OpenAI experts and engineers to implement AI.",
+      "soWhat": "Labs now fund hands-on deployment help, a sign adoption, not models, is the bottleneck.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-03T20:00:02Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2128580034936087028"
+      },
+      "image": {
+        "src": "/img/openai-frontier-for-all.jpg",
+        "alt": "Profile image of @OpenAI"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "176k views"
+      }
+    },
+    {
+      "id": "nikitabier-software-rewrite",
+      "title": "Nikita Bier: nearly all public-facing software will need rewriting",
+      "takeaway": "He argues people underestimate AI's impact now that intelligence is basically free.",
+      "soWhat": "Treat it as an opinion, but check which customer-facing products an AI-native rival could rebuild.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-03T19:30:53Z",
+      "source": {
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2128572701606367281"
+      },
+      "image": {
+        "src": "/img/nikitabier-software-rewrite.jpg",
+        "alt": "Profile image of @nikitabier"
+      },
+      "heat": {
+        "score": 26,
+        "level": "none",
+        "metric": "180k views"
+      }
+    },
+    {
+      "id": "claude-personal-finance-beta",
+      "title": "Claude's Personal Finance beta rolls out to all paid US users",
+      "takeaway": "Available to 100% of Pro, Max and Ultra users in the US.",
+      "soWhat": "Assistants are entering personal money decisions, where trust and accuracy carry real stakes.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-03T18:17:51Z",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2128554320027066723"
+      },
+      "image": {
+        "src": "/img/claude-personal-finance-beta.jpg",
+        "alt": "Image from @claudeai on X"
+      },
+      "heat": {
+        "score": 30,
+        "level": "none",
+        "metric": "491k views"
+      }
+    },
+    {
+      "id": "perplexity-computer-spells-game",
+      "title": "Perplexity Computer built a browser game for about $1,610",
+      "takeaway": "Aravind Srinivas says a multiagent run built Spells, a first-person spell-casting game.",
+      "soWhat": "A real price tag for an agent-built product helps you budget similar experiments.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-03T17:47:01Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2128546562112663878"
+      },
+      "image": {
+        "src": "/img/perplexity-computer-spells-game.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 10,
+        "level": "none",
+        "metric": "24k views"
+      }
+    }
+  ],
+  "voices": [],
+  "hotOnX": [
+    {
+      "url": "https://x.com/claudeai/status/2128554320027066723",
+      "handle": "@claudeai",
+      "text": "Personal Finance in Claude is rolling out in beta to 100% of Pro, Max and Ultra users in the US.",
+      "metric": "6.3k likes",
+      "note": "A major assistant stepping into personal money draws both interest and doubt."
+    },
+    {
+      "url": "https://x.com/sundarpichai/status/2128536733155479702",
+      "handle": "@sundarpichai",
+      "text": "MedGemma 2: Google's most advanced open model for healthcare, built on Gemma 4.",
+      "metric": "4.0k likes",
+      "note": "Open models for regulated health work are rare and closely watched."
+    },
+    {
+      "url": "https://x.com/nikitabier/status/2128539378649641145",
+      "handle": "@nikitabier",
+      "text": "Joining Starknet as an advisor to prepare consumers for a post-quantum transition.",
+      "metric": "3.8k likes",
+      "note": "Post-quantum risk is moving from cryptographers to consumer product people."
+    },
+    {
+      "url": "https://x.com/nikitabier/status/2128572701606367281",
+      "handle": "@nikitabier",
+      "text": "Virtually all public-facing software will need to be rewritten now that intelligence is basically free.",
+      "metric": "3.6k likes",
+      "note": "A bold claim that splits builders on how fast software gets replaced."
+    },
+    {
+      "url": "https://x.com/poteto/status/2128593148456898836",
+      "handle": "@poteto",
+      "text": "Most unstructured text in a codebase is a liability; run evals and make things obvious in code.",
+      "metric": "2.5k likes",
+      "note": "It challenges the habit of piling instructions into repos for agents."
+    }
+  ]
+}
