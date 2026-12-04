@@ -1,0 +1,492 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-04-0626",
+ "generatedAt": "2026-12-04T11:26:42.472Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-03T05:26:42.473Z",
+  "to": "2026-12-04T11:26:42.472Z"
+ },
+ "sourceNotes": [
+  "X lanes read in 4 batched searches (howTo, bigPicture, frontierCapital, design) over the last 30h, original posts only; not every handle surfaced in each window.",
+  "X queries list and reply capture not run this run (rate budget kept low); no bestReply fields; authorBaseline omitted.",
+  "RSS fetched: Simon Willison, The Verge AI, OpenAI Blog, Mitchell Hashimoto (last post Nov 6), Lenny's (nothing new since Dec 1). Others not refetched.",
+  "Hacker News Algolia and arXiv fetched; arXiv results not screened for candidates this run.",
+  "Metaplanet posts are largely Japanese duplicates of English notices; Google News feed not fetched."
+ ],
+ "candidates": [
+  {
+   "id": "anthropic-terraform-provider",
+   "lens": "practical",
+   "summary": "ClaudeDevs: the Anthropic Terraform provider is in public beta. It defines Claude Managed Agents, workspaces and members as code, reviewable with terraform plan. Provider: anthropics/anthropic.",
+   "facts": [
+    "Provider name: anthropics/anthropic"
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-03T22:43:27.000Z",
+   "metrics": {
+    "likes": 5931,
+    "reposts": 400,
+    "replies": 178,
+    "views": 605955,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2128621163396088106",
+   "topic": "anthropic-terraform-provider",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "poteto-unstructured-text-liability",
+   "lens": "practical",
+   "summary": "poteto: most unstructured text in a codebase is a liability; run evals, since such text can hurt model performance; make intent obvious in code instead.",
+   "facts": [],
+   "source": {
+    "name": "@poteto on X",
+    "url": "https://x.com/poteto/status/2128593148456898836",
+    "type": "x",
+    "handle": "poteto"
+   },
+   "publishedAt": "2026-12-03T20:52:08.000Z",
+   "metrics": {
+    "likes": 6213,
+    "reposts": 254,
+    "replies": 281,
+    "views": 531891,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/poteto/status/2128593148456898836",
+   "topic": "context-text-evals",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "grok-bot-1-deep-dive-latent-space",
+   "lens": "practical",
+   "summary": "swyx/Latent Space deep dive on Grok Bot 1.0: poteto's bot talks to a coworker's bot in Slack, works out the change and returns a PR; covers team-wide bots at Cursor.",
+   "facts": [],
+   "source": {
+    "name": "@swyx on X",
+    "url": "https://x.com/swyx/status/2128724609763877013",
+    "type": "x",
+    "handle": "swyx"
+   },
+   "publishedAt": "2026-12-04T05:34:31.000Z",
+   "metrics": {
+    "likes": 378,
+    "reposts": 34,
+    "replies": 116,
+    "views": 82591,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/swyx/status/2128724609763877013",
+   "topic": "team-bots",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "claude-personal-finance-beta",
+   "lens": "practical",
+   "summary": "claudeai: Personal Finance in Claude is rolled out in beta to 100% of Pro, Max and Ultra users in the US.",
+   "facts": [],
+   "source": {
+    "name": "@claudeai on X",
+    "url": "https://x.com/claudeai/status/2128554320027066723",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-03T18:17:51.000Z",
+   "metrics": {
+    "likes": 8828,
+    "reposts": 410,
+    "replies": 427,
+    "views": 820243,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/claudeai/status/2128554320027066723",
+   "topic": "claude-personal-finance-beta",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "claude-apple-watch",
+   "lens": "practical",
+   "summary": "claudeai: Claude is now on Apple Watch; voice conversation from the wrist, available on all plans.",
+   "facts": [],
+   "source": {
+    "name": "@claudeai on X",
+    "url": "https://x.com/claudeai/status/2128507514912407674",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-03T15:11:51.000Z",
+   "metrics": {
+    "likes": 20214,
+    "reposts": 1100,
+    "replies": 765,
+    "views": 2090468,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 2,
+   "proof": 4,
+   "imageHint": "https://x.com/claudeai/status/2128507514912407674",
+   "topic": "claude-apple-watch",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "langsmith-engine-goals",
+   "lens": "practical",
+   "summary": "LangChain: LangSmith Engine adds Goals; you describe what to improve in an agent and it gives targeted recommendations against that goal.",
+   "facts": [],
+   "source": {
+    "name": "@LangChain on X",
+    "url": "https://x.com/LangChain/status/2128555066651000864",
+    "type": "x",
+    "handle": "LangChain"
+   },
+   "publishedAt": "2026-12-03T18:20:49.000Z",
+   "metrics": {
+    "likes": 89,
+    "reposts": 18,
+    "replies": 7,
+    "views": 27524,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/LangChain/status/2128555066651000864",
+   "topic": "langsmith-engine-goals",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "langchain-academy-evals-course",
+   "lens": "practical",
+   "summary": "LangChain launched a LangChain Academy course, Improving Agents with Evals, on building a continuous improvement loop with agent evals in LangSmith.",
+   "facts": [],
+   "source": {
+    "name": "@LangChain on X",
+    "url": "https://x.com/LangChain/status/2128519641387401321",
+    "type": "x",
+    "handle": "LangChain"
+   },
+   "publishedAt": "2026-12-03T16:00:03.000Z",
+   "metrics": {
+    "likes": 320,
+    "reposts": 37,
+    "replies": 11,
+    "views": 14652,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/LangChain/status/2128519641387401321",
+   "topic": "langchain-academy-evals-course",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "gemini-app-gemini-4-carbon",
+   "lens": "practical",
+   "summary": "theo: the Google Gemini app now officially supports Gemini 4 Carbon.",
+   "facts": [],
+   "source": {
+    "name": "@theo on X",
+    "url": "https://x.com/theo/status/2128449616471523590",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-03T11:21:47.000Z",
+   "metrics": {
+    "likes": 3833,
+    "reposts": 67,
+    "replies": 161,
+    "views": 220459,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/theo/status/2128449616471523590",
+   "topic": "gemini-app-gemini-4-carbon",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "perplexity-gemini-4-neon-tokens",
+   "lens": "broad",
+   "summary": "Aravind Srinivas: Gemini 4 Neon crossed 1.11 trillion cumulative served tokens on Perplexity in two weeks; daily volume hit a record 156.81B tokens, pacing to ~170.5B (+13.2% DoD, +130.5% WoW on a matched 21-hour clock).",
+   "facts": [
+    "1.11T cumulative tokens in two weeks",
+    "156.81B tokens daily record"
+   ],
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2128727663288426797",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-04T05:46:39.000Z",
+   "metrics": {
+    "likes": 1121,
+    "reposts": 57,
+    "replies": 99,
+    "views": 63661,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/AravSrinivas/status/2128727663288426797",
+   "topic": "gemini-4-neon-usage",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "nikita-exponential-agent-traffic",
+   "lens": "broad",
+   "summary": "Nikita Bier lists what grows exponentially with linear gains in intelligence: agent/bot web traffic, security vulnerabilities, spam, content creation, scientific discovery.",
+   "facts": [],
+   "source": {
+    "name": "@nikitabier on X",
+    "url": "https://x.com/nikitabier/status/2128618281380847758",
+    "type": "x",
+    "handle": "nikitabier"
+   },
+   "publishedAt": "2026-12-03T22:32:00.000Z",
+   "metrics": {
+    "likes": 2942,
+    "reposts": 156,
+    "replies": 252,
+    "views": 124537,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/nikitabier/status/2128618281380847758",
+   "topic": "nikita-exponential-agent-traffic",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "openai-foundation-frontier-for-all",
+   "lens": "broad",
+   "summary": "OpenAI Foundation commits $100 million to Frontier for All to help nonprofits implement AI, with OpenAI experts working alongside them.",
+   "facts": [
+    "$100 million commitment"
+   ],
+   "source": {
+    "name": "@OpenAI on X",
+    "url": "https://x.com/OpenAI/status/2128580034936087028",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "publishedAt": "2026-12-03T20:00:02.000Z",
+   "metrics": {
+    "likes": 2727,
+    "reposts": 197,
+    "replies": 274,
+    "views": 328404,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/OpenAI/status/2128580034936087028",
+   "topic": "openai-foundation-frontier-for-all",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "vitalik-post-quantum-ai-execution-layer",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin: the execution-layer transition to post-quantum is simple and well understood; needs EIP-8141 (Frames) plus companion EIPs such as SETCODEFROM and a leanSPHINCS frame.",
+   "facts": [],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2128671226604495203",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-04T02:02:23.000Z",
+   "metrics": {
+    "likes": 3971,
+    "reposts": 507,
+    "replies": 346,
+    "views": 454887,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/VitalikButerin/status/2128671226604495203",
+   "topic": "vitalik-post-quantum",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "vitalik-quantum-safe-privacy-gas",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin on gas costs: ECDSA sig 4160 gas; ZK-SNARK ~250k; leanSPHINCS ~100-300k; quantum-safe STARK ~8m. EIP-8288 would batch verification offchain to ~4k gas. His short-term advice: keep using quantum-vulnerable privacy protocols but keep less money in them.",
+   "facts": [],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2128766956413259954",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-04T08:22:47.000Z",
+   "metrics": {
+    "likes": 1804,
+    "reposts": 189,
+    "replies": 241,
+    "views": 174000,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/VitalikButerin/status/2128766956413259954",
+   "topic": "vitalik-post-quantum",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "metaplanet-wallet-disclosure-end",
+   "lens": "frontier-capital",
+   "summary": "Metaplanet notice: it is discontinuing public wallet address disclosure. Same day it published notices on revised Bitcoin holdings and mNAV calculation basis and a partial revision of its capital allocation policy.",
+   "facts": [],
+   "source": {
+    "name": "@Metaplanet on X",
+    "url": "https://x.com/Metaplanet/status/2128692547778486493",
+    "type": "x",
+    "handle": "Metaplanet"
+   },
+   "publishedAt": "2026-12-04T03:27:07.000Z",
+   "metrics": {
+    "likes": 153,
+    "reposts": 20,
+    "replies": 28,
+    "views": 32667,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 2,
+   "proof": 4,
+   "imageHint": "https://x.com/Metaplanet/status/2128692547778486493",
+   "topic": "metaplanet-notices",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "mengto-landing-page-tutorial",
+   "lens": "design",
+   "summary": "MengTo posted a full 31-minute tutorial on how he made a landing page.",
+   "facts": [],
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2128485987714244793",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-03T13:46:19.000Z",
+   "metrics": {
+    "likes": 327,
+    "reposts": 17,
+    "replies": 10,
+    "views": 17142,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/MengTo/status/2128485987714244793",
+   "topic": "mengto-landing-page-tutorial",
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "id": "verge-ai-encryption-rumors",
+   "lens": "broad",
+   "summary": "The Verge: rumors of AI breaking encryption keep coming; a16z quotes cryptographer Ian Miers on reading such rumors.",
+   "facts": [],
+   "source": {
+    "name": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-03T23:24:01Z",
+   "care": 3,
+   "proof": 3,
+   "firstSeen": "2026-12-04",
+   "topic": "ai-encryption-rumors"
+  },
+  {
+   "id": "hn-qwen4-35b-a3b",
+   "lens": "practical",
+   "summary": "Qwen4-35B-A3B model released on Hugging Face; 749 points on Hacker News.",
+   "facts": [],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-04T02:12:12Z",
+   "care": 3,
+   "proof": 3,
+   "firstSeen": "2026-12-04",
+   "metrics": {
+    "points": 749,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   }
+  },
+  {
+   "id": "hn-minimax-m4",
+   "lens": "practical",
+   "summary": "MiniMax-M4, an open-weight natively multimodal Mixture-of-Experts model, published on GitHub; 513 points on Hacker News.",
+   "facts": [],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-03T15:52:34Z",
+   "care": 3,
+   "proof": 3,
+   "firstSeen": "2026-12-04",
+   "metrics": {
+    "points": 513,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   }
+  },
+  {
+   "id": "hn-openai-capital-raise",
+   "lens": "broad",
+   "summary": "Futurism reports OpenAI is struggling to raise capital, quoting 'Air has come out of the bubble'; 238 points on Hacker News. Secondary report, not primary.",
+   "facts": [],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-04T04:14:12Z",
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-04",
+   "metrics": {
+    "points": 238,
+    "capturedAt": "2026-12-04T11:26:42.472Z"
+   }
+  },
+  {
+   "id": "openai-how-we-measure-alignment",
+   "lens": "broad",
+   "summary": "OpenAI blog post: how it measures alignment, combining evaluations on fixed tasks, monitoring during training and internal deployment, and adversarial testing.",
+   "facts": [],
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-03T12:00:00Z",
+   "care": 3,
+   "proof": 4,
+   "firstSeen": "2026-12-04"
+  }
+ ]
+}
