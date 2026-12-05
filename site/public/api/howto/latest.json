@@ -1,38 +1,37 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-05T12:07:17Z",
-  "runId": "2026-12-05-0700",
+  "updatedAt": "2026-12-05T18:10:01Z",
+  "runId": "2026-12-05-1300",
   "howtos": [
     {
-      "id": "rauchg-agent-friendly-is-agentic-prompt",
-      "dedupeKey": "make-site-agent-friendly-is-agentic-prompt",
-      "title": "Make your site agent-friendly with one prompt",
-      "what": "A one-line prompt that has a coding agent raise a site's is-agentic score; Rauch reached 100/100 with an MCP.",
+      "id": "rubenhassid-ask-me-questions-first",
+      "dedupeKey": "end-prompt-ask-me-questions-first",
+      "title": "End every prompt with \"Ask me questions first.\"",
+      "what": "One closing sentence makes Claude interview you before it answers, so the output fits your situation.",
       "kind": "prompt",
       "copy": [
-        "make it 100% agent-friendly based on is-agentic"
+        "Ask me questions first."
       ],
-      "whenToUse": "When you want AI agents to read and use your website reliably.",
+      "whenToUse": "Any time you ask Claude for a deliverable and haven't spelled out every detail of what you need.",
       "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2129009080576745556"
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2129184018612523230"
       },
       "author": {
-        "name": "Guillermo Rauch",
-        "handle": "rauchg"
+        "name": "Ruben Hassid",
+        "handle": "rubenhassid"
       },
       "tags": [
-        "agent-readiness",
-        "mcp",
-        "web"
+        "prompting",
+        "claude"
       ],
       "quality": 4,
       "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-05-0700",
-        "itemId": "rauchg-agent-friendly-mcp-100"
+        "briefId": "2026-12-05-1300",
+        "itemId": "rubenhassid-seven-levels-of-claude"
       },
-      "addedAt": "2026-12-05T12:07:17Z"
+      "addedAt": "2026-12-05T18:10:01Z"
     }
   ]
 }
