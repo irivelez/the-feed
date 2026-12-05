@@ -1,0 +1,204 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-05-1300",
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-05T18:09:43Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "openai-anthropic-joint-cryptography-statement",
+      "headline": "OpenAI and Anthropic speak jointly on AI advances in cryptography",
+      "whyItMatters": "Rival labs aligning on security means your post-quantum plans deserve a check this quarter."
+    },
+    {
+      "itemId": "a16z-midterms-data-centers-earnings-calls",
+      "headline": "Data centers dominated midterm talk on corporate earnings calls",
+      "whyItMatters": "Power and pricing for AI are now political risks, not just engineering ones."
+    },
+    {
+      "itemId": "hwchase17-ticketing-systems-for-agents",
+      "headline": "Harrison Chase says old-school ticketing solves hard agent problems",
+      "whyItMatters": "Ticket tools your teams already use may be the right control layer for agents."
+    }
+  ],
+  "items": [
+    {
+      "id": "openai-anthropic-joint-cryptography-statement",
+      "title": "OpenAI and Anthropic issue a joint statement on AI and cryptography",
+      "takeaway": "Both labs posted a joint statement on recent advances in cryptography, days after Anthropic's lattice papers.",
+      "soWhat": "Ask your security team where you stand on post-quantum encryption, since labs now address it jointly.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-05T17:21:54Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2129265016436334731"
+      },
+      "related": [
+        {
+          "name": "OpenAI joint statement",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "name": "Anthropic joint statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "name": "@AnthropicAI on X",
+          "url": "https://x.com/AnthropicAI/status/2129264898932899987"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-anthropic-joint-cryptography-statement.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 15,
+        "level": "none",
+        "metric": "37k views"
+      }
+    },
+    {
+      "id": "hwchase17-ticketing-systems-for-agents",
+      "title": "Harrison Chase says ticketing systems solve hard agent problems",
+      "takeaway": "Tickets carry specs and evals, async human review, and long-running state between agents.",
+      "soWhat": "Your existing ticket tools may already be the backbone your agent workflows need.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-05T17:03:01Z",
+      "source": {
+        "name": "@hwchase17 on X",
+        "url": "https://x.com/hwchase17/status/2129260263098679585"
+      },
+      "related": [
+        {
+          "name": "Chase's X article",
+          "url": "https://x.com/i/article/2129254598766628864"
+        }
+      ],
+      "image": {
+        "src": "/img/hwchase17-ticketing-systems-for-agents.jpg",
+        "alt": "Profile image of @hwchase17"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "1k views"
+      }
+    },
+    {
+      "id": "a16z-midterms-data-centers-earnings-calls",
+      "title": "Midterm talk on earnings calls centered on data centers and power",
+      "takeaway": "Of earnings calls that discussed the midterm results, about 45% focused on data centers, power and pricing.",
+      "soWhat": "Plan for energy and pricing scrutiny of your AI infrastructure, because it is now a political topic.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-05T17:01:05Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2129259776093909233"
+      },
+      "related": [
+        {
+          "name": "a16z Charts of the Week",
+          "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring"
+        }
+      ],
+      "image": {
+        "src": "/img/a16z-midterms-data-centers-earnings-calls.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "6k views"
+      }
+    },
+    {
+      "id": "mengto-ai-creators-showcase",
+      "title": "MengTo spotlights creators shipping games and tools built with AI",
+      "takeaway": "One example: Emberwick, a pixel Metroidvania built in a day with Fable 5.2 and fal MCP.",
+      "soWhat": "Small teams now ship polished interactive work in days, which resets creative timelines.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-05T16:27:12Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2129251251632435594"
+      },
+      "related": [
+        {
+          "name": "@xikhar on X",
+          "url": "https://x.com/xikhar/status/2127443467651747840"
+        }
+      ],
+      "image": {
+        "src": "/img/mengto-ai-creators-showcase.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "3k views"
+      }
+    },
+    {
+      "id": "rubenhassid-seven-levels-of-claude",
+      "title": "Ruben Hassid lays out seven levels of everyday Claude use",
+      "takeaway": "Tips run from ending prompts with 'Ask me questions first' to connectors, Skills and Claude Code.",
+      "soWhat": "A simple ladder like this helps you set realistic AI skill goals for your teams.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-05T12:00:03Z",
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2129184018612523230"
+      },
+      "image": {
+        "src": "/img/rubenhassid-seven-levels-of-claude.jpg",
+        "alt": "Image from @rubenhassid on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "2k views"
+      }
+    }
+  ],
+  "voices": [],
+  "hotOnX": [
+    {
+      "url": "https://x.com/OpenAI/status/2129265016436334731",
+      "handle": "@OpenAI",
+      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "metric": "524 likes",
+      "note": "Two rival labs speaking with one voice on a security question is rare."
+    },
+    {
+      "url": "https://x.com/mattyp/status/2129215240365891933",
+      "handle": "@mattyp",
+      "text": "Clicks and keystrokes now show on screen 3x faster in @build.",
+      "metric": "341 likes",
+      "note": "Builders notice when a coding tool feels instant."
+    },
+    {
+      "url": "https://x.com/EMostaque/status/2129211958318493771",
+      "handle": "@EMostaque",
+      "text": "Formalised my first philosophy proof in Lean.",
+      "metric": "224 likes",
+      "note": "Proof tools reaching beyond math into philosophy sparks curiosity."
+    },
+    {
+      "url": "https://x.com/hwchase17/status/2129260263098679585",
+      "handle": "@hwchase17",
+      "text": "Ticketing systems sound boring and legacy, but they solve some of the hardest problems in agent engineering.",
+      "metric": "29 likes",
+      "note": "A practical, unglamorous answer to agent coordination."
+    }
+  ]
+}

@@ -1,294 +1,204 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-05-0700",
+  "id": "2026-12-05-1300",
   "date": "2026-12-05",
-  "publishedAt": "2026-12-05T12:06:46Z",
-  "edition": "Morning",
+  "publishedAt": "2026-12-05T18:09:43Z",
+  "edition": "Midday",
   "top3": [
     {
-      "itemId": "sundar-gemini-4-neon-100t-tokens",
-      "headline": "Gemini 4 Neon passes 100 trillion API tokens in two weeks",
-      "whyItMatters": "Google is now a serious coding-model supplier, so include it in your vendor reviews."
+      "itemId": "openai-anthropic-joint-cryptography-statement",
+      "headline": "OpenAI and Anthropic speak jointly on AI advances in cryptography",
+      "whyItMatters": "Rival labs aligning on security means your post-quantum plans deserve a check this quarter."
     },
     {
-      "itemId": "verge-doordash-ai-tools-breach",
-      "headline": "DoorDash was breached with automated AI tools in November",
-      "whyItMatters": "AI-scaled attacks are here, so test your detection and response against them."
+      "itemId": "a16z-midterms-data-centers-earnings-calls",
+      "headline": "Data centers dominated midterm talk on corporate earnings calls",
+      "whyItMatters": "Power and pricing for AI are now political risks, not just engineering ones."
     },
     {
-      "itemId": "rauchg-agent-friendly-mcp-100",
-      "headline": "One prompt made a Vercel site fully agent-friendly, says Rauch",
-      "whyItMatters": "Agents now visit your sites, so how well they can read them is a new priority."
+      "itemId": "hwchase17-ticketing-systems-for-agents",
+      "headline": "Harrison Chase says old-school ticketing solves hard agent problems",
+      "whyItMatters": "Ticket tools your teams already use may be the right control layer for agents."
     }
   ],
   "items": [
     {
-      "id": "mengto-astra-3d-hero",
-      "title": "Meng To codes an interactive 3D hero section with Astra 6.2",
-      "takeaway": "A robot follows the mouse and rain collects on Liquid Glass buttons; he open-sourced his UI rain and snow skills.",
-      "soWhat": "Distinctive, interactive interfaces are now a prompt-and-code job, which lowers the cost of standing out.",
-      "lens": "design",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-05T08:56:05Z",
+      "id": "openai-anthropic-joint-cryptography-statement",
+      "title": "OpenAI and Anthropic issue a joint statement on AI and cryptography",
+      "takeaway": "Both labs posted a joint statement on recent advances in cryptography, days after Anthropic's lattice papers.",
+      "soWhat": "Ask your security team where you stand on post-quantum encryption, since labs now address it jointly.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-05T17:21:54Z",
       "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2129137723466539450"
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2129265016436334731"
       },
+      "related": [
+        {
+          "name": "OpenAI joint statement",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        },
+        {
+          "name": "Anthropic joint statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "name": "@AnthropicAI on X",
+          "url": "https://x.com/AnthropicAI/status/2129264898932899987"
+        }
+      ],
       "image": {
-        "src": "/img/mengto-astra-3d-hero.jpg",
-        "alt": "Image from @MengTo on X"
-      },
-      "heat": {
-        "score": 5,
-        "level": "none",
-        "metric": "8k views"
-      }
-    },
-    {
-      "id": "theo-t3-code-antigravity-ban-clarification",
-      "title": "Theo says T3 Code is safe to use with Antigravity subscriptions",
-      "takeaway": "After talking with Google, he says every reported ban tied to T3 Code came from using auth elsewhere.",
-      "soWhat": "Before adopting third-party coding tools, confirm how each vendor treats shared logins.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-05T05:28:36Z",
-      "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2129085508395671853"
-      },
-      "image": {
-        "src": "/img/theo-t3-code-antigravity-ban-clarification.jpg",
-        "alt": "Profile image of @theo"
+        "src": "/img/openai-anthropic-joint-cryptography-statement.jpg",
+        "alt": "Image from @OpenAI on X"
       },
       "heat": {
         "score": 15,
         "level": "none",
-        "metric": "38k views"
+        "metric": "37k views"
       }
     },
     {
-      "id": "theo-t3-code-share-of-neon-tokens",
-      "title": "Theo says T3 Code drove at least a quarter of Neon's tokens",
-      "takeaway": "He cites his own analytics; across all models it supports, T3 Code did 5x Neon's volume in that window.",
-      "soWhat": "Independent coding tools now drive a large share of model usage, so lab reach depends on them.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-05T01:05:41Z",
-      "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2129019345829499040"
-      },
-      "related": [
-        {
-          "name": "@theo on X: 5x Neon's tokens",
-          "url": "https://x.com/theo/status/2129022028196020662"
-        }
-      ],
-      "image": {
-        "src": "/img/theo-t3-code-share-of-neon-tokens.jpg",
-        "alt": "Image from @theo on X"
-      },
-      "heat": {
-        "score": 29,
-        "level": "none",
-        "metric": "150k views",
-        "voices": 2
-      }
-    },
-    {
-      "id": "sundar-gemini-4-neon-100t-tokens",
-      "title": "Gemini 4 Neon passes 100 trillion API tokens in two weeks",
-      "takeaway": "Pichai says it got there 50% faster than any prior model; Antigravity daily users are up over 60%.",
-      "soWhat": "Google is now a serious coding-model supplier, so include it in your vendor reviews.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 8,
-      "publishedAt": "2026-12-05T00:28:02Z",
-      "source": {
-        "name": "@sundarpichai on X",
-        "url": "https://x.com/sundarpichai/status/2129009868380279120"
-      },
-      "image": {
-        "src": "/img/sundar-gemini-4-neon-100t-tokens.jpg",
-        "alt": "Profile image of @sundarpichai"
-      },
-      "heat": {
-        "score": 48,
-        "level": "warm",
-        "metric": "1.3M views",
-        "voices": 2
-      }
-    },
-    {
-      "id": "rauchg-agent-friendly-mcp-100",
-      "title": "Rauch makes a site fully agent-friendly with one prompt",
-      "takeaway": "A Vercel-linked site now has an MCP and scores 100/100 on is-agentic; Rauch calls it verification engineering.",
-      "soWhat": "Agents are becoming site visitors, so check how readable your web properties are to them.",
+      "id": "hwchase17-ticketing-systems-for-agents",
+      "title": "Harrison Chase says ticketing systems solve hard agent problems",
+      "takeaway": "Tickets carry specs and evals, async human review, and long-running state between agents.",
+      "soWhat": "Your existing ticket tools may already be the backbone your agent workflows need.",
       "lens": "practical",
       "momentum": "new",
       "importance": 7,
-      "publishedAt": "2026-12-05T00:24:54Z",
+      "publishedAt": "2026-12-05T17:03:01Z",
       "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2129009080576745556"
+        "name": "@hwchase17 on X",
+        "url": "https://x.com/hwchase17/status/2129260263098679585"
       },
+      "related": [
+        {
+          "name": "Chase's X article",
+          "url": "https://x.com/i/article/2129254598766628864"
+        }
+      ],
       "image": {
-        "src": "/img/rauchg-agent-friendly-mcp-100.jpg",
-        "alt": "Image from @rauchg on X"
+        "src": "/img/hwchase17-ticketing-systems-for-agents.jpg",
+        "alt": "Profile image of @hwchase17"
       },
       "heat": {
-        "score": 12,
+        "score": 0,
         "level": "none",
-        "metric": "35k views"
+        "metric": "1k views"
       }
     },
     {
-      "id": "simonw-datasette-lite-wasm",
-      "title": "Datasette Lite runs a full Python web app inside the browser",
-      "takeaway": "Simon Willison shows Datasette running in WebAssembly via Pyodide, with plugin support.",
-      "soWhat": "Browser-only apps cut hosting and security overhead for internal data tools.",
-      "lens": "practical",
+      "id": "a16z-midterms-data-centers-earnings-calls",
+      "title": "Midterm talk on earnings calls centered on data centers and power",
+      "takeaway": "Of earnings calls that discussed the midterm results, about 45% focused on data centers, power and pricing.",
+      "soWhat": "Plan for energy and pricing scrutiny of your AI infrastructure, because it is now a political topic.",
+      "lens": "broad",
       "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-05T17:01:05Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2129259776093909233"
+      },
+      "related": [
+        {
+          "name": "a16z Charts of the Week",
+          "url": "https://www.a16z.news/p/charts-of-the-week-situation-monitoring"
+        }
+      ],
+      "image": {
+        "src": "/img/a16z-midterms-data-centers-earnings-calls.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "6k views"
+      }
+    },
+    {
+      "id": "mengto-ai-creators-showcase",
+      "title": "MengTo spotlights creators shipping games and tools built with AI",
+      "takeaway": "One example: Emberwick, a pixel Metroidvania built in a day with Fable 5.2 and fal MCP.",
+      "soWhat": "Small teams now ship polished interactive work in days, which resets creative timelines.",
+      "lens": "design",
+      "momentum": "building",
       "importance": 4,
-      "publishedAt": "2026-12-04T23:34:10Z",
+      "publishedAt": "2026-12-05T16:27:12Z",
       "source": {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/"
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2129251251632435594"
       },
       "related": [
         {
-          "name": "@simonw on X demo",
-          "url": "https://x.com/simonw/status/2129039046647415044"
+          "name": "@xikhar on X",
+          "url": "https://x.com/xikhar/status/2127443467651747840"
         }
       ],
       "image": {
-        "src": "/img/simonw-datasette-lite-wasm.jpg",
-        "alt": "Image from Simon Willison"
+        "src": "/img/mengto-ai-creators-showcase.jpg",
+        "alt": "Image from @MengTo on X"
       },
       "heat": {
-        "score": 13,
+        "score": 0,
         "level": "none",
-        "metric": "17k views",
-        "voices": 2
+        "metric": "3k views"
       }
     },
     {
-      "id": "garrytan-80m-arr-agentmaxxing",
-      "title": "Garry Tan cites a startup at $80M run rate with three founders",
-      "takeaway": "He says it went from zero to $80M annualized in 7 months with a fleet of agents.",
-      "soWhat": "Agent fleets let tiny teams reach scale, which changes how you size teams and judge rivals.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-04T23:33:20Z",
-      "source": {
-        "name": "@garrytan on X",
-        "url": "https://x.com/garrytan/status/2128996104624832709"
-      },
-      "image": {
-        "src": "/img/garrytan-80m-arr-agentmaxxing.jpg",
-        "alt": "Image from @garrytan on X"
-      },
-      "heat": {
-        "score": 21,
-        "level": "none",
-        "metric": "239k views"
-      }
-    },
-    {
-      "id": "verge-doordash-ai-tools-breach",
-      "title": "DoorDash was hacked with automated AI tools, The Verge reports",
-      "takeaway": "The breach happened in a November cyberattack on DoorDash systems.",
-      "soWhat": "Attackers now use AI to scale, so review detection and incident response with that in mind.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-04T17:11:26Z",
-      "source": {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-      },
-      "image": {
-        "src": "/img/verge-doordash-ai-tools-breach.jpg",
-        "alt": "Image from The Verge"
-      }
-    },
-    {
-      "id": "openai-sierra-codex-2-days",
-      "title": "Sierra finished three months of work in two days with Codex",
-      "takeaway": "An OpenAI customer story on Sierra's internal use of Codex.",
-      "soWhat": "Vendor case studies set expectations; get your own pilot numbers before planning on similar gains.",
+      "id": "rubenhassid-seven-levels-of-claude",
+      "title": "Ruben Hassid lays out seven levels of everyday Claude use",
+      "takeaway": "Tips run from ending prompts with 'Ask me questions first' to connectors, Skills and Claude Code.",
+      "soWhat": "A simple ladder like this helps you set realistic AI skill goals for your teams.",
       "lens": "practical",
       "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-      },
-      "image": {
-        "src": "/img/openai-sierra-codex-2-days.jpg",
-        "alt": "Image from OpenAI"
-      }
-    },
-    {
-      "id": "dwarkesh-release-internal-models",
-      "title": "Dwarkesh Patel argues labs should release their internal models",
-      "takeaway": "His essay says Anthropic and OpenAI should release the secret models they run internally.",
-      "soWhat": "If labs keep their best models private, the AI you buy trails what they use themselves.",
-      "lens": "broad",
-      "momentum": "building",
       "importance": 5,
-      "publishedAt": "2026-12-02T19:23:03Z",
+      "publishedAt": "2026-12-05T12:00:03Z",
       "source": {
-        "name": "Dwarkesh Patel",
-        "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2129184018612523230"
       },
       "image": {
-        "src": "/img/dwarkesh-release-internal-models.jpg",
-        "alt": "Image from Dwarkesh Patel"
+        "src": "/img/rubenhassid-seven-levels-of-claude.jpg",
+        "alt": "Image from @rubenhassid on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "2k views"
       }
     }
   ],
   "voices": [],
   "hotOnX": [
     {
-      "url": "https://x.com/sundarpichai/status/2129009868380279120",
-      "handle": "@sundarpichai",
-      "text": "Gemini 4 Neon crossed 100T tokens on Google's APIs, 50% faster than any prior model; Antigravity DAUs up 60%+.",
-      "metric": "22.5k likes",
-      "note": "A rare hard usage number from a lab CEO on a new model."
+      "url": "https://x.com/OpenAI/status/2129265016436334731",
+      "handle": "@OpenAI",
+      "text": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "metric": "524 likes",
+      "note": "Two rival labs speaking with one voice on a security question is rare."
     },
     {
-      "url": "https://x.com/elonmusk/status/2129054886444621999",
-      "handle": "@elonmusk",
-      "text": "Grok Build can help assess and improve your security, and it 'costs peanuts'.",
-      "metric": "17.5k likes",
-      "note": "A big claim from a huge account, with no numbers behind it yet."
+      "url": "https://x.com/mattyp/status/2129215240365891933",
+      "handle": "@mattyp",
+      "text": "Clicks and keystrokes now show on screen 3x faster in @build.",
+      "metric": "341 likes",
+      "note": "Builders notice when a coding tool feels instant."
     },
     {
-      "url": "https://x.com/garrytan/status/2128996104624832709",
-      "handle": "@garrytan",
-      "text": "Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents.",
-      "metric": "1.9k likes",
-      "note": "Founders want proof that tiny teams with agents can reach real scale."
+      "url": "https://x.com/EMostaque/status/2129211958318493771",
+      "handle": "@EMostaque",
+      "text": "Formalised my first philosophy proof in Lean.",
+      "metric": "224 likes",
+      "note": "Proof tools reaching beyond math into philosophy sparks curiosity."
     },
     {
-      "url": "https://x.com/theo/status/2129019345829499040",
-      "handle": "@theo",
-      "text": "If his analytics are right, T3 Code was at least a quarter of the Neon tokens Sundar cited.",
-      "metric": "1.4k likes",
-      "note": "It reframes a lab milestone as partly one tool's usage."
-    },
-    {
-      "url": "https://x.com/AlexFinn/status/2129033908729835874",
-      "handle": "@AlexFinn",
-      "text": "Claims unlimited Opus 4.8 running locally on a laptop: 'private super intelligence'.",
-      "metric": "955 likes",
-      "note": "Local frontier models excite people, but this claim has no primary source."
+      "url": "https://x.com/hwchase17/status/2129260263098679585",
+      "handle": "@hwchase17",
+      "text": "Ticketing systems sound boring and legacy, but they solve some of the hardest problems in agent engineering.",
+      "metric": "29 likes",
+      "note": "A practical, unglamorous answer to agent coordination."
     }
   ]
 }
