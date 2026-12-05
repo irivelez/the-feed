@@ -1,0 +1,340 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-05-0632",
+  "generatedAt": "2026-12-05T11:34:00.240Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-04T22:30:00.000Z",
+    "to": "2026-12-05T11:34:00.240Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 15 batched searches (howTo, bigPicture, frontierCapital, design) since 22:30 UTC Dec 4, original posts only; many posts are bare media links and were skipped.",
+    "X queries list, reply capture and authorBaseline not run this run (rate budget kept low).",
+    "Stratechery feed HTTP 403; One Useful Thing feed returned no items; Dwarkesh latest item is Dec 2.",
+    "arXiv and Hacker News not fetched this run.",
+    "Frontier-capital lane: no posts from the lane's handles in window; one Google News item on Metaplanet only.",
+    "Noisy: elonmusk, beffjezos and rauchg posts are mostly bare links or off-topic; skipped."
+  ],
+  "candidates": [
+    {
+      "id": "sundar-gemini-4-neon-100t-tokens",
+      "lens": "broad",
+      "summary": "Sundar Pichai: Gemini 4 Neon crossed 100T cumulative tokens on Google's APIs, 50% faster than any prior model, two weeks after launch; Antigravity daily active users are up over 60%.",
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2129009868380279120",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "publishedAt": "2026-12-05T00:28:02.000Z",
+      "metrics": {
+        "likes": 22460,
+        "replies": 1325,
+        "views": 1291709,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "garrytan-80m-arr-agentmaxxing",
+      "lens": "broad",
+      "summary": "Garry Tan: 'Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents' — links a write-up on agentmaxxing.",
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2128996104624832709",
+        "type": "x",
+        "handle": "garrytan"
+      },
+      "publishedAt": "2026-12-04T23:33:20.000Z",
+      "metrics": {
+        "likes": 1859,
+        "replies": 133,
+        "views": 238784,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "agent-fleet-startups",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "alexfinn-opus-4-8-local",
+      "lens": "practical",
+      "summary": "AlexFinn claims unlimited Opus 4.8 running locally on a laptop ('private super intelligence'). Claim only; no primary source in the post text read.",
+      "source": {
+        "name": "@AlexFinn on X",
+        "url": "https://x.com/AlexFinn/status/2129033908729835874",
+        "type": "x",
+        "handle": "AlexFinn"
+      },
+      "publishedAt": "2026-12-05T02:03:34.000Z",
+      "metrics": {
+        "likes": 955,
+        "replies": 75,
+        "views": 112673,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "local-models",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "theo-t3-code-share-of-neon-tokens",
+      "lens": "practical",
+      "summary": "Theo: if his analytics are correct, T3 Code was at least a quarter of the Gemini 4 Neon token volume Sundar cited.",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2129019345829499040",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-05T01:05:41.000Z",
+      "metrics": {
+        "likes": 1390,
+        "replies": 61,
+        "views": 150485,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "theo-t3-code-5x-neon-tokens",
+      "lens": "practical",
+      "summary": "Theo: adding every model T3 Code supports, it did 5x more tokens than all of Gemini 4 Neon in the same window.",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2129022028196020662",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-05T01:16:21.000Z",
+      "metrics": {
+        "likes": 802,
+        "replies": 61,
+        "views": 56317,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "gemini-4-neon",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "theo-t3-code-antigravity-ban-clarification",
+      "lens": "practical",
+      "summary": "Theo: after talking with Google, every reported Antigravity ban tied to T3 Code came from using auth somewhere else; T3 Code is safe with Antigravity subscriptions.",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2129085508395671853",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-05T05:28:36.000Z",
+      "metrics": {
+        "likes": 750,
+        "replies": 66,
+        "views": 38350,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "antigravity-t3-code",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "rauchg-agent-friendly-mcp-100",
+      "lens": "practical",
+      "summary": "Guillermo Rauch: a Vercel-linked site now has an MCP and scores 100/100 on is-agentic, reached from one prompt: 'make it 100% agent-friendly based on is-agentic'. Calls it verification engineering.",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2129009080576745556",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-05T00:24:54.000Z",
+      "metrics": {
+        "likes": 491,
+        "replies": 81,
+        "views": 34598,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "agent-readiness",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "shumer-labs-token-economics",
+      "lens": "broad",
+      "summary": "Matt Shumer: labs will sell you a token only as long as they cannot make more money on it than by selling it to you.",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2129014682296136067",
+        "type": "x",
+        "handle": "mattshumer_"
+      },
+      "publishedAt": "2026-12-05T00:47:10.000Z",
+      "metrics": {
+        "likes": 209,
+        "replies": 58,
+        "views": 25007,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "token-economics",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "musk-grok-build-security",
+      "lens": "broad",
+      "summary": "Elon Musk: Grok Build can help assess and improve your security and 'costs peanuts' (post text only; no numbers).",
+      "source": {
+        "name": "@elonmusk on X",
+        "url": "https://x.com/elonmusk/status/2129054886444621999",
+        "type": "x",
+        "handle": "elonmusk"
+      },
+      "publishedAt": "2026-12-05T03:26:55.000Z",
+      "metrics": {
+        "likes": 17511,
+        "replies": 1378,
+        "views": 1652953,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "agent-security",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "mengto-astra-3d-hero",
+      "lens": "design",
+      "summary": "Meng To built an interactive 3D hero with Astra 6.2 on xHigh, all code; robot follows the mouse, raindrops collect on Liquid Glass buttons. Open-sourced his UI rain and snow skills.",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2129137723466539450",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-05T08:56:05.000Z",
+      "metrics": {
+        "likes": 167,
+        "replies": 24,
+        "views": 8404,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "design-ai-ui",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "simonw-datasette-lite-wasm",
+      "lens": "practical",
+      "summary": "Simon Willison demo: Datasette Lite runs the full Python Datasette server app in the browser via WebAssembly and Pyodide, with plugin support.",
+      "source": {
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2129039046647415044",
+        "type": "x",
+        "handle": "simonw"
+      },
+      "publishedAt": "2026-12-05T02:23:59.000Z",
+      "metrics": {
+        "likes": 68,
+        "replies": 82,
+        "views": 16842,
+        "capturedAt": "2026-12-05T11:34:00.240Z"
+      },
+      "care": 2,
+      "proof": 4,
+      "topic": "datasette",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "simonw-datasette-lite-post",
+      "lens": "practical",
+      "summary": "Simon Willison, Datasette Advent Day 4: Datasette in WebAssembly using Datasette Lite.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-04T23:34:10.000Z",
+      "care": 2,
+      "proof": 4,
+      "topic": "datasette",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "verge-doordash-ai-tools-breach",
+      "lens": "broad",
+      "summary": "The Verge: DoorDash systems were hacked using 'automated AI tools' in a November cyberattack.",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-04T17:11:26.000Z",
+      "care": 4,
+      "proof": 3,
+      "topic": "agent-security",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "openai-sierra-codex-2-days",
+      "lens": "practical",
+      "summary": "OpenAI customer story: Sierra completes 3 months of work in 2 days with Codex.",
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "care": 4,
+      "proof": 3,
+      "topic": "codex-enterprise",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "dwarkesh-release-internal-models",
+      "lens": "broad",
+      "summary": "Dwarkesh Patel essay: Anthropic and OpenAI should release their secret internal models.",
+      "source": {
+        "name": "Dwarkesh Patel",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-02T19:23:03.000Z",
+      "care": 3,
+      "proof": 3,
+      "topic": "internal-models",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "bloomberg-metaplanet-weighs-sales",
+      "lens": "frontier-capital",
+      "summary": "Bloomberg headline: Second-biggest bitcoin hoarder Metaplanet weighs crypto sales; The Block reports Twenty One Capital passed Metaplanet as second-largest bitcoin treasury with BTC at $48,000.",
+      "source": {
+        "name": "Metaplanet news (Google News)",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVVYxME56ajJhbTRwLTNIMTl6SV82dVVfRUNMRjhmZGRzZ2VKMXBiR3lNamhrNDdRb1dndG1kcGcwSFI4NUhmY1FnS1BUVWVKby0wcm5BNDVoSmVFT2JnYlZjbUNzWmkwN1RpNC1WRjBIWk5uQWFGU000QlV2OGtyLTdOX2pEbjNJVUJUdXhqU1lxTWpQTnlPQnpQZUd3STNKdFlPNm5HUW5HR29FU1NfMjdR?oc=5",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-04T09:59:01.000Z",
+      "care": 2,
+      "proof": 2,
+      "topic": "metaplanet",
+      "firstSeen": "2026-12-05"
+    }
+  ]
+}
