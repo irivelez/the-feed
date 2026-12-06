@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-06-0630",
+  "generatedAt": "2026-12-06T11:30:38.030Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-05T23:30:00Z",
+    "to": "2026-12-06T11:30:38.030Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 10 batched searches (original posts only, since 23:30 UTC Dec 5); each batch had more pages, only the newest 25 per batch were read. Weekend overnight window is thin.",
+    "Elon Musk posts were mostly one-word replies/quotes with media; skipped. beffjezos mostly memes. kloss_xyz, systematicls: mostly bare video links or non-AI; skipped.",
+    "Frontier-capital and design lanes: no qualifying posts (MengTo posted only a game demo).",
+    "X queries, reply capture, authorBaseline, other RSS feeds and arXiv not fetched this run (rate/time budget; Simon Willison RSS and HN Algolia read OK)."
+  ],
+  "candidates": [
+    {
+      "id": "anthropic-openai-crypto-weaknesses",
+      "lens": "broad",
+      "summary": "Anthropic and OpenAI jointly said researchers at each lab, testing unreleased models, separately found weaknesses in some cryptography that protects the internet. They say the weaknesses are in the underlying mathematics, do not affect NIST's post-quantum standards and are not an immediate public threat.",
+      "facts": [
+        "Reported to the US government, which referred to the discoveries in its December 2 announcement.",
+        "Both companies are bringing forward migration of their own systems to post-quantum cryptography to the first half of 2027.",
+        "Methods and exact discovery timelines are not being published; access to the findings is restricted."
+      ],
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion (1122 points)",
+          "url": "https://news.ycombinator.com/item?id=50775641"
+        },
+        {
+          "name": "Simon Willison quote",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+        }
+      ],
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "metrics": {
+        "points": 1122,
+        "capturedAt": "2026-12-06T11:30:38.030Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "ai-found-crypto-weaknesses",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "perplexity-teammates-1m-automations",
+      "lens": "broad",
+      "summary": "Perplexity CEO Aravind Srinivas: a month after launch, Perplexity Teammates have handled 1M+ completed automations across 130K teammates; nearly 7,000 enterprise orgs use them, growing 45% week over week.",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2129403924558049744",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-12-06T02:33:52.000Z",
+      "metrics": {
+        "likes": 254,
+        "replies": 79,
+        "views": 27551,
+        "capturedAt": "2026-12-06T11:30:38.030Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "perplexity-teammates",
+      "firstSeen": "2026-12-06",
+      "facts": [
+        "Teammates contribute to 20% of Perplexity's credit-based revenue; Teammates revenue growing 64% week over week (self-reported)."
+      ]
+    },
+    {
+      "id": "poteto-software-factories-planned-economies",
+      "lens": "broad",
+      "summary": "poteto: 'centralized software factories are planned economies. bet on individual excellence instead.' (post links to an attachment).",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2129382835240710394",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-12-06T01:10:04.000Z",
+      "metrics": {
+        "likes": 2758,
+        "replies": 117,
+        "views": 139122,
+        "capturedAt": "2026-12-06T11:30:38.030Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "software-factory-debate",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "theo-gardener-analogy",
+      "lens": "practical",
+      "summary": "Theo says developers are no longer really programmers and that the best analogy for the role now is 'gardener'; the post links to a video.",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2129511998375555301",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-06T09:43:19.000Z",
+      "metrics": {
+        "likes": 657,
+        "replies": 57,
+        "views": 25532,
+        "capturedAt": "2026-12-06T11:30:38.030Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "developer-role-gardener",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "rauchg-vercel-verification-20k-tests",
+      "lens": "practical",
+      "summary": "Guillermo Rauch says Next.js has passed 20,000 core tests out of ~30,000 total verifications per release, arguing a stronger verification loop lets agents land PRs faster at higher quality.",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2129406860239520128",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-06T02:45:32.000Z",
+      "metrics": {
+        "likes": 291,
+        "replies": 95,
+        "views": 22207,
+        "capturedAt": "2026-12-06T11:30:38.030Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "verification-loop-agents",
+      "firstSeen": "2026-12-06",
+      "facts": [
+        "The linked project name is shortened in the X text (t.co link); he describes it as the project being tested."
+      ]
+    },
+    {
+      "id": "datasette-agent-simonw",
+      "lens": "practical",
+      "summary": "Simon Willison's Datasette Advent Day 4 covers Datasette Agent, an AI assistant plugin for Datasette that analyzes data in SQLite and works with other plugins, for example to generate and annotate charts.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+        "type": "rss",
+        "handle": "simonw"
+      },
+      "related": [
+        {
+          "name": "@simonw on X",
+          "url": "https://x.com/simonw/status/2129367277577662902"
+        }
+      ],
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "care": 3,
+      "proof": 4,
+      "topic": "datasette-agent",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "mistral-vibe-coding-agent",
+      "lens": "practical",
+      "summary": "Mistral's product page now presents Vibe (formerly Le Chat) as a coding agent for large codebases and long-horizon tasks, with chats and sessions. It reached 429 points on Hacker News.",
+      "source": {
+        "name": "Mistral",
+        "url": "https://mistral.ai/products/vibe/",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50774578"
+        }
+      ],
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "metrics": {
+        "points": 429,
+        "capturedAt": "2026-12-06T11:30:38.030Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "mistral-vibe",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "hn-bitter-lesson-agent-memory",
+      "lens": "practical",
+      "summary": "Hacker News post 'The bitter lesson for agent memory' on hatchery.build reached 359 points.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50779419"
+        }
+      ],
+      "publishedAt": "2026-12-05T00:00:00.000Z",
+      "metrics": {
+        "points": 359,
+        "capturedAt": "2026-12-06T11:30:38.030Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "agent-memory",
+      "firstSeen": "2026-12-06"
+    }
+  ]
+}
