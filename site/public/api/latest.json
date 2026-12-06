@@ -1,43 +1,211 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-06-0700",
+  "id": "2026-12-06-1300",
   "date": "2026-12-06",
-  "publishedAt": "2026-12-06T12:04:52Z",
-  "edition": "Morning",
+  "publishedAt": "2026-12-06T18:06:40Z",
+  "edition": "Midday",
   "top3": [
     {
-      "itemId": "anthropic-openai-crypto-weaknesses",
-      "headline": "AI models found weaknesses in cryptography that protects the internet",
-      "whyItMatters": "Both labs are speeding their own post-quantum migration, a signal to set your own timeline."
+      "itemId": "tencent-hymath-65-problems",
+      "headline": "Tencent says open-weight models solved 65 unsolved math problems",
+      "whyItMatters": "If the claim holds, advanced reasoning no longer requires closed models."
     },
     {
-      "itemId": "perplexity-teammates-1m-automations",
-      "headline": "Perplexity Teammates pass one million automations in a month",
-      "whyItMatters": "Agents are becoming paid coworkers at thousands of firms, so plan how yours will use them."
+      "itemId": "a16z-altman-eve-of-singularity",
+      "headline": "Altman says we are on the eve of the singularity",
+      "whyItMatters": "He says traditional pricing is breaking down, so long-range plans need new assumptions."
     },
     {
-      "itemId": "datasette-agent-simonw",
-      "headline": "Datasette Agent puts an AI analyst on plain SQLite data",
-      "whyItMatters": "Teams can test agent-driven data analysis on open-source tools before buying closed ones."
+      "itemId": "microsoft-mai-transcribe-2-5",
+      "headline": "Microsoft AI ships MAI Transcribe 2.5 for speech recognition",
+      "whyItMatters": "Microsoft now has its own speech model, so revisit your transcription vendor choices."
     }
   ],
   "items": [
     {
-      "id": "theo-gardener-analogy",
-      "title": "Theo says developers now work more like gardeners than programmers",
-      "takeaway": "Theo says developers are no longer really programmers and calls 'gardener' the best analogy for the role.",
-      "soWhat": "Hiring and career paths built around writing code may need rethinking as the role changes.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 4,
-      "publishedAt": "2026-12-06T09:43:19Z",
+      "id": "a16z-altman-eve-of-singularity",
+      "title": "Altman says San Francisco is right about the eve of singularity",
+      "takeaway": "In an a16z conversation, Altman says it is hard to keep pricing things the traditional way.",
+      "soWhat": "Stress-test long-range plans that assume AI progress will follow past patterns.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-06T17:05:19Z",
       "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2129511998375555301"
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2129623233410568292"
+      },
+      "related": [
+        {
+          "name": "Full conversation (@a16z on X)",
+          "url": "https://x.com/a16z/status/2129610622551638385"
+        }
+      ],
+      "image": {
+        "src": "/img/a16z-altman-eve-of-singularity.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "5k views"
+      }
+    },
+    {
+      "id": "vitalik-bn254-78-bits",
+      "title": "Vitalik: bn254 cryptography is down to about 78 bits of security",
+      "takeaway": "He says that holds even without new attacks, which is why the shift to bls12-381 began.",
+      "soWhat": "Ask which curves your blockchain or zero-knowledge vendors rely on and when they migrate.",
+      "lens": "frontier-capital",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-06T16:50:47Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2129619575419617493"
       },
       "image": {
-        "src": "/img/theo-gardener-analogy.jpg",
-        "alt": "Image from @theo on X"
+        "src": "/img/vitalik-bn254-78-bits.jpg",
+        "alt": "Profile image of @VitalikButerin"
+      },
+      "heat": {
+        "score": 20,
+        "level": "none",
+        "metric": "108k views"
+      }
+    },
+    {
+      "id": "alexfinn-google-ai-ultra-value",
+      "title": "Alex Finn: Google's $99 AI Ultra plan is hard to beat",
+      "takeaway": "His list: the Neon model, YouTube Premium, 20TB storage and cloud GPU usage.",
+      "soWhat": "Compare bundled AI plans by total value, not model access alone, when choosing team subscriptions.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 3,
+      "publishedAt": "2026-12-06T16:15:29Z",
+      "source": {
+        "name": "@AlexFinn on X",
+        "url": "https://x.com/AlexFinn/status/2129610691124584753"
+      },
+      "image": {
+        "src": "/img/alexfinn-google-ai-ultra-value.jpg",
+        "alt": "Profile image of @AlexFinn"
+      },
+      "heat": {
+        "score": 12,
+        "level": "none",
+        "metric": "30k views"
+      }
+    },
+    {
+      "id": "untangle-grace-legal-agent",
+      "title": "Ryan Carson: legal agent Grace closes law firms on the demo call",
+      "takeaway": "He says two family law firms signed last week with no follow-up, and attorney messages are growing (self-reported).",
+      "soWhat": "Narrow agents for one profession are selling fast, so look for one built for your core workflow.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-06T16:05:57Z",
+      "source": {
+        "name": "@ryancarson on X",
+        "url": "https://x.com/ryancarson/status/2129608292355682773"
+      },
+      "image": {
+        "src": "/img/untangle-grace-legal-agent.jpg",
+        "alt": "Image from @ryancarson on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "3k views"
+      }
+    },
+    {
+      "id": "tencent-hymath-65-problems",
+      "title": "Tencent says open-weight models solved 65 unsolved math problems",
+      "takeaway": "Tencent's HyMath research released the solution traces; it drew 289 points on Hacker News.",
+      "soWhat": "If the claim holds, frontier-level reasoning no longer requires closed models, which changes vendor choices.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-06T16:04:41Z",
+      "source": {
+        "name": "Tencent HY Research",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50784883"
+        }
+      ],
+      "image": {
+        "src": "/img/tencent-hymath-65-problems.jpg",
+        "alt": "Tencent HY Research: Tencent says open-weight models solved 65 unsolved math problems"
+      }
+    },
+    {
+      "id": "tavicosta-mineral-resources-ai",
+      "title": "Tavi Costa: AI abundance makes good mineral assets more exceptional",
+      "takeaway": "He says a high-quality mineral resource simply cannot be replicated.",
+      "soWhat": "When intelligence gets cheap, scarce physical assets may hold value that software cannot copy.",
+      "lens": "frontier-capital",
+      "momentum": "shift",
+      "importance": 4,
+      "publishedAt": "2026-12-06T15:46:46Z",
+      "source": {
+        "name": "@TaviCosta on X",
+        "url": "https://x.com/TaviCosta/status/2129603462078075152"
+      },
+      "image": {
+        "src": "/img/tavicosta-mineral-resources-ai.jpg",
+        "alt": "Image from @TaviCosta on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "10k views"
+      }
+    },
+    {
+      "id": "mengto-stepfun-step5-landing-pages",
+      "title": "Meng To built three landing pages with StepFun's Step 5",
+      "takeaway": "He calls the model insanely efficient and cheap and shares his reference collection.",
+      "soWhat": "Lower-cost models from newer labs now handle design work, so test them against incumbents.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 3,
+      "publishedAt": "2026-12-06T14:34:48Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2129585351618605263"
+      },
+      "image": {
+        "src": "/img/mengto-stepfun-step5-landing-pages.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "3k views"
+      }
+    },
+    {
+      "id": "emostaque-gemini-threat-anthropic",
+      "title": "Mostaque: Gemini is the biggest threat to Anthropic",
+      "takeaway": "He argues more alignment is misaligned to enterprises, while Neon gets on and helps.",
+      "soWhat": "Enterprise buyers may weigh how willingly a model helps, not just how carefully it refuses.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-06T12:34:58Z",
+      "source": {
+        "name": "@EMostaque on X",
+        "url": "https://x.com/EMostaque/status/2129555194782322689"
+      },
+      "image": {
+        "src": "/img/emostaque-gemini-threat-anthropic.jpg",
+        "alt": "Image from @EMostaque on X"
       },
       "heat": {
         "score": 14,
@@ -46,186 +214,125 @@
       }
     },
     {
-      "id": "rauchg-vercel-verification-20k-tests",
-      "title": "Rauch: stronger test loops let agents land better PRs faster",
-      "takeaway": "Rauch reports 20,000 core tests passing out of about 30,000 verifications per release, and says that loop speeds agent PRs.",
-      "soWhat": "Invest in automated tests before scaling coding agents; verification is what makes their output safe to merge.",
-      "lens": "practical",
-      "momentum": "shift",
+      "id": "microsoft-mai-transcribe-2-5",
+      "title": "Microsoft AI releases MAI Transcribe 2.5 speech recognition model",
+      "takeaway": "Microsoft's own speech recognition model drew 356 points on Hacker News.",
+      "soWhat": "Microsoft is adding its own speech model, so compare it with your current transcription vendor.",
+      "lens": "broad",
+      "momentum": "new",
       "importance": 6,
-      "publishedAt": "2026-12-06T02:45:32Z",
+      "publishedAt": "2026-12-06T04:03:56Z",
       "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2129406860239520128"
-      },
-      "image": {
-        "src": "/img/rauchg-vercel-verification-20k-tests.jpg",
-        "alt": "Image from @rauchg on X"
-      },
-      "heat": {
-        "score": 9,
-        "level": "none",
-        "metric": "22k views"
-      }
-    },
-    {
-      "id": "perplexity-teammates-1m-automations",
-      "title": "Perplexity Teammates pass 1M automations in their first month",
-      "takeaway": "Srinivas says nearly 7,000 enterprise orgs use Teammates, up 45% week over week, driving 20% of credit revenue (self-reported).",
-      "soWhat": "Enterprises are buying agents as digital coworkers, so budget for agent seats alongside software seats.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 7,
-      "publishedAt": "2026-12-06T02:33:52Z",
-      "source": {
-        "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2129403924558049744"
-      },
-      "image": {
-        "src": "/img/perplexity-teammates-1m-automations.jpg",
-        "alt": "Image from @AravSrinivas on X"
-      },
-      "heat": {
-        "score": 8,
-        "level": "none",
-        "metric": "28k views"
-      }
-    },
-    {
-      "id": "poteto-software-factories-planned-economies",
-      "title": "Poteto: centralized software factories are planned economies",
-      "takeaway": "Poteto says to bet on individual excellence instead of centralized software factories.",
-      "soWhat": "Before funding a central AI software factory, weigh investing in your strongest individual engineers instead.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-12-06T01:10:04Z",
-      "source": {
-        "name": "@poteto on X",
-        "url": "https://x.com/poteto/status/2129382835240710394"
-      },
-      "image": {
-        "src": "/img/poteto-software-factories-planned-economies.jpg",
-        "alt": "Profile image of @poteto"
-      },
-      "heat": {
-        "score": 23,
-        "level": "none",
-        "metric": "139k views"
-      }
-    },
-    {
-      "id": "datasette-agent-simonw",
-      "title": "Datasette Agent brings an AI analyst to SQLite data",
-      "takeaway": "Simon Willison's new Datasette plugin analyzes SQLite data and works with other plugins, for example to generate and annotate charts.",
-      "soWhat": "Open-source data agents now exist for SQLite, so compare them with paid analytics assistants.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-05T23:57:34Z",
-      "source": {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
-      },
-      "related": [
-        {
-          "name": "@simonw on X",
-          "url": "https://x.com/simonw/status/2129367277577662902"
-        }
-      ],
-      "image": {
-        "src": "/img/datasette-agent-simonw.jpg",
-        "alt": "Image from Simon Willison"
-      }
-    },
-    {
-      "id": "anthropic-openai-crypto-weaknesses",
-      "title": "Labs say unreleased AI models found weaknesses in internet cryptography",
-      "takeaway": "Anthropic and OpenAI say the flaws are in the math, not NIST post-quantum standards; both move their own migration to H1 2027.",
-      "soWhat": "Ask your security team for a post-quantum migration plan; both labs moved theirs to the first half of 2027.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 9,
-      "publishedAt": "2026-12-05T00:00:00Z",
-      "source": {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        "name": "Microsoft AI",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
       },
       "related": [
         {
           "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50775641"
-        },
-        {
-          "name": "Simon Willison",
-          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/"
+          "url": "https://news.ycombinator.com/item?id=50780836"
         }
       ],
       "image": {
-        "src": "/img/anthropic-openai-crypto-weaknesses.jpg",
-        "alt": "Anthropic: Labs say unreleased AI models found weaknesses in internet cryptography"
+        "src": "/img/microsoft-mai-transcribe-2-5.jpg",
+        "alt": "Image from Microsoft AI"
       }
     },
     {
-      "id": "mistral-vibe-coding-agent",
-      "title": "Mistral repositions Vibe as a coding agent for large codebases",
-      "takeaway": "Mistral's product page presents Vibe, formerly Le Chat, as a coding agent for long-horizon tasks; 429 points on Hacker News.",
-      "soWhat": "Another major lab now sells a coding agent, widening vendor choice for engineering teams.",
+      "id": "bitter-lesson-agent-memory",
+      "title": "Essay applies the bitter lesson to agent memory design",
+      "takeaway": "The post 'The bitter lesson for agent memory' drew 465 points on Hacker News.",
+      "soWhat": "Builders are debating how agents should remember, a key choice before scaling agents in production.",
       "lens": "practical",
       "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-05T00:00:00Z",
+      "importance": 4,
+      "publishedAt": "2026-12-06T00:06:28Z",
       "source": {
-        "name": "Mistral",
-        "url": "https://mistral.ai/products/vibe/"
+        "name": "hatchery.build",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
       },
       "related": [
         {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50774578"
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50779419"
         }
       ],
       "image": {
-        "src": "/img/mistral-vibe-coding-agent.jpg",
-        "alt": "Image from Mistral"
+        "src": "/img/bitter-lesson-agent-memory.jpg",
+        "alt": "Image from hatchery.build"
+      }
+    },
+    {
+      "id": "claude-100-dollar-drone",
+      "title": "A builder gave Claude a $100 drone and some instructions",
+      "takeaway": "The blog post drew 296 points on Hacker News.",
+      "soWhat": "Agents steering cheap hardware are now hobby projects, an early sign for physical automation.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 2,
+      "publishedAt": "2026-12-05T23:13:03Z",
+      "source": {
+        "name": "oleksgorpynich.com",
+        "url": "https://oleksgorpynich.com/blog/claude-drone"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50778976"
+        }
+      ],
+      "image": {
+        "src": "/img/claude-100-dollar-drone.jpg",
+        "alt": "oleksgorpynich.com: A builder gave Claude a $100 drone and some instructions"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@poteto",
-      "quote": "centralized software factories are planned economies. bet on individual excellence instead.",
-      "url": "https://x.com/poteto/status/2129382835240710394"
+      "handle": "@a16z (Sam Altman)",
+      "quote": "I think the SF crowd is right that we are on the eve of the singularity.",
+      "url": "https://x.com/a16z/status/2129623233410568292"
+    },
+    {
+      "handle": "@TaviCosta",
+      "quote": "In a world of intelligence abundance, well-run resource businesses are truly exceptional. You simply cannot replicate a high-quality mineral resource.",
+      "url": "https://x.com/TaviCosta/status/2129603462078075152"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/poteto/status/2129382835240710394",
-      "handle": "@poteto",
-      "text": "centralized software factories are planned economies. bet on individual excellence instead.",
-      "metric": "2.8k likes",
-      "note": "Leaders are debating whether AI coding should be centralized or left to strong individuals."
+      "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+      "handle": "@VitalikButerin",
+      "text": "bn254 is down to about 78 bits of security even without new attacks, which is why the shift to bls12-381 began",
+      "metric": "1.3k likes",
+      "note": "It feeds this week's debate on weakening cryptography and which systems must migrate."
     },
     {
-      "url": "https://x.com/theo/status/2129511998375555301",
-      "handle": "@theo",
-      "text": "Developers are no longer really programmers; the best analogy for the role is gardener",
-      "metric": "657 likes",
-      "note": "Engineers are rethinking what their job is as agents write more code."
+      "url": "https://x.com/EMostaque/status/2129555194782322689",
+      "handle": "@EMostaque",
+      "text": "Gemini is the biggest threat to Anthropic; Neon happily gets on and helps",
+      "metric": "545 likes",
+      "note": "The rivalry for enterprise buyers now centers on helpfulness versus caution."
     },
     {
-      "url": "https://x.com/rauchg/status/2129406860239520128",
-      "handle": "@rauchg",
-      "text": "20,000 core tests passed out of ~30,000 verifications per release; stronger verification lets agents land PRs faster",
-      "metric": "291 likes",
-      "note": "Builders want proof that agent code can be trusted at scale."
+      "url": "https://x.com/AlexFinn/status/2129610691124584753",
+      "handle": "@AlexFinn",
+      "text": "The $99 Google AI Ultra plan is hard to beat: Neon, YouTube Premium, 20TB storage, cloud GPU usage",
+      "metric": "428 likes",
+      "note": "People are comparing AI subscription bundles on total value."
     },
     {
-      "url": "https://x.com/AravSrinivas/status/2129403924558049744",
-      "handle": "@AravSrinivas",
-      "text": "Perplexity Teammates: 1M+ completed automations across 130K teammates a month after launch",
-      "metric": "254 likes",
-      "note": "A rare usage number for enterprise agents draws attention."
+      "url": "https://x.com/a16z/status/2129610622551638385",
+      "handle": "@a16z",
+      "text": "Sam Altman with Ben Horowitz and Erik Torenberg on the singularity, post-quantum encryption and AI that invents",
+      "metric": "421 likes",
+      "note": "Altman's view of the near future shapes how investors and leaders plan."
+    },
+    {
+      "url": "https://x.com/TaviCosta/status/2129603462078075152",
+      "handle": "@TaviCosta",
+      "text": "In a world of intelligence abundance, well-run resource businesses are truly exceptional",
+      "metric": "73 likes",
+      "note": "Investors ask which assets keep value when intelligence becomes cheap."
     }
   ]
 }
