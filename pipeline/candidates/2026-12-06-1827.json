@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-06-1827",
+  "generatedAt": "2026-12-06T23:30:00.000Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-06T17:00:00Z",
+    "to": "2026-12-06T23:30:00.000Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 10 recency searches (original posts only) since 17:00 UTC Dec 6; weekend window thin.",
+    "Noisy: elonmusk (mostly bare reactions/politics), ThePrimeagen and GeoffreyHuntley (jokes/personal), beffjezos (memes); skipped.",
+    "frontierCapital: only RayDalio and nathanbenaich posted; nathanbenaich post was a bare link. design lane (MengTo) returned 0.",
+    "X queries, reply capture, authorBaseline, RSS, arXiv and Hacker News not fetched this run."
+  ],
+  "candidates": [
+    {
+      "id": "x-89779187",
+      "lens": "practical",
+      "summary": "Simon Willison posted a video demo of Datasette Apps: build HTML/JS apps inside Datasette that run queries against your data, described as Claude Artifacts for Datasette.",
+      "source": {
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2129697003789779187",
+        "type": "x",
+        "handle": "simonw"
+      },
+      "publishedAt": "2026-12-06T21:58:28.000Z",
+      "metrics": {
+        "likes": 29,
+        "reposts": 0,
+        "replies": 35,
+        "views": 8205,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "datasette-apps",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-46422991",
+      "lens": "practical",
+      "summary": "swyx published \"The Case for AI Systems Engineering\", arguing AI engineering needs seriousness over claims like \"Taste is the bottleneck\" and \"Software is solved\".",
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2129715248546422991",
+        "type": "x",
+        "handle": "swyx"
+      },
+      "publishedAt": "2026-12-06T23:10:58.000Z",
+      "metrics": {
+        "likes": 15,
+        "reposts": 3,
+        "replies": 10,
+        "views": 1469,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "ai-systems-engineering",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-46547258",
+      "lens": "practical",
+      "summary": "Garry Tan: \"Mega unlock for agents. Between secure credentials management and undetectable Chromium that acts just like you, your agents can finally fly.\"",
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2129643145646547258",
+        "type": "x",
+        "handle": "garrytan"
+      },
+      "publishedAt": "2026-12-06T18:24:27.000Z",
+      "metrics": {
+        "likes": 390,
+        "reposts": 13,
+        "replies": 50,
+        "views": 46699,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "agent-browser-credentials",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-57888542",
+      "lens": "broad",
+      "summary": "Guillermo Rauch: \"Local vs remote agents is a false dichotomy. Everywhere agents.\" Vercel Board coordinates agents across local, cloud and hybrid; harness and model agnostic, BYO subscriptions.",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2129681590657888542",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-06T20:57:13.000Z",
+      "metrics": {
+        "likes": 279,
+        "reposts": 9,
+        "replies": 81,
+        "views": 21583,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "vercel-board-agents",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-12218491",
+      "lens": "broad",
+      "summary": "Elon Musk: rental prices for large, coherent GPU clusters with excellent networking are valuable; \"The prices we are being offered are eye-wateringly high.\"",
+      "source": {
+        "name": "@elonmusk on X",
+        "url": "https://x.com/elonmusk/status/2129718744012218491",
+        "type": "x",
+        "handle": "elonmusk"
+      },
+      "publishedAt": "2026-12-06T23:24:51.000Z",
+      "metrics": {
+        "likes": 434,
+        "reposts": 78,
+        "replies": 99,
+        "views": 264821,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "gpu-cluster-rents",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-80085159",
+      "lens": "broad",
+      "summary": "Sam Altman: with a ChatGPT Plus subscription, asking it to find savings (cancel unused subscriptions, eligible refunds, lower rates) may save more than the subscription costs.",
+      "source": {
+        "name": "@sama on X",
+        "url": "https://x.com/sama/status/2129644484980085159",
+        "type": "x",
+        "handle": "sama"
+      },
+      "publishedAt": "2026-12-06T18:29:46.000Z",
+      "metrics": {
+        "likes": 14327,
+        "reposts": 436,
+        "replies": 1388,
+        "views": 1301013,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "altman-a16z-singularity-x",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-44887298",
+      "lens": "broad",
+      "summary": "a16z posted Sam Altman on AI agent swarms as a new vector of scaling laws: \"We can now put way more compute at a valuable problem and do it productively.\"",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2129679824444887298",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-06T20:50:12.000Z",
+      "metrics": {
+        "likes": 135,
+        "reposts": 21,
+        "replies": 27,
+        "views": 19918,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "altman-agent-swarms",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-66512665",
+      "lens": "broad",
+      "summary": "Nikita Bier: \"The market to cleanup the mess left by AI will be nearly as big as the AI market.\"",
+      "source": {
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2129667973866512665",
+        "type": "x",
+        "handle": "nikitabier"
+      },
+      "publishedAt": "2026-12-06T20:03:06.000Z",
+      "metrics": {
+        "likes": 4664,
+        "reposts": 284,
+        "replies": 434,
+        "views": 231173,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "ai-cleanup-market",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-37612087",
+      "lens": "frontier-capital",
+      "summary": "Ray Dalio: when considering an issue, hold two levels of discussion, the case at hand and the principles that decide how the machine should work.",
+      "source": {
+        "name": "@RayDalio on X",
+        "url": "https://x.com/RayDalio/status/2129639419837612087",
+        "type": "x",
+        "handle": "RayDalio"
+      },
+      "publishedAt": "2026-12-06T18:09:39.000Z",
+      "metrics": {
+        "likes": 162,
+        "reposts": 12,
+        "replies": 17,
+        "views": 38844,
+        "capturedAt": "2026-12-06T23:30:00.000Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "dalio-principles",
+      "firstSeen": "2026-12-06"
+    }
+  ]
+}
