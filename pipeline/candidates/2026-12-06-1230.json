@@ -1,0 +1,320 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-06-1230",
+  "generatedAt": "2026-12-06T17:30:41.728Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-06T11:25:00Z",
+    "to": "2026-12-06T17:30:41.728Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 10 recency searches since 11:25 UTC Dec 6 (original posts only). Weekend window is thin; howTo lane mostly personal or promo posts.",
+    "Elon Musk posts were political one-liners; skipped. Ronycoder, tibo_maker, GeoffreyHuntley, swyx posts off-topic or promo; skipped. Satya Nadella post was a bare link.",
+    "bigPicture batches 2 and 4 returned no data in the window.",
+    "X queries, reply capture, authorBaseline, most RSS feeds (only Simon Willison read) and arXiv not fetched this run (time budget). HN via Algolia read OK."
+  ],
+  "candidates": [
+    {
+      "id": "x-51638385",
+      "lens": "broad",
+      "summary": "a16z posted a Sam Altman conversation with Ben Horowitz and Erik Torenberg on the singularity, with chapters on racing to post-quantum encryption, what life looks like when AI invents, and why history is no longer a guide.",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2129610622551638385",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-06T16:15:13.000Z",
+      "metrics": {
+        "likes": 421,
+        "reposts": 51,
+        "replies": 25,
+        "views": 38078,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "altman-a16z-singularity",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-10568292",
+      "lens": "broad",
+      "summary": "a16z quoted Sam Altman on the split between Wall Street and San Francisco: \"I think the SF crowd is right that we are on the eve of the singularity.\" Also: \"It's hard to continue to price things in the traditional way.\"",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2129623233410568292",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-06T17:05:19.000Z",
+      "metrics": {
+        "likes": 35,
+        "reposts": 5,
+        "replies": 9,
+        "views": 4678,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "altman-a16z-singularity",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-82322689",
+      "lens": "broad",
+      "summary": "Emad Mostaque says Gemini is the biggest threat to Anthropic, arguing that more \"alignment\" is misaligned to enterprises while Neon \"happily gets on and helps\". Post includes an attached item not readable in text.",
+      "source": {
+        "name": "@EMostaque on X",
+        "url": "https://x.com/EMostaque/status/2129555194782322689",
+        "type": "x",
+        "handle": "EMostaque"
+      },
+      "publishedAt": "2026-12-06T12:34:58.000Z",
+      "metrics": {
+        "likes": 545,
+        "reposts": 59,
+        "replies": 57,
+        "views": 25819,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "gemini-neon-vs-anthropic",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-24584753",
+      "lens": "practical",
+      "summary": "Alex Finn says the $99 Google AI Ultra plan is hard to beat on value: Neon model, YouTube Premium, 20TB storage and cloud GPU usage (his list).",
+      "source": {
+        "name": "@AlexFinn on X",
+        "url": "https://x.com/AlexFinn/status/2129610691124584753",
+        "type": "x",
+        "handle": "AlexFinn"
+      },
+      "publishedAt": "2026-12-06T16:15:29.000Z",
+      "metrics": {
+        "likes": 428,
+        "reposts": 10,
+        "replies": 90,
+        "views": 30088,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "google-ai-ultra-neon",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-55682773",
+      "lens": "practical",
+      "summary": "Ryan Carson says Untangle's agent Grace is seeing huge growth in messages from family law attorneys and paralegals; two more firms signed last week and both closed on the demo call with no follow-up (self-reported, chart attached).",
+      "source": {
+        "name": "@ryancarson on X",
+        "url": "https://x.com/ryancarson/status/2129608292355682773",
+        "type": "x",
+        "handle": "ryancarson"
+      },
+      "publishedAt": "2026-12-06T16:05:57.000Z",
+      "metrics": {
+        "likes": 47,
+        "reposts": 0,
+        "replies": 19,
+        "views": 2622,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "vertical-agent-legal",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-19617493",
+      "lens": "frontier-capital",
+      "summary": "Vitalik Buterin explains why he thinks bn254 is weak: even without new attacks it is down to about 78 bits of security, which is why the shift toward bls12-381 began. Part of the ongoing cryptography-weakness discussion.",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-06T16:50:47.000Z",
+      "metrics": {
+        "likes": 1286,
+        "reposts": 189,
+        "replies": 149,
+        "views": 108241,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "crypto-weakness-pq",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-78075152",
+      "lens": "frontier-capital",
+      "summary": "Tavi Costa: \"In a world of intelligence abundance, well-run resource businesses are truly exceptional. You simply cannot replicate a high-quality mineral resource.\"",
+      "source": {
+        "name": "@TaviCosta on X",
+        "url": "https://x.com/TaviCosta/status/2129603462078075152",
+        "type": "x",
+        "handle": "TaviCosta"
+      },
+      "publishedAt": "2026-12-06T15:46:46.000Z",
+      "metrics": {
+        "likes": 73,
+        "reposts": 5,
+        "replies": 6,
+        "views": 9830,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "resources-intelligence-abundance",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "x-18605263",
+      "lens": "design",
+      "summary": "Meng To made three landing pages with Step 5 by StepFun, calling it \"insanely efficient and cheap\"; he built 3D-game-style pages and shares his reference collection.",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2129585351618605263",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-06T14:34:48.000Z",
+      "metrics": {
+        "likes": 21,
+        "reposts": 2,
+        "replies": 3,
+        "views": 3459,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "topic": "stepfun-step5-landing",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "hn-tencent-math-50784883",
+      "lens": "broad",
+      "summary": "Tencent published research (HyMath) claiming 65 previously unsolved math problems solved using open-weight models, with traces released. Hacker News: 289 points.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50784883",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        }
+      ],
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "metrics": {
+        "points": 289,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "tencent-hymath",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "hn-agent-memory-50779419",
+      "lens": "practical",
+      "summary": "Blog post on agent memory design, titled \"The bitter lesson for agent memory\". Hacker News: 465 points. Not read in full this run.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50779419",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        }
+      ],
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "metrics": {
+        "points": 465,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "agent-memory",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "hn-claude-drone-50778976",
+      "lens": "practical",
+      "summary": "Blog post describing giving Claude a $100 drone and instructions. Hacker News: 296 points. Not read in full this run.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50778976",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "I gave Claude a $100 drone and some instructions",
+          "url": "https://oleksgorpynich.com/blog/claude-drone"
+        }
+      ],
+      "publishedAt": "2026-12-05T23:13:03.000Z",
+      "metrics": {
+        "points": 296,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "claude-drone",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "hn-mai-transcribe-50780836",
+      "lens": "broad",
+      "summary": "Microsoft AI announced MAI Transcribe 2.5, a speech recognition model. Hacker News: 356 points.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50780836",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "MAI Transcribe 2.5",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+        }
+      ],
+      "publishedAt": "2026-12-06T04:03:56.000Z",
+      "metrics": {
+        "points": 356,
+        "capturedAt": "2026-12-06T17:30:41.728Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "mai-transcribe",
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "sw-datasette-agent",
+      "lens": "practical",
+      "summary": "Simon Willison released Datasette Agent, an AI assistant for analyzing data in SQLite (Datasette Advent Day 4).",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "care": 3,
+      "proof": 4,
+      "topic": "datasette-agent",
+      "firstSeen": "2026-12-06"
+    }
+  ]
+}
