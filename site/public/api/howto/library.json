@@ -1,7 +1,39 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-05T18:10:01Z",
+  "updatedAt": "2026-12-07T12:11:15Z",
   "howtos": [
+    {
+      "id": "huntley-one-context-window-per-task",
+      "dedupeKey": "one-context-window-per-task-trust-compaction",
+      "title": "Use one context window per task and let compaction work",
+      "what": "Keep each agent task in its own context window and rely on compaction instead of avoiding long sessions.",
+      "kind": "steps",
+      "copy": [
+        "Use one context window per task.",
+        "Don’t be reckless with allocations.",
+        "Instead enjoy compaction."
+      ],
+      "whenToUse": "When you plan long coding-agent sessions and wonder whether to split or restart them.",
+      "source": {
+        "name": "@GeoffreyHuntley on X",
+        "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402"
+      },
+      "author": {
+        "name": "Geoffrey Huntley",
+        "handle": "GeoffreyHuntley"
+      },
+      "tags": [
+        "coding-agents",
+        "context"
+      ],
+      "quality": 3,
+      "verbatim": true,
+      "briefItem": {
+        "briefId": "2026-12-07-0700",
+        "itemId": "huntley-one-context-per-task"
+      },
+      "addedAt": "2026-12-07T12:11:15Z"
+    },
     {
       "id": "rubenhassid-ask-me-questions-first",
       "dedupeKey": "end-prompt-ask-me-questions-first",

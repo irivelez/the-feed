@@ -1,37 +1,39 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-05T18:10:01Z",
-  "runId": "2026-12-05-1300",
+  "updatedAt": "2026-12-07T12:11:15Z",
+  "runId": "2026-12-07-0700",
   "howtos": [
     {
-      "id": "rubenhassid-ask-me-questions-first",
-      "dedupeKey": "end-prompt-ask-me-questions-first",
-      "title": "End every prompt with \"Ask me questions first.\"",
-      "what": "One closing sentence makes Claude interview you before it answers, so the output fits your situation.",
-      "kind": "prompt",
+      "id": "huntley-one-context-window-per-task",
+      "dedupeKey": "one-context-window-per-task-trust-compaction",
+      "title": "Use one context window per task and let compaction work",
+      "what": "Keep each agent task in its own context window and rely on compaction instead of avoiding long sessions.",
+      "kind": "steps",
       "copy": [
-        "Ask me questions first."
+        "Use one context window per task.",
+        "Don’t be reckless with allocations.",
+        "Instead enjoy compaction."
       ],
-      "whenToUse": "Any time you ask Claude for a deliverable and haven't spelled out every detail of what you need.",
+      "whenToUse": "When you plan long coding-agent sessions and wonder whether to split or restart them.",
       "source": {
-        "name": "@rubenhassid on X",
-        "url": "https://x.com/rubenhassid/status/2129184018612523230"
+        "name": "@GeoffreyHuntley on X",
+        "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402"
       },
       "author": {
-        "name": "Ruben Hassid",
-        "handle": "rubenhassid"
+        "name": "Geoffrey Huntley",
+        "handle": "GeoffreyHuntley"
       },
       "tags": [
-        "prompting",
-        "claude"
+        "coding-agents",
+        "context"
       ],
-      "quality": 4,
+      "quality": 3,
       "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-05-1300",
-        "itemId": "rubenhassid-seven-levels-of-claude"
+        "briefId": "2026-12-07-0700",
+        "itemId": "huntley-one-context-per-task"
       },
-      "addedAt": "2026-12-05T18:10:01Z"
+      "addedAt": "2026-12-07T12:11:15Z"
     }
   ]
 }
