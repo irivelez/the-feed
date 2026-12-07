@@ -1,269 +1,290 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-06-1900",
-  "date": "2026-12-06",
-  "publishedAt": "2026-12-07T00:07:59Z",
-  "edition": "Evening",
+  "id": "2026-12-07-0700",
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-07T12:10:41Z",
+  "edition": "Morning",
   "top3": [
     {
-      "itemId": "altman-agent-swarms-scaling",
-      "headline": "Altman calls agent swarms a new vector of scaling laws",
-      "whyItMatters": "More compute on one problem now pays off, so choose which problems deserve it."
+      "itemId": "amodei-anthropic-five-guardrails",
+      "headline": "Amodei says Anthropic will support binding AI testing and audits",
+      "whyItMatters": "Frontier model rules are likely to tighten, so build audit readiness into AI vendor choices."
     },
     {
-      "itemId": "rauchg-everywhere-agents-board",
-      "headline": "Rauch says agents should run anywhere, local or cloud",
-      "whyItMatters": "Choose agent tools that work across models and runtimes to keep your options open."
+      "itemId": "nsa-ai-cryptography-limits",
+      "headline": "The NSA is weighing limits on AI-powered cryptography work",
+      "whyItMatters": "AI code breaking is now a policy issue, so ask how your encryption plans hold up."
     },
     {
-      "itemId": "simonw-datasette-apps",
-      "headline": "Datasette Apps lets people build data tools inside Datasette",
-      "whyItMatters": "Small internal tools on your own data are getting cheaper to build and share."
+      "itemId": "simonw-llm-ui-smells",
+      "headline": "A guide to common LLM interface mistakes draws wide attention",
+      "whyItMatters": "Check your AI product screens against a shared list of known design failures."
     }
   ],
   "items": [
     {
-      "id": "musk-gpu-cluster-rents",
-      "title": "Musk says rents for large GPU clusters are eye-wateringly high",
-      "takeaway": "Musk says large, well-networked GPU clusters are valuable and the rental prices offered are very high.",
-      "soWhat": "Budget for scarce, costly compute before you plan large AI workloads.",
+      "id": "nsa-ai-cryptography-limits",
+      "title": "Reuters: the NSA weighs limits on AI-powered cryptography work",
+      "takeaway": "Reuters reports the US NSA is weighing restrictions on AI-powered cryptography work.",
+      "soWhat": "Ask your security vendors how they plan for AI-assisted attacks on encryption.",
       "lens": "broad",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-06T23:24:51Z",
-      "source": {
-        "name": "@elonmusk on X",
-        "url": "https://x.com/elonmusk/status/2129718744012218491"
-      },
-      "image": {
-        "src": "/img/musk-gpu-cluster-rents.jpg",
-        "alt": "Image from @elonmusk on X"
-      },
-      "heat": {
-        "score": 13,
-        "level": "none",
-        "metric": "265k views"
-      }
-    },
-    {
-      "id": "swyx-ai-systems-engineering",
-      "title": "swyx makes the case for AI systems engineering",
-      "takeaway": "swyx argues AI engineering needs seriousness, pushing back on claims that taste is the bottleneck.",
-      "soWhat": "Staff AI work with engineering rigor, not only taste and demos.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-06T23:10:58Z",
-      "source": {
-        "name": "@swyx on X",
-        "url": "https://x.com/swyx/status/2129715248546422991"
-      },
-      "image": {
-        "src": "/img/swyx-ai-systems-engineering.jpg",
-        "alt": "Image from @swyx on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "1k views"
-      }
-    },
-    {
-      "id": "simonw-datasette-apps",
-      "title": "Simon Willison demos Datasette Apps, like Claude Artifacts for data",
-      "takeaway": "Users build HTML and JavaScript apps inside Datasette that query their own data.",
-      "soWhat": "Teams can turn internal data into small working tools without a separate app build.",
-      "lens": "practical",
       "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-06T21:58:28Z",
+      "importance": 7,
+      "publishedAt": "2026-12-07T11:33:42Z",
       "source": {
-        "name": "@simonw on X",
-        "url": "https://x.com/simonw/status/2129697003789779187"
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
       },
+      "related": [
+        {
+          "name": "Hacker News discussion (348 points)",
+          "url": "https://news.ycombinator.com/item?id=50787397"
+        },
+        {
+          "name": "Anthropic/OpenAI joint statement",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        }
+      ],
       "image": {
-        "src": "/img/simonw-datasette-apps.jpg",
-        "alt": "Image from @simonw on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "8k views"
+        "src": "/img/nsa-ai-cryptography-limits.jpg",
+        "alt": "Reuters: Reuters: the NSA weighs limits on AI-powered cryptography work"
       }
     },
     {
-      "id": "rauchg-everywhere-agents-board",
-      "title": "Rauch: local versus remote agents is a false dichotomy",
-      "takeaway": "Vercel Board coordinates agents across local, cloud and hybrid setups, any harness or model, with your own subscriptions.",
-      "soWhat": "Pick agent tooling that avoids lock-in to one model, vendor or place to run.",
+      "id": "local-models-good-enough",
+      "title": "Essay arguing local models are good enough now tops Hacker News",
+      "takeaway": "The blog post 'Local models are good enough now' reached 593 points on Hacker News.",
+      "soWhat": "Test whether some workloads can run on local models to cut cost and data risk.",
       "lens": "broad",
       "momentum": "shift",
-      "importance": 7,
-      "publishedAt": "2026-12-06T20:57:13Z",
+      "importance": 5,
+      "publishedAt": "2026-12-07T11:33:42Z",
       "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2129681590657888542"
+        "name": "potluria.com",
+        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
       },
+      "related": [
+        {
+          "name": "Hacker News discussion (593 points)",
+          "url": "https://news.ycombinator.com/item?id=50783316"
+        }
+      ],
       "image": {
-        "src": "/img/rauchg-everywhere-agents-board.jpg",
-        "alt": "Profile image of @rauchg"
-      },
-      "heat": {
-        "score": 9,
-        "level": "none",
-        "metric": "22k views"
+        "src": "/img/local-models-good-enough.jpg",
+        "alt": "potluria.com: Essay arguing local models are good enough now tops Hacker News"
       }
     },
     {
-      "id": "altman-agent-swarms-scaling",
-      "title": "Altman: agent swarms are a new way to scale AI",
-      "takeaway": "In an a16z clip, Altman says swarms let teams put far more compute on a valuable problem productively.",
-      "soWhat": "Your hardest problems may now be worth far more compute, so pick them deliberately.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-06T20:50:12Z",
-      "source": {
-        "name": "@a16z on X",
-        "url": "https://x.com/a16z/status/2129679824444887298"
-      },
-      "image": {
-        "src": "/img/altman-agent-swarms-scaling.jpg",
-        "alt": "Image from @a16z on X"
-      },
-      "heat": {
-        "score": 5,
-        "level": "none",
-        "metric": "20k views"
-      }
-    },
-    {
-      "id": "nikitabier-ai-cleanup-market",
-      "title": "Nikita Bier: cleaning up AI's mess will be a huge market",
-      "takeaway": "Bier says the market to clean up the mess AI leaves will be nearly as big as the AI market.",
-      "soWhat": "Budget for review, fixes and governance of AI output, not just generation.",
-      "lens": "broad",
+      "id": "mengto-four-landing-pages-skills",
+      "title": "Meng To shares four agent-built landing pages and their skills",
+      "takeaway": "Meng To shared four landing pages built last week and the skills behind them.",
+      "soWhat": "One finished page took about 20 hours of agent time over four days.",
+      "lens": "design",
       "momentum": "building",
       "importance": 5,
-      "publishedAt": "2026-12-06T20:03:06Z",
+      "publishedAt": "2026-12-07T06:07:44Z",
       "source": {
-        "name": "@nikitabier on X",
-        "url": "https://x.com/nikitabier/status/2129667973866512665"
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2129820133178896551"
+      },
+      "related": [
+        {
+          "name": "threeui.com/exuvia",
+          "url": "https://threeui.com/exuvia"
+        }
+      ],
+      "image": {
+        "src": "/img/mengto-four-landing-pages-skills.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 7,
+        "level": "none",
+        "metric": "12k views"
+      }
+    },
+    {
+      "id": "amodei-anthropic-five-guardrails",
+      "title": "Amodei says Anthropic will back five AI safety guardrails",
+      "takeaway": "Amodei says Anthropic will support risk assessments, mandatory testing and auditing, embedded evaluators, a waiting period, and safety-based pacing.",
+      "soWhat": "Expect testing and audit rules for frontier models, and plan vendor reviews around them.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-07T05:42:52Z",
+      "source": {
+        "name": "@DarioAmodei on X",
+        "url": "https://x.com/DarioAmodei/status/2129813875638100084"
       },
       "image": {
-        "src": "/img/nikitabier-ai-cleanup-market.jpg",
-        "alt": "Profile image of @nikitabier"
+        "src": "/img/amodei-anthropic-five-guardrails.jpg",
+        "alt": "Image from @DarioAmodei on X"
       },
       "heat": {
         "score": 28,
         "level": "none",
-        "metric": "231k views"
+        "metric": "1.1M views"
       }
     },
     {
-      "id": "sama-chatgpt-finds-savings",
-      "title": "Altman: ChatGPT can find savings worth more than its cost",
-      "takeaway": "Altman suggests asking ChatGPT Plus to cancel unused subscriptions, find eligible refunds and lower rates.",
-      "soWhat": "Agents that hunt for savings put recurring fees and idle subscriptions under pressure.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-12-06T18:29:46Z",
+      "id": "simonw-llm-ui-smells",
+      "title": "Simon Willison highlights a guide to LLM UI smells",
+      "takeaway": "Simon Willison wrote up 'LLM UI Smells & How to Avoid Them', a gist with 987 Hacker News points.",
+      "soWhat": "Review your AI product screens against a shared list of known design failures.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-07T05:33:18Z",
       "source": {
-        "name": "@sama on X",
-        "url": "https://x.com/sama/status/2129644484980085159"
+        "name": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
       },
+      "related": [
+        {
+          "name": "Gist",
+          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+        },
+        {
+          "name": "HN (987 points)",
+          "url": "https://news.ycombinator.com/item?id=50783703"
+        }
+      ],
       "image": {
-        "src": "/img/sama-chatgpt-finds-savings.jpg",
-        "alt": "Profile image of @sama"
-      },
-      "heat": {
-        "score": 36,
-        "level": "none",
-        "metric": "1.3M views"
+        "src": "/img/simonw-llm-ui-smells.jpg",
+        "alt": "Image from Simon Willison's Weblog"
       }
     },
     {
-      "id": "dalio-two-levels-discussion",
-      "title": "Dalio: discuss the case and the principle behind it",
-      "takeaway": "Dalio says to discuss both the case at hand and the principles for how the machine should work.",
-      "soWhat": "Fix the rule behind a bad decision, not only the decision itself.",
+      "id": "vitalik-what-ai-math-is-like",
+      "title": "Vitalik: AI math is human math with a thousand parts in mind",
+      "takeaway": "Vitalik says AI math combines known building blocks like human math, but holds about a thousand at once.",
+      "soWhat": "He expects many hard problems wounded, few broken, and cryptography on firmer foundations.",
       "lens": "frontier-capital",
       "momentum": "building",
-      "importance": 4,
-      "publishedAt": "2026-12-06T18:09:39Z",
+      "importance": 6,
+      "publishedAt": "2026-12-07T05:10:18Z",
       "source": {
-        "name": "@RayDalio on X",
-        "url": "https://x.com/RayDalio/status/2129639419837612087"
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2129805681176051802"
       },
+      "related": [
+        {
+          "name": "Vitalik's post",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+        }
+      ],
       "image": {
-        "src": "/img/dalio-two-levels-discussion.jpg",
-        "alt": "Image from @RayDalio on X"
+        "src": "/img/vitalik-what-ai-math-is-like.jpg",
+        "alt": "Profile image of @VitalikButerin"
       },
       "heat": {
-        "score": 5,
+        "score": 23,
         "level": "none",
-        "metric": "39k views"
+        "metric": "345k views"
+      }
+    },
+    {
+      "id": "huntley-one-context-per-task",
+      "title": "Huntley: use one context window per task and trust compaction",
+      "takeaway": "Huntley says compaction is now good, so use one context window per task.",
+      "soWhat": "Teams can drop old workarounds for long agent sessions as compaction improves.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-07T04:27:10Z",
+      "source": {
+        "name": "@GeoffreyHuntley on X",
+        "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402"
+      },
+      "image": {
+        "src": "/img/huntley-one-context-per-task.jpg",
+        "alt": "Profile image of @GeoffreyHuntley"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "3k views"
+      }
+    },
+    {
+      "id": "garrytan-agent-credentials-browser",
+      "title": "Garry Tan: secure credentials and real browsers unlock agents",
+      "takeaway": "Garry Tan calls secure credentials plus a human-like Chromium a mega unlock for agents.",
+      "soWhat": "Agents that log in as staff need credential controls before they get access.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 3,
+      "publishedAt": "2026-12-06T18:24:27Z",
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2129643145646547258"
+      },
+      "image": {
+        "src": "/img/garrytan-agent-credentials-browser.jpg",
+        "alt": "Image from @garrytan on X"
+      },
+      "heat": {
+        "score": 15,
+        "level": "none",
+        "metric": "81k views"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@a16z (Sam Altman)",
-      "quote": "We can now put way more compute at a valuable problem and do it productively.",
-      "url": "https://x.com/a16z/status/2129679824444887298"
+      "handle": "@DarioAmodei",
+      "quote": "Anthropic will support what it has said it will support, and that will be clear soon.",
+      "url": "https://x.com/DarioAmodei/status/2129813875638100084"
     },
     {
-      "handle": "@rauchg",
-      "quote": "Local vs remote agents is a false dichotomy. Everywhere agents.",
-      "url": "https://x.com/rauchg/status/2129681590657888542"
+      "handle": "@VitalikButerin",
+      "quote": "while humans can hold 5-9 objects in their head at a time, AI can hold a thousand.",
+      "url": "https://x.com/VitalikButerin/status/2129805681176051802"
     },
     {
-      "handle": "@elonmusk",
-      "quote": "The prices we are being offered are eye-wateringly high.",
-      "url": "https://x.com/elonmusk/status/2129718744012218491"
+      "handle": "@GeoffreyHuntley",
+      "quote": "use one context window per task, don’t be reckless with allocations and instead enjoy compaction.",
+      "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402"
     },
     {
-      "handle": "@nikitabier",
-      "quote": "The market to cleanup the mess left by AI will be nearly as big as the AI market.",
-      "url": "https://x.com/nikitabier/status/2129667973866512665"
+      "handle": "@MengTo",
+      "quote": "The first working prototype took 30 minutes. The finished page took about 20 hours of agent time over four days.",
+      "url": "https://x.com/MengTo/status/2129820133178896551"
+    },
+    {
+      "handle": "@garrytan",
+      "quote": "Between secure credentials management and undetectable Chromium that acts just like you, your agents can finally fly",
+      "url": "https://x.com/garrytan/status/2129643145646547258"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/sama/status/2129644484980085159",
-      "handle": "@sama",
-      "text": "With ChatGPT Plus, ask it to find savings: cancel unused subscriptions, eligible refunds, lower rates.",
-      "metric": "14.3k likes",
-      "note": "A concrete use case that pays for itself, pitched by OpenAI's CEO."
-    },
-    {
       "url": "https://x.com/nikitabier/status/2129667973866512665",
       "handle": "@nikitabier",
       "text": "The market to cleanup the mess left by AI will be nearly as big as the AI market.",
-      "metric": "4.7k likes",
+      "metric": "10.9k likes",
       "note": "It names the hidden cost of fast AI adoption: messes someone must fix."
     },
     {
       "url": "https://x.com/elonmusk/status/2129718744012218491",
       "handle": "@elonmusk",
-      "text": "Rental prices for large, coherent GPU clusters are eye-wateringly high.",
-      "metric": "434 likes",
-      "note": "A major AI buyer says compute rents are steep, a signal on costs."
+      "text": "Rental prices for large, coherent GPU clusters with excellent networking are eye-wateringly high.",
+      "metric": "9.2k likes",
+      "note": "A major compute buyer says cluster rents are steep, a signal on AI costs."
     },
     {
-      "url": "https://x.com/garrytan/status/2129643145646547258",
-      "handle": "@garrytan",
-      "text": "Mega unlock for agents: secure credentials management and undetectable Chromium that acts just like you.",
-      "metric": "390 likes",
-      "note": "Agents that log in and browse like people raise productivity and security questions."
+      "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+      "handle": "@VitalikButerin",
+      "text": "bn254 is already down to ~78 bits of security; whisper networks point to elliptic curves being significantly weakened.",
+      "metric": "5.2k likes",
+      "note": "Cryptography that secures money and data may be weaker than assumed."
     },
     {
-      "url": "https://x.com/rauchg/status/2129681590657888542",
-      "handle": "@rauchg",
-      "text": "Local vs remote agents is a false dichotomy. Everywhere agents.",
-      "metric": "279 likes",
-      "note": "It reframes where agents run as a choice teams no longer have to make."
+      "url": "https://x.com/DarioAmodei/status/2129813875638100084",
+      "handle": "@DarioAmodei",
+      "text": "Anthropic will support the five elements of my pacing essay, with preemption primarily a floor rather than a ceiling.",
+      "metric": "3.6k likes",
+      "note": "A frontier lab CEO commits publicly to specific AI safety rules."
     }
   ]
 }
