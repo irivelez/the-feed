@@ -1,0 +1,648 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-07-0632",
+ "generatedAt": "2026-12-07T11:33:42.303Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-06T11:00:00Z",
+  "to": "2026-12-07T11:33:42.303Z"
+ },
+ "sourceNotes": [
+  "X lanes read in 10 batched searches (original posts only, since 11:00 UTC Dec 6; newest 25 per batch). Elon Musk, beffjezos, ThePrimeagen, GeoffreyHuntley, kloss_xyz, Ronycoder mostly memes, replies or non-AI; skipped.",
+  "Many candidate posts are image/video/link-only; text shown is the post text only.",
+  "Frontier-capital: Metaplanet RSS and others not fetched. X queries, reply capture, authorBaseline, RSS except Simon Willison, and arXiv not fetched this run (time budget). HN Algolia read OK (filter: 200+ points, last 36h, AI topics selected by hand)."
+ ],
+ "candidates": [
+  {
+   "id": "ai-systems-engineering-swyx",
+   "lens": "practical",
+   "summary": "swyx released a new talk, 'The Case for AI Systems Engineering', livestreamed at AI Engineer Sydney. He argues AI engineering needs a systems approach, like ML engineering, rather than slogans such as 'Taste is the bottleneck'.",
+   "facts": [
+    "Write-up at latent.space/p/aisys."
+   ],
+   "source": {
+    "name": "@swyx on X",
+    "url": "https://x.com/swyx/status/2129719320594812968",
+    "type": "x",
+    "handle": "swyx"
+   },
+   "publishedAt": "2026-12-06T23:27:08.000Z",
+   "metrics": {
+    "likes": 217,
+    "reposts": 14,
+    "replies": 163,
+    "views": 14868,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "ai-systems-engineering",
+   "firstSeen": "2026-12-07",
+   "related": [
+    {
+     "name": "Latent Space write-up",
+     "url": "https://latent.space/p/aisys/"
+    }
+   ]
+  },
+  {
+   "id": "datasette-apps-simonw",
+   "lens": "practical",
+   "summary": "Simon Willison posted a video demo of Datasette Apps: build HTML+JS apps inside Datasette that run queries against your data, similar to Claude Artifacts.",
+   "facts": [
+    "Datasette Advent Day 6."
+   ],
+   "source": {
+    "name": "@simonw on X",
+    "url": "https://x.com/simonw/status/2129697003789779187",
+    "type": "x",
+    "handle": "simonw"
+   },
+   "publishedAt": "2026-12-06T21:58:28.000Z",
+   "metrics": {
+    "likes": 78,
+    "reposts": 4,
+    "replies": 113,
+    "views": 21730,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "datasette-apps",
+   "firstSeen": "2026-12-07",
+   "related": [
+    {
+     "name": "Simon Willison write-up",
+     "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/"
+    },
+    {
+     "name": "Video demo",
+     "url": "https://www.youtube.com/watch?v=nOL3aDkAjZg"
+    }
+   ]
+  },
+  {
+   "id": "untangle-legal-agent-ryancarson",
+   "lens": "practical",
+   "summary": "Ryan Carson says Untangle's agent 'Grace' is seeing growth in messages from family law attorneys and paralegals; two more firms signed last week and both closed on the demo call with no follow-up. Chart attached to post.",
+   "facts": [
+    "Self-reported; no absolute numbers given."
+   ],
+   "source": {
+    "name": "@ryancarson on X",
+    "url": "https://x.com/ryancarson/status/2129608292355682773",
+    "type": "x",
+    "handle": "ryancarson"
+   },
+   "publishedAt": "2026-12-06T16:05:57.000Z",
+   "metrics": {
+    "likes": 81,
+    "reposts": 0,
+    "replies": 29,
+    "views": 5580,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "untangle-legal-agent",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "context-window-per-task-geoffreyhuntley",
+   "lens": "practical",
+   "summary": "Geoffrey Huntley says he no longer knows if the 'dumb zone' is still a thing: use one context window per task, don't be reckless with allocations, and let compaction run, since compaction is now much better than 1.5 years ago.",
+   "facts": [],
+   "source": {
+    "name": "@GeoffreyHuntley on X",
+    "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402",
+    "type": "x",
+    "handle": "GeoffreyHuntley"
+   },
+   "publishedAt": "2026-12-07T04:27:10.000Z",
+   "metrics": {
+    "likes": 47,
+    "reposts": 2,
+    "replies": 15,
+    "views": 3318,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "context-window-per-task",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "ai-job-hunt-repos-gregisenberg",
+   "lens": "practical",
+   "summary": "Greg Isenberg says a small group is using AI and open-source GitHub repos such as career-ops (find jobs, tailor CV) and treg (email the hiring manager) to get hired. Video attached.",
+   "facts": [],
+   "source": {
+    "name": "@gregisenberg on X",
+    "url": "https://x.com/gregisenberg/status/2129675586968924518",
+    "type": "x",
+    "handle": "gregisenberg"
+   },
+   "publishedAt": "2026-12-06T20:33:22.000Z",
+   "metrics": {
+    "likes": 1116,
+    "reposts": 70,
+    "replies": 133,
+    "views": 84864,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "topic": "ai-job-hunt-repos",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "agent-browser-credentials-garrytan",
+   "lens": "practical",
+   "summary": "Garry Tan quote-posted a launch calling it a 'mega unlock for agents': secure credentials management plus an undetectable Chromium that acts like the user.",
+   "facts": [
+    "The quoted post (by @hyojun_at) was not readable in full."
+   ],
+   "source": {
+    "name": "@garrytan on X",
+    "url": "https://x.com/garrytan/status/2129643145646547258",
+    "type": "x",
+    "handle": "garrytan"
+   },
+   "publishedAt": "2026-12-06T18:24:27.000Z",
+   "metrics": {
+    "likes": 741,
+    "reposts": 22,
+    "replies": 75,
+    "views": 81149,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "agent-browser-credentials",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "vercel-board-rauchg",
+   "lens": "practical",
+   "summary": "Guillermo Rauch: Vercel Board helps agents coordinate work across local, cloud and hybrid environments; harness and model agnostic, bring your own subscriptions.",
+   "facts": [],
+   "source": {
+    "name": "@rauchg on X",
+    "url": "https://x.com/rauchg/status/2129681590657888542",
+    "type": "x",
+    "handle": "rauchg"
+   },
+   "publishedAt": "2026-12-06T20:57:13.000Z",
+   "metrics": {
+    "likes": 498,
+    "reposts": 19,
+    "replies": 135,
+    "views": 44721,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "vercel-board",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "anthropic-ai-guardrails-darioamodei",
+   "lens": "broad",
+   "summary": "Dario Amodei, replying to a critic of AI guardrails, says Anthropic will support five elements from his pacing essay last week: internal risk assessments, mandatory testing and auditing, embedded evaluators with employee-like access, a waiting period to slow the loop of recursive self-improvement, and safety-blocking-based pacing, with preemption mainly a floor rather than a ceiling.",
+   "facts": [],
+   "source": {
+    "name": "@DarioAmodei on X",
+    "url": "https://x.com/DarioAmodei/status/2129813875638100084",
+    "type": "x",
+    "handle": "DarioAmodei"
+   },
+   "publishedAt": "2026-12-07T05:42:52.000Z",
+   "metrics": {
+    "likes": 3619,
+    "reposts": 317,
+    "replies": 1545,
+    "views": 1142148,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "topic": "anthropic-ai-guardrails",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "eu-ai-reaction-alexandr-wang",
+   "lens": "broad",
+   "summary": "Alexandr Wang posted 'EU 👀' (2,083 likes) with no further text; context not readable in the post.",
+   "facts": [],
+   "source": {
+    "name": "@alexandr_wang on X",
+    "url": "https://x.com/alexandr_wang/status/2129863766187930091",
+    "type": "x",
+    "handle": "alexandr_wang"
+   },
+   "publishedAt": "2026-12-07T09:01:07.000Z",
+   "metrics": {
+    "likes": 2083,
+    "reposts": 68,
+    "replies": 255,
+    "views": 170607,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 2,
+   "proof": 1,
+   "topic": "eu-ai-reaction",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "gpu-cluster-rents-elonmusk",
+   "lens": "broad",
+   "summary": "Elon Musk: rental prices for large, coherent GPU clusters with excellent networking are 'eye-wateringly high' from the offers he has been getting. Quote-posting @gavinsbaker.",
+   "facts": [],
+   "source": {
+    "name": "@elonmusk on X",
+    "url": "https://x.com/elonmusk/status/2129718744012218491",
+    "type": "x",
+    "handle": "elonmusk"
+   },
+   "publishedAt": "2026-12-06T23:24:51.000Z",
+   "metrics": {
+    "likes": 9212,
+    "reposts": 1052,
+    "replies": 840,
+    "views": 1606012,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "gpu-cluster-rents",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "altman-agent-swarms-a16z",
+   "lens": "broad",
+   "summary": "a16z posted Sam Altman on agent swarms as a new scaling-law vector: 'a fleet of 10,000 agents coordinated' on math problems, and a chart he wants showing the most dollars of compute productively spent on one problem each year since 2020.",
+   "facts": [
+    "Video clip (76s)."
+   ],
+   "source": {
+    "name": "@a16z on X",
+    "url": "https://x.com/a16z/status/2129679824444887298",
+    "type": "x",
+    "handle": "a16z"
+   },
+   "publishedAt": "2026-12-06T20:50:12.000Z",
+   "metrics": {
+    "likes": 282,
+    "reposts": 43,
+    "replies": 40,
+    "views": 40647,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "altman-agent-swarms",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "ai-cleanup-market-nikitabier",
+   "lens": "broad",
+   "summary": "Nikita Bier: 'The market to cleanup the mess left by AI will be nearly as big as the AI market.'",
+   "facts": [],
+   "source": {
+    "name": "@nikitabier on X",
+    "url": "https://x.com/nikitabier/status/2129667973866512665",
+    "type": "x",
+    "handle": "nikitabier"
+   },
+   "publishedAt": "2026-12-06T20:03:06.000Z",
+   "metrics": {
+    "likes": 10866,
+    "reposts": 695,
+    "replies": 670,
+    "views": 584237,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 1,
+   "topic": "ai-cleanup-market",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "replit-anything-amasad",
+   "lens": "broad",
+   "summary": "Amjad Masad welcomed the Anything community to Replit, thanking the Anything team, apparently an acquisition or user transfer; details are in the quoted TechCrunch post, not in this post.",
+   "facts": [
+    "Quoted TechCrunch post: https://x.com/TechCrunch/status/2129693141112377670"
+   ],
+   "source": {
+    "name": "@amasad on X",
+    "url": "https://x.com/amasad/status/2129772254515143085",
+    "type": "x",
+    "handle": "amasad"
+   },
+   "publishedAt": "2026-12-07T02:57:29.000Z",
+   "metrics": {
+    "likes": 384,
+    "reposts": 18,
+    "replies": 34,
+    "views": 34674,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "replit-anything",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "ai-crypto-weakening-vitalikbuterin",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin posts that bn254 is already down to ~78 bits of security and that whisper networks point to elliptic curves having been significantly weakened, with unknown attack cost. He says no one with direct knowledge will say so directly.",
+   "facts": [
+    "Quote of an Ethereum Foundation post."
+   ],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2129619575419617493",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-06T16:50:47.000Z",
+   "metrics": {
+    "likes": 5191,
+    "reposts": 622,
+    "replies": 346,
+    "views": 776751,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "ai-crypto-weakening",
+   "firstSeen": "2026-12-07",
+   "related": [
+    {
+     "name": "Anthropic/OpenAI joint statement",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+     "name": "HN: NSA weighing restrictions on AI-powered cryptography work (348 points)",
+     "url": "https://news.ycombinator.com/item?id=50787397"
+    }
+   ]
+  },
+  {
+   "id": "ai-math-multiplication-vitalikbuterin",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin published 'What AI math is like', on the sub-n-log-n multiplication algorithm. His verdict: AI math combines a few hundred known building blocks like human math, but AI can hold a thousand at once.",
+   "facts": [],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2129805681176051802",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-07T05:10:18.000Z",
+   "metrics": {
+    "likes": 2029,
+    "reposts": 274,
+    "replies": 160,
+    "views": 345402,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "ai-math-multiplication",
+   "firstSeen": "2026-12-07",
+   "related": [
+    {
+     "name": "Vitalik's post",
+     "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
+    }
+   ]
+  },
+  {
+   "id": "resource-moats-tavicosta",
+   "lens": "frontier-capital",
+   "summary": "Tavi Costa: in a world of intelligence abundance, well-run resource businesses are exceptional because a high-quality mineral resource cannot be replicated. Links his Substack essay 'Moats in a new world'.",
+   "facts": [],
+   "source": {
+    "name": "@TaviCosta on X",
+    "url": "https://x.com/TaviCosta/status/2129603462078075152",
+    "type": "x",
+    "handle": "TaviCosta"
+   },
+   "publishedAt": "2026-12-06T15:46:46.000Z",
+   "metrics": {
+    "likes": 218,
+    "reposts": 24,
+    "replies": 13,
+    "views": 19007,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "resource-moats",
+   "firstSeen": "2026-12-07",
+   "related": [
+    {
+     "name": "Substack essay",
+     "url": "https://tavicosta.substack.com/p/moats-in-a-new-world"
+    }
+   ]
+  },
+  {
+   "id": "landing-pages-skills-mengto",
+   "lens": "design",
+   "summary": "Meng To shared four landing pages built last week with the skills behind them, including a 3D robot built in code with GPT-6.2 Astra on Extra High that follows the cursor, and an illustrated ledger using Seedream design references.",
+   "facts": [
+    "Example: threeui.com/exuvia"
+   ],
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2129820133178896551",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-07T06:07:44.000Z",
+   "metrics": {
+    "likes": 212,
+    "reposts": 18,
+    "replies": 33,
+    "views": 11988,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "landing-pages-skills",
+   "firstSeen": "2026-12-07",
+   "related": [
+    {
+     "name": "threeui.com/exuvia",
+     "url": "https://threeui.com/exuvia"
+    }
+   ]
+  },
+  {
+   "id": "llm-ui-smells-simonw",
+   "lens": "practical",
+   "summary": "Simon Willison published 'LLM UI Smells & How to Avoid Them', covering a gist of the same name that reached 987 points on Hacker News.",
+   "facts": [],
+   "source": {
+    "name": "Simon Willison's Weblog",
+    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+    "type": "rss"
+   },
+   "related": [
+    {
+     "name": "Gist",
+     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+    },
+    {
+     "name": "HN (987 points)",
+     "url": "https://news.ycombinator.com/item?id=50783703"
+    }
+   ],
+   "publishedAt": "2026-12-07T05:33:18.000Z",
+   "metrics": {
+    "points": 987,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "llm-ui-smells",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "agent-memory-bitter-lesson-hn",
+   "lens": "practical",
+   "summary": "Hatchery blog post 'The bitter lesson for agent memory' reached 637 points on Hacker News.",
+   "facts": [],
+   "source": {
+    "name": "hatchery.build",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News discussion (637 points)",
+     "url": "https://news.ycombinator.com/item?id=50779419"
+    }
+   ],
+   "publishedAt": "2026-12-07T11:33:42.303Z",
+   "metrics": {
+    "points": 637,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "agent-memory-bitter-lesson",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "claude-bug-report-tokens-hn",
+   "lens": "broad",
+   "summary": "HN post (457 points): 'Claude now burns your own tokens preparing bug reports for Anthropic', linking a post by @game00dev. Claim not independently verified here.",
+   "facts": [],
+   "source": {
+    "name": "@game00dev on X",
+    "url": "https://twitter.com/game00dev/status/2129709935953076495",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News discussion (457 points)",
+     "url": "https://news.ycombinator.com/item?id=50788769"
+    }
+   ],
+   "publishedAt": "2026-12-07T11:33:42.303Z",
+   "metrics": {
+    "points": 457,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "claude-bug-report-tokens",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "local-models-good-enough-hn",
+   "lens": "broad",
+   "summary": "Blog post 'Local models are good enough now' reached 593 points on Hacker News.",
+   "facts": [],
+   "source": {
+    "name": "potluria.com",
+    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News discussion (593 points)",
+     "url": "https://news.ycombinator.com/item?id=50783316"
+    }
+   ],
+   "publishedAt": "2026-12-07T11:33:42.303Z",
+   "metrics": {
+    "points": 593,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "local-models-good-enough",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "nsa-ai-cryptography-hn",
+   "lens": "broad",
+   "summary": "Reuters reports the US NSA is weighing restrictions on AI-powered cryptography work (348 points on HN).",
+   "facts": [],
+   "source": {
+    "name": "Reuters",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News discussion (348 points)",
+     "url": "https://news.ycombinator.com/item?id=50787397"
+    }
+   ],
+   "publishedAt": "2026-12-07T11:33:42.303Z",
+   "metrics": {
+    "points": 348,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "nsa-ai-cryptography",
+   "firstSeen": "2026-12-07"
+  },
+  {
+   "id": "opus-instruction-changes-hn",
+   "lens": "broad",
+   "summary": "HN post (267 points): 'Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts', linking a post by @rohanpaul_ai. Study not opened here.",
+   "facts": [],
+   "source": {
+    "name": "@rohanpaul_ai on X",
+    "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News discussion (267 points)",
+     "url": "https://news.ycombinator.com/item?id=50788570"
+    }
+   ],
+   "publishedAt": "2026-12-07T11:33:42.303Z",
+   "metrics": {
+    "points": 267,
+    "capturedAt": "2026-12-07T11:33:42.303Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "opus-instruction-changes",
+   "firstSeen": "2026-12-07"
+  }
+ ]
+}
