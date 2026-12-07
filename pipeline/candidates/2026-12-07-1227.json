@@ -1,0 +1,514 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-07-1227",
+  "generatedAt": "2026-12-07T17:27:33.744Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-07T11:00:00Z",
+    "to": "2026-12-07T17:27:33.744Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 8 batched searches of 10 handles (original posts since 11:00 UTC Dec 7); batch 4 (bigPicture incl. sama, OpenAI, AnthropicAI, GoogleDeepMind) returned no posts this window. Follow-up pages returned nothing. elonmusk, beffjezos, GeoffreyHuntley, tibo_maker, startupideaspod mostly memes, link-only or non-AI; skipped.",
+    "X queries read in 2 OR-batched relevancy searches (since 17:00 UTC Dec 6); mostly low-reach repo lists and promo threads; one kept (Yuchenj_UW, not a configured handle).",
+    "Reply capture: 4 conversation searches; no reply met minFollowers 1000 and minLikes 5. authorBaseline not read (rate budget).",
+    "RSS: all 13 feeds HTTP 200; OpenAI Blog, Benedict Evans, One Useful Thing, Dwarkesh, Gary Marcus, Mitchell Hashimoto, The Atlantic had no items since Dec 6 12:00 UTC. Metaplanet Google News items are bitcoin-holdings rankings with conflicting headlines (Twenty One Capital vs Strive as No. 2); skipped as noisy.",
+    "Items already in run 2026-12-07-0632 (LLM UI smells, local models, NSA AI cryptography Reuters, Claude bug-report tokens, Opus instruction changes, Datasette Apps) not repeated, except Stratechery's new NSA analysis under the same topic.",
+    "HN Algolia OK (200+ points since Dec 6 12:00 UTC, AI stories picked by hand). arXiv export API OK (cs.AI/cs.CL/cs.MA, 'agent' in abstract, newest 40; latest submissions Dec 4)."
+  ],
+  "candidates": [
+    {
+      "id": "agent-memory-files-guide-gregisenberg",
+      "lens": "practical",
+      "summary": "Greg Isenberg shared a guide to give an AI agent, with the prompt: \"Read this guide. Ask me 25 questions, build my 7 memory files, my first skill & an eval with 10 test cases. Go 1 step at a time & wait for my answer\".",
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2129944612173398437",
+        "type": "x",
+        "handle": "gregisenberg"
+      },
+      "publishedAt": "2026-12-07T14:22:22.000Z",
+      "metrics": {
+        "likes": 1155,
+        "reposts": 75,
+        "replies": 147,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 173910
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "agent-memory-files-guide",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/gregisenberg/status/2129944612173398437",
+      "facts": [
+        "The post quotes his earlier guide post: https://x.com/gregisenberg/status/2128546860163879229"
+      ]
+    },
+    {
+      "id": "claude-blender-ai-video-mattshumer",
+      "lens": "practical",
+      "summary": "Matt Shumer asked Claude Fable 5.2 to build a 3D fight scene inspired by Pacific Rim in Blender, then animate it with Higgsfield HappyWan. He says the 45-second scene cost $2.25, five cents a second.",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2129971500069376493",
+        "type": "x",
+        "handle": "mattshumer_"
+      },
+      "publishedAt": "2026-12-07T16:09:13.000Z",
+      "metrics": {
+        "likes": 258,
+        "reposts": 43,
+        "replies": 45,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 21689
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "claude-blender-ai-video",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/mattshumer_/status/2129971500069376493",
+      "facts": [
+        "Demo video attached to the post."
+      ],
+      "related": [
+        {
+          "name": "Higgsfield post",
+          "url": "https://x.com/higgsfield/status/2129964158141775933"
+        }
+      ]
+    },
+    {
+      "id": "vercel-mcp-observability-rauchg",
+      "lens": "practical",
+      "summary": "Guillermo Rauch: MCP servers now have built-in Observability on Vercel. He calls MCP \"arguably the internet's final protocol\".",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2129947833294061975",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-07T14:35:10.000Z",
+      "metrics": {
+        "likes": 475,
+        "reposts": 14,
+        "replies": 106,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 28715
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "vercel-mcp-observability",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/rauchg/status/2129947833294061975"
+    },
+    {
+      "id": "software-factory-yuchenj-uw",
+      "lens": "practical",
+      "summary": "Yuchen Jin argues 'Software Factory' is a useful design philosophy, citing StrongDM's definition: code must not be written by humans and code must not be reviewed by humans. He says it is not the same as multi-agent orchestration or agent swarms.",
+      "source": {
+        "name": "@Yuchenj_UW on X",
+        "url": "https://x.com/Yuchenj_UW/status/2129803164014764294",
+        "type": "x",
+        "handle": "Yuchenj_UW"
+      },
+      "publishedAt": "2026-12-07T05:00:18.000Z",
+      "metrics": {
+        "likes": 332,
+        "reposts": 26,
+        "replies": 92,
+        "capturedAt": "2026-12-07T17:27:00.000Z",
+        "views": 35141
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "software-factory",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/Yuchenj_UW/status/2129803164014764294"
+    },
+    {
+      "id": "langchain-agentic-advent-langchain",
+      "lens": "practical",
+      "summary": "LangChain started Agentic Advent Week: session 1 covers agent runtime (build and deploy an agent), Day 2 covers tracing it live. Attending all 3 sessions gives a code to take the LangChain Certified Agent Engineer exam for free.",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2129970661170749541",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "publishedAt": "2026-12-07T16:05:53.000Z",
+      "metrics": {
+        "likes": 14,
+        "reposts": 4,
+        "replies": 1,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 2382
+      },
+      "care": 2,
+      "proof": 3,
+      "topic": "langchain-agentic-advent",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/LangChain/status/2129970661170749541",
+      "related": [
+        {
+          "name": "Agent Runtime 101 webinar",
+          "url": "https://events.langchain.com/webinar/agent-runtime-101-langchain-academy/"
+        }
+      ]
+    },
+    {
+      "id": "hoopsalytics-claude-code-lenny",
+      "lens": "practical",
+      "summary": "Lenny's How I AI episode: Hoopsalytics co-founders Bill Dettering and Mike Murphy, two basketball coaches, show how they built an AI assistant coach with Claude Code that turns box scores into game summaries, lineup recommendations and shooting reports.",
+      "source": {
+        "name": "Lenny Rachitsky",
+        "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-07T13:02:54.000Z",
+      "care": 3,
+      "proof": 3,
+      "topic": "hoopsalytics-claude-code",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "skill-compilation-arxiv",
+      "lens": "practical",
+      "summary": "arXiv paper 'Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?' notes the prevailing practice is to retrieve and orchestrate skills on the fly per task; when an agent repeatedly solves the same task type, recompiling skills each time adds LLM calls and latency and discards memory from earlier executions.",
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.07398",
+        "type": "arxiv"
+      },
+      "publishedAt": "2026-12-04T12:45:17.000Z",
+      "care": 3,
+      "proof": 3,
+      "topic": "skill-compilation",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "pachocki-stopping-point-mittr",
+      "lens": "broad",
+      "summary": "MIT Technology Review interview: OpenAI chief scientist Jakub Pachocki says \"We must establish a stopping point.\" He proposes labs compare progress using perplexity, a proprietary measure, rather than standard benchmarks, to enforce any future commitments to slow down; he says he is most concerned about an AI arms race.",
+      "facts": [
+        "Quote: \"The scenario I am most concerned about is that we will enter an arms race on AI.\"",
+        "Pachocki says this year's leaps in math are a sign of what's to come, with big changes in how AI is built possibly within months."
+      ],
+      "source": {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "care": 4,
+      "proof": 4,
+      "topic": "ai-slowdown-pachocki",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+    },
+    {
+      "id": "vercel-deployment-growth-rauchg",
+      "lens": "broad",
+      "summary": "Guillermo Rauch: every 3 months, Vercel is adding more deployments than the first 10 years of its existence combined.",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2129983256737259716",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-07T16:55:56.000Z",
+      "metrics": {
+        "likes": 201,
+        "reposts": 7,
+        "replies": 39,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 8418
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "vercel-deployment-growth",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/rauchg/status/2129983256737259716"
+    },
+    {
+      "id": "innovators-dilemma-ai-a16z",
+      "lens": "broad",
+      "summary": "a16z on The Innovator's Dilemma turning 30 next May: AI is bringing the book back into the discourse; its core idea is that new players win by serving the low end of a market with something cheaper that's just good enough while incumbents build for their most demanding customers.",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2129961690368553024",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-07T15:30:14.000Z",
+      "metrics": {
+        "likes": 138,
+        "reposts": 24,
+        "replies": 14,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 17611
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "innovators-dilemma-ai",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/a16z/status/2129961690368553024"
+    },
+    {
+      "id": "anthropic-policy-backlash-beffjezos",
+      "lens": "broad",
+      "summary": "Beff Jezos: \"Anthropic's primary goal is now regulatory capture rather than serving customers the best models they have\". ThePrimeagen posted the same day: \"Dario is a very dangerous, significant more dangerous than Claude\". Opinion posts, no new facts.",
+      "source": {
+        "name": "@beffjezos on X",
+        "url": "https://x.com/beffjezos/status/2129965819975409987",
+        "type": "x",
+        "handle": "beffjezos"
+      },
+      "publishedAt": "2026-12-07T15:46:38.000Z",
+      "metrics": {
+        "likes": 371,
+        "reposts": 34,
+        "replies": 29,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 6781
+      },
+      "care": 3,
+      "proof": 1,
+      "topic": "anthropic-policy-backlash",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/beffjezos/status/2129965819975409987",
+      "related": [
+        {
+          "name": "@ThePrimeagen on X",
+          "url": "https://x.com/ThePrimeagen/status/2129967497470480576"
+        }
+      ]
+    },
+    {
+      "id": "apple-agent-app-store-verge",
+      "lens": "broad",
+      "summary": "The Verge, citing Bloomberg's Mark Gurman: Apple might bundle apps with their own AI agents that Siri could hook into, rather than only a separate App Store section for agent extensions. Gurman calls it a 'legacy approach to software'.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "care": 3,
+      "proof": 3,
+      "topic": "apple-agent-app-store",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "youtube-ai-music-verge",
+      "lens": "broad",
+      "summary": "The Verge: YouTube is demonetizing AI-generated music across its platforms, after Tidal and Deezer took steps to remove most fully AI-generated music.",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "care": 2,
+      "proof": 3,
+      "topic": "youtube-ai-music",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "open-models-math-hn",
+      "lens": "broad",
+      "summary": "Tencent Hy curated 140 unsolved open math problems as a benchmark and evaluated GPT-6.1 Sol, GPT-5.6 Sol, Hy4, Kimi K3.1 Pro, DeepSeek V4.1 Flash, Qwen4-Max and GLM-5.4. It says GPT-6.1 Sol led by a wide margin on pass@1 at $1.55 per run; GPT-5.6 Sol, Kimi K3.1 Pro, Hy4 and DeepSeek V4.1 Flash traced roughly one cost-performance curve.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50784883"
+        }
+      ],
+      "publishedAt": "2026-12-06T16:04:41.000Z",
+      "metrics": {
+        "points": 960,
+        "replies": 336,
+        "capturedAt": "2026-12-07T17:26:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "open-models-math",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "openai-ad-run-rate-hn",
+      "lens": "broad",
+      "summary": "HN front page: a post claims OpenAI's CFO revealed the '$3B ad run rate' figure was annualized off one day. Source is an X post, not a primary filing.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50784182"
+        }
+      ],
+      "publishedAt": "2026-12-06T14:46:23.000Z",
+      "metrics": {
+        "points": 358,
+        "replies": 198,
+        "capturedAt": "2026-12-07T17:26:00.000Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "openai-ad-run-rate",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "software-free-as-money-hn",
+      "lens": "broad",
+      "summary": "Mat Duggan essay 'So all software is free as in money now?' reached the HN front page.",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50792816"
+        }
+      ],
+      "publishedAt": "2026-12-07T08:43:46.000Z",
+      "metrics": {
+        "points": 287,
+        "replies": 244,
+        "capturedAt": "2026-12-07T17:26:00.000Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "software-free-as-money",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "stratechery-encryption-nsa",
+      "lens": "broad",
+      "summary": "Stratechery daily update 'Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization': a cryptography primer, what is and isn't known about recent breakthroughs, and how the NSA's privileged position is changing.",
+      "source": {
+        "name": "Stratechery",
+        "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-07T11:00:00.000Z",
+      "care": 3,
+      "proof": 3,
+      "topic": "nsa-ai-cryptography",
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "ai-theorem-proving-amasad",
+      "lens": "broad",
+      "summary": "Amjad Masad: in 1956, the year AI was established as a field, the first major application was an automated theorem prover; Bertrand Russell predicted \"everything in deductive logic can be done by a machine.\" \"It only took 70 years.\"",
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2129955003079250084",
+        "type": "x",
+        "handle": "amasad"
+      },
+      "publishedAt": "2026-12-07T15:03:40.000Z",
+      "metrics": {
+        "likes": 198,
+        "reposts": 24,
+        "replies": 44,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 11832
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "ai-theorem-proving",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/amasad/status/2129955003079250084",
+      "related": [
+        {
+          "name": "HN: Anonymous Lean proof of resolution of singularities",
+          "url": "https://news.ycombinator.com/item?id=50790089"
+        }
+      ]
+    },
+    {
+      "id": "machine-cannot-love-naval",
+      "lens": "frontier-capital",
+      "summary": "Naval: \"A machine cannot be God because a machine can not love.\"",
+      "source": {
+        "name": "@naval on X",
+        "url": "https://x.com/naval/status/2129958930612637982",
+        "type": "x",
+        "handle": "naval"
+      },
+      "publishedAt": "2026-12-07T15:19:16.000Z",
+      "metrics": {
+        "likes": 6956,
+        "reposts": 686,
+        "replies": 808,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 249324
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "machine-cannot-love",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/naval/status/2129958930612637982"
+    },
+    {
+      "id": "principles-machine-raydalio",
+      "lens": "frontier-capital",
+      "summary": "Ray Dalio #principleoftheday: the way you operate to achieve your goals is your 'machine', made of a design (the things that have to get done) and the people who do them.",
+      "source": {
+        "name": "@RayDalio on X",
+        "url": "https://x.com/RayDalio/status/2129980171134644706",
+        "type": "x",
+        "handle": "RayDalio"
+      },
+      "publishedAt": "2026-12-07T16:43:40.000Z",
+      "metrics": {
+        "likes": 69,
+        "reposts": 7,
+        "replies": 8,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 20357
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "principles-machine",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/RayDalio/status/2129980171134644706"
+    },
+    {
+      "id": "rea-skill-3d-app-mengto",
+      "lens": "design",
+      "summary": "Meng To built a 3D Mac app with the REA skill, Monid APIs and Opus 5.5, connected to real home devices (HomePod, TV, air quality, AC, lights) and controlling them in a three.js environment. He describes REA as a skill that lets an agent reverse engineer anything.",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2129965741890003133",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-07T15:46:20.000Z",
+      "metrics": {
+        "likes": 42,
+        "reposts": 5,
+        "replies": 9,
+        "capturedAt": "2026-12-07T17:26:00.000Z",
+        "views": 3750
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "rea-skill-3d-app",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/MengTo/status/2129965741890003133"
+    }
+  ]
+}
