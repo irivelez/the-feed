@@ -1,125 +1,133 @@
 {
   "schemaVersion": "1.0",
-  "id": "2026-12-03",
-  "publishedAt": "2026-12-04T00:13:07Z",
+  "id": "2026-12-07",
+  "publishedAt": "2026-12-07T12:12:01Z",
   "window": {
-    "from": "2026-11-27",
-    "to": "2026-12-03"
+    "from": "2026-12-01",
+    "to": "2026-12-07"
   },
-  "headline": "Agents move inside your walls just as encryption starts to age",
-  "summary": "Two clocks started this week, and both run through your security team. Claude and OpenAI models can now run in customers' own data centers through AWS AI Factories, and Anthropic's new Terraform provider lets teams manage Claude agents as code. In the same days, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed a fast move to post-quantum encryption, and Cloudflare's Prince called the move urgent. Attackers already run agents too: Perplexity says one spent two weeks trying to steal its Bedrock credentials. Meanwhile capable models keep getting cheaper, and about 70% of Perplexity's external tokens now go to agents. This quarter, decide where your agents run, guard their keys like payment credentials, and ask for a post-quantum readiness check of your public sites.",
+  "headline": "AI found cracks in the locks, and the rule-makers noticed",
+  "summary": "The encryption story stopped being a forecast this week. OpenAI and Anthropic said unreleased models found weaknesses in internet cryptography and moved their own post-quantum migration to the first half of 2027, and Reuters reports the NSA is weighing limits on AI-powered cryptography work. Rules for the models are firming up too: Amodei says Anthropic will back mandatory testing and auditing, embedded evaluators and a waiting period. Meanwhile work is moving to fleets: Altman calls agent swarms a new way to scale, Perplexity Teammates passed 1M automations in a month, and agent-assisted Black Friday spend rose 95% week over week. The compute bill is real, with US data center capacity heading from 65 GW to 115 GW while Musk calls cluster rents eye-wateringly high. This month, get a dated post-quantum plan from your security team, and pick the few problems worth a fleet of agents.",
   "threads": [
     {
-      "title": "The frontier moves in-house",
-      "line": "Top models now run in your own data center and agents ship as code, so security review stops being the reason to wait.",
+      "title": "The locks are aging faster",
+      "line": "Labs, Vercel and the NSA now treat AI code breaking as near-term, so post-quantum work needs a date.",
       "evidence": [
         {
-          "briefId": "2026-12-03-0700",
-          "itemId": "claude-on-prem-aws-ai-factories"
+          "briefId": "2026-12-06-0700",
+          "itemId": "anthropic-openai-crypto-weaknesses"
         },
         {
-          "briefId": "2026-12-02-1900",
-          "itemId": "openai-models-aws-ai-factories"
+          "briefId": "2026-12-05-1300",
+          "itemId": "openai-anthropic-joint-cryptography-statement"
         },
         {
-          "briefId": "2026-12-02-1300",
-          "itemId": "claude-managed-agents-bedrock"
+          "briefId": "2026-12-07-0700",
+          "itemId": "nsa-ai-cryptography-limits"
         },
         {
-          "briefId": "2026-12-03-1900",
-          "itemId": "anthropic-terraform-provider"
+          "briefId": "2026-12-04-1900",
+          "itemId": "vercel-p384-pq-certs"
+        },
+        {
+          "briefId": "2026-12-06-1300",
+          "itemId": "vitalik-bn254-78-bits"
+        },
+        {
+          "briefId": "2026-12-04-1300",
+          "itemId": "ai-cryptography-rumor-amasad"
         }
       ]
     },
     {
-      "title": "The encryption clock",
-      "line": "Eight rivals agree post-quantum upgrades should start now; the cost of waiting falls on whoever still runs old crypto.",
+      "title": "Brakes in writing",
+      "line": "Labs are publishing how they test and pace models, and Anthropic says it will back binding audits.",
       "evidence": [
         {
-          "briefId": "2026-12-03-0700",
-          "itemId": "pq-crypto-joint-statement"
+          "briefId": "2026-12-07-0700",
+          "itemId": "amodei-anthropic-five-guardrails"
         },
         {
-          "briefId": "2026-12-03-0700",
-          "itemId": "eastdakota-post-quantum-urgent"
+          "briefId": "2026-12-04-0700",
+          "itemId": "openai-how-we-measure-alignment"
         },
         {
-          "briefId": "2026-12-03-1900",
-          "itemId": "rauchg-post-quantum-field-guide"
-        },
-        {
-          "briefId": "2026-12-03-0700",
-          "itemId": "vitalik-open-science-crypto"
-        },
-        {
-          "briefId": "2026-11-30-1900",
-          "itemId": "anthropic-lattice-cryptography-papers"
+          "briefId": "2026-12-04-1900",
+          "itemId": "anthropic-pretraining-loss-kaplan"
         }
       ]
     },
     {
-      "title": "Agents on both sides",
-      "line": "Attackers run agents for weeks at a time; defenders answer with agents that review code and check each other.",
+      "title": "Work moves to fleets",
+      "line": "Agents run by the hundreds, shop for customers and pass a million automations; big tasks become fleets.",
       "evidence": [
         {
-          "briefId": "2026-12-02-1900",
-          "itemId": "perplexity-agent-attack-bedrock"
+          "briefId": "2026-12-06-1900",
+          "itemId": "altman-agent-swarms-scaling"
         },
         {
-          "briefId": "2026-11-30-1900",
-          "itemId": "claude-security-github-action"
+          "briefId": "2026-12-06-0700",
+          "itemId": "perplexity-teammates-1m-automations"
         },
         {
-          "briefId": "2026-12-02-0700",
-          "itemId": "spawn-agent-identities-review"
+          "briefId": "2026-12-05-1900",
+          "itemId": "a16z-agentic-shopping-black-friday"
         },
         {
-          "briefId": "2026-12-03-1900",
-          "itemId": "hermes-openshell-sandbox"
+          "briefId": "2026-12-05-1900",
+          "itemId": "kunchenguid-178-agents-one-mac-mini"
+        },
+        {
+          "briefId": "2026-12-05-0700",
+          "itemId": "garrytan-80m-arr-agentmaxxing"
         }
       ]
     },
     {
-      "title": "Intelligence gets cheaper",
-      "line": "Open weights, routing and small tuned models push prices down. Staying portable now pays more than staying loyal.",
+      "title": "Compute gets a price tag",
+      "line": "Capacity is nearly doubling, yet rents, wages and power politics rise, so compute choices become budget choices.",
       "evidence": [
         {
-          "briefId": "2026-12-02-1300",
-          "itemId": "amazon-ergo-open-weights"
+          "briefId": "2026-12-05-1900",
+          "itemId": "a16z-us-data-center-capacity-115gw"
         },
         {
-          "briefId": "2026-12-02-1900",
-          "itemId": "langchain-finetuned-glm-chat-langchain"
+          "briefId": "2026-12-06-1900",
+          "itemId": "musk-gpu-cluster-rents"
         },
         {
-          "briefId": "2026-12-01-1300",
-          "itemId": "rauchg-gemini-gateway-spend-share"
+          "briefId": "2026-12-05-1300",
+          "itemId": "a16z-midterms-data-centers-earnings-calls"
         },
         {
-          "briefId": "2026-12-03-1300",
-          "itemId": "perplexity-ergo-orchestrator"
+          "briefId": "2026-12-05-1900",
+          "itemId": "a16z-data-center-wages-6pct"
         }
       ]
     },
     {
-      "title": "Answers are the old interface",
-      "line": "Agent work, not chat, takes most of the tokens, and small AI-heavy teams are outrunning the organizations around them.",
+      "title": "Switching is cheap now",
+      "line": "Gemini Neon took share in weeks and open models keep improving, so keep your stack able to switch.",
       "evidence": [
         {
-          "briefId": "2026-11-29-1300",
-          "itemId": "aravs-perplexity-70pct-agent-tokens"
+          "briefId": "2026-12-05-0700",
+          "itemId": "sundar-gemini-4-neon-100t-tokens"
         },
         {
-          "briefId": "2026-12-01-0700",
-          "itemId": "perplexity-141-agent-hours"
+          "briefId": "2026-12-04-0700",
+          "itemId": "perplexity-gemini-4-neon-tokens"
         },
         {
-          "briefId": "2026-12-01-1900",
-          "itemId": "mollick-organizational-ai-gap"
+          "briefId": "2026-12-07-0700",
+          "itemId": "local-models-good-enough"
         },
         {
-          "briefId": "2026-12-03-1900",
-          "itemId": "perplexity-computer-spells-game"
+          "briefId": "2026-12-06-1300",
+          "itemId": "tencent-hymath-65-problems"
+        },
+        {
+          "briefId": "2026-12-04-0700",
+          "itemId": "hn-qwen4-35b-a3b"
         }
       ]
     }

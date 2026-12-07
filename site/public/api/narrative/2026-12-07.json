@@ -1,0 +1,135 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-07",
+  "publishedAt": "2026-12-07T12:12:01Z",
+  "window": {
+    "from": "2026-12-01",
+    "to": "2026-12-07"
+  },
+  "headline": "AI found cracks in the locks, and the rule-makers noticed",
+  "summary": "The encryption story stopped being a forecast this week. OpenAI and Anthropic said unreleased models found weaknesses in internet cryptography and moved their own post-quantum migration to the first half of 2027, and Reuters reports the NSA is weighing limits on AI-powered cryptography work. Rules for the models are firming up too: Amodei says Anthropic will back mandatory testing and auditing, embedded evaluators and a waiting period. Meanwhile work is moving to fleets: Altman calls agent swarms a new way to scale, Perplexity Teammates passed 1M automations in a month, and agent-assisted Black Friday spend rose 95% week over week. The compute bill is real, with US data center capacity heading from 65 GW to 115 GW while Musk calls cluster rents eye-wateringly high. This month, get a dated post-quantum plan from your security team, and pick the few problems worth a fleet of agents.",
+  "threads": [
+    {
+      "title": "The locks are aging faster",
+      "line": "Labs, Vercel and the NSA now treat AI code breaking as near-term, so post-quantum work needs a date.",
+      "evidence": [
+        {
+          "briefId": "2026-12-06-0700",
+          "itemId": "anthropic-openai-crypto-weaknesses"
+        },
+        {
+          "briefId": "2026-12-05-1300",
+          "itemId": "openai-anthropic-joint-cryptography-statement"
+        },
+        {
+          "briefId": "2026-12-07-0700",
+          "itemId": "nsa-ai-cryptography-limits"
+        },
+        {
+          "briefId": "2026-12-04-1900",
+          "itemId": "vercel-p384-pq-certs"
+        },
+        {
+          "briefId": "2026-12-06-1300",
+          "itemId": "vitalik-bn254-78-bits"
+        },
+        {
+          "briefId": "2026-12-04-1300",
+          "itemId": "ai-cryptography-rumor-amasad"
+        }
+      ]
+    },
+    {
+      "title": "Brakes in writing",
+      "line": "Labs are publishing how they test and pace models, and Anthropic says it will back binding audits.",
+      "evidence": [
+        {
+          "briefId": "2026-12-07-0700",
+          "itemId": "amodei-anthropic-five-guardrails"
+        },
+        {
+          "briefId": "2026-12-04-0700",
+          "itemId": "openai-how-we-measure-alignment"
+        },
+        {
+          "briefId": "2026-12-04-1900",
+          "itemId": "anthropic-pretraining-loss-kaplan"
+        }
+      ]
+    },
+    {
+      "title": "Work moves to fleets",
+      "line": "Agents run by the hundreds, shop for customers and pass a million automations; big tasks become fleets.",
+      "evidence": [
+        {
+          "briefId": "2026-12-06-1900",
+          "itemId": "altman-agent-swarms-scaling"
+        },
+        {
+          "briefId": "2026-12-06-0700",
+          "itemId": "perplexity-teammates-1m-automations"
+        },
+        {
+          "briefId": "2026-12-05-1900",
+          "itemId": "a16z-agentic-shopping-black-friday"
+        },
+        {
+          "briefId": "2026-12-05-1900",
+          "itemId": "kunchenguid-178-agents-one-mac-mini"
+        },
+        {
+          "briefId": "2026-12-05-0700",
+          "itemId": "garrytan-80m-arr-agentmaxxing"
+        }
+      ]
+    },
+    {
+      "title": "Compute gets a price tag",
+      "line": "Capacity is nearly doubling, yet rents, wages and power politics rise, so compute choices become budget choices.",
+      "evidence": [
+        {
+          "briefId": "2026-12-05-1900",
+          "itemId": "a16z-us-data-center-capacity-115gw"
+        },
+        {
+          "briefId": "2026-12-06-1900",
+          "itemId": "musk-gpu-cluster-rents"
+        },
+        {
+          "briefId": "2026-12-05-1300",
+          "itemId": "a16z-midterms-data-centers-earnings-calls"
+        },
+        {
+          "briefId": "2026-12-05-1900",
+          "itemId": "a16z-data-center-wages-6pct"
+        }
+      ]
+    },
+    {
+      "title": "Switching is cheap now",
+      "line": "Gemini Neon took share in weeks and open models keep improving, so keep your stack able to switch.",
+      "evidence": [
+        {
+          "briefId": "2026-12-05-0700",
+          "itemId": "sundar-gemini-4-neon-100t-tokens"
+        },
+        {
+          "briefId": "2026-12-04-0700",
+          "itemId": "perplexity-gemini-4-neon-tokens"
+        },
+        {
+          "briefId": "2026-12-07-0700",
+          "itemId": "local-models-good-enough"
+        },
+        {
+          "briefId": "2026-12-06-1300",
+          "itemId": "tencent-hymath-65-problems"
+        },
+        {
+          "briefId": "2026-12-04-0700",
+          "itemId": "hn-qwen4-35b-a3b"
+        }
+      ]
+    }
+  ]
+}
