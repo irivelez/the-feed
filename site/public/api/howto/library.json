@@ -1,7 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-07T12:11:15Z",
+  "updatedAt": "2026-12-07T18:09:28Z",
   "howtos": [
+    {
+      "id": "gregisenberg-agent-memory-files-interview",
+      "dedupeKey": "agent-interview-build-memory-files-skill-eval",
+      "title": "Let an agent interview you to build memory",
+      "what": "One prompt makes an agent ask you questions, then build memory files, a first skill and a small eval.",
+      "kind": "prompt",
+      "copy": [
+        "Read this guide. Ask me 25 questions, build my 7 memory files, my first skill & an eval with 10 test cases. Go 1 step at a time & wait for my answer"
+      ],
+      "whenToUse": "When setting up a new personal agent and you want durable memory and tests from the start.",
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2129944612173398437"
+      },
+      "author": {
+        "name": "Greg Isenberg",
+        "handle": "gregisenberg"
+      },
+      "tags": [
+        "agent-memory",
+        "skills",
+        "evals"
+      ],
+      "quality": 3,
+      "verbatim": true,
+      "briefItem": {
+        "briefId": "2026-12-07-1300",
+        "itemId": "agent-memory-files-guide-gregisenberg"
+      },
+      "addedAt": "2026-12-07T18:09:28Z"
+    },
     {
       "id": "huntley-one-context-window-per-task",
       "dedupeKey": "one-context-window-per-task-trust-compaction",

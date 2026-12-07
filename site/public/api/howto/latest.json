@@ -1,39 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-07T12:11:15Z",
-  "runId": "2026-12-07-0700",
+  "runId": "2026-12-07-1300",
   "howtos": [
     {
-      "id": "huntley-one-context-window-per-task",
-      "dedupeKey": "one-context-window-per-task-trust-compaction",
-      "title": "Use one context window per task and let compaction work",
-      "what": "Keep each agent task in its own context window and rely on compaction instead of avoiding long sessions.",
-      "kind": "steps",
+      "id": "gregisenberg-agent-memory-files-interview",
+      "dedupeKey": "agent-interview-build-memory-files-skill-eval",
+      "title": "Let an agent interview you to build memory",
+      "what": "One prompt makes an agent ask you questions, then build memory files, a first skill and a small eval.",
+      "kind": "prompt",
       "copy": [
-        "Use one context window per task.",
-        "Don’t be reckless with allocations.",
-        "Instead enjoy compaction."
+        "Read this guide. Ask me 25 questions, build my 7 memory files, my first skill & an eval with 10 test cases. Go 1 step at a time & wait for my answer"
       ],
-      "whenToUse": "When you plan long coding-agent sessions and wonder whether to split or restart them.",
+      "whenToUse": "When setting up a new personal agent and you want durable memory and tests from the start.",
       "source": {
-        "name": "@GeoffreyHuntley on X",
-        "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402"
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2129944612173398437"
       },
       "author": {
-        "name": "Geoffrey Huntley",
-        "handle": "GeoffreyHuntley"
+        "name": "Greg Isenberg",
+        "handle": "gregisenberg"
       },
       "tags": [
-        "coding-agents",
-        "context"
+        "agent-memory",
+        "skills",
+        "evals"
       ],
       "quality": 3,
       "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-07-0700",
-        "itemId": "huntley-one-context-per-task"
+        "briefId": "2026-12-07-1300",
+        "itemId": "agent-memory-files-guide-gregisenberg"
       },
-      "addedAt": "2026-12-07T12:11:15Z"
+      "addedAt": "2026-12-07T18:09:28Z"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07T18:09:28Z"
 }
