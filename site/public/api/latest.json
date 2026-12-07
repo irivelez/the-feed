@@ -1,338 +1,269 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-06-1300",
+  "id": "2026-12-06-1900",
   "date": "2026-12-06",
-  "publishedAt": "2026-12-06T18:06:40Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-07T00:07:59Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "tencent-hymath-65-problems",
-      "headline": "Tencent says open-weight models solved 65 unsolved math problems",
-      "whyItMatters": "If the claim holds, advanced reasoning no longer requires closed models."
+      "itemId": "altman-agent-swarms-scaling",
+      "headline": "Altman calls agent swarms a new vector of scaling laws",
+      "whyItMatters": "More compute on one problem now pays off, so choose which problems deserve it."
     },
     {
-      "itemId": "a16z-altman-eve-of-singularity",
-      "headline": "Altman says we are on the eve of the singularity",
-      "whyItMatters": "He says traditional pricing is breaking down, so long-range plans need new assumptions."
+      "itemId": "rauchg-everywhere-agents-board",
+      "headline": "Rauch says agents should run anywhere, local or cloud",
+      "whyItMatters": "Choose agent tools that work across models and runtimes to keep your options open."
     },
     {
-      "itemId": "microsoft-mai-transcribe-2-5",
-      "headline": "Microsoft AI ships MAI Transcribe 2.5 for speech recognition",
-      "whyItMatters": "Microsoft now has its own speech model, so revisit your transcription vendor choices."
+      "itemId": "simonw-datasette-apps",
+      "headline": "Datasette Apps lets people build data tools inside Datasette",
+      "whyItMatters": "Small internal tools on your own data are getting cheaper to build and share."
     }
   ],
   "items": [
     {
-      "id": "a16z-altman-eve-of-singularity",
-      "title": "Altman says San Francisco is right about the eve of singularity",
-      "takeaway": "In an a16z conversation, Altman says it is hard to keep pricing things the traditional way.",
-      "soWhat": "Stress-test long-range plans that assume AI progress will follow past patterns.",
+      "id": "musk-gpu-cluster-rents",
+      "title": "Musk says rents for large GPU clusters are eye-wateringly high",
+      "takeaway": "Musk says large, well-networked GPU clusters are valuable and the rental prices offered are very high.",
+      "soWhat": "Budget for scarce, costly compute before you plan large AI workloads.",
       "lens": "broad",
       "momentum": "new",
       "importance": 6,
-      "publishedAt": "2026-12-06T17:05:19Z",
+      "publishedAt": "2026-12-06T23:24:51Z",
+      "source": {
+        "name": "@elonmusk on X",
+        "url": "https://x.com/elonmusk/status/2129718744012218491"
+      },
+      "image": {
+        "src": "/img/musk-gpu-cluster-rents.jpg",
+        "alt": "Image from @elonmusk on X"
+      },
+      "heat": {
+        "score": 13,
+        "level": "none",
+        "metric": "265k views"
+      }
+    },
+    {
+      "id": "swyx-ai-systems-engineering",
+      "title": "swyx makes the case for AI systems engineering",
+      "takeaway": "swyx argues AI engineering needs seriousness, pushing back on claims that taste is the bottleneck.",
+      "soWhat": "Staff AI work with engineering rigor, not only taste and demos.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-06T23:10:58Z",
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2129715248546422991"
+      },
+      "image": {
+        "src": "/img/swyx-ai-systems-engineering.jpg",
+        "alt": "Image from @swyx on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "1k views"
+      }
+    },
+    {
+      "id": "simonw-datasette-apps",
+      "title": "Simon Willison demos Datasette Apps, like Claude Artifacts for data",
+      "takeaway": "Users build HTML and JavaScript apps inside Datasette that query their own data.",
+      "soWhat": "Teams can turn internal data into small working tools without a separate app build.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-06T21:58:28Z",
+      "source": {
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2129697003789779187"
+      },
+      "image": {
+        "src": "/img/simonw-datasette-apps.jpg",
+        "alt": "Image from @simonw on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "8k views"
+      }
+    },
+    {
+      "id": "rauchg-everywhere-agents-board",
+      "title": "Rauch: local versus remote agents is a false dichotomy",
+      "takeaway": "Vercel Board coordinates agents across local, cloud and hybrid setups, any harness or model, with your own subscriptions.",
+      "soWhat": "Pick agent tooling that avoids lock-in to one model, vendor or place to run.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-06T20:57:13Z",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2129681590657888542"
+      },
+      "image": {
+        "src": "/img/rauchg-everywhere-agents-board.jpg",
+        "alt": "Profile image of @rauchg"
+      },
+      "heat": {
+        "score": 9,
+        "level": "none",
+        "metric": "22k views"
+      }
+    },
+    {
+      "id": "altman-agent-swarms-scaling",
+      "title": "Altman: agent swarms are a new way to scale AI",
+      "takeaway": "In an a16z clip, Altman says swarms let teams put far more compute on a valuable problem productively.",
+      "soWhat": "Your hardest problems may now be worth far more compute, so pick them deliberately.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-06T20:50:12Z",
       "source": {
         "name": "@a16z on X",
-        "url": "https://x.com/a16z/status/2129623233410568292"
+        "url": "https://x.com/a16z/status/2129679824444887298"
       },
-      "related": [
-        {
-          "name": "Full conversation (@a16z on X)",
-          "url": "https://x.com/a16z/status/2129610622551638385"
-        }
-      ],
       "image": {
-        "src": "/img/a16z-altman-eve-of-singularity.jpg",
+        "src": "/img/altman-agent-swarms-scaling.jpg",
         "alt": "Image from @a16z on X"
       },
       "heat": {
-        "score": 0,
+        "score": 5,
         "level": "none",
-        "metric": "5k views"
+        "metric": "20k views"
       }
     },
     {
-      "id": "vitalik-bn254-78-bits",
-      "title": "Vitalik: bn254 cryptography is down to about 78 bits of security",
-      "takeaway": "He says that holds even without new attacks, which is why the shift to bls12-381 began.",
-      "soWhat": "Ask which curves your blockchain or zero-knowledge vendors rely on and when they migrate.",
-      "lens": "frontier-capital",
+      "id": "nikitabier-ai-cleanup-market",
+      "title": "Nikita Bier: cleaning up AI's mess will be a huge market",
+      "takeaway": "Bier says the market to clean up the mess AI leaves will be nearly as big as the AI market.",
+      "soWhat": "Budget for review, fixes and governance of AI output, not just generation.",
+      "lens": "broad",
       "momentum": "building",
       "importance": 5,
-      "publishedAt": "2026-12-06T16:50:47Z",
+      "publishedAt": "2026-12-06T20:03:06Z",
       "source": {
-        "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2129619575419617493"
+        "name": "@nikitabier on X",
+        "url": "https://x.com/nikitabier/status/2129667973866512665"
       },
       "image": {
-        "src": "/img/vitalik-bn254-78-bits.jpg",
-        "alt": "Profile image of @VitalikButerin"
+        "src": "/img/nikitabier-ai-cleanup-market.jpg",
+        "alt": "Profile image of @nikitabier"
       },
       "heat": {
-        "score": 20,
+        "score": 28,
         "level": "none",
-        "metric": "108k views"
+        "metric": "231k views"
       }
     },
     {
-      "id": "alexfinn-google-ai-ultra-value",
-      "title": "Alex Finn: Google's $99 AI Ultra plan is hard to beat",
-      "takeaway": "His list: the Neon model, YouTube Premium, 20TB storage and cloud GPU usage.",
-      "soWhat": "Compare bundled AI plans by total value, not model access alone, when choosing team subscriptions.",
-      "lens": "practical",
-      "momentum": "shift",
-      "importance": 3,
-      "publishedAt": "2026-12-06T16:15:29Z",
-      "source": {
-        "name": "@AlexFinn on X",
-        "url": "https://x.com/AlexFinn/status/2129610691124584753"
-      },
-      "image": {
-        "src": "/img/alexfinn-google-ai-ultra-value.jpg",
-        "alt": "Profile image of @AlexFinn"
-      },
-      "heat": {
-        "score": 12,
-        "level": "none",
-        "metric": "30k views"
-      }
-    },
-    {
-      "id": "untangle-grace-legal-agent",
-      "title": "Ryan Carson: legal agent Grace closes law firms on the demo call",
-      "takeaway": "He says two family law firms signed last week with no follow-up, and attorney messages are growing (self-reported).",
-      "soWhat": "Narrow agents for one profession are selling fast, so look for one built for your core workflow.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-06T16:05:57Z",
-      "source": {
-        "name": "@ryancarson on X",
-        "url": "https://x.com/ryancarson/status/2129608292355682773"
-      },
-      "image": {
-        "src": "/img/untangle-grace-legal-agent.jpg",
-        "alt": "Image from @ryancarson on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "3k views"
-      }
-    },
-    {
-      "id": "tencent-hymath-65-problems",
-      "title": "Tencent says open-weight models solved 65 unsolved math problems",
-      "takeaway": "Tencent's HyMath research released the solution traces; it drew 289 points on Hacker News.",
-      "soWhat": "If the claim holds, frontier-level reasoning no longer requires closed models, which changes vendor choices.",
+      "id": "sama-chatgpt-finds-savings",
+      "title": "Altman: ChatGPT can find savings worth more than its cost",
+      "takeaway": "Altman suggests asking ChatGPT Plus to cancel unused subscriptions, find eligible refunds and lower rates.",
+      "soWhat": "Agents that hunt for savings put recurring fees and idle subscriptions under pressure.",
       "lens": "broad",
-      "momentum": "new",
-      "importance": 7,
-      "publishedAt": "2026-12-06T16:04:41Z",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-06T18:29:46Z",
       "source": {
-        "name": "Tencent HY Research",
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        "name": "@sama on X",
+        "url": "https://x.com/sama/status/2129644484980085159"
       },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50784883"
-        }
-      ],
       "image": {
-        "src": "/img/tencent-hymath-65-problems.jpg",
-        "alt": "Tencent HY Research: Tencent says open-weight models solved 65 unsolved math problems"
+        "src": "/img/sama-chatgpt-finds-savings.jpg",
+        "alt": "Profile image of @sama"
+      },
+      "heat": {
+        "score": 36,
+        "level": "none",
+        "metric": "1.3M views"
       }
     },
     {
-      "id": "tavicosta-mineral-resources-ai",
-      "title": "Tavi Costa: AI abundance makes good mineral assets more exceptional",
-      "takeaway": "He says a high-quality mineral resource simply cannot be replicated.",
-      "soWhat": "When intelligence gets cheap, scarce physical assets may hold value that software cannot copy.",
+      "id": "dalio-two-levels-discussion",
+      "title": "Dalio: discuss the case and the principle behind it",
+      "takeaway": "Dalio says to discuss both the case at hand and the principles for how the machine should work.",
+      "soWhat": "Fix the rule behind a bad decision, not only the decision itself.",
       "lens": "frontier-capital",
-      "momentum": "shift",
-      "importance": 4,
-      "publishedAt": "2026-12-06T15:46:46Z",
-      "source": {
-        "name": "@TaviCosta on X",
-        "url": "https://x.com/TaviCosta/status/2129603462078075152"
-      },
-      "image": {
-        "src": "/img/tavicosta-mineral-resources-ai.jpg",
-        "alt": "Image from @TaviCosta on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "10k views"
-      }
-    },
-    {
-      "id": "mengto-stepfun-step5-landing-pages",
-      "title": "Meng To built three landing pages with StepFun's Step 5",
-      "takeaway": "He calls the model insanely efficient and cheap and shares his reference collection.",
-      "soWhat": "Lower-cost models from newer labs now handle design work, so test them against incumbents.",
-      "lens": "design",
       "momentum": "building",
-      "importance": 3,
-      "publishedAt": "2026-12-06T14:34:48Z",
-      "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2129585351618605263"
-      },
-      "image": {
-        "src": "/img/mengto-stepfun-step5-landing-pages.jpg",
-        "alt": "Image from @MengTo on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "3k views"
-      }
-    },
-    {
-      "id": "emostaque-gemini-threat-anthropic",
-      "title": "Mostaque: Gemini is the biggest threat to Anthropic",
-      "takeaway": "He argues more alignment is misaligned to enterprises, while Neon gets on and helps.",
-      "soWhat": "Enterprise buyers may weigh how willingly a model helps, not just how carefully it refuses.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-12-06T12:34:58Z",
-      "source": {
-        "name": "@EMostaque on X",
-        "url": "https://x.com/EMostaque/status/2129555194782322689"
-      },
-      "image": {
-        "src": "/img/emostaque-gemini-threat-anthropic.jpg",
-        "alt": "Image from @EMostaque on X"
-      },
-      "heat": {
-        "score": 14,
-        "level": "none",
-        "metric": "26k views"
-      }
-    },
-    {
-      "id": "microsoft-mai-transcribe-2-5",
-      "title": "Microsoft AI releases MAI Transcribe 2.5 speech recognition model",
-      "takeaway": "Microsoft's own speech recognition model drew 356 points on Hacker News.",
-      "soWhat": "Microsoft is adding its own speech model, so compare it with your current transcription vendor.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-06T04:03:56Z",
-      "source": {
-        "name": "Microsoft AI",
-        "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
-      },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50780836"
-        }
-      ],
-      "image": {
-        "src": "/img/microsoft-mai-transcribe-2-5.jpg",
-        "alt": "Image from Microsoft AI"
-      }
-    },
-    {
-      "id": "bitter-lesson-agent-memory",
-      "title": "Essay applies the bitter lesson to agent memory design",
-      "takeaway": "The post 'The bitter lesson for agent memory' drew 465 points on Hacker News.",
-      "soWhat": "Builders are debating how agents should remember, a key choice before scaling agents in production.",
-      "lens": "practical",
-      "momentum": "new",
       "importance": 4,
-      "publishedAt": "2026-12-06T00:06:28Z",
+      "publishedAt": "2026-12-06T18:09:39Z",
       "source": {
-        "name": "hatchery.build",
-        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+        "name": "@RayDalio on X",
+        "url": "https://x.com/RayDalio/status/2129639419837612087"
       },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50779419"
-        }
-      ],
       "image": {
-        "src": "/img/bitter-lesson-agent-memory.jpg",
-        "alt": "Image from hatchery.build"
-      }
-    },
-    {
-      "id": "claude-100-dollar-drone",
-      "title": "A builder gave Claude a $100 drone and some instructions",
-      "takeaway": "The blog post drew 296 points on Hacker News.",
-      "soWhat": "Agents steering cheap hardware are now hobby projects, an early sign for physical automation.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 2,
-      "publishedAt": "2026-12-05T23:13:03Z",
-      "source": {
-        "name": "oleksgorpynich.com",
-        "url": "https://oleksgorpynich.com/blog/claude-drone"
+        "src": "/img/dalio-two-levels-discussion.jpg",
+        "alt": "Image from @RayDalio on X"
       },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50778976"
-        }
-      ],
-      "image": {
-        "src": "/img/claude-100-dollar-drone.jpg",
-        "alt": "oleksgorpynich.com: A builder gave Claude a $100 drone and some instructions"
+      "heat": {
+        "score": 5,
+        "level": "none",
+        "metric": "39k views"
       }
     }
   ],
   "voices": [
     {
       "handle": "@a16z (Sam Altman)",
-      "quote": "I think the SF crowd is right that we are on the eve of the singularity.",
-      "url": "https://x.com/a16z/status/2129623233410568292"
+      "quote": "We can now put way more compute at a valuable problem and do it productively.",
+      "url": "https://x.com/a16z/status/2129679824444887298"
     },
     {
-      "handle": "@TaviCosta",
-      "quote": "In a world of intelligence abundance, well-run resource businesses are truly exceptional. You simply cannot replicate a high-quality mineral resource.",
-      "url": "https://x.com/TaviCosta/status/2129603462078075152"
+      "handle": "@rauchg",
+      "quote": "Local vs remote agents is a false dichotomy. Everywhere agents.",
+      "url": "https://x.com/rauchg/status/2129681590657888542"
+    },
+    {
+      "handle": "@elonmusk",
+      "quote": "The prices we are being offered are eye-wateringly high.",
+      "url": "https://x.com/elonmusk/status/2129718744012218491"
+    },
+    {
+      "handle": "@nikitabier",
+      "quote": "The market to cleanup the mess left by AI will be nearly as big as the AI market.",
+      "url": "https://x.com/nikitabier/status/2129667973866512665"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/VitalikButerin/status/2129619575419617493",
-      "handle": "@VitalikButerin",
-      "text": "bn254 is down to about 78 bits of security even without new attacks, which is why the shift to bls12-381 began",
-      "metric": "1.3k likes",
-      "note": "It feeds this week's debate on weakening cryptography and which systems must migrate."
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "handle": "@sama",
+      "text": "With ChatGPT Plus, ask it to find savings: cancel unused subscriptions, eligible refunds, lower rates.",
+      "metric": "14.3k likes",
+      "note": "A concrete use case that pays for itself, pitched by OpenAI's CEO."
     },
     {
-      "url": "https://x.com/EMostaque/status/2129555194782322689",
-      "handle": "@EMostaque",
-      "text": "Gemini is the biggest threat to Anthropic; Neon happily gets on and helps",
-      "metric": "545 likes",
-      "note": "The rivalry for enterprise buyers now centers on helpfulness versus caution."
+      "url": "https://x.com/nikitabier/status/2129667973866512665",
+      "handle": "@nikitabier",
+      "text": "The market to cleanup the mess left by AI will be nearly as big as the AI market.",
+      "metric": "4.7k likes",
+      "note": "It names the hidden cost of fast AI adoption: messes someone must fix."
     },
     {
-      "url": "https://x.com/AlexFinn/status/2129610691124584753",
-      "handle": "@AlexFinn",
-      "text": "The $99 Google AI Ultra plan is hard to beat: Neon, YouTube Premium, 20TB storage, cloud GPU usage",
-      "metric": "428 likes",
-      "note": "People are comparing AI subscription bundles on total value."
+      "url": "https://x.com/elonmusk/status/2129718744012218491",
+      "handle": "@elonmusk",
+      "text": "Rental prices for large, coherent GPU clusters are eye-wateringly high.",
+      "metric": "434 likes",
+      "note": "A major AI buyer says compute rents are steep, a signal on costs."
     },
     {
-      "url": "https://x.com/a16z/status/2129610622551638385",
-      "handle": "@a16z",
-      "text": "Sam Altman with Ben Horowitz and Erik Torenberg on the singularity, post-quantum encryption and AI that invents",
-      "metric": "421 likes",
-      "note": "Altman's view of the near future shapes how investors and leaders plan."
+      "url": "https://x.com/garrytan/status/2129643145646547258",
+      "handle": "@garrytan",
+      "text": "Mega unlock for agents: secure credentials management and undetectable Chromium that acts just like you.",
+      "metric": "390 likes",
+      "note": "Agents that log in and browse like people raise productivity and security questions."
     },
     {
-      "url": "https://x.com/TaviCosta/status/2129603462078075152",
-      "handle": "@TaviCosta",
-      "text": "In a world of intelligence abundance, well-run resource businesses are truly exceptional",
-      "metric": "73 likes",
-      "note": "Investors ask which assets keep value when intelligence becomes cheap."
+      "url": "https://x.com/rauchg/status/2129681590657888542",
+      "handle": "@rauchg",
+      "text": "Local vs remote agents is a false dichotomy. Everywhere agents.",
+      "metric": "279 likes",
+      "note": "It reframes where agents run as a choice teams no longer have to make."
     }
   ]
 }
