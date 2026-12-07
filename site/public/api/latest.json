@@ -1,290 +1,399 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-07-0700",
+  "id": "2026-12-07-1300",
   "date": "2026-12-07",
-  "publishedAt": "2026-12-07T12:10:41Z",
-  "edition": "Morning",
+  "publishedAt": "2026-12-07T18:08:54Z",
+  "edition": "Midday",
   "top3": [
     {
-      "itemId": "amodei-anthropic-five-guardrails",
-      "headline": "Amodei says Anthropic will support binding AI testing and audits",
-      "whyItMatters": "Frontier model rules are likely to tighten, so build audit readiness into AI vendor choices."
+      "itemId": "pachocki-stopping-point-mittr",
+      "headline": "OpenAI's chief scientist says AI labs need a stopping point",
+      "whyItMatters": "Slowdown talk now comes from inside a top lab, so plan for pacing rules on frontier vendors."
     },
     {
-      "itemId": "nsa-ai-cryptography-limits",
-      "headline": "The NSA is weighing limits on AI-powered cryptography work",
-      "whyItMatters": "AI code breaking is now a policy issue, so ask how your encryption plans hold up."
+      "itemId": "claude-blender-ai-video-mattshumer",
+      "headline": "A 45-second animated AI scene cost $2.25 to produce",
+      "whyItMatters": "Video is becoming nearly free to make, so rethink what your teams outsource."
     },
     {
-      "itemId": "simonw-llm-ui-smells",
-      "headline": "A guide to common LLM interface mistakes draws wide attention",
-      "whyItMatters": "Check your AI product screens against a shared list of known design failures."
+      "itemId": "agent-memory-files-guide-gregisenberg",
+      "headline": "A widely shared prompt sets up an agent's memory and tests",
+      "whyItMatters": "Agents work better with written memory and evals, so make both standard before scaling."
     }
   ],
   "items": [
     {
-      "id": "nsa-ai-cryptography-limits",
-      "title": "Reuters: the NSA weighs limits on AI-powered cryptography work",
-      "takeaway": "Reuters reports the US NSA is weighing restrictions on AI-powered cryptography work.",
-      "soWhat": "Ask your security vendors how they plan for AI-assisted attacks on encryption.",
+      "id": "vercel-deployment-growth-rauchg",
+      "title": "Rauch: Vercel adds a decade of deployments every three months",
+      "takeaway": "Guillermo Rauch says Vercel now adds more deployments every 3 months than in its first 10 years combined.",
+      "soWhat": "Agent-written software is multiplying deploy volume, so plan hosting and review capacity for it.",
       "lens": "broad",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-07T11:33:42Z",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-07T16:55:56Z",
       "source": {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2129983256737259716"
       },
-      "related": [
-        {
-          "name": "Hacker News discussion (348 points)",
-          "url": "https://news.ycombinator.com/item?id=50787397"
-        },
-        {
-          "name": "Anthropic/OpenAI joint statement",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-        }
-      ],
       "image": {
-        "src": "/img/nsa-ai-cryptography-limits.jpg",
-        "alt": "Reuters: Reuters: the NSA weighs limits on AI-powered cryptography work"
-      }
-    },
-    {
-      "id": "local-models-good-enough",
-      "title": "Essay arguing local models are good enough now tops Hacker News",
-      "takeaway": "The blog post 'Local models are good enough now' reached 593 points on Hacker News.",
-      "soWhat": "Test whether some workloads can run on local models to cut cost and data risk.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-12-07T11:33:42Z",
-      "source": {
-        "name": "potluria.com",
-        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
-      },
-      "related": [
-        {
-          "name": "Hacker News discussion (593 points)",
-          "url": "https://news.ycombinator.com/item?id=50783316"
-        }
-      ],
-      "image": {
-        "src": "/img/local-models-good-enough.jpg",
-        "alt": "potluria.com: Essay arguing local models are good enough now tops Hacker News"
-      }
-    },
-    {
-      "id": "mengto-four-landing-pages-skills",
-      "title": "Meng To shares four agent-built landing pages and their skills",
-      "takeaway": "Meng To shared four landing pages built last week and the skills behind them.",
-      "soWhat": "One finished page took about 20 hours of agent time over four days.",
-      "lens": "design",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-07T06:07:44Z",
-      "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2129820133178896551"
-      },
-      "related": [
-        {
-          "name": "threeui.com/exuvia",
-          "url": "https://threeui.com/exuvia"
-        }
-      ],
-      "image": {
-        "src": "/img/mengto-four-landing-pages-skills.jpg",
-        "alt": "Image from @MengTo on X"
+        "src": "/img/vercel-deployment-growth-rauchg.jpg",
+        "alt": "Image from @rauchg on X"
       },
       "heat": {
         "score": 7,
         "level": "none",
-        "metric": "12k views"
+        "metric": "8k views"
       }
     },
     {
-      "id": "amodei-anthropic-five-guardrails",
-      "title": "Amodei says Anthropic will back five AI safety guardrails",
-      "takeaway": "Amodei says Anthropic will support risk assessments, mandatory testing and auditing, embedded evaluators, a waiting period, and safety-based pacing.",
-      "soWhat": "Expect testing and audit rules for frontier models, and plan vendor reviews around them.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 9,
-      "publishedAt": "2026-12-07T05:42:52Z",
-      "source": {
-        "name": "@DarioAmodei on X",
-        "url": "https://x.com/DarioAmodei/status/2129813875638100084"
-      },
-      "image": {
-        "src": "/img/amodei-anthropic-five-guardrails.jpg",
-        "alt": "Image from @DarioAmodei on X"
-      },
-      "heat": {
-        "score": 28,
-        "level": "none",
-        "metric": "1.1M views"
-      }
-    },
-    {
-      "id": "simonw-llm-ui-smells",
-      "title": "Simon Willison highlights a guide to LLM UI smells",
-      "takeaway": "Simon Willison wrote up 'LLM UI Smells & How to Avoid Them', a gist with 987 Hacker News points.",
-      "soWhat": "Review your AI product screens against a shared list of known design failures.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-07T05:33:18Z",
-      "source": {
-        "name": "Simon Willison's Weblog",
-        "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/"
-      },
-      "related": [
-        {
-          "name": "Gist",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
-        },
-        {
-          "name": "HN (987 points)",
-          "url": "https://news.ycombinator.com/item?id=50783703"
-        }
-      ],
-      "image": {
-        "src": "/img/simonw-llm-ui-smells.jpg",
-        "alt": "Image from Simon Willison's Weblog"
-      }
-    },
-    {
-      "id": "vitalik-what-ai-math-is-like",
-      "title": "Vitalik: AI math is human math with a thousand parts in mind",
-      "takeaway": "Vitalik says AI math combines known building blocks like human math, but holds about a thousand at once.",
-      "soWhat": "He expects many hard problems wounded, few broken, and cryptography on firmer foundations.",
+      "id": "principles-machine-raydalio",
+      "title": "Dalio: your way of operating is a machine of design and people",
+      "takeaway": "Ray Dalio says the way you operate toward goals is a machine made of a design and the people who run it.",
+      "soWhat": "When adding AI, redesign the work and the roles together, not one at a time.",
       "lens": "frontier-capital",
       "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-07T05:10:18Z",
+      "importance": 3,
+      "publishedAt": "2026-12-07T16:43:40Z",
       "source": {
-        "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2129805681176051802"
-      },
-      "related": [
-        {
-          "name": "Vitalik's post",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
-        }
-      ],
-      "image": {
-        "src": "/img/vitalik-what-ai-math-is-like.jpg",
-        "alt": "Profile image of @VitalikButerin"
-      },
-      "heat": {
-        "score": 23,
-        "level": "none",
-        "metric": "345k views"
-      }
-    },
-    {
-      "id": "huntley-one-context-per-task",
-      "title": "Huntley: use one context window per task and trust compaction",
-      "takeaway": "Huntley says compaction is now good, so use one context window per task.",
-      "soWhat": "Teams can drop old workarounds for long agent sessions as compaction improves.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-07T04:27:10Z",
-      "source": {
-        "name": "@GeoffreyHuntley on X",
-        "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402"
+        "name": "@RayDalio on X",
+        "url": "https://x.com/RayDalio/status/2129980171134644706"
       },
       "image": {
-        "src": "/img/huntley-one-context-per-task.jpg",
-        "alt": "Profile image of @GeoffreyHuntley"
+        "src": "/img/principles-machine-raydalio.jpg",
+        "alt": "Image from @RayDalio on X"
       },
       "heat": {
         "score": 0,
         "level": "none",
-        "metric": "3k views"
+        "metric": "20k views"
       }
     },
     {
-      "id": "garrytan-agent-credentials-browser",
-      "title": "Garry Tan: secure credentials and real browsers unlock agents",
-      "takeaway": "Garry Tan calls secure credentials plus a human-like Chromium a mega unlock for agents.",
-      "soWhat": "Agents that log in as staff need credential controls before they get access.",
+      "id": "claude-blender-ai-video-mattshumer",
+      "title": "Matt Shumer made a 45-second animated fight scene for $2.25",
+      "takeaway": "Claude built a 3D scene in Blender, then Higgsfield animated it; Shumer puts the cost at five cents a second.",
+      "soWhat": "Video production costs are collapsing, so revisit budgets for explainer and marketing video.",
       "lens": "practical",
-      "momentum": "building",
-      "importance": 3,
-      "publishedAt": "2026-12-06T18:24:27Z",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-07T16:09:13Z",
       "source": {
-        "name": "@garrytan on X",
-        "url": "https://x.com/garrytan/status/2129643145646547258"
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2129971500069376493"
       },
+      "related": [
+        {
+          "name": "Higgsfield post",
+          "url": "https://x.com/higgsfield/status/2129964158141775933"
+        }
+      ],
       "image": {
-        "src": "/img/garrytan-agent-credentials-browser.jpg",
-        "alt": "Image from @garrytan on X"
+        "src": "/img/claude-blender-ai-video-mattshumer.jpg",
+        "alt": "Image from @mattshumer_ on X"
       },
       "heat": {
-        "score": 15,
+        "score": 9,
         "level": "none",
-        "metric": "81k views"
+        "metric": "22k views"
+      }
+    },
+    {
+      "id": "rea-skill-3d-app-mengto",
+      "title": "Meng To built a 3D Mac app that controls real home devices",
+      "takeaway": "Using the REA skill, Monid APIs and Opus 5.5, the app runs HomePod, TV, AC and lights in a three.js scene.",
+      "soWhat": "Agent skills now let one designer ship working interfaces for real hardware.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-07T15:46:20Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2129965741890003133"
+      },
+      "image": {
+        "src": "/img/rea-skill-3d-app-mengto.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "4k views"
+      }
+    },
+    {
+      "id": "innovators-dilemma-ai-a16z",
+      "title": "a16z: AI is bringing The Innovator's Dilemma back into focus",
+      "takeaway": "a16z notes the book turns 30 next May; new players win at the low end with cheaper, good-enough products.",
+      "soWhat": "Check where a cheaper, good-enough AI rival could take your least demanding customers.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-07T15:30:14Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2129961690368553024"
+      },
+      "image": {
+        "src": "/img/innovators-dilemma-ai-a16z.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 5,
+        "level": "none",
+        "metric": "18k views"
+      }
+    },
+    {
+      "id": "machine-cannot-love-naval",
+      "title": "Naval: a machine cannot be God because it cannot love",
+      "takeaway": "Naval argues love is the line machines cannot cross, whatever their capability.",
+      "soWhat": "Keep the human parts of leadership, like care and trust, out of what you automate.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 3,
+      "publishedAt": "2026-12-07T15:19:16Z",
+      "source": {
+        "name": "@naval on X",
+        "url": "https://x.com/naval/status/2129958930612637982"
+      },
+      "image": {
+        "src": "/img/machine-cannot-love-naval.jpg",
+        "alt": "Profile image of @naval"
+      },
+      "heat": {
+        "score": 31,
+        "level": "none",
+        "metric": "249k views"
+      }
+    },
+    {
+      "id": "vercel-mcp-observability-rauchg",
+      "title": "Vercel adds built-in observability for MCP servers",
+      "takeaway": "Guillermo Rauch says MCP servers on Vercel now ship with observability included.",
+      "soWhat": "Teams exposing tools to agents can now monitor that traffic without building it themselves.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-07T14:35:10Z",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2129947833294061975"
+      },
+      "image": {
+        "src": "/img/vercel-mcp-observability-rauchg.jpg",
+        "alt": "Profile image of @rauchg"
+      },
+      "heat": {
+        "score": 13,
+        "level": "none",
+        "metric": "29k views"
+      }
+    },
+    {
+      "id": "agent-memory-files-guide-gregisenberg",
+      "title": "Greg Isenberg shares a prompt to set up an agent's memory",
+      "takeaway": "The prompt has an agent interview you, then build 7 memory files, a first skill and a 10-case eval.",
+      "soWhat": "Give each agent written memory and tests before scaling its use across the team.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-07T14:22:22Z",
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2129944612173398437"
+      },
+      "related": [
+        {
+          "name": "Greg Isenberg's guide post",
+          "url": "https://x.com/gregisenberg/status/2128546860163879229"
+        }
+      ],
+      "image": {
+        "src": "/img/agent-memory-files-guide-gregisenberg.jpg",
+        "alt": "Profile image of @gregisenberg"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "174k views"
+      }
+    },
+    {
+      "id": "hoopsalytics-claude-code-lenny",
+      "title": "Two basketball coaches built an AI assistant coach with Claude Code",
+      "takeaway": "Hoopsalytics' founders turn box scores into game summaries, lineup advice and shooting reports.",
+      "soWhat": "Domain experts without engineering teams can now build their own working analysis tools.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-07T13:02:54Z",
+      "source": {
+        "name": "Lenny's Newsletter",
+        "url": "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built"
+      },
+      "image": {
+        "src": "/img/hoopsalytics-claude-code-lenny.jpg",
+        "alt": "Image from Lenny's Newsletter"
+      }
+    },
+    {
+      "id": "pachocki-stopping-point-mittr",
+      "title": "OpenAI's chief scientist says AI labs need a stopping point",
+      "takeaway": "Jakub Pachocki proposes labs compare progress on perplexity to enforce any future slowdown commitments.",
+      "soWhat": "Slowdown rules are now debated inside top labs, so expect pacing to shape vendor roadmaps.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 8,
+      "publishedAt": "2026-12-07T11:21:08Z",
+      "source": {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
+      },
+      "image": {
+        "src": "/img/pachocki-stopping-point-mittr.jpg",
+        "alt": "Image from MIT Technology Review"
+      }
+    },
+    {
+      "id": "software-factory-yuchenj-uw",
+      "title": "Yuchen Jin backs the 'software factory' idea of no human code review",
+      "takeaway": "He cites StrongDM: humans neither write nor review the code; he says this differs from agent swarms.",
+      "soWhat": "Decide where your teams still require human review before agents remove it by default.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-07T05:00:18Z",
+      "source": {
+        "name": "@Yuchenj_UW on X",
+        "url": "https://x.com/Yuchenj_UW/status/2129803164014764294"
+      },
+      "image": {
+        "src": "/img/software-factory-yuchenj-uw.jpg",
+        "alt": "Profile image of @Yuchenj_UW"
+      },
+      "heat": {
+        "score": 11,
+        "level": "none",
+        "metric": "35k views"
+      }
+    },
+    {
+      "id": "apple-agent-app-store-verge",
+      "title": "Apple may bundle apps with their own agents for Siri",
+      "takeaway": "The Verge, citing Bloomberg's Mark Gurman, says Apple may go beyond an App Store section for agent extensions.",
+      "soWhat": "If Siri hooks into in-app agents, your app may need its own agent to stay visible.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-06T19:11:59Z",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      },
+      "image": {
+        "src": "/img/apple-agent-app-store-verge.jpg",
+        "alt": "Image from The Verge"
+      }
+    },
+    {
+      "id": "youtube-ai-music-verge",
+      "title": "YouTube is demonetizing AI-generated music",
+      "takeaway": "The move follows Tidal and Deezer removing most fully AI-generated music.",
+      "soWhat": "Platforms are starting to pay less for pure AI content, so keep humans in what you publish.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-06T16:21:15Z",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+      },
+      "image": {
+        "src": "/img/youtube-ai-music-verge.jpg",
+        "alt": "Image from The Verge"
+      }
+    },
+    {
+      "id": "skill-compilation-arxiv",
+      "title": "Paper asks whether agents should stop recompiling skills every run",
+      "takeaway": "Rebuilding skills per task adds calls and latency and loses memory when agents repeat the same task.",
+      "soWhat": "For repeated agent tasks, reuse compiled skills to cut cost and keep what was learned.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-04T12:45:17Z",
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.07398"
+      },
+      "image": {
+        "src": "/img/skill-compilation-arxiv.jpg",
+        "alt": "arXiv: Paper asks whether agents should stop recompiling skills every run"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@DarioAmodei",
-      "quote": "Anthropic will support what it has said it will support, and that will be clear soon.",
-      "url": "https://x.com/DarioAmodei/status/2129813875638100084"
+      "handle": "Jakub Pachocki",
+      "quote": "The scenario I am most concerned about is that we will enter an arms race on AI.",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
     },
     {
-      "handle": "@VitalikButerin",
-      "quote": "while humans can hold 5-9 objects in their head at a time, AI can hold a thousand.",
-      "url": "https://x.com/VitalikButerin/status/2129805681176051802"
+      "handle": "@naval",
+      "quote": "A machine cannot be God because a machine can not love.",
+      "url": "https://x.com/naval/status/2129958930612637982"
     },
     {
-      "handle": "@GeoffreyHuntley",
-      "quote": "use one context window per task, don’t be reckless with allocations and instead enjoy compaction.",
-      "url": "https://x.com/GeoffreyHuntley/status/2129794822898864402"
+      "handle": "@gregisenberg",
+      "quote": "Read this guide. Ask me 25 questions, build my 7 memory files, my first skill & an eval with 10 test cases.",
+      "url": "https://x.com/gregisenberg/status/2129944612173398437"
     },
     {
-      "handle": "@MengTo",
-      "quote": "The first working prototype took 30 minutes. The finished page took about 20 hours of agent time over four days.",
-      "url": "https://x.com/MengTo/status/2129820133178896551"
+      "handle": "@rauchg",
+      "quote": "arguably the internet's final protocol",
+      "url": "https://x.com/rauchg/status/2129947833294061975"
     },
     {
-      "handle": "@garrytan",
-      "quote": "Between secure credentials management and undetectable Chromium that acts just like you, your agents can finally fly",
-      "url": "https://x.com/garrytan/status/2129643145646547258"
+      "handle": "@amasad",
+      "quote": "It only took 70 years.",
+      "url": "https://x.com/amasad/status/2129955003079250084"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/nikitabier/status/2129667973866512665",
-      "handle": "@nikitabier",
-      "text": "The market to cleanup the mess left by AI will be nearly as big as the AI market.",
-      "metric": "10.9k likes",
-      "note": "It names the hidden cost of fast AI adoption: messes someone must fix."
+      "url": "https://x.com/naval/status/2129958930612637982",
+      "handle": "@naval",
+      "text": "A machine cannot be God because a machine can not love.",
+      "metric": "6,956 likes",
+      "note": "A top investor draws a hard line between AI capability and human meaning."
     },
     {
-      "url": "https://x.com/elonmusk/status/2129718744012218491",
-      "handle": "@elonmusk",
-      "text": "Rental prices for large, coherent GPU clusters with excellent networking are eye-wateringly high.",
-      "metric": "9.2k likes",
-      "note": "A major compute buyer says cluster rents are steep, a signal on AI costs."
+      "url": "https://x.com/gregisenberg/status/2129944612173398437",
+      "handle": "@gregisenberg",
+      "text": "Read this guide. Ask me 25 questions, build my 7 memory files, my first skill & an eval with 10 test cases.",
+      "metric": "1,155 likes",
+      "note": "A copyable prompt for giving an agent durable memory, skills and tests."
     },
     {
-      "url": "https://x.com/VitalikButerin/status/2129619575419617493",
-      "handle": "@VitalikButerin",
-      "text": "bn254 is already down to ~78 bits of security; whisper networks point to elliptic curves being significantly weakened.",
-      "metric": "5.2k likes",
-      "note": "Cryptography that secures money and data may be weaker than assumed."
+      "url": "https://x.com/rauchg/status/2129947833294061975",
+      "handle": "@rauchg",
+      "text": "MCP servers now have built-in Observability on Vercel.",
+      "metric": "475 likes",
+      "note": "Teams running MCP servers get monitoring without building it themselves."
     },
     {
-      "url": "https://x.com/DarioAmodei/status/2129813875638100084",
-      "handle": "@DarioAmodei",
-      "text": "Anthropic will support the five elements of my pacing essay, with preemption primarily a floor rather than a ceiling.",
-      "metric": "3.6k likes",
-      "note": "A frontier lab CEO commits publicly to specific AI safety rules."
+      "url": "https://x.com/beffjezos/status/2129965819975409987",
+      "handle": "@beffjezos",
+      "text": "Anthropic's primary goal is now regulatory capture rather than serving customers the best models they have",
+      "metric": "371 likes",
+      "note": "Anthropic's policy push is drawing open pushback from prominent builders."
+    },
+    {
+      "url": "https://x.com/Yuchenj_UW/status/2129803164014764294",
+      "handle": "@Yuchenj_UW",
+      "text": "'Software Factory' is a useful design philosophy: code not written or reviewed by humans.",
+      "metric": "332 likes",
+      "note": "It names a hard line on human review that teams are starting to debate."
     }
   ]
 }
