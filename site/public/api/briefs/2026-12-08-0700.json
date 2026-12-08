@@ -1,0 +1,306 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-08-0700",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T12:08:38Z",
+  "edition": "Morning",
+  "top3": [
+    {
+      "itemId": "copilot-cli-harness-leaderboard-satyanadella",
+      "headline": "Microsoft's Nadella: the agent harness, not the model, decides results",
+      "whyItMatters": "Test agent tools on your own work before buying, since the same model scores differently."
+    },
+    {
+      "itemId": "alpoge-abc-vojta-claude-proofs",
+      "headline": "A mathematician claims major proofs made heavily using Claude, unverified so far",
+      "whyItMatters": "If the proofs hold, AI can do original research, so watch for the paper and reviews."
+    },
+    {
+      "itemId": "software-factory-harnesses-kunchenguid",
+      "headline": "Kun Chen: software factories need ongoing tuning, not a one-time build",
+      "whyItMatters": "Agent productivity depends on people who keep adjusting the setup, so staff for that role."
+    }
+  ],
+  "items": [
+    {
+      "id": "antigravity-passes-codex-t3code-theo",
+      "title": "Antigravity passes Codex in T3 Code message share; Claude Code leads",
+      "takeaway": "In T3 Code yesterday Antigravity got 16.5% of messages and Codex 15.8%; a month ago Antigravity was under 1%. Claude Code holds 62.5%.",
+      "soWhat": "Coding agent preferences shift within weeks, so avoid long lock-in to one tool.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-08T11:20:24Z",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2130261204883165336"
+      },
+      "related": [
+        {
+          "name": "@argofowl on X (usage shares)",
+          "url": "https://x.com/argofowl/status/2130251970028212673"
+        },
+        {
+          "name": "@theo on Antigravity desktop app",
+          "url": "https://x.com/theo/status/2130156396742414382"
+        }
+      ],
+      "image": {
+        "src": "/img/antigravity-passes-codex-t3code-theo.jpg",
+        "alt": "Profile image of @theo"
+      },
+      "heat": {
+        "score": 6,
+        "level": "none",
+        "metric": "7k views"
+      }
+    },
+    {
+      "id": "software-factory-harnesses-kunchenguid",
+      "title": "Kun Chen: a software factory is three harnesses, not a product",
+      "takeaway": "He splits it into agent, human and repo harnesses, and says teams underinvest in the repo harness: lint, tests, CI.",
+      "soWhat": "Budget for people who keep tuning your agent setup, not a one-time factory purchase.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-08T08:42:53Z",
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2130221564482535474"
+      },
+      "image": {
+        "src": "/img/software-factory-harnesses-kunchenguid.jpg",
+        "alt": "Profile image of @kunchenguid"
+      },
+      "heat": {
+        "score": 6,
+        "level": "none",
+        "metric": "7k views"
+      }
+    },
+    {
+      "id": "cyberpunk-driving-game-skills-mengto",
+      "title": "Meng To builds a cyberpunk driving game in code, shares 3 skills",
+      "takeaway": "Built with Astra 6.2, all code except the characters, which use Tripo. The three skills are on GitHub at MengTo/Skills.",
+      "soWhat": "Published agent skills make one builder's methods reusable by any team.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-08T07:07:42Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2130197612733338084"
+      },
+      "related": [
+        {
+          "name": "Skill: Japanese town",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/build-japanese-driving-towns"
+        },
+        {
+          "name": "Skill: Car garage",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/build-custom-car-garages"
+        },
+        {
+          "name": "Skill: Retro logo shader",
+          "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/procedural-film/animate-chrome-wordmarks"
+        }
+      ],
+      "image": {
+        "src": "/img/cyberpunk-driving-game-skills-mengto.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 4,
+        "level": "none",
+        "metric": "8k views"
+      }
+    },
+    {
+      "id": "local-qwen-meeting-summary-vitalikbuterin",
+      "title": "Vitalik: a local Qwen model summarized a meeting in under a minute",
+      "takeaway": "He ran Qwen4:35B on his laptop and says the tasks where local is good enough are expanding rapidly.",
+      "soWhat": "Some AI work can move onto laptops, cutting cloud cost and keeping data in-house.",
+      "lens": "frontier-capital",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-08T04:15:21Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2130154239066562998"
+      },
+      "image": {
+        "src": "/img/local-qwen-meeting-summary-vitalikbuterin.jpg",
+        "alt": "Image from @VitalikButerin on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "220k views"
+      }
+    },
+    {
+      "id": "copilot-cli-harness-leaderboard-satyanadella",
+      "title": "Nadella: same models, different harnesses, and the harness makes the difference",
+      "takeaway": "Copilot CLI ties OpenCode for first on Hugging Face's Harness Leaderboard: 198 tasks, same models, only the harness changes.",
+      "soWhat": "Compare agent tools on your own tasks, since the wrapper around a model changes results.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-08T01:00:14Z",
+      "source": {
+        "name": "@satyanadella on X",
+        "url": "https://x.com/satyanadella/status/2130105136706167114"
+      },
+      "related": [
+        {
+          "name": "@joelniklaus on X (leaderboard breakdown, Dec 4)",
+          "url": "https://x.com/joelniklaus/status/2128885485246521438"
+        }
+      ],
+      "image": {
+        "src": "/img/copilot-cli-harness-leaderboard-satyanadella.jpg",
+        "alt": "Image from @satyanadella on X"
+      },
+      "heat": {
+        "score": 18,
+        "level": "none",
+        "metric": "149k views"
+      }
+    },
+    {
+      "id": "llm-cli-reasoning-simonw",
+      "title": "Simon Willison demos LLM CLI reasoning output and OpenAI-compatible endpoints",
+      "takeaway": "LLM 0.32 shows reasoning tokens and runs prompts against any OpenAI-compatible endpoint, including local models via llama-server.",
+      "soWhat": "Teams can test local and hosted models from one command line tool.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-07T23:57:32Z",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/llm/"
+      },
+      "related": [
+        {
+          "name": "@simonw on X",
+          "url": "https://x.com/simonw/status/2130114071387369931"
+        }
+      ],
+      "image": {
+        "src": "/img/llm-cli-reasoning-simonw.jpg",
+        "alt": "Image from Simon Willison"
+      },
+      "heat": {
+        "score": 4,
+        "level": "none",
+        "metric": "17k views"
+      }
+    },
+    {
+      "id": "alpoge-abc-vojta-claude-proofs",
+      "title": "Mathematician Alpöge claims major number theory proofs made heavily using Claude",
+      "takeaway": "Claims include abc and Vojta. Only the statements are out so far, and Hacker News commenters note they are unverified.",
+      "soWhat": "If verified, frontier models now do research-grade work, so watch for the full paper.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-07T23:21:05Z",
+      "source": {
+        "name": "@__alpoge__ on X",
+        "url": "https://x.com/__alpoge__/status/2130080183470411888"
+      },
+      "related": [
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50802204"
+        },
+        {
+          "name": "@swyx on X",
+          "url": "https://x.com/swyx/status/2130238474905346080"
+        },
+        {
+          "name": "@EMostaque on X",
+          "url": "https://x.com/EMostaque/status/2130099579182030949"
+        }
+      ],
+      "image": {
+        "src": "/img/alpoge-abc-vojta-claude-proofs.jpg",
+        "alt": "Image from @__alpoge__ on X"
+      },
+      "heat": {
+        "score": 39,
+        "level": "none",
+        "metric": "4.6M views"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@satyanadella",
+      "quote": "Same models, different harnesses, and the harness makes the difference.",
+      "url": "https://x.com/satyanadella/status/2130105136706167114"
+    },
+    {
+      "handle": "@kunchenguid",
+      "quote": "repo harness = rules that keep your codebase good even when the humans and agents are bad",
+      "url": "https://x.com/kunchenguid/status/2130221564482535474"
+    },
+    {
+      "handle": "@__alpoge__",
+      "quote": "the key thing searched for and eventually found was the right definition, at which point everything was ready.",
+      "url": "https://x.com/__alpoge__/status/2130080183470411888"
+    },
+    {
+      "handle": "@VitalikButerin",
+      "quote": "It really is feeling like the set of tasks for which local is \"good enough\" is expanding rapidly.",
+      "url": "https://x.com/VitalikButerin/status/2130154239066562998"
+    },
+    {
+      "handle": "@MengTo",
+      "quote": "It's all code except the chars",
+      "url": "https://x.com/MengTo/status/2130197612733338084",
+      "bestReply": {
+        "handle": "@JE4NVRG",
+        "quote": "claw machines and a bowl of ramen in a driving game 😄 love that you shared the skills too.",
+        "url": "https://x.com/JE4NVRG/status/2130205387823645130"
+      }
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/__alpoge__/status/2130080183470411888",
+      "handle": "@__alpoge__",
+      "text": "Claims abc, Vojta, effective Mordell and more, found 'heavily heavily using Claude'; work 'will be out soon'.",
+      "metric": "19.7k likes",
+      "note": "A claim that two people and Claude cracked century-old conjectures, not yet verified."
+    },
+    {
+      "url": "https://x.com/theo/status/2130156396742414382",
+      "handle": "@theo",
+      "text": "Antigravity desktop app currently feels better to use than the ChatGPT/Codex app...",
+      "metric": "4,325 likes",
+      "note": "A widely followed developer says Google's coding app now beats OpenAI's on feel."
+    },
+    {
+      "url": "https://x.com/VitalikButerin/status/2130154239066562998",
+      "handle": "@VitalikButerin",
+      "text": "AI summary of yesterday's ACDT in pictures, courtesy of Qwen4:35B running on my laptop. It finished in under a minute.",
+      "metric": "1,548 likes",
+      "note": "Proof that useful AI work now runs on a laptop, without the cloud."
+    },
+    {
+      "url": "https://x.com/satyanadella/status/2130105136706167114",
+      "handle": "@satyanadella",
+      "text": "Same models, different harnesses, and the harness makes the difference.",
+      "metric": "1,106 likes",
+      "note": "Microsoft's CEO says the tooling around a model, not the model, wins benchmarks."
+    },
+    {
+      "url": "https://x.com/kunchenguid/status/2130221564482535474",
+      "handle": "@kunchenguid",
+      "text": "Software factory crash course: agent harness, human harness, repo harness; teams underinvest in the repo harness.",
+      "metric": "183 likes",
+      "note": "A clear map of what 'software factory' actually means for teams using agents."
+    }
+  ]
+}
