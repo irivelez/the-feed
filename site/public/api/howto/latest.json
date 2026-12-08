@@ -1,38 +1,78 @@
 {
   "schemaVersion": "1.0",
-  "runId": "2026-12-07-1300",
+  "updatedAt": "2026-12-08T00:12:16Z",
+  "runId": "2026-12-07-1900",
   "howtos": [
     {
-      "id": "gregisenberg-agent-memory-files-interview",
-      "dedupeKey": "agent-interview-build-memory-files-skill-eval",
-      "title": "Let an agent interview you to build memory",
-      "what": "One prompt makes an agent ask you questions, then build memory files, a first skill and a small eval.",
-      "kind": "prompt",
+      "id": "push-agent-judgment-into-determinism",
+      "dedupeKey": "deterministic-guardrails-stack-for-agents",
+      "title": "Push agent judgment into deterministic checks",
+      "what": "A layered list of code and tooling checks that make agent output predictable and more token-efficient.",
+      "kind": "steps",
       "copy": [
-        "Read this guide. Ask me 25 questions, build my 7 memory files, my first skill & an eval with 10 test cases. Go 1 step at a time & wait for my answer"
+        "Shape the codebase: type systems, refactoring, codemods, deleting dead code.",
+        "Add static analysis.",
+        "Test with property-based, mutation and differential testing.",
+        "Use formal methods where it pays off: TLA+, Lean, Z3.",
+        "Add runtime checks: deterministic simulation testing and observability.",
+        "Close the feedback loop with CI gates, sandboxes and evals.",
+        "Use rules, skills and code review only for what tools can't decide, and eval them."
       ],
-      "whenToUse": "When setting up a new personal agent and you want durable memory and tests from the start.",
+      "whenToUse": "When agents write code in your repo and results feel unpredictable or burn too many tokens.",
       "source": {
-        "name": "@gregisenberg on X",
-        "url": "https://x.com/gregisenberg/status/2129944612173398437"
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2130046873268334977"
       },
       "author": {
-        "name": "Greg Isenberg",
-        "handle": "gregisenberg"
+        "name": "Poteto",
+        "handle": "poteto"
       },
       "tags": [
-        "agent-memory",
-        "skills",
-        "evals"
+        "determinism",
+        "testing",
+        "agent-reliability",
+        "software-factory"
+      ],
+      "quality": 4,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-07-1900",
+        "itemId": "software-factory-techniques-poteto"
+      },
+      "addedAt": "2026-12-08T00:12:16Z"
+    },
+    {
+      "id": "live-transcription-with-batch-models",
+      "dedupeKey": "pause-chunked-live-transcription-batch-model",
+      "title": "Fake live transcription with pause-based re-processing",
+      "what": "Get live speech-to-text from a model that only transcribes whole clips, by re-processing a growing clip at pauses.",
+      "kind": "steps",
+      "copy": [
+        "Detect small pauses in the incoming audio.",
+        "At each pause, transcribe from the start of the clip up to that pause.",
+        "Keep re-processing the growing clip up to a 20-second cap."
+      ],
+      "whenToUse": "When an open speech-to-text model has no streaming mode but you need near-live captions.",
+      "source": {
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+      },
+      "author": {
+        "name": "Simon Willison",
+        "handle": "simonw"
+      },
+      "tags": [
+        "speech-to-text",
+        "open-models",
+        "audio"
       ],
       "quality": 3,
-      "verbatim": true,
+      "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-07-1300",
-        "itemId": "agent-memory-files-guide-gregisenberg"
+        "briefId": "2026-12-07-1900",
+        "itemId": "cohere-transcribe-2-simonw"
       },
-      "addedAt": "2026-12-07T18:09:28Z"
+      "addedAt": "2026-12-08T00:12:16Z"
     }
-  ],
-  "updatedAt": "2026-12-07T18:09:28Z"
+  ]
 }
