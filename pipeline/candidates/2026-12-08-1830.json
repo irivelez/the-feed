@@ -1,0 +1,378 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-08-1830",
+  "generatedAt": "2026-12-08T23:31:36.075Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-08T17:37:10.374Z",
+    "to": "2026-12-08T23:31:36.075Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 11 batched recency searches (original posts, no replies/reposts, since 16:30 UTC Dec 8, overlapping the previous window end 17:37 UTC); all follow-up pages were empty. Posts already in earlier candidate files were dropped (Nano Banana 3 posts by sundarpichai/@GoogleDeepMind/@GoogleAI, Muse Ember 1.1 posts by alexandr_wang). Skipped as low-substance or off-topic: elonmusk (universal income, China solar, SpaceX shares for kids), poteto (naming a programming language), theo (T3 Code product notes), kloss_xyz/Ronycoder (promos), systematicls (Anthropic criticism), a16z (VC megafunds, Katzenberg on animation jobs, Palmer Luckey), ycombinator (Ollama interview, satellite startup), Nikita Bier (Foil launch: bot detection and a 'stealth browser' for agents; promo for his own company), amasad (quote on the Alpöge math claims, already covered).",
+    "X queries read in 2 OR-batched relevancy searches; low-reach promos, repo lists and 'loop engineering' slogans; none kept.",
+    "Reply capture: 8 conversation searches (ClaudeDevs harness, ClaudeDevs WAG, LangChain, NousResearch, DarioAmodei, satyanadella, OpenAI, garrytan). No reply reached both minFollowers 1000 and minLikes 5 with substance (closest: @nvidia congratulating NousResearch, 10 likes). No bestReply. authorBaseline not read (rate budget).",
+    "RSS: 13 feeds. Dwarkesh Patel returned HTTP 500 via Python urllib but HTTP 200 via curl (latest post Dec 2). Simon Willison had Earshot (kept) and a quote of Anthropic's cryptanalysis policy (related to the Verge item). The Verge AI had Anthropic's cryptanalysis safeguards (kept), Canva's Cora design agent (skipped: product news, thin for builders), Microsoft/Brad Smith AI safety (covered in 2026-12-08-1232) and DOJ/Megaspeed Nvidia chip smuggling (skipped). OpenAI Blog had the coordinated vulnerability response (kept). MIT Tech Review: Niantic Vega (skipped earlier). Lenny, Stratechery, Benedict Evans, One Useful Thing, Gary Marcus, Mitchell Hashimoto, The Atlantic, Metaplanet Google News: no new relevant items.",
+    "HN Algolia OK (7 stories with 200+ points since 16:30 UTC Dec 8; lead detonation, Frank Miller obituary, EU Chat Control not AI; Nano Banana 3 and Vega already seen/skipped; 'Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations' (533 points) skipped as political; OpenRouter 'State of AI, 2026' (260 points) kept, submitted 17:00 UTC, before the previous window end 17:37 UTC but not in 2026-12-08-1232). arXiv export API returned HTTP 500 via urllib but HTTP 200 via curl; newest agent submissions Dec 7 18:53 UTC, before this window; none kept.",
+    "frontierCapital: naval ('Ship, follow, or get out of the way.', an aphorism), bhorowitz (one-line 'copium' quote of a16z's VC megafunds piece), nathanbenaich ('waaaaat'); none is an original view worth keeping. design (MengTo): no new posts since 16:30 UTC Dec 8."
+  ],
+  "candidates": [
+    {
+      "id": "harness-antipatterns-claudedevs",
+      "lens": "practical",
+      "summary": "Claude Devs (@ClaudeDevs) published 'Unhobbling agent harnesses' (by Lance Martin), a blog post on common agent-harness anti-patterns that can limit Claude's performance, with two audit commands in the claude-api skill to find and fix them. The post argues harnesses must balance adding structure with getting out of Claude's way: earlier best practices such as 'double-check your work' verification rituals, intermediate review steps, scripted reasoning, fixed step-by-step processes, narrow single-purpose tools, mandatory sub-agent delegation, undersized token budgets and IMPORTANT/MUST/CRITICAL boosters now often add cost without gains. On a toy support-desk benchmark: a verification ritual raised cost ~23% per ticket with no performance gain; a reviewer checking every tool call raised cost ~89%; mandatory delegation to a specialist raised cost ~55%; a 'be extra careful' booster raised cost ~11%. A 6,000-token budget for a 12-ticket shift left 41% of late-shift tickets resolved vs 100% with 40,000 tokens. For Claude Code instructions (CLAUDE.md, skills): `claude update` then `/doctor prompt-audit`; for custom harnesses on Claude Platform: `/claude-api prompt-audit` and `/claude-api harness-audit`. With eight planted anti-patterns, the audits cut cost per ticket by about 23% and accuracy rose around 0.8 points; the post says this is illustrative and recommends running evals before and after.",
+      "facts": [
+        "Blog: \"For models like Claude Opus 5 and Claude Fable 5, Claude Code removed over 80% of its system prompt, including many fixed rules, with no measurable loss on coding evaluations.\"",
+        "Blog: \"Across several enterprise deployments, we found that a single agent using skills to manage its context often outperformed a pre-defined team of specialist sub-agents.\"",
+        "Blog: \"On average, the audit commands reduced cost per ticket by about 23% (Figure 10). We planted these patterns ourselves, so treat this as illustrative.\"",
+        "Blog guidance: \"If work looks shallow, try higher effort before adding instructions.\""
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "related": [
+        {
+          "name": "claude.dev blog: Unhobbling agent harnesses",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+        }
+      ],
+      "publishedAt": "2026-12-08T19:04:11.000Z",
+      "metrics": {
+        "likes": 6054,
+        "reposts": 330,
+        "replies": 192,
+        "views": 778336,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "agent-harness-antipatterns",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/ClaudeDevs/status/2130377920824877172"
+    },
+    {
+      "id": "workload-authorization-grant-claudedevs",
+      "lens": "practical",
+      "summary": "Claude Devs (@ClaudeDevs) announced that Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta. WAG is an open standard built on OAuth, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity: each agent gets its own short-lived credential from its platform, presents it to a system's authorization server, which checks it came from a trusted platform and returns an access token, so there are no shared keys and access is scoped to the agent's permissions. The blog says shared API keys or service accounts mean systems can't tell which agent is calling, agents often get more access than they need, and cutting off one agent means replacing the key for all. Datadog and PostHog support WAG in their MCP servers; Defakto supports it and Okta is building support; CVS Health uses WAG to connect agents on Claude Managed Agents to its internal MCP servers. WAG is proposed as an IETF draft co-authored by engineers from Anthropic, Defakto, Okta, OpenAI and Ping Identity. Available as a public beta in Claude Tag and a private beta in Claude Managed Agents (hosted and self-hosted).",
+      "facts": [
+        "Blog: \"When credentials aren't tied to a single agent: Systems can't tell which agent is calling; Agents often get more access than they need; Cutting off one agent means replacing the key for all of them.\"",
+        "Blog: \"WAG is proposed as an IETF draft, co-authored by engineers from Anthropic, Defakto, Okta, OpenAI, and Ping Identity.\""
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "related": [
+        {
+          "name": "Claude blog: Workload Authorization Grant",
+          "url": "https://claude.com/blog/workload-authorization-grant"
+        }
+      ],
+      "publishedAt": "2026-12-08T17:50:23.000Z",
+      "metrics": {
+        "likes": 1937,
+        "reposts": 144,
+        "replies": 98,
+        "views": 213157,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "topic": "workload-authorization-grant",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/ClaudeDevs/status/2130359349377986909"
+    },
+    {
+      "id": "persistent-agents-whitepaper-langchain",
+      "lens": "practical",
+      "summary": "LangChain (@LangChain) published a 42-minute white paper, 'Building Persistent Agents', naming a category of agents that work toward a goal that outlasts any single run, are always-on (waking up when something happens and picking up where they left off), get better over time by learning from past runs, and are multiplayer and multi-surface. It cites Grok Bot, OpenAI Dots and Meta's Muse as early examples. The paper analyzes behavior through three lenses: designed behavior (context-managing harness and reliable runtime), observed behavior (traces, evals and agent-assisted analysis) and governed behavior (deterministically enforced boundaries and permissions). Harrison Chase (@hwchase17) posted that persistent agents are 'what every agent is becoming'.",
+      "facts": [
+        "White paper: \"Because persistent agents are more autonomous, you can't simply specify exact behavior without stripping away that autonomy.\"",
+        "Harrison Chase: \"\\\"persistent agents\\\" are what every agent is becoming\""
+      ],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2130360468778999901",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "related": [
+        {
+          "name": "LangChain blog: Building Persistent Agents",
+          "url": "https://www.langchain.com/blog/building-persistent-agents"
+        },
+        {
+          "name": "@hwchase17 on X",
+          "url": "https://x.com/hwchase17/status/2130361119625879797"
+        }
+      ],
+      "publishedAt": "2026-12-08T17:54:50.000Z",
+      "metrics": {
+        "likes": 738,
+        "reposts": 82,
+        "replies": 28,
+        "views": 113398,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "persistent-agents",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/LangChain/status/2130360468778999901"
+    },
+    {
+      "id": "hermes-agent-1-nousresearch",
+      "lens": "practical",
+      "summary": "Nous Research (@NousResearch) released Hermes Agent 1.0.0, saying it is officially out of beta and is its biggest usability overhaul. The redesigned Hermes Desktop and Webapp work across the local machine, remote servers and Hermes Cloud. Listed upgrades: multi-machine group chats; prompt caching optimizations for ~15% lower API spend; permissioned desktop access for remote and Cloud agents; local-to-cloud agent migration; new installer bundles for ~50x faster updates (existing users can reinstall to get them). Free download; paid plans give a 24/7 Hermes Cloud agent.",
+      "facts": [
+        "Nous Research: \"Prompt caching optimizations for ~15% lower API spend\"",
+        "Nous Research: \"New installer bundles for ~50x faster updates (existing users can reinstall to get the faster updates)\""
+      ],
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2130395444509323555",
+        "type": "x",
+        "handle": "NousResearch"
+      },
+      "publishedAt": "2026-12-08T20:13:49.000Z",
+      "metrics": {
+        "likes": 5086,
+        "reposts": 496,
+        "replies": 326,
+        "views": 326732,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "hermes-agent-update",
+      "firstSeen": "2026-12-05",
+      "imageHint": "https://x.com/NousResearch/status/2130395444509323555"
+    },
+    {
+      "id": "vibe-directing-mattshumer",
+      "lens": "practical",
+      "summary": "Matt Shumer (@mattshumer_) described a four-step 'Vibe Directing' workflow for AI video instead of writing manual prompts: 1) give Fable 5.2 a rough idea and a movie or anime as reference; 2) connect the Higgsfield MCP so it can block out the scene in Blender and animate it with Higgsfield HappyWan; 3) set a /goal to keep generating until the agents have found at least 10 outputs they'd call perfect; 4) look through those 10 and pick the best. He says a couple of hours later you get the result, and adds: 'You still need taste, though. Without it, you end up with very expensive slop.'",
+      "facts": [
+        "Shumer: \"Set a /goal to keep generating until the agents have found at least 10 outputs they'd call perfect.\"",
+        "Shumer: \"You still need taste, though. Without it, you end up with very expensive slop.\""
+      ],
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2130384945474335173",
+        "type": "x",
+        "handle": "mattshumer_"
+      },
+      "publishedAt": "2026-12-08T19:32:06.000Z",
+      "metrics": {
+        "likes": 399,
+        "reposts": 109,
+        "replies": 45,
+        "views": 42136,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "claude-blender-ai-video",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/mattshumer_/status/2130384945474335173"
+    },
+    {
+      "id": "earshot-browser-transcription-simonw",
+      "lens": "practical",
+      "summary": "Simon Willison linked Earshot, a web app that runs live speech-to-text on the device in the browser. He had written about Cohere Transcribe 2 Nano the day before, noting the model was 933MB, too big to comfortably run in WebAssembly in a browser. Robert Wittams used Opus 5.5 to help port the model to ONNX and quantized it to 4 bits, reducing it to ~290 MB, and got it working in a browser; Willison says the Hugging Face Spaces demo loaded and ran real-time transcription in Mobile Safari on his iPhone. Willison's X post says ~265MB.",
+      "facts": [
+        "Simon Willison (blog): \"Robert Wittams used Opus 5.5 to help port the model to ONNX and quantiz it to 4 bits, reducing it in size to ~290 MB.\"",
+        "Simon Willison (X): \"Here's @cohere Transcribe 2 Nano quantized down to ~265MB running live transcription directly in the browser, and it even worked in Mobile Safari on my iPhone!\""
+      ],
+      "source": {
+        "name": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+        "type": "rss"
+      },
+      "related": [
+        {
+          "name": "@simonw on X",
+          "url": "https://x.com/simonw/status/2130396474257309968"
+        },
+        {
+          "name": "Earshot demo (Hugging Face Spaces)",
+          "url": "https://huggingface.co/spaces/rjwittams/earshot"
+        }
+      ],
+      "publishedAt": "2026-12-08T22:38:00.000Z",
+      "metrics": {
+        "likes": 228,
+        "reposts": 8,
+        "replies": 61,
+        "views": 13617,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "cohere-transcribe-2",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://simonwillison.net/2026/Dec/8/earshot/"
+    },
+    {
+      "id": "california-ai-safety-bills-darioamodei",
+      "lens": "broad",
+      "summary": "Dario Amodei (@DarioAmodei) said state AI safety bills are starting to appear this week and he expects movement on serious efforts in Congress starting next month; several bills were announced in California yesterday, including the ASSURE Act and the Keep Human Control of AI Act. He says it is too early for Anthropic to take a position, and lists elements seen as positive on a first read: multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25 (closing a loophole where e.g. Opus 5.5 would not have been subject to regulation), combined with a spending or revenue threshold ($1B/year in one bill) so most startups stay exempt; some bills include embedded evaluators; one strengthens whistleblower protections; the bills don't shield AI companies from liability; one includes a waiting period for using AI to improve future AI; multiple bills allow blocking model releases and require public redacted risk reports, including for internal models. He notes concerns mainly around perverse incentives or where operational experience doesn't match a provision's assumptions. @beffjezos quoted it as 'banning competition from smaller players who will be strangled with red tape'.",
+      "facts": [
+        "Amodei: \"Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole where, e.g., Opus 5.5 would not have been subject to regulation.\"",
+        "Amodei: \"There are also various areas where we have concerns or questions — mainly around the potential for perverse incentives or where our operational experience doesn’t match the assumptions of a given provision.\"",
+        "@beffjezos: \"aka banning competition from smaller players who will be strangled with red tape\""
+      ],
+      "source": {
+        "name": "@DarioAmodei on X",
+        "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+        "type": "x",
+        "handle": "DarioAmodei"
+      },
+      "related": [
+        {
+          "name": "@beffjezos on X (quote)",
+          "url": "https://x.com/beffjezos/status/2130434598517837875"
+        }
+      ],
+      "publishedAt": "2026-12-08T21:07:54.000Z",
+      "metrics": {
+        "likes": 2569,
+        "reposts": 265,
+        "replies": 988,
+        "views": 393977,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "ai-safety-regulation",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/DarioAmodei/status/2130409054237298715"
+    },
+    {
+      "id": "two-frontiers-satyanadella",
+      "lens": "broad",
+      "summary": "Satya Nadella (@satyanadella) quoted his earlier 'AI safety can't wait' post and argued that, given scaling laws and emerging capabilities (e.g. cryptography and cyber), there are now two frontiers: a 'Sovereign frontier' with dual-use capabilities and a 'Commercial frontier' with broad diffusion through the economy. He says the sovereign frontier should bear the cost of building safely and managing the risk so the rest of the economy can use the tool without the tax of defending against it, and that at the commercial frontier open- and closed-weight models should compete freely. He says we should learn from aerospace, nuclear and defense tech and separate out model development so capabilities don't cross over and create proliferation risk and/or regulatory capture.",
+      "facts": [
+        "Nadella: \"The sovereign frontier should bear the cost of building safely and managing the risk, so the rest of the economy can use the tool without the tax of defending against it.\"",
+        "Nadella: \"We also need to ensure that we learn from other industries such as Aerospace or Nuclear or Defense Tech and separate out the model development such that capabilities don’t cross over and create proliferation risk and/or regulatory capture.\""
+      ],
+      "source": {
+        "name": "@satyanadella on X",
+        "url": "https://x.com/satyanadella/status/2130367291191968139",
+        "type": "x",
+        "handle": "satyanadella"
+      },
+      "publishedAt": "2026-12-08T18:21:57.000Z",
+      "metrics": {
+        "likes": 1943,
+        "reposts": 267,
+        "replies": 422,
+        "views": 438927,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "microsoft-ai-safety-regulation",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/satyanadella/status/2130367291191968139"
+    },
+    {
+      "id": "openai-nemesiis-vulnerability-response",
+      "lens": "broad",
+      "summary": "OpenAI (@OpenAI) said Microsoft patched a serious vulnerability in .NET Framework on Windows that Searchlight Cyber (@SLCyberSec) discovered using Codex and OpenAI's Daybreak models, with OpenAI coordinating the response. The flaw, called NemesIIS, involved a chain of logic flaws in software shared by Microsoft Exchange Server and SharePoint Server. OpenAI and Searchlight used Codex to analyze the binaries for both products and verified findings in controlled environments: on the tested Exchange server an attacker could run code without signing in (unauthenticated RCE); on the tested SharePoint server it required an account with permission to add or edit site content. They jointly reported to Microsoft and notified CISA, and used Codex to design and test temporary protections while Microsoft developed a patch. Microsoft's security update indicates the vulnerability extends beyond Exchange and SharePoint. OpenAI says one measure of AI's progress in cybersecurity will be how much it shortens the time between finding a flaw and patching the last affected machine.",
+      "facts": [
+        "OpenAI blog: \"On the Exchange server we tested, an attacker could run code without signing in (unauthenticated remote code execution, or RCE). On the SharePoint server we tested, doing so required an account with permission to add or edit site content.\"",
+        "OpenAI: \"As our models improve, one of the clearest measures of AI’s progress in cybersecurity will be how much we can shorten the time between finding a flaw and patching the last affected machine.\""
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2130429982266843333",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ],
+      "publishedAt": "2026-12-08T22:31:03.000Z",
+      "metrics": {
+        "likes": 1114,
+        "reposts": 101,
+        "replies": 141,
+        "views": 122581,
+        "capturedAt": "2026-12-08T23:30:22.658Z"
+      },
+      "care": 3,
+      "proof": 5,
+      "topic": "ai-vulnerability-response",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/OpenAI/status/2130429982266843333"
+    },
+    {
+      "id": "anthropic-cryptanalysis-safeguards-verge",
+      "lens": "broad",
+      "summary": "Anthropic expanded its cyber safeguards and updated its Usage Policy to prevent new or improved ways to break widely used cryptography. Its changelog says: 'Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.' The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and are expected to affect less than 0.006% of sessions on Opus; they apply to all customers, including those in the Cyber Verification Program. Anthropic says the changes aren't intended to restrict adding encryption to an app, developing non-cryptographic quantum algorithms, or finding bugs in cryptography code, but may block some non-violative work such as designing new cryptography and overlapping math research (number theory, computational complexity). The Verge and Simon Willison covered it.",
+      "facts": [
+        "Anthropic: \"The expanded safeguards are live on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and are expected to affect less than 0.006% of sessions on Opus.\"",
+        "Anthropic: \"The safeguards may block some non-violative work, including the design of new cryptography and math research that overlaps with it, like number theory and computational complexity theory.\""
+      ],
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+        "type": "rss"
+      },
+      "related": [
+        {
+          "name": "Anthropic changelog: Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "name": "Simon Willison: A quote from Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        }
+      ],
+      "publishedAt": "2026-12-08T21:31:00.000Z",
+      "care": 3,
+      "proof": 5,
+      "topic": "anthropic-cryptanalysis-safeguards",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "openrouter-state-of-ai-2026-hn",
+      "lens": "broad",
+      "summary": "OpenRouter published 'State of AI, 2026', covering 3.13 quadrillion tokens and 209 billion requests from December 2025 through November 2026. Total tokens rose 25× from 127 trillion. In the last full week of November 2026, 250 trillion tokens flowed through the platform, vs 5.4 trillion in the week of December 1, 2025. By November, agentic API keys sent 79% of tokens, up from 19% in December 2025. In October, the average agentic request carried 86,200 tokens vs about 3,500 for human API keys (~24×). Open-weight models handled 73% of tokens in the week of November 9 (78% by the week of November 23), up from 31% a year earlier, but closed-weight models still take nearly three-quarters of every dollar spent. From early January to late November, paid tokens grew 52×, paid spend grew 8.4×, and the average price per token fell 84%. The Hacker News submission had 260 points and 98 comments.",
+      "facts": [
+        "OpenRouter: \"By November, agentic API keys were sending 79% of tokens, up from 19% in December 2025.\"",
+        "OpenRouter: \"From early January to late November, paid tokens grew 52×, paid spend grew 8.4×, and the average price per token fell 84%.\""
+      ],
+      "source": {
+        "name": "OpenRouter: State of AI, 2026",
+        "url": "https://openrouter.ai/state-of-ai/2026",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50810899"
+        }
+      ],
+      "publishedAt": "2026-12-08T17:00:16.000Z",
+      "metrics": {
+        "points": 260
+      },
+      "care": 4,
+      "proof": 5,
+      "topic": "openrouter-state-of-ai-2026",
+      "firstSeen": "2026-12-08"
+    }
+  ]
+}
