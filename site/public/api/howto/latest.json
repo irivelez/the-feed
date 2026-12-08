@@ -1,78 +1,70 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-08T00:12:16Z",
-  "runId": "2026-12-07-1900",
+  "updatedAt": "2026-12-08T18:14:21Z",
+  "runId": "2026-12-08-1300",
   "howtos": [
     {
-      "id": "push-agent-judgment-into-determinism",
-      "dedupeKey": "deterministic-guardrails-stack-for-agents",
-      "title": "Push agent judgment into deterministic checks",
-      "what": "A layered list of code and tooling checks that make agent output predictable and more token-efficient.",
-      "kind": "steps",
+      "id": "gemini-decisions-yes-no-file-checks",
+      "dedupeKey": "gemini-decisions-api-yes-no-file-audit",
+      "title": "Run yes/no checks on every file with Gemini Decisions",
+      "what": "A prompt that has an agent answer fixed yes/no questions about each file into a spreadsheet, with cost shown first.",
+      "kind": "prompt",
       "copy": [
-        "Shape the codebase: type systems, refactoring, codemods, deleting dead code.",
-        "Add static analysis.",
-        "Test with property-based, mutation and differential testing.",
-        "Use formal methods where it pays off: TLA+, Lean, Z3.",
-        "Add runtime checks: deterministic simulation testing and observability.",
-        "Close the feedback loop with CI gates, sandboxes and evals.",
-        "Use rules, skills and code review only for what tools can't decide, and eval them."
+        "I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first."
       ],
-      "whenToUse": "When agents write code in your repo and results feel unpredictable or burn too many tokens.",
+      "whenToUse": "When a team checks the same things across many videos, calls, photos or documents by hand.",
       "source": {
-        "name": "@poteto on X",
-        "url": "https://x.com/poteto/status/2130046873268334977"
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2130296613776048313"
       },
       "author": {
-        "name": "Poteto",
-        "handle": "poteto"
+        "name": "Greg Isenberg",
+        "handle": "gregisenberg"
       },
       "tags": [
-        "determinism",
-        "testing",
-        "agent-reliability",
-        "software-factory"
+        "gemini",
+        "classification",
+        "automation",
+        "cost"
       ],
       "quality": 4,
-      "verbatim": false,
+      "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-07-1900",
-        "itemId": "software-factory-techniques-poteto"
+        "briefId": "2026-12-08-1300",
+        "itemId": "gemini-decisions-api-gregisenberg-prompts"
       },
-      "addedAt": "2026-12-08T00:12:16Z"
+      "addedAt": "2026-12-08T18:14:21Z"
     },
     {
-      "id": "live-transcription-with-batch-models",
-      "dedupeKey": "pause-chunked-live-transcription-batch-model",
-      "title": "Fake live transcription with pause-based re-processing",
-      "what": "Get live speech-to-text from a model that only transcribes whole clips, by re-processing a growing clip at pauses.",
-      "kind": "steps",
+      "id": "deeper-not-bigger-task-prompt",
+      "dedupeKey": "deeper-not-bigger-task-rewrite",
+      "title": "Rewrite a task into its deeper version first",
+      "what": "A prompt that makes Claude say what a top professional would do, then rewrite your ask to match.",
+      "kind": "prompt",
       "copy": [
-        "Detect small pauses in the incoming audio.",
-        "At each pause, transcribe from the start of the clip up to that pause.",
-        "Keep re-processing the growing clip up to a 20-second cap."
+        "I want a deeper version of this task, not a bigger one. Before rewriting it: 1. Say what a top professional in this field would do here that I’m not asking for. 2. Name the rawest material they would start from instead of what has already been digested for me. 3. Name the specific methods and tools they would use. 4. Say what, other than you or me, would show the result is right. Then rewrite my prompt to ask for exactly that. My task: [WHAT YOU WERE ABOUT TO ASK]"
       ],
-      "whenToUse": "When an open speech-to-text model has no streaming mode but you need near-live captions.",
+      "whenToUse": "Before handing an agent a small, routine ask that could produce more useful work.",
       "source": {
-        "name": "Simon Willison",
-        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2130271192606998708"
       },
       "author": {
-        "name": "Simon Willison",
-        "handle": "simonw"
+        "name": "Ruben Hassid",
+        "handle": "rubenhassid"
       },
       "tags": [
-        "speech-to-text",
-        "open-models",
-        "audio"
+        "prompting",
+        "claude",
+        "verification"
       ],
-      "quality": 3,
-      "verbatim": false,
+      "quality": 4,
+      "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-07-1900",
-        "itemId": "cohere-transcribe-2-simonw"
+        "briefId": "2026-12-08-1300",
+        "itemId": "deeper-not-bigger-prompt-rubenhassid"
       },
-      "addedAt": "2026-12-08T00:12:16Z"
+      "addedAt": "2026-12-08T18:14:21Z"
     }
   ]
 }
