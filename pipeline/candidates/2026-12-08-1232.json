@@ -1,0 +1,323 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-08-1232",
+  "generatedAt": "2026-12-08T17:37:10.374Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-08T11:36:14.772Z",
+    "to": "2026-12-08T17:37:10.374Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 10 batched recency searches (original posts, no replies/reposts, since 10:30 UTC Dec 8, overlapping the previous window end 11:36 UTC); all 10 follow-up pages were empty. Posts already in earlier candidate files were dropped (theo's Antigravity/Codex T3 Code post). elonmusk (Tesla software release, Obama 2015 AI-regulator meeting, Grok Imagine leaderboard), alexandr_wang's Muse country-launch posts, tibo_maker (promo/questions), Ronycoder (promos) skipped as low-substance.",
+    "X queries read in 2 OR-batched searches; mostly low-reach repo lists, job ads and 'loop engineering' replies; none kept.",
+    "Reply capture: 6 conversation searches (gregisenberg, rubenhassid, claudeai, alexandr_wang, satyanadella, garrytan). No reply reached minLikes 5, so no bestReply. authorBaseline not read (rate budget).",
+    "RSS: 13 feeds read. Stratechery returned HTTP 403 on the first request and HTTP 200 on a retry with a browser User-Agent (latest: Dec 8 Nvidia/Mellanox, NYT buys Letterboxd; no AI-builder item). The Verge AI had the NYT v. SpaceX Grok suit (kept). MIT Tech Review had Niantic Spatial's Vega 3D-mapping model (skipped: robotics/mapping, thin for builders). Lenny (management training) and Nothing Ear Note skipped as off-topic. Simon Willison, OpenAI Blog, Benedict Evans, One Useful Thing, Dwarkesh, Gary Marcus, Mitchell Hashimoto, The Atlantic, Metaplanet Google News: no items since 10:30 UTC Dec 8. Metaplanet's latest items are bitcoin price/treasury stories (muted).",
+    "HN Algolia OK (4 stories with 200+ points since 10:30 UTC Dec 8; LibreOffice, HashiCorp CI security, War Thunder forum are not AI; 'Donald Knuth, Near the End' (270 points) is AI-adjacent but was amplified by @amasad, a howTo-lane account, so it is tagged practical). arXiv export API OK (cs.AI/cs.CL/cs.MA; newest submission Dec 7 18:59 UTC, before this window; none kept).",
+    "frontierCapital: only Ray Dalio (a generic line on collaboration, not an original view on AI/capital); none kept. design (MengTo): no new posts since 10:30 UTC Dec 8.",
+    "NeoCognition 'Symbolic World Models' launch (quoted by @Ronycoder and @kloss_xyz) looked promo-heavy from those accounts; not kept."
+  ],
+  "candidates": [
+    {
+      "id": "gemini-decisions-api-gregisenberg-prompts",
+      "lens": "practical",
+      "summary": "Greg Isenberg (@gregisenberg) shared two prompts for using Google's Gemini Decisions API, which he says is free to try in AI Studio. The first tells an agent to answer a list of yes/no questions about every file in a folder (videos, calls, photos or PDFs), put the answers in a spreadsheet, flag unsure answers for human review, and start with 20 files and show the cost first. He explains that the model answers fixed-answer questions without writing text, which is why it costs little, citing the quoted post by @timourxyz: gemini-decision-1 scanned 160 clips across 9 checks each (1,440 visual decisions) for 1.5 cents, with 0 output tokens, and the author estimates pre-tagging 11,479 videos with ~60 tags at roughly $1 to $6. Isenberg lists six business ideas built on repeated yes/no checks (youth-sports highlight reels, card pre-grading, Shopify refund checks, Airbnb turnover checks, dog-daycare report cards, contractor bid screening).",
+      "facts": [
+        "Prompt 1 (verbatim): \"I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first.\"",
+        "Prompt 2 (verbatim): \"Look at the work I do every week. Find 5 tasks where I'm checking the same thing over and over, and show me how the Gemini Decisions API could do each one for me.\"",
+        "Isenberg: \"Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.\"",
+        "@timourxyz (quoted): \"here it scanned 160 real clips across 9 checks each (1,440 visual decisions) for a specific brief and pulled the top 7 matches for 1.5 cents total.\""
+      ],
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2130296613776048313",
+        "type": "x",
+        "handle": "gregisenberg"
+      },
+      "related": [
+        {
+          "name": "@timourxyz on X (quoted)",
+          "url": "https://twitter.com/timourxyz/status/2130049568788427189"
+        }
+      ],
+      "publishedAt": "2026-12-08T13:41:06.000Z",
+      "metrics": {
+        "likes": 635,
+        "reposts": 38,
+        "replies": 96,
+        "views": 45637,
+        "capturedAt": "2026-12-08T17:36:21.280Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "gemini-decisions-api",
+      "firstSeen": "2026-11-11",
+      "imageHint": "https://x.com/gregisenberg/status/2130296613776048313"
+    },
+    {
+      "id": "deeper-not-bigger-prompt-rubenhassid",
+      "lens": "practical",
+      "summary": "Ruben Hassid (@rubenhassid) posted a prompt that asks Claude to turn a small task into a 'deeper version of this task, not a bigger one' before doing it. The prompt has Claude first say what a top professional in the field would do that the user is not asking for, name the rawest material they would start from, name the methods and tools they would use, and say what besides the user or Claude would show the result is right; then it rewrites the user's prompt to ask for exactly that. His usage steps: give Claude access to the raw material, give the agent the bigger goal, guardrails and a clear definition of done without scripting the steps, and add 'If you can't get there, show me how far you got and what stopped you.' He contrasts small asks ('Summarize yesterday's call.') with bigger ones, e.g. reading every recorded sales call to find the three patterns that cost the most deals, with the calls and exact quotes behind each.",
+      "facts": [
+        "Prompt (verbatim excerpt): \"I want a deeper version of this task, not a bigger one. Before rewriting it: 1. Say what a top professional in this field would do here that I’m not asking for. 2. Name the rawest material they would start from instead of what has already been digested for me. 3. Name the specific methods and tools they would use. 4. Say what, other than you or me, would show the result is right. Then rewrite my prompt to ask for exactly that. My task: [WHAT YOU WERE ABOUT TO ASK]\"",
+        "Hassid: \"A goal needs something to verify its completion.\"",
+        "Hassid: \"Ask for more. Be delusional. Give Claude a way to check the result.\""
+      ],
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2130271192606998708",
+        "type": "x",
+        "handle": "rubenhassid"
+      },
+      "publishedAt": "2026-12-08T12:00:05.000Z",
+      "metrics": {
+        "likes": 39,
+        "reposts": 4,
+        "replies": 9,
+        "views": 3213,
+        "capturedAt": "2026-12-08T17:36:21.280Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "deeper-task-prompt",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/rubenhassid/status/2130271192606998708"
+    },
+    {
+      "id": "quickbooks-in-claude-claudeai",
+      "lens": "practical",
+      "summary": "Claude (@claudeai) announced QuickBooks in Claude: users can categorize their business's transactions, reconcile accounts and manage bills from Claude, and they review and approve changes before they're saved. Available on all Claude plans in the US.",
+      "facts": [
+        "Claude: \"You review and approve changes before they're saved.\"",
+        "Claude: \"Available on all Claude plans in the US.\""
+      ],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2130290328305565878",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-12-08T13:16:07.000Z",
+      "metrics": {
+        "likes": 6826,
+        "reposts": 355,
+        "replies": 544,
+        "views": 1154992,
+        "capturedAt": "2026-12-08T17:36:21.280Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "quickbooks-in-claude",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/claudeai/status/2130290328305565878"
+    },
+    {
+      "id": "knuth-ai-errata-amasad",
+      "lens": "practical",
+      "summary": "Amjad Masad (@amasad) quoted a passage from a LessWrong post, 'Donald Knuth, Near the End': Knuth paid $2.56 checks for every error reported in his books, but from about May of this year the reports grew from a trickle to emails with 17, then 91, then over two hundred errors, and he suspended his bounty. The post says that after the first wave of AI-generated errata, LLM reports also began including unprompted answers to the 'future research' questions at his chapter ends, and Knuth added a 'BREAKING NEWS' section to his site with automated answers. The Hacker News submission of the post had 271 points and 190 comments.",
+      "facts": [
+        "Quoted passage: \"He’s had to suspend his bounty, so he can actually work on anything but errors in his own past.\"",
+        "LessWrong post: \"soon after the first wave of AI-errata, the LLM reports started to contain not just errors, but also unprompted answers to the “future research” questions at his chapter ends.\""
+      ],
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2130330124990222784",
+        "type": "x",
+        "handle": "amasad"
+      },
+      "related": [
+        {
+          "name": "LessWrong: Donald Knuth, Near the End",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        },
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50809071"
+        }
+      ],
+      "publishedAt": "2026-12-08T15:54:16.000Z",
+      "metrics": {
+        "likes": 224,
+        "reposts": 21,
+        "replies": 46,
+        "views": 18914,
+        "capturedAt": "2026-12-08T17:37:22.278Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "knuth-ai-errata",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/amasad/status/2130330124990222784"
+    },
+    {
+      "id": "muse-ember-1-1-alexandr-wang",
+      "lens": "broad",
+      "summary": "Alexandr Wang (@alexandr_wang) announced Muse Ember 1.1, a month after Muse Ember 1.0: Meta's smallest Muse model got smarter at agents, coding and multimodal tasks and 'costs about half as much per task'. In the thread he says 256K tokens of context now costs about what 48K did on Ember 1.0 per generated token, and pricing vs 1.0 is 30% off input and output, 50% off cached input, with no long-context premium. He pitches it as a subagent for high-volume tasks and says it is free for the first week on the Meta Model API. Meta's blog table (Artificial Analysis, list pricing) shows Ember 1.1 at max reasoning at $0.077 cost per task and score 40.8, vs Ember 1.0 at $0.116/34.2 and $0.136/36.1 at different effort levels.",
+      "facts": [
+        "Wang (2/): \"256K tokens of context now costs about what 48K did on muse ember 1.0, per generated token\"",
+        "Wang (2/): \"compared to muse ember 1.0, 30% off input + output, 50% off cached input, and no long-context premium\"",
+        "Wang (3/): \"it's great as a subagent for high volume tasks. free for the first week on the meta model API.\"",
+        "Meta blog: AutomationBench-AA 42.2 (Ember 1.1 max) vs 37.8 (Ember 1.0 max); Terminal-Bench 4.1-AA 54.0 vs 41.9."
+      ],
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2130332213539639763",
+        "type": "x",
+        "handle": "alexandr_wang"
+      },
+      "related": [
+        {
+          "name": "Meta blog: Muse Ember 1.1",
+          "url": "https://research.meta.ai/blog/muse-ember-1-1"
+        },
+        {
+          "name": "Thread 2/ (pricing)",
+          "url": "https://x.com/alexandr_wang/status/2130332216169537717"
+        },
+        {
+          "name": "Thread 3/ (subagent)",
+          "url": "https://x.com/alexandr_wang/status/2130332217834709063"
+        }
+      ],
+      "publishedAt": "2026-12-08T16:02:34.000Z",
+      "metrics": {
+        "likes": 2199,
+        "reposts": 136,
+        "replies": 174,
+        "views": 120562,
+        "capturedAt": "2026-12-08T17:36:21.280Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "muse-ember",
+      "firstSeen": "2026-11-09",
+      "imageHint": "https://x.com/alexandr_wang/status/2130332213539639763"
+    },
+    {
+      "id": "nano-banana-3-googledeepmind",
+      "lens": "broad",
+      "summary": "Google DeepMind (@GoogleDeepMind) launched Nano Banana 3, which it calls its most precise image model yet, built for step-by-step editing: isolating objects, splitting scenes into layers and creating transparent backgrounds. Sundar Pichai listed: isolate and edit specific objects with a tap or prompt, export with transparent backgrounds, adjust exact colors with hex codes and fonts, keep characters consistent across turns, and in Google Flow and the API split flat images into editable layers with live text editing and effects. @GoogleAI adds recoloring by HEX code, restyling text by naming a font, SVG outputs in Flow Tools or the Gemini API, and native 1K/2K generation with upscaling up to 4K/8K on select surfaces. Pichai says it is rolling out across the Gemini app and Google Search, and for Pro/Ultra in Google AI Studio and Flow.",
+      "facts": [
+        "Pichai: \"Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked.\"",
+        "Google AI: \"Split flat images into layers: Break any image into separate background, object, and text layers as the model fills in what was hidden behind each piece\""
+      ],
+      "source": {
+        "name": "@GoogleDeepMind on X",
+        "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+        "type": "x",
+        "handle": "GoogleDeepMind"
+      },
+      "related": [
+        {
+          "name": "@sundarpichai on X",
+          "url": "https://x.com/sundarpichai/status/2130354457565421885"
+        },
+        {
+          "name": "@GoogleAI on X",
+          "url": "https://x.com/GoogleAI/status/2130347339936088108"
+        }
+      ],
+      "publishedAt": "2026-12-08T17:02:42.000Z",
+      "metrics": {
+        "likes": 3848,
+        "reposts": 348,
+        "replies": 153,
+        "views": 112762,
+        "capturedAt": "2026-12-08T17:36:21.280Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "nano-banana-3",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+    },
+    {
+      "id": "microsoft-ai-safety-five-fronts-satyanadella",
+      "lens": "broad",
+      "summary": "Satya Nadella (@satyanadella) posted 'AI safety can't wait' and listed five fronts: legal limits on the development and use of the most dangerous AI capabilities; safety regulation including government evaluations for advanced frontier models; mobilizing the tech ecosystem against AI misuse, including requiring cloud service providers to know the customers accessing AI models; societal resilience and response capabilities for AI incidents; and stronger international collaboration. Microsoft President Brad Smith's blog post the same day says Microsoft is publishing a white paper, convening leaders in Washington, D.C., and asking Congress to pass comprehensive AI safety legislation on a bipartisan basis in the first half of 2027.",
+      "facts": [
+        "Nadella: \"Mobilize the broader tech ecosystem to prevent AI misuse, including by requiring that cloud service providers know the customers who are accessing AI models\"",
+        "Brad Smith (Microsoft blog): \"ask Congress to pass comprehensive and ambitious AI safety legislation on a bipartisan basis in the first half of 2027.\""
+      ],
+      "source": {
+        "name": "@satyanadella on X",
+        "url": "https://x.com/satyanadella/status/2130308889682063790",
+        "type": "x",
+        "handle": "satyanadella"
+      },
+      "related": [
+        {
+          "name": "Microsoft blog: AI safety can't wait",
+          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+        }
+      ],
+      "publishedAt": "2026-12-08T14:29:53.000Z",
+      "metrics": {
+        "likes": 1762,
+        "reposts": 336,
+        "replies": 793,
+        "views": 272392,
+        "capturedAt": "2026-12-08T17:36:21.280Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "microsoft-ai-safety-regulation",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/satyanadella/status/2130308889682063790"
+    },
+    {
+      "id": "open-source-software-factory-garrytan",
+      "lens": "broad",
+      "summary": "Garry Tan (@garrytan) posted 'I run my own software factory and fully open sourced it', quoting poteto's post arguing the term 'software factory' has become a meaningless weasel word. He says to try his by using @capydotai, making a captain and telling it to use gstack: Capy gives every repo a persistent Captain with its own cloud VMs and parallel worker threads, and gstack gives those workers engineering habits: plain-English plans before building, cross-model code review ('models never grade their own homework'), automated QA, and merge-on-green.",
+      "facts": [
+        "Tan: \"gstack gives those workers real engineering habits: plain-English plans before building, cross-model code review (models never grade their own homework), automated QA, and merge-on-green.\"",
+        "poteto (quoted): \"i really hope that this term dies off soon.\""
+      ],
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2130339030223159538",
+        "type": "x",
+        "handle": "garrytan"
+      },
+      "related": [
+        {
+          "name": "@poteto on X (quoted)",
+          "url": "https://x.com/poteto/status/2130046873268334977"
+        }
+      ],
+      "publishedAt": "2026-12-08T16:29:39.000Z",
+      "metrics": {
+        "likes": 245,
+        "reposts": 11,
+        "replies": 41,
+        "views": 21172,
+        "capturedAt": "2026-12-08T17:36:21.280Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "software-factory",
+      "firstSeen": "2026-11-09",
+      "imageHint": "https://x.com/garrytan/status/2130339030223159538"
+    },
+    {
+      "id": "nyt-sues-spacex-grok-verge",
+      "lens": "broad",
+      "summary": "The Verge reported that The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The suit, filed in a San Francisco federal court on Monday (Dec 7), says SpaceX promotes Grok as a source of news and that the chatbot regurgitates or 'closely paraphrase[s]' Times content, and includes examples of Grok producing verbatim extracts from Times articles. The Times says there is a well-established licensing market and that SpaceX neither sought permission nor compensated it. The Verge notes earlier Times suits against Microsoft and OpenAI (2023) and Perplexity.",
+      "facts": [
+        "The Verge: \"The 'systemic infringement threatens The Times and the entire news publishing industry,' the lawsuit says.\""
+      ],
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-08T11:35:34.000Z",
+      "care": 2,
+      "proof": 4,
+      "topic": "publisher-ai-lawsuits",
+      "firstSeen": "2026-11-02"
+    }
+  ]
+}
