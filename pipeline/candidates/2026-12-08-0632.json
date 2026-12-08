@@ -1,0 +1,263 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-08-0632",
+ "generatedAt": "2026-12-08T11:36:14.772Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-07T23:00:00Z",
+  "to": "2026-12-08T11:36:14.772Z"
+ },
+ "sourceNotes": [
+  "X lanes read in 9 batched recency searches of up to 9 handles (original posts, no replies/reposts, since 23:00 UTC Dec 7), plus 10 follow-up pages (only batch 4 had 2 more posts: kunchenguid and theo). elonmusk, beffjezos, GeoffreyHuntley, kloss_xyz mostly politics, memes or event chatter; skipped.",
+  "X queries read in 2 OR-batched relevancy searches (since 22:00 UTC Dec 7); promo lists, domain ads and low-reach threads; none kept.",
+  "Reply capture: 5 conversation searches (Alpöge, kunchenguid, satyanadella, MengTo, VitalikButerin). Only one reply met minFollowers 1000 and minLikes 5: @JE4NVRG on the MengTo post (1,549 followers, 5 likes). authorBaseline not read (rate budget).",
+  "RSS: all 13 feeds HTTP 200. Simon Willison had one new post (LLM CLI video). MIT Tech Review (nostalgia/retro tech) and Stratechery (Nvidia/Mellanox, NYT buys Letterboxd) had no AI-builder item. Gary Marcus posted a Huang-Trump scandal piece; skipped as partisan politics. Metaplanet Google News items are bitcoin price and treasury stories; skipped as muted crypto price moves. The Verge AI, OpenAI Blog, Lenny, Benedict Evans, One Useful Thing, Dwarkesh, Mitchell Hashimoto, The Atlantic: no items since 22:00 UTC Dec 7.",
+  "HN Algolia OK (4 stories with 200+ points since 22:00 UTC Dec 7; only the Alpöge math story is AI). arXiv export API OK (cs.AI/cs.CL/cs.MA, 'agent' in abstract, newest 40; newest submission Dec 7 18:53 UTC, before this window; none kept).",
+  "Alpöge's post (23:21 UTC Dec 7) falls just before the previous run's window end (23:43 UTC) but was not in 2026-12-07-1834; included now as new. It links a statements-only archive (https://alpo.ge/statements_only.tar.gz) and says the work 'will be out soon'; HN commenters note the claims are not yet verified.",
+  "frontierCapital: Vitalik's local-model post kept; his follow-up is about Ethereum EIPs, Tavi Costa's is a silver-miner market view, nathanbenaich posted a chip-smuggling quote with 6 likes; none kept. design (MengTo): one new post."
+ ],
+ "candidates": [
+  {
+   "id": "alpoge-abc-vojta-claude-proofs",
+   "lens": "broad",
+   "summary": "Levent Alpöge (@__alpoge__) posted that, a couple of days after a GRH result, he and 'an anonymous-for-now colleague' obtained, 'heavily heavily using Claude', claimed results including abc (over number fields, uniform), effective Roth, effective Mordell, Vojta, effective Zilber-Pink for all mixed Shimura varieties, a candidate notion of absolute shtuki, and a new proof of ERH, Artin and Dedekind. He says the key was 'the right definition', that the work 'will be out soon', and links a statements-only archive. The Hacker News thread 'Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures' reached 349 points.",
+   "facts": [
+    "Alpöge: \"the key thing searched for and eventually found was the right definition, at which point everything was ready.\"",
+    "Alpöge: \"clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon.\"",
+    "Linked file: https://alpo.ge/statements_only.tar.gz",
+    "swyx: \"the worst part is it is just two dudes and claude mogging the past century of mathematicians\"",
+    "EMostaque: \"I don’t think anyone can sit on top of unreleased proofs any more uff\""
+   ],
+   "source": {
+    "name": "@__alpoge__ on X",
+    "url": "https://x.com/__alpoge__/status/2130080183470411888",
+    "type": "x",
+    "handle": "__alpoge__"
+   },
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50802204"
+    },
+    {
+     "name": "@swyx on X",
+     "url": "https://x.com/swyx/status/2130238474905346080"
+    },
+    {
+     "name": "@EMostaque on X",
+     "url": "https://x.com/EMostaque/status/2130099579182030949"
+    }
+   ],
+   "publishedAt": "2026-12-07T23:21:05.000Z",
+   "metrics": {
+    "likes": 19694,
+    "reposts": 2668,
+    "replies": 1227,
+    "views": 4593091,
+    "capturedAt": "2026-12-08T11:35:46.576Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "alpoge-claude-math-proofs",
+   "firstSeen": "2026-12-08",
+   "imageHint": "https://x.com/__alpoge__/status/2130080183470411888"
+  },
+  {
+   "id": "software-factory-harnesses-kunchenguid",
+   "lens": "practical",
+   "summary": "Kun Chen (@kunchenguid) posted a 'software factory crash course' splitting the term into three harnesses: agent harness (LLM calls + prompts + tools; he names 'claude -p' and pi runtime, and says most people should grab an existing one, with cloud sandboxes becoming part of it), human harness (the UI that makes it easy for humans to interact with agents; he says most ADEs tackle this and there is more to innovate), and repo harness (rules that keep a codebase good even when humans and agents are bad: lint rules, test suites, CI workflow architecture, which he says most people underinvest in). His conclusion: a 'software factory' is 'a random permutation of the above' that fits one team at one time and needs constant maintenance, so what teams need is people who keep working out the right setup, which is why he says almost every 'software factory' business became an FDE business.",
+   "facts": [
+    "Kun Chen: \"repo harness = rules that keep your codebase good even when the humans and agents are bad\"",
+    "Kun Chen: \"so what you need is not the factory, but people who can continuously figure out what the right factory should be for your team.\""
+   ],
+   "source": {
+    "name": "@kunchenguid on X",
+    "url": "https://x.com/kunchenguid/status/2130221564482535474",
+    "type": "x",
+    "handle": "kunchenguid"
+   },
+   "publishedAt": "2026-12-08T08:42:53.000Z",
+   "metrics": {
+    "likes": 183,
+    "reposts": 9,
+    "replies": 40,
+    "views": 7250,
+    "capturedAt": "2026-12-08T11:35:46.576Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "software-factory",
+   "firstSeen": "2026-12-07",
+   "imageHint": "https://x.com/kunchenguid/status/2130221564482535474"
+  },
+  {
+   "id": "antigravity-passes-codex-t3code-theo",
+   "lens": "practical",
+   "summary": "Theo replied 'Yep. Antigravity is more popular than Codex in T3 Code right now' to a post by @argofowl with usage shares inside T3 Code: yesterday 16.5% of all messages sent in T3 Code went to Antigravity and 15.8% to Codex, the second day in a row Antigravity was ahead; a month ago Antigravity was under 1% and Codex had 24%; Claude Code is still first at 62.5%. Earlier, Theo wrote: 'Antigravity desktop app currently feels better to use than the ChatGPT/Codex app...' (4,325 likes at 11:35 UTC).",
+   "facts": [
+    "@argofowl: \"a month ago antigravity was under 1% and codex had 24%\"",
+    "@argofowl: \"claude code is still first at 62.5%\""
+   ],
+   "source": {
+    "name": "@theo on X",
+    "url": "https://x.com/theo/status/2130261204883165336",
+    "type": "x",
+    "handle": "theo"
+   },
+   "related": [
+    {
+     "name": "@argofowl on X (usage shares)",
+     "url": "https://x.com/argofowl/status/2130251970028212673"
+    },
+    {
+     "name": "@theo on Antigravity desktop app",
+     "url": "https://x.com/theo/status/2130156396742414382"
+    }
+   ],
+   "publishedAt": "2026-12-08T11:20:24.000Z",
+   "metrics": {
+    "likes": 198,
+    "reposts": 3,
+    "replies": 27,
+    "views": 7237,
+    "capturedAt": "2026-12-08T11:35:46.576Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "antigravity-vs-codex",
+   "firstSeen": "2026-12-08",
+   "imageHint": "https://x.com/theo/status/2130261204883165336"
+  },
+  {
+   "id": "llm-cli-reasoning-simonw",
+   "lens": "practical",
+   "summary": "Simon Willison posted a video (Datasette Advent Day 7) on what's new in his LLM CLI this year. The two biggest features, both from LLM 0.32 in August: reasoning support (LLM displays reasoning tokens as grey text on standard error, logs them and exposes them via the Python API) and the 'llm openai endpoint' command, which runs prompts against any OpenAI-compatible API endpoint in one command; with uvx no install is needed. His example runs Qwen 4 35B-A3B locally via llama-server to describe a photo. He also demoed a datasette-llm feature added that day for managing which models are available within LLM for which purposes.",
+   "source": {
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "type": "rss"
+   },
+   "related": [
+    {
+     "name": "@simonw on X",
+     "url": "https://x.com/simonw/status/2130114071387369931"
+    }
+   ],
+   "publishedAt": "2026-12-07T23:57:32.000Z",
+   "metrics": {
+    "likes": 85,
+    "reposts": 8,
+    "replies": 76,
+    "views": 17207,
+    "capturedAt": "2026-12-08T11:35:46.576Z"
+   },
+   "care": 2,
+   "proof": 4,
+   "topic": "simonw-llm-cli",
+   "firstSeen": "2026-12-08",
+   "imageHint": "https://simonwillison.net/2026/Dec/7/llm/"
+  },
+  {
+   "id": "copilot-cli-harness-leaderboard-satyanadella",
+   "lens": "broad",
+   "summary": "Satya Nadella: 'Same models, different harnesses, and the harness makes the difference.' He pointed to Copilot CLI tying for first on the Hugging Face Harness Leaderboard. The quoted post by Joël Niklaus (Dec 4) says the leaderboard runs every harness on the same models and tasks: 198 tasks from Terminal-Bench 2.1 and DeepSWE, three attempts each, only the harness changes. Over all five models, Copilot CLI shares first place with OpenCode (52.3 and 52.0). Niklaus highlights two system-prompt lines: 'Limit your response to 100 words or less' (on Flint, about a third fewer tokens per call than the median harness, 579 vs 887) and telling the model there is no user and to keep trying (on Flint, failed attempts run a median of 81 tool calls vs 20 to 33 for Claude Code, OpenHands SDK, Codex and OpenCode).",
+   "source": {
+    "name": "@satyanadella on X",
+    "url": "https://x.com/satyanadella/status/2130105136706167114",
+    "type": "x",
+    "handle": "satyanadella"
+   },
+   "related": [
+    {
+     "name": "@joelniklaus on X (leaderboard breakdown, Dec 4)",
+     "url": "https://x.com/joelniklaus/status/2128885485246521438"
+    }
+   ],
+   "publishedAt": "2026-12-08T01:00:14.000Z",
+   "metrics": {
+    "likes": 1106,
+    "reposts": 95,
+    "replies": 133,
+    "views": 148852,
+    "capturedAt": "2026-12-08T11:35:46.576Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "agent-harness-leaderboard",
+   "firstSeen": "2026-12-08",
+   "imageHint": "https://x.com/satyanadella/status/2130105136706167114"
+  },
+  {
+   "id": "local-qwen-meeting-summary-vitalikbuterin",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin posted an 'AI summary of yesterday's ACDT in pictures, courtesy of Qwen4:35B running on my laptop. It finished in under a minute.' He adds: 'It really is feeling like the set of tasks for which local is \"good enough\" is expanding rapidly.'",
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2130154239066562998",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-08T04:15:21.000Z",
+   "metrics": {
+    "likes": 1548,
+    "reposts": 125,
+    "replies": 248,
+    "views": 220009,
+    "capturedAt": "2026-12-08T11:35:46.576Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "local-models-good-enough",
+   "firstSeen": "2026-12-07",
+   "imageHint": "https://x.com/VitalikButerin/status/2130154239066562998"
+  },
+  {
+   "id": "cyberpunk-driving-game-skills-mengto",
+   "lens": "design",
+   "summary": "Meng To built a cyberpunk driving game with Astra 6.2 where you can explore a whole Japanese port town. He says 'It's all code except the chars' and that players can repaint their car, visit temples, play the claw machines and eat ramen. He shared the 3 skills he used: Japanese town, Car garage and Retro logo shader (GitHub: MengTo/Skills). In replies he says this is part 2, 'so over a week so far', and that the characters use Tripo.",
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2130197612733338084",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "related": [
+    {
+     "name": "Skill: Japanese town",
+     "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/build-japanese-driving-towns"
+    },
+    {
+     "name": "Skill: Car garage",
+     "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/game-development/build-custom-car-garages"
+    },
+    {
+     "name": "Skill: Retro logo shader",
+     "url": "https://github.com/MengTo/Skills/tree/main/agent-skills/procedural-film/animate-chrome-wordmarks"
+    }
+   ],
+   "publishedAt": "2026-12-08T07:07:42.000Z",
+   "metrics": {
+    "likes": 141,
+    "reposts": 4,
+    "replies": 20,
+    "views": 8327,
+    "capturedAt": "2026-12-08T11:35:46.576Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "bestReply": {
+    "handle": "JE4NVRG",
+    "quote": "@MengTo claw machines and a bowl of ramen in a driving game 😄 love that you shared the skills too. how long did the port town take to build?",
+    "url": "https://x.com/JE4NVRG/status/2130205387823645130",
+    "followers": 1549,
+    "likes": 5
+   },
+   "topic": "mengto-game-skills",
+   "firstSeen": "2026-12-08",
+   "imageHint": "https://x.com/MengTo/status/2130197612733338084"
+  }
+ ]
+}
