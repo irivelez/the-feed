@@ -1,70 +1,76 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-08T18:14:21Z",
-  "runId": "2026-12-08-1300",
+  "updatedAt": "2026-12-09T00:11:30Z",
+  "runId": "2026-12-08-1900",
   "howtos": [
     {
-      "id": "gemini-decisions-yes-no-file-checks",
-      "dedupeKey": "gemini-decisions-api-yes-no-file-audit",
-      "title": "Run yes/no checks on every file with Gemini Decisions",
-      "what": "A prompt that has an agent answer fixed yes/no questions about each file into a spreadsheet, with cost shown first.",
-      "kind": "prompt",
+      "id": "claude-prompt-harness-audit",
+      "dedupeKey": "claude-prompt-and-harness-audit-commands",
+      "title": "Audit your Claude agent setup for costly anti-patterns",
+      "what": "Built-in audit commands that find harness habits, like forced reviews or rule boosters, that add cost without gains.",
+      "kind": "steps",
       "copy": [
-        "I have a folder of [videos, calls, photos or PDFs]. Use the Gemini Decisions API to answer these 10 yes or no questions about every file: [your questions]. Put the answers in a spreadsheet, and flag anything it isn't sure about so I can check it. Start with 20 files and show me the cost first."
+        "For Claude Code instructions (CLAUDE.md, skills): run `claude update`.",
+        "Then run `/doctor prompt-audit`.",
+        "For custom harnesses on Claude Platform: run `/claude-api prompt-audit`.",
+        "Then run `/claude-api harness-audit`.",
+        "Run evals before and after to confirm the changes help."
       ],
-      "whenToUse": "When a team checks the same things across many videos, calls, photos or documents by hand.",
+      "whenToUse": "When agent costs climb or your instructions have piled up rules written for older models.",
       "source": {
-        "name": "@gregisenberg on X",
-        "url": "https://x.com/gregisenberg/status/2130296613776048313"
+        "name": "claude.dev blog: Unhobbling agent harnesses",
+        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
       },
       "author": {
-        "name": "Greg Isenberg",
-        "handle": "gregisenberg"
+        "name": "Claude Devs",
+        "handle": "ClaudeDevs"
       },
       "tags": [
-        "gemini",
-        "classification",
-        "automation",
+        "claude-code",
+        "agent-harness",
         "cost"
       ],
-      "quality": 4,
-      "verbatim": true,
+      "quality": 5,
+      "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-08-1300",
-        "itemId": "gemini-decisions-api-gregisenberg-prompts"
+        "briefId": "2026-12-08-1900",
+        "itemId": "harness-antipatterns-claudedevs"
       },
-      "addedAt": "2026-12-08T18:14:21Z"
+      "addedAt": "2026-12-09T00:11:30Z"
     },
     {
-      "id": "deeper-not-bigger-task-prompt",
-      "dedupeKey": "deeper-not-bigger-task-rewrite",
-      "title": "Rewrite a task into its deeper version first",
-      "what": "A prompt that makes Claude say what a top professional would do, then rewrite your ask to match.",
-      "kind": "prompt",
+      "id": "vibe-directing-ai-video",
+      "dedupeKey": "vibe-directing-agent-ai-video-workflow",
+      "title": "Direct AI video with agents instead of prompts",
+      "what": "A four-step workflow where agents block out, animate and filter AI video until they find 10 strong takes.",
+      "kind": "steps",
       "copy": [
-        "I want a deeper version of this task, not a bigger one. Before rewriting it: 1. Say what a top professional in this field would do here that I’m not asking for. 2. Name the rawest material they would start from instead of what has already been digested for me. 3. Name the specific methods and tools they would use. 4. Say what, other than you or me, would show the result is right. Then rewrite my prompt to ask for exactly that. My task: [WHAT YOU WERE ABOUT TO ASK]"
+        "Give Fable 5.2 a rough idea and a movie or anime as reference.",
+        "Connect the Higgsfield MCP so it can block out the scene in Blender and animate it with Higgsfield HappyWan.",
+        "Set a /goal to keep generating until the agents have found at least 10 outputs they'd call perfect.",
+        "Look through those 10 and pick the best."
       ],
-      "whenToUse": "Before handing an agent a small, routine ask that could produce more useful work.",
+      "whenToUse": "When you need a short animated video and have a clear reference style in mind.",
       "source": {
-        "name": "@rubenhassid on X",
-        "url": "https://x.com/rubenhassid/status/2130271192606998708"
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2130384945474335173"
       },
       "author": {
-        "name": "Ruben Hassid",
-        "handle": "rubenhassid"
+        "name": "Matt Shumer",
+        "handle": "mattshumer_"
       },
       "tags": [
-        "prompting",
-        "claude",
-        "verification"
+        "ai-video",
+        "agents",
+        "mcp"
       ],
-      "quality": 4,
-      "verbatim": true,
+      "quality": 3,
+      "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-08-1300",
-        "itemId": "deeper-not-bigger-prompt-rubenhassid"
+        "briefId": "2026-12-08-1900",
+        "itemId": "vibe-directing-mattshumer"
       },
-      "addedAt": "2026-12-08T18:14:21Z"
+      "addedAt": "2026-12-09T00:11:30Z"
     }
   ]
 }

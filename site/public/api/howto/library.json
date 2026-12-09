@@ -1,7 +1,76 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-08T18:14:21Z",
+  "updatedAt": "2026-12-09T00:11:30Z",
   "howtos": [
+    {
+      "id": "claude-prompt-harness-audit",
+      "dedupeKey": "claude-prompt-and-harness-audit-commands",
+      "title": "Audit your Claude agent setup for costly anti-patterns",
+      "what": "Built-in audit commands that find harness habits, like forced reviews or rule boosters, that add cost without gains.",
+      "kind": "steps",
+      "copy": [
+        "For Claude Code instructions (CLAUDE.md, skills): run `claude update`.",
+        "Then run `/doctor prompt-audit`.",
+        "For custom harnesses on Claude Platform: run `/claude-api prompt-audit`.",
+        "Then run `/claude-api harness-audit`.",
+        "Run evals before and after to confirm the changes help."
+      ],
+      "whenToUse": "When agent costs climb or your instructions have piled up rules written for older models.",
+      "source": {
+        "name": "claude.dev blog: Unhobbling agent harnesses",
+        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+      },
+      "author": {
+        "name": "Claude Devs",
+        "handle": "ClaudeDevs"
+      },
+      "tags": [
+        "claude-code",
+        "agent-harness",
+        "cost"
+      ],
+      "quality": 5,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-08-1900",
+        "itemId": "harness-antipatterns-claudedevs"
+      },
+      "addedAt": "2026-12-09T00:11:30Z"
+    },
+    {
+      "id": "vibe-directing-ai-video",
+      "dedupeKey": "vibe-directing-agent-ai-video-workflow",
+      "title": "Direct AI video with agents instead of prompts",
+      "what": "A four-step workflow where agents block out, animate and filter AI video until they find 10 strong takes.",
+      "kind": "steps",
+      "copy": [
+        "Give Fable 5.2 a rough idea and a movie or anime as reference.",
+        "Connect the Higgsfield MCP so it can block out the scene in Blender and animate it with Higgsfield HappyWan.",
+        "Set a /goal to keep generating until the agents have found at least 10 outputs they'd call perfect.",
+        "Look through those 10 and pick the best."
+      ],
+      "whenToUse": "When you need a short animated video and have a clear reference style in mind.",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2130384945474335173"
+      },
+      "author": {
+        "name": "Matt Shumer",
+        "handle": "mattshumer_"
+      },
+      "tags": [
+        "ai-video",
+        "agents",
+        "mcp"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-08-1900",
+        "itemId": "vibe-directing-mattshumer"
+      },
+      "addedAt": "2026-12-09T00:11:30Z"
+    },
     {
       "id": "gemini-decisions-yes-no-file-checks",
       "dedupeKey": "gemini-decisions-api-yes-no-file-audit",
