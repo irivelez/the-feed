@@ -1,0 +1,174 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-09-0637",
+  "generatedAt": "2026-12-09T11:37:50.394Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-08T23:31:36.075Z",
+    "to": "2026-12-09T11:37:50.394Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 9 batched recency searches of up to 9 handles (original posts, no replies/reposts, since 22:30 UTC Dec 8, overlapping the previous window end 23:31 UTC), plus 11 follow-up pages; only the beffjezos batch had more posts. Already covered, dropped: NousResearch Hermes Agent v1.0.0 UI post (in 2026-12-08-1830), alexandr_wang Muse Ember 1.1 (in 2026-12-08-1232), OpenAI vulnerability-response post (in 2026-12-08-1830), rubenhassid 'coding in 2027' website-remake steps (the quoted X article and github.com/rubenhassid1/remake were candidates on 2026-10-31), MengTo 27-min tutorial on the 3D Mac app (the REA 3D Mac app build was in 2026-12-07-1227). Skipped as low-substance or off-topic: elonmusk (one-word quote posts), beffjezos (acceleration/regulatory-capture commentary), poteto (motivational line), mattshumer_ ('Disgusting and despicable', essay follow-up), amasad (quote of a 'Cloudflare is an NSA honeypot' claim), theo (GPT-6.2 reviewer scope creep, already in the 2026-12-07-1900 brief; T3 Code product notes), kloss_xyz and AlexFinn (tool lists), ryancarson (Gemini Ultra billing complaint), rowancheung (roundup of stories already covered), tibo_maker ('AI guy for every business in my town', opinion with no proof), dillonrolnick, GeoffreyHuntley, ycombinator (Ollama interview, skipped earlier), stratechery (link to the paywalled daily update), rauchg (replies in the Cloudflare speculation thread).",
+    "X queries read in 1 OR-batched recency search plus 1 follow-up page: promo lists, skill bundles for sale, domain ads and reposts of the OpenRouter skills-loading finding; none kept.",
+    "Reply capture: 5 conversation searches (mattyp, kunchenguid, tibo_maker, swyx, TaviCosta). No reply reached both minFollowers 1000 and minLikes 5 (top replies had 1-2 likes). No bestReply. authorBaseline not read (rate budget).",
+    "RSS: 12 of 13 feeds HTTP 200. Dwarkesh Patel: dwarkeshpatel.com/feed returned HTTP 500; dwarkesh.com/feed returned HTTP 200, latest post Dec 2. Simon Willison had datasette 1.0a48, dbshare.town (SQLite databases on AT Protocol) and the Datasette JSON API video; none is about AI agents, none kept. Stratechery daily update 'iOS and AI, The App Inversion, AI Abstraction' (Dec 9) is subscriber-only; only the lede is readable ('Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.'), not kept. The Verge AI, MIT Tech Review, OpenAI Blog, Lenny, Benedict Evans, One Useful Thing, Gary Marcus, Mitchell Hashimoto, The Atlantic, Metaplanet Google News: no new relevant items.",
+    "HN Algolia OK: 2 stories with 200+ points since 23:31 UTC Dec 8: Anneal, formal verification for Rust in Lean 4 (389 points, not AI) and GameStop exiting its Bitcoin position (265 points, muted crypto price moves); none kept. arXiv export API OK: newest agent-related submissions Dec 8 18:56 UTC (AmphionLive, OSCP, agent persuasion benchmark), before this window; none kept.",
+    "frontierCapital: naval ('Life tests you constantly, and you can't cram for the exam.', an aphorism) skipped; Tavi Costa kept.",
+    "design (MengTo): one new post, the tutorial on the 3D Mac app already covered on Dec 7; not kept."
+  ],
+  "candidates": [
+    {
+      "id": "3d-effects-open-source-stack-mattyp",
+      "lens": "practical",
+      "summary": "Matt Palmer (@mattyp) explained how he added 3D effects to a video. He reverse-engineered a post by @KhimairaStudio to learn how 3D rendering works, then found open-source, headless equivalents for most professional tools: Blender 4.4 for the models; Blender Cycles + OpenImageDenoise for lighting and shadows; rembg + BiRefNet for background removal, with OpenCV to clean up the mask; OpenCV, NumPy and SciPy for camera tracking and the road curve. Early on the items stuttered and did not track the slope well. He tried the open-source 'Depth Anything' model to map the road, which 'turned out to be overkill'; tracking the camera with OpenCV and NumPy onto a simple road plane worked better, and he iterated until things 'looked right'. He turned the whole workflow into a reusable skill. His takeaway: 'Agency is everything': 'Give someone willing to learn an agent and some tokens and they can pull off a lot - I'm not a professional video editor.' He says the result 'isn't pro-level VFX, but it's pretty high up the bell curve' and he turned around all the edits in under 48 hours.",
+      "facts": [
+        "mattyp: \"I turned the whole workflow into a reusable skill\"",
+        "mattyp: \"Candidly, this isn't pro-level VFX, but it's pretty high up the bell curve, and I turned around all the edits in <48h.\""
+      ],
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2130505213253718043",
+        "type": "x",
+        "handle": "mattyp"
+      },
+      "publishedAt": "2026-12-09T03:30:00.000Z",
+      "metrics": {
+        "likes": 661,
+        "reposts": 28,
+        "replies": 52,
+        "views": 30006,
+        "capturedAt": "2026-12-09T11:37:11.505Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "ai-3d-video-effects",
+      "firstSeen": "2026-12-09",
+      "imageHint": "https://x.com/mattyp/status/2130505213253718043"
+    },
+    {
+      "id": "vibecoded-saas-replacement-endings-kunchenguid",
+      "lens": "practical",
+      "summary": "Kun Chen (@kunchenguid) argued that 'we vibe coded a SaaS replacement' stories only tell how they began, not how they end, 'because the end is ugly'. He quotes @valigo's Dec 7 post about a 100-200 person company that vibecoded its own Slack replacement. Chen lists three patterns: 1) people do it as a fun way to learn AI, make some impact and maybe get a promotion, then 'once the novelty is gone, promotion is given, and the boring maintenance is all there is, they kill the thing and go back to SaaS'; 2) some vibecoded solutions silently break company compliance ('where are your customers' data stored?' 'oh.. umm.. i don't know let me ask my agent'); 3) teams think their needs are unique, but feature by feature the tool becomes 'a temu version of an existing SaaS product'. His advice: treat it like an extended hackathon; don't do it to replace a SaaS and save money, because engineers plus tokens will likely cost more than the SaaS; do it to give the team space to learn, then free them from maintenance and have them work on what customers need.",
+      "facts": [
+        "kunchenguid: \"don't do this to actually replace a SaaS and save money - it's very likely that your engineers + tokens will cost a lot more than the SaaS\"",
+        "valigo (quoted): \"Talked to someone IRL who works in a company that vibecoded their own Slack replacement because they didn't want to pay for it.\""
+      ],
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2130448954802524356",
+        "type": "x",
+        "handle": "kunchenguid"
+      },
+      "related": [
+        {
+          "name": "@valigo on X (quoted post)",
+          "url": "https://x.com/valigo/status/2129779173442941357"
+        }
+      ],
+      "publishedAt": "2026-12-08T23:46:27.000Z",
+      "metrics": {
+        "likes": 166,
+        "reposts": 8,
+        "replies": 39,
+        "views": 12334,
+        "capturedAt": "2026-12-09T11:37:11.505Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "vibecoded-saas-replacement",
+      "firstSeen": "2026-12-09",
+      "imageHint": "https://x.com/kunchenguid/status/2130448954802524356"
+    },
+    {
+      "id": "open-vs-frontier-token-dollar-split-swyx",
+      "lens": "practical",
+      "summary": "swyx (@swyx) quoted OpenRouter's State of AI 2026 report and laid out 'two truths and a puzzle': frontier intelligence is overkill for 90% of jobs; open models take ~75% of token share, but frontier models take ~75% of dollars. His read: open models will not 'catch up' until this equalizes, and it also means inference neoclouds are 'STILL undervalued despite all >3xing valuations to multidecacorn status this year'. The report itself (in 2026-12-08-1830) said open-weight models handled 73% of tokens in the week of November 9 while closed-weight models take nearly three-quarters of every dollar spent.",
+      "facts": [
+        "swyx: \"open models take ~75% of token share, but frontier models take ~75% of dollars\"",
+        "swyx: \"open models will not “catch up” until this equalizes.\""
+      ],
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2130557467268632965",
+        "type": "x",
+        "handle": "swyx"
+      },
+      "related": [
+        {
+          "name": "OpenRouter: State of AI, 2026",
+          "url": "https://openrouter.ai/state-of-ai/2026"
+        }
+      ],
+      "publishedAt": "2026-12-09T06:57:38.000Z",
+      "metrics": {
+        "likes": 67,
+        "reposts": 4,
+        "replies": 124,
+        "views": 6548,
+        "capturedAt": "2026-12-09T11:37:11.505Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "openrouter-state-of-ai-2026",
+      "firstSeen": "2026-12-08",
+      "imageHint": "https://x.com/swyx/status/2130557467268632965"
+    },
+    {
+      "id": "perplexity-computer-cybersecurity-usage-arav",
+      "lens": "broad",
+      "summary": "Perplexity CEO Aravind Srinivas (@AravSrinivas) says usage of Perplexity Computer for cybersecurity is growing fast, measured in agent turns, and that separately automation runs 'have 5.2xed in November alone'. He adds that Perplexity will soon release more of the security tools it built internally. Follow-up to his Dec 7 post that agents handle nearly all of Perplexity's day-to-day security operations.",
+      "facts": [
+        "Aravind Srinivas: \"Separately, automation runs have 5.2xed in November alone.\""
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2130465093012107675",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-12-09T00:50:34.000Z",
+      "metrics": {
+        "likes": 135,
+        "reposts": 4,
+        "replies": 51,
+        "views": 15581,
+        "capturedAt": "2026-12-09T11:37:11.505Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "agent-security-ops",
+      "firstSeen": "2026-12-07",
+      "imageHint": "https://x.com/AravSrinivas/status/2130465093012107675"
+    },
+    {
+      "id": "earnings-payrolls-ai-efficiency-tavicosta",
+      "lens": "frontier-capital",
+      "summary": "Tavi Costa (@TaviCosta) posted a chart and wrote that corporate earnings are surging while nonfarm payrolls are virtually flat: 'This is anything but a booming labor market.' He calls the unemployment rate 'one of the most lagging indicators' and concludes: 'AI is already doing its efficiency magic at the cost of consumers.'",
+      "facts": [
+        "Tavi Costa: \"AI is already doing its efficiency magic at the cost of consumers.\""
+      ],
+      "source": {
+        "name": "@TaviCosta on X",
+        "url": "https://x.com/TaviCosta/status/2130516217597468984",
+        "type": "x",
+        "handle": "TaviCosta"
+      },
+      "publishedAt": "2026-12-09T04:13:44.000Z",
+      "metrics": {
+        "likes": 209,
+        "reposts": 28,
+        "replies": 17,
+        "views": 16386,
+        "capturedAt": "2026-12-09T11:37:11.505Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "ai-labor-market-earnings",
+      "firstSeen": "2026-12-09",
+      "imageHint": "https://x.com/TaviCosta/status/2130516217597468984"
+    }
+  ]
+}
