@@ -1,69 +1,43 @@
 {
   "schemaVersion": "1.0",
-  "id": "2026-12-07",
-  "publishedAt": "2026-12-07T12:12:01Z",
+  "id": "2026-12-08",
+  "publishedAt": "2026-12-09T00:12:18Z",
   "window": {
-    "from": "2026-12-01",
-    "to": "2026-12-07"
+    "from": "2026-12-02",
+    "to": "2026-12-08"
   },
-  "headline": "AI found cracks in the locks, and the rule-makers noticed",
-  "summary": "The encryption story stopped being a forecast this week. OpenAI and Anthropic said unreleased models found weaknesses in internet cryptography and moved their own post-quantum migration to the first half of 2027, and Reuters reports the NSA is weighing limits on AI-powered cryptography work. Rules for the models are firming up too: Amodei says Anthropic will back mandatory testing and auditing, embedded evaluators and a waiting period. Meanwhile work is moving to fleets: Altman calls agent swarms a new way to scale, Perplexity Teammates passed 1M automations in a month, and agent-assisted Black Friday spend rose 95% week over week. The compute bill is real, with US data center capacity heading from 65 GW to 115 GW while Musk calls cluster rents eye-wateringly high. This month, get a dated post-quantum plan from your security team, and pick the few problems worth a fleet of agents.",
+  "headline": "Same models, different results: the harness and the rulebook now decide",
+  "summary": "This week the edge moved from which model you buy to how you run it. On Hugging Face's Harness Leaderboard the same models scored differently depending only on the wrapper, and Anthropic found that verification rituals and forced sub-agents raised cost by 23% to 89% with no gain. That matters because agents now do most of the work: agentic keys sent 79% of OpenRouter's tokens in November, up from 19% last December. The rules are arriving just as fast, with Microsoft asking Congress for an AI safety law by mid-2027 and California bills that would lower the frontier compute threshold to 10^25. AI is also finding real flaws, from weaknesses in internet cryptography to NemesIIS in Exchange and SharePoint. This week, audit your agent instructions before paying for a bigger model, and ask which of your AI vendors the new thresholds would cover.",
   "threads": [
     {
-      "title": "The locks are aging faster",
-      "line": "Labs, Vercel and the NSA now treat AI code breaking as near-term, so post-quantum work needs a date.",
+      "title": "The wrapper wins",
+      "line": "Same models, different harnesses, different results; tuning your setup now beats waiting for the next model.",
       "evidence": [
         {
-          "briefId": "2026-12-06-0700",
-          "itemId": "anthropic-openai-crypto-weaknesses"
+          "briefId": "2026-12-08-0700",
+          "itemId": "copilot-cli-harness-leaderboard-satyanadella"
         },
         {
-          "briefId": "2026-12-05-1300",
-          "itemId": "openai-anthropic-joint-cryptography-statement"
+          "briefId": "2026-12-08-1900",
+          "itemId": "harness-antipatterns-claudedevs"
         },
         {
-          "briefId": "2026-12-07-0700",
-          "itemId": "nsa-ai-cryptography-limits"
+          "briefId": "2026-12-08-0700",
+          "itemId": "software-factory-harnesses-kunchenguid"
         },
         {
-          "briefId": "2026-12-04-1900",
-          "itemId": "vercel-p384-pq-certs"
-        },
-        {
-          "briefId": "2026-12-06-1300",
-          "itemId": "vitalik-bn254-78-bits"
-        },
-        {
-          "briefId": "2026-12-04-1300",
-          "itemId": "ai-cryptography-rumor-amasad"
+          "briefId": "2026-12-07-1900",
+          "itemId": "agent-harness-course-andrewyng"
         }
       ]
     },
     {
-      "title": "Brakes in writing",
-      "line": "Labs are publishing how they test and pace models, and Anthropic says it will back binding audits.",
+      "title": "Machines are the main customer",
+      "line": "Agents now send most tokens and work as coworkers, so AI budgets track machine traffic.",
       "evidence": [
         {
-          "briefId": "2026-12-07-0700",
-          "itemId": "amodei-anthropic-five-guardrails"
-        },
-        {
-          "briefId": "2026-12-04-0700",
-          "itemId": "openai-how-we-measure-alignment"
-        },
-        {
-          "briefId": "2026-12-04-1900",
-          "itemId": "anthropic-pretraining-loss-kaplan"
-        }
-      ]
-    },
-    {
-      "title": "Work moves to fleets",
-      "line": "Agents run by the hundreds, shop for customers and pass a million automations; big tasks become fleets.",
-      "evidence": [
-        {
-          "briefId": "2026-12-06-1900",
-          "itemId": "altman-agent-swarms-scaling"
+          "briefId": "2026-12-08-1900",
+          "itemId": "openrouter-state-of-ai-2026-hn"
         },
         {
           "briefId": "2026-12-06-0700",
@@ -71,63 +45,73 @@
         },
         {
           "briefId": "2026-12-05-1900",
-          "itemId": "a16z-agentic-shopping-black-friday"
+          "itemId": "aravs-orchestrator-api-8-trillion-tokens"
         },
         {
-          "briefId": "2026-12-05-1900",
-          "itemId": "kunchenguid-178-agents-one-mac-mini"
-        },
-        {
-          "briefId": "2026-12-05-0700",
-          "itemId": "garrytan-80m-arr-agentmaxxing"
+          "briefId": "2026-12-08-1300",
+          "itemId": "quickbooks-in-claude-claudeai"
         }
       ]
     },
     {
-      "title": "Compute gets a price tag",
-      "line": "Capacity is nearly doubling, yet rents, wages and power politics rise, so compute choices become budget choices.",
+      "title": "Safety moves into law",
+      "line": "Promises from Microsoft and Anthropic are becoming bills, with thresholds that can reach the vendors you buy from.",
       "evidence": [
         {
-          "briefId": "2026-12-05-1900",
-          "itemId": "a16z-us-data-center-capacity-115gw"
+          "briefId": "2026-12-08-1300",
+          "itemId": "microsoft-ai-safety-five-fronts-satyanadella"
         },
         {
-          "briefId": "2026-12-06-1900",
-          "itemId": "musk-gpu-cluster-rents"
-        },
-        {
-          "briefId": "2026-12-05-1300",
-          "itemId": "a16z-midterms-data-centers-earnings-calls"
-        },
-        {
-          "briefId": "2026-12-05-1900",
-          "itemId": "a16z-data-center-wages-6pct"
-        }
-      ]
-    },
-    {
-      "title": "Switching is cheap now",
-      "line": "Gemini Neon took share in weeks and open models keep improving, so keep your stack able to switch.",
-      "evidence": [
-        {
-          "briefId": "2026-12-05-0700",
-          "itemId": "sundar-gemini-4-neon-100t-tokens"
-        },
-        {
-          "briefId": "2026-12-04-0700",
-          "itemId": "perplexity-gemini-4-neon-tokens"
+          "briefId": "2026-12-08-1900",
+          "itemId": "california-ai-safety-bills-darioamodei"
         },
         {
           "briefId": "2026-12-07-0700",
-          "itemId": "local-models-good-enough"
+          "itemId": "amodei-anthropic-five-guardrails"
         },
         {
-          "briefId": "2026-12-06-1300",
-          "itemId": "tencent-hymath-65-problems"
+          "briefId": "2026-12-08-1900",
+          "itemId": "two-frontiers-satyanadella"
+        }
+      ]
+    },
+    {
+      "title": "The locks are aging faster",
+      "line": "AI is finding real flaws in encryption and enterprise software, so patch and post-quantum plans need dates.",
+      "evidence": [
+        {
+          "briefId": "2026-12-06-0700",
+          "itemId": "anthropic-openai-crypto-weaknesses"
         },
         {
-          "briefId": "2026-12-04-0700",
-          "itemId": "hn-qwen4-35b-a3b"
+          "briefId": "2026-12-08-1900",
+          "itemId": "openai-nemesiis-vulnerability-response"
+        },
+        {
+          "briefId": "2026-12-08-1900",
+          "itemId": "anthropic-cryptanalysis-safeguards-verge"
+        },
+        {
+          "briefId": "2026-12-07-0700",
+          "itemId": "nsa-ai-cryptography-limits"
+        },
+        {
+          "briefId": "2026-12-03-0700",
+          "itemId": "pq-crypto-joint-statement"
+        }
+      ]
+    },
+    {
+      "title": "Every agent gets a badge",
+      "line": "Per-agent identity is becoming a standard, so shared keys and anonymous agents turn into a liability.",
+      "evidence": [
+        {
+          "briefId": "2026-12-08-1900",
+          "itemId": "workload-authorization-grant-claudedevs"
+        },
+        {
+          "briefId": "2026-12-02-0700",
+          "itemId": "spawn-agent-identities-review"
         }
       ]
     }
