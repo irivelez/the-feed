@@ -1,76 +1,44 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-09T00:11:30Z",
-  "runId": "2026-12-08-1900",
+  "updatedAt": "2026-12-09T12:06:32Z",
+  "runId": "2026-12-09-0700",
   "howtos": [
     {
-      "id": "claude-prompt-harness-audit",
-      "dedupeKey": "claude-prompt-and-harness-audit-commands",
-      "title": "Audit your Claude agent setup for costly anti-patterns",
-      "what": "Built-in audit commands that find harness habits, like forced reviews or rule boosters, that add cost without gains.",
+      "id": "open-source-3d-video-effects-stack",
+      "dedupeKey": "open-source-headless-3d-video-effects-stack",
+      "title": "Add 3D effects to a video with open-source, headless tools",
+      "what": "Matt Palmer's agent-run stack for 3D models, lighting, background removal and camera tracking, without pro VFX software.",
       "kind": "steps",
       "copy": [
-        "For Claude Code instructions (CLAUDE.md, skills): run `claude update`.",
-        "Then run `/doctor prompt-audit`.",
-        "For custom harnesses on Claude Platform: run `/claude-api prompt-audit`.",
-        "Then run `/claude-api harness-audit`.",
-        "Run evals before and after to confirm the changes help."
+        "Reverse-engineer a reference post to learn how its 3D rendering works.",
+        "Build the 3D models in Blender 4.4.",
+        "Light and shadow them with Blender Cycles plus OpenImageDenoise.",
+        "Remove backgrounds with rembg and BiRefNet; clean up the mask with OpenCV.",
+        "Track the camera and road curve with OpenCV, NumPy and SciPy onto a simple road plane (a depth model was overkill).",
+        "Iterate until it looks right, then turn the workflow into a reusable skill."
       ],
-      "whenToUse": "When agent costs climb or your instructions have piled up rules written for older models.",
+      "whenToUse": "When you want near-pro 3D effects in a video fast and are willing to learn with an agent.",
       "source": {
-        "name": "claude.dev blog: Unhobbling agent harnesses",
-        "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2130505213253718043"
       },
       "author": {
-        "name": "Claude Devs",
-        "handle": "ClaudeDevs"
+        "name": "Matt Palmer",
+        "handle": "mattyp"
       },
       "tags": [
-        "claude-code",
-        "agent-harness",
-        "cost"
+        "video",
+        "3d",
+        "open-source",
+        "skills"
       ],
-      "quality": 5,
+      "quality": 4,
       "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-08-1900",
-        "itemId": "harness-antipatterns-claudedevs"
+        "briefId": "2026-12-09-0700",
+        "itemId": "3d-effects-open-source-stack-mattyp"
       },
-      "addedAt": "2026-12-09T00:11:30Z"
-    },
-    {
-      "id": "vibe-directing-ai-video",
-      "dedupeKey": "vibe-directing-agent-ai-video-workflow",
-      "title": "Direct AI video with agents instead of prompts",
-      "what": "A four-step workflow where agents block out, animate and filter AI video until they find 10 strong takes.",
-      "kind": "steps",
-      "copy": [
-        "Give Fable 5.2 a rough idea and a movie or anime as reference.",
-        "Connect the Higgsfield MCP so it can block out the scene in Blender and animate it with Higgsfield HappyWan.",
-        "Set a /goal to keep generating until the agents have found at least 10 outputs they'd call perfect.",
-        "Look through those 10 and pick the best."
-      ],
-      "whenToUse": "When you need a short animated video and have a clear reference style in mind.",
-      "source": {
-        "name": "@mattshumer_ on X",
-        "url": "https://x.com/mattshumer_/status/2130384945474335173"
-      },
-      "author": {
-        "name": "Matt Shumer",
-        "handle": "mattshumer_"
-      },
-      "tags": [
-        "ai-video",
-        "agents",
-        "mcp"
-      ],
-      "quality": 3,
-      "verbatim": false,
-      "briefItem": {
-        "briefId": "2026-12-08-1900",
-        "itemId": "vibe-directing-mattshumer"
-      },
-      "addedAt": "2026-12-09T00:11:30Z"
+      "addedAt": "2026-12-09T12:06:32Z"
     }
   ]
 }

@@ -1,7 +1,44 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-09T00:11:30Z",
+  "updatedAt": "2026-12-09T12:06:32Z",
   "howtos": [
+    {
+      "id": "open-source-3d-video-effects-stack",
+      "dedupeKey": "open-source-headless-3d-video-effects-stack",
+      "title": "Add 3D effects to a video with open-source, headless tools",
+      "what": "Matt Palmer's agent-run stack for 3D models, lighting, background removal and camera tracking, without pro VFX software.",
+      "kind": "steps",
+      "copy": [
+        "Reverse-engineer a reference post to learn how its 3D rendering works.",
+        "Build the 3D models in Blender 4.4.",
+        "Light and shadow them with Blender Cycles plus OpenImageDenoise.",
+        "Remove backgrounds with rembg and BiRefNet; clean up the mask with OpenCV.",
+        "Track the camera and road curve with OpenCV, NumPy and SciPy onto a simple road plane (a depth model was overkill).",
+        "Iterate until it looks right, then turn the workflow into a reusable skill."
+      ],
+      "whenToUse": "When you want near-pro 3D effects in a video fast and are willing to learn with an agent.",
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2130505213253718043"
+      },
+      "author": {
+        "name": "Matt Palmer",
+        "handle": "mattyp"
+      },
+      "tags": [
+        "video",
+        "3d",
+        "open-source",
+        "skills"
+      ],
+      "quality": 4,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-09-0700",
+        "itemId": "3d-effects-open-source-stack-mattyp"
+      },
+      "addedAt": "2026-12-09T12:06:32Z"
+    },
     {
       "id": "claude-prompt-harness-audit",
       "dedupeKey": "claude-prompt-and-harness-audit-commands",
