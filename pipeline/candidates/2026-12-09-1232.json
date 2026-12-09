@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-09-1232",
+  "generatedAt": "2026-12-09T17:32:44.796Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-09T11:37:50.394Z",
+    "to": "2026-12-09T17:32:44.796Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 9 batched recency searches of up to 9 handles (original posts, no replies/reposts, since 11:00 UTC Dec 9, overlapping the previous window end 11:37 UTC) plus follow-up pages, 21 X calls including the query batch; no batch had pages left. Already covered, dropped: alexandr_wang Muse Ember 1.1 posts and Muse in Facebook/Messenger (Muse Ember 1.1 in 2026-12-08-1232), GoogleDeepMind Nano Banana 3 SVG outputs (SVG outputs already in 2026-12-08-1232), kunchenguid pointing to the ClaudeDevs harness anti-patterns post (in 2026-12-08-1830). Skipped as low-substance or off-topic: elonmusk (Neuralink documentary), sundarpichai (Google quantum on-premises agreement with MIT, not AI), a16z (Kaon brain interface and AmcaInc investment posts; Valkai Series C, $250M for life-sciences agent systems, left out as a funding note), beffjezos (AI-safety commentary), EMostaque (book promotion), rauchg (Next.js proxy.go, personal post), stratechery (paywalled daily update), mattyp (Grok Build web speed-ups), NousResearch ('hermes agent dot com'), ryancarson (shipping from phone with Devin, short), Ronycoder (Tempo Labs product list), GeoffreyHuntley (Rust compilation chain, off-topic), simonw (PyCon CFP), swyx (podcast rankings, Nano Banana examples), systematicls, tibo_maker (plumber automation list, founders AMA recap).",
+    "X queries read in 1 OR-batched recency search plus follow-up pages: skill bundles for sale, 'comment to get it' lead magnets, repo lists, course ads; none kept. omarsar0 on the CMU LOrE paper (training small models to orchestrate parallel agents) is not a configured source; not kept.",
+    "Reply capture: 5 conversation searches (OpenAI/Mazda, Sundar/Gemini agent, Arav/Multiplayer Teammates, YC/Formal, LynAlden). No reply reached both minFollowers 1000 and minLikes 5, except Aravind Srinivas's own follow-ups in his thread (used as facts). No bestReply. authorBaseline not read (rate budget).",
+    "RSS: 12 of 13 feeds HTTP 200. Stratechery feed returned HTTP 403 (covered via @stratechery on X, paywalled). Dwarkesh read via dwarkesh.com/feed. Kept: OpenAI Blog (Mazda + Astra, Dec 9 16:00 UTC), Lenny's Newsletter (How I AI: Metaview 90% AI adoption, Dec 9 13:02 UTC), MIT Tech Review ('AI 2027' checked, Dec 9 14:54 UTC). The Verge AI: 'Google is rolling out its Gemini AI agent for work' (article page dated Dec 9 2:30 PM UTC) added as related to the Sundar post; 'The Verge's 2026 in review' is a series launch; NY governor AI reforms story is from before this window. Simon Willison, Benedict Evans, One Useful Thing, Dwarkesh, Gary Marcus, Mitchell Hashimoto, The Atlantic, Metaplanet Google News: no new relevant items in the window.",
+    "HN Algolia OK: 2 stories with 200+ points since 11:00 UTC Dec 9: 'Theta. The first foundation model of neural networks' (224 points, research release dated Dec 8, left out) and 'Why are we taking AI executives seriously?' (505 points, an Ask HN opinion thread with no linked source, left out). arXiv export API OK: newest agent-related submissions Dec 8 18:56 UTC, before this window; none kept.",
+    "frontierCapital: kept Lyn Alden on AI-generated personalized media. Skipped: bhorowitz (one-line quote of the Ideogram 4.6 Dev launch), nathanbenaich (short remarks), RayDalio (F1 congratulations), TaviCosta (interview link), LynAlden (Harry Potter meme quote). No posts from Metaplanet, gerovich, VitalikButerin, naval in the window.",
+    "design (MengTo): no posts in the window."
+  ],
+  "candidates": [
+    {
+      "id": "mazda-astra-codex-car-design-openai",
+      "lens": "broad",
+      "summary": "OpenAI published research with Mazda on how AI agents can help engineers explore car designs. OpenAI's Forward Deployed Engineers worked alongside Mazda's aerodynamics and crash safety teams. With the crash safety team, Astra in Codex was asked to design a crash can (the part behind the bumper that crumples to absorb energy) starting from a simple rectangular blank; Mazda's design and simulation guidelines were first turned into Codex skills, and Astra used Siemens NX and HyperMesh to shape, mesh and simulate. After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force. With the aerodynamics team, Astra reshaped the 'face upper' panel between grille and hood and ran OpenFOAM simulations; in about 24 hours it tested dozens of designs and found one with a 12.8% lower local pressure deficit than the production panel. Mazda's higher-fidelity STAR-CCM+ simulation of the whole car showed the nose improvement held up, but total vehicle drag unexpectedly increased, because airflow off the nose was redirected around the sides and disrupted the wake at the rear. OpenAI then assembled four teams of four agents, powered by an internal OpenAI model, to reduce total drag on a 2017 Mazda CX-5; teams shared findings on a shared message board, and a longer OpenFOAM simulation estimated 9.3% lower drag than the baseline CX-5. As simulation time became the bottleneck, Astra built surrogate models on the DrivAerML dataset: its average error in predicting vehicle drag fell from 5.7% zero-shot to 1.14% with a surrogate trained on 67 cars and 0.95% with 400 cars, outperforming a dedicated NVIDIA Domino surrogate trained on the dataset. With the surrogate, Astra explored over 1,200 design trials in four hours and found a design with a predicted 8% reduction in whole-vehicle drag. OpenAI notes agents may find designs that exploit the surrogate's errors, and names teaching agents when to trust approximate predictions as a research direction.",
+      "facts": [
+        "OpenAI: \"After dozens of iterations, Astra found a design that, in simulation, absorbed nearly twice as much energy as the rectangular blank while weighing less and transmitting the same peak force.\"",
+        "OpenAI: \"In about 24 hours, it tested dozens of designs and found one with a 12.8% lower local pressure deficit than the production panel.\"",
+        "OpenAI: \"The improvement at the nose held up, but, unexpectedly, total drag on the vehicle increased.\"",
+        "OpenAI: \"We applied this approach to optimizing the aerodynamics of a 2017 Mazda CX-5 by assembling four teams of four agents\"",
+        "Akihiro Nakata, Principal Engineer, Mazda: \"That's why the value of Astra and collaborating with OpenAI goes beyond task automation and shortening development cycles: it is helping us bring together Mazda's distinctive design and aerodynamic performance without treating either as a compromise.\""
+      ],
+      "source": {
+        "name": "OpenAI: How Mazda and OpenAI are rethinking automotive design with Astra",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "@OpenAI on X",
+          "url": "https://x.com/OpenAI/status/2130698932653363576"
+        }
+      ],
+      "publishedAt": "2026-12-09T16:00:00.000Z",
+      "metrics": {
+        "likes": 2044,
+        "reposts": 163,
+        "replies": 223,
+        "views": 162349,
+        "capturedAt": "2026-12-09T17:31:59.933Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "mazda-astra-engineering-agents",
+      "firstSeen": "2026-12-09",
+      "imageHint": "https://x.com/OpenAI/status/2130698932653363576"
+    },
+    {
+      "id": "gemini-agent-business-global-rollout-sundar",
+      "lens": "broad",
+      "summary": "Sundar Pichai (@sundarpichai) posted that Google starts rolling out the Gemini agent for business globally today. The quoted post by @ThomasOrTK says that since early access opened in October there has been strong demand for the Gemini agent, described as a universal agent for work that answers questions, handles knowledge work, creates images and media, and writes and runs code. Highlights: it runs in the cloud and can be invoked from web, mobile, CLI, Google Workspace and other tools, using business context, memory and reusable skills for multi-step work; 'minis' (coming soon) are specialized agents, personal minis for one user and team minis that act as coworker agents; it is beginning to roll out inside Gmail, Docs, Sheets, Slides, Drive, Chat and Calendar. Model choice: tuned for Gemini 4 Neon and routing across Gemini 4 Argon and Gemini 4 Hydrogen, with admin opt-in to Anthropic's Claude Opus 5.5 and Claude Sonnet 5.5 today and OpenAI models beginning next week. Governance: an admin console to govern agents and monitor usage and spending, Google Cloud Identity and Microsoft Entra ID integration, ephemeral micro-VM sandboxes per job, Agent Gateway as an AI network firewall across outbound tool calls, and Model Armor screening inputs and outputs against prompt injection and data leakage. The Verge reports the rollout is phased, that team-focused Minis are in preview first, and that personal Minis and multi-user collaboration for team Minis across Chat, Docs and email come in the coming weeks.",
+      "facts": [
+        "Sundar Pichai: \"Excited for the interest in Gemini agent for business - we start rolling it out globally today!\"",
+        "@ThomasOrTK: \"Today, we're expanding global access for companies of every size, along with new capabilities.\"",
+        "@ThomasOrTK: \"plus admin opt-in to @AnthropicAI Claude Opus 5.5 and Claude Sonnet 5.5 today, with @OpenAI models rolling out beginning next week.\""
+      ],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2130707563381694577",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "related": [
+        {
+          "name": "@ThomasOrTK on X (quoted post)",
+          "url": "https://x.com/ThomasOrTK/status/2130699146684412313"
+        },
+        {
+          "name": "The Verge: Google is rolling out its Gemini AI agent for work",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+        }
+      ],
+      "publishedAt": "2026-12-09T16:54:04.000Z",
+      "metrics": {
+        "likes": 1406,
+        "reposts": 92,
+        "replies": 109,
+        "views": 78051,
+        "capturedAt": "2026-12-09T17:31:59.933Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "gemini-agent-for-business",
+      "firstSeen": "2026-12-09",
+      "imageHint": "https://x.com/sundarpichai/status/2130707563381694577"
+    },
+    {
+      "id": "metaview-90-ai-adoption-lenny",
+      "lens": "practical",
+      "summary": "Lenny's Newsletter published a How I AI episode (hosted by Claire Vo) in which Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector and Slack agent that, per the episode description, took his company from sub-20% to nearly 90% AI adoption in under a year. When he joined about two years ago, Metaview ran its internal tracking from one master spreadsheet that only one person really understood; since then Metaview's ops team and head of finance have used Claude Code to move that data into an analytics database wrapped in an MCP, so anyone can ask questions in plain English and get answers from live company data. Nick demos a live query that puts weekly AI adoption at 88% and a week-by-week dashboard by team and tool, and shows Rook, Metaview's internal Slack coding agent with over 3,500 sessions and 1,600 merged PRs. Topics listed include why tracking AI use by tool tells you more than counting licenses, how Metaview's head of finance started shipping PRs, build vs. buy for Rook, the October/November adoption jump and the Opus 5.5 moment, and why 2027 is about agent cost optimization.",
+      "facts": [
+        "Episode description: \"Metaview CTO Nick Mayhew walks through the Claude Code setup, MCP connector, and Slack agent that took his company from sub-20% to nearly 90% AI adoption in under a year\"",
+        "Episode description: \"Nick demos a live query that puts weekly AI adoption at 88% and a week-by-week dashboard by team and tool, then shows Rook, Metaview's internal Slack coding agent with over 3,500 sessions and 1,600 merged PRs.\""
+      ],
+      "source": {
+        "name": "Lenny's Newsletter: How Metaview hit 90% AI adoption company-wide",
+        "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-09T13:02:44.000Z",
+      "care": 4,
+      "proof": 4,
+      "topic": "enterprise-ai-adoption-measurement",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "formal-agent-security-series-a-ycombinator",
+      "lens": "broad",
+      "summary": "Y Combinator posted a fireside chat in which Formal (S20) founder Mokhtar Bacha joins Garry Tan. YC describes Formal as sitting between AI agents and the tools and data they use, so agents can take the actions they need without crossing lines they shouldn't. YC says Formal works with companies like Cursor, Notion, Decagon and Mercury, has just raised a $35 million Series A, and that 90% of the security policies on its platform are now generated by AI. Chapters listed include network-level guardrails, from crypto to cybersecurity, AI-written policies and cloud agents, and why Cursor chose to buy rather than build.",
+      "facts": [
+        "Y Combinator: \"Today, @FormalHQ works with companies like Cursor, Notion, Decagon, and Mercury and has just raised a $35 million Series A. 90% of the security policies on their platform are now generated by AI.\""
+      ],
+      "source": {
+        "name": "@ycombinator on X",
+        "url": "https://x.com/ycombinator/status/2130696186785100085",
+        "type": "x",
+        "handle": "ycombinator"
+      },
+      "publishedAt": "2026-12-09T16:08:52.000Z",
+      "metrics": {
+        "likes": 39,
+        "reposts": 7,
+        "replies": 20,
+        "views": 8996,
+        "capturedAt": "2026-12-09T17:31:59.933Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "agent-security-access-control",
+      "firstSeen": "2026-12-09",
+      "imageHint": "https://x.com/ycombinator/status/2130696186785100085"
+    },
+    {
+      "id": "ai-2027-progress-check-mittr",
+      "lens": "broad",
+      "summary": "MIT Technology Review checked whether 'AI 2027', the April 2025 scenario report from the AI Futures Project led by former OpenAI researcher Daniel Kokotajlo, is on track. Its analysis: the report has been broadly correct at predicting the numbers (revenue for the leading labs, global power usage for AI, annual spending on data centers, and hacking and coding capabilities) but less good at forecasting the effects of those changes on society. Kokotajlo says: \"Unfortunately, it feels roughly on track.\" He says core AI capabilities are running ahead of schedule, and that a recent METR estimate suggests that with AI tools Anthropic is now improving its models about twice as fast as in 2024 and 2025, which he calls about five months ahead of schedule. MIT TR notes METR's latest analysis relied heavily on evidence supplied by Anthropic, much of it redacted or based on staff estimates, and Kokotajlo says he would like a high-quality uplift study with control and experimental groups. Consultant Johannes Haus, who tracks 66 testable hypotheses from the report with a dashboard updated by AI agents, says that until a few weeks ago real-world progress had reached about 70% of what 'AI 2027' set out, and that if humans stay in the loop there will not be an intelligence takeoff at the speed the report describes. On misses: 'AI 2027' gave its fictional lab OpenBrain $35 billion in revenue for 2026, but Anthropic had almost reached that figure by October; the stock market was not up 30%, and there has not been a 10,000-person anti-AI protest in Washington.",
+      "facts": [
+        "MIT Technology Review: \"Our analysis shows that the report has been broadly correct at predicting the numbers—revenue for the leading labs, global power usage for AI, annual spending on data centers, and hacking and coding capabilities—but less good at forecasting the effects of those changes on society.\"",
+        "Daniel Kokotajlo: \"Unfortunately, it feels roughly on track.\"",
+        "MIT Technology Review: \"He has broken the scenario down into 66 testable hypotheses, and until a few weeks ago he would have said real-world progress had reached about 70% of what was set out in “AI 2027.”\""
+      ],
+      "source": {
+        "name": "MIT Technology Review: A landmark report forecast AI doom by 2030. We checked if it's on track",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "care": 3,
+      "proof": 4,
+      "topic": "ai-2027-progress-check",
+      "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "perplexity-multiplayer-teammates-arav",
+      "lens": "broad",
+      "summary": "Perplexity CEO Aravind Srinivas (@AravSrinivas) introduced Multiplayer Teammates: a shared channel in which humans and agents share context, assign roles and get work done, which Perplexity built for itself. In follow-ups in the same thread he says that, like adding people to shared documents or channels in existing SaaS apps, users can create and add Perplexity Teammates with precise roles and instructions and have work orchestrated across them with continuously updating documents, and that it is available today on the web to all Max subscribers and to Enterprise Pro and Max (an admin must enable Teammates in settings), with mobile and native apps coming soon.",
+      "facts": [
+        "Aravind Srinivas: \"A shared channel in which humans and agents share context, assign roles, and get work done.\"",
+        "Aravind Srinivas (thread follow-up): \"Available today to all Max subscribers and Enterprise Pro and Max (with Teammates enabled, needs an admin to enable Teammates on settings) on the Web. Mobile and native apps coming very soon.\""
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2130712408322896268",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "related": [
+        {
+          "name": "@AravSrinivas on X (thread follow-up)",
+          "url": "https://x.com/AravSrinivas/status/2130713258982281375"
+        }
+      ],
+      "publishedAt": "2026-12-09T17:13:19.000Z",
+      "metrics": {
+        "likes": 38,
+        "reposts": 2,
+        "replies": 15,
+        "views": 4441,
+        "capturedAt": "2026-12-09T17:31:59.933Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "perplexity-teammates",
+      "firstSeen": "2026-12-06",
+      "imageHint": "https://x.com/AravSrinivas/status/2130712408322896268"
+    },
+    {
+      "id": "dead-internet-ai-personalized-media-lynalden",
+      "lens": "frontier-capital",
+      "summary": "Lyn Alden (@LynAldenContact) quoted the launch of 'Intelligent Media' by Perfect, which says it raised a $70M seed round from Index, Sequoia, OpenAI Fund, Argo, BCV and Petra and fuses recommendation algorithms with generative video models to create realtime interactive content personalized to each viewer. Alden's view: \"Not a very optimistic end state of the internet and content.\" She writes that algorithms already pull people into echo chambers and incentivize audience-capture content, and that now algorithms can increasingly feed people AI-generated content customized for them: \"Dead Internet Theory.\"",
+      "facts": [
+        "Lyn Alden: \"Algos already pull people into echo chambers, and incentivize the creation of audience-capture types of content. Now algos can increasingly feed people AI-generated content customized for them.\"",
+        "Perfect (quoted): \"Perfect doesn't find you the best video. It makes it.\""
+      ],
+      "source": {
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2130662777593180553",
+        "type": "x",
+        "handle": "LynAldenContact"
+      },
+      "related": [
+        {
+          "name": "@Perfect on X (quoted post)",
+          "url": "https://x.com/perfect/status/2130377192735711372"
+        }
+      ],
+      "publishedAt": "2026-12-09T13:56:06.000Z",
+      "metrics": {
+        "likes": 488,
+        "reposts": 36,
+        "replies": 50,
+        "views": 41056,
+        "capturedAt": "2026-12-09T17:31:59.933Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "ai-generated-personalized-media",
+      "firstSeen": "2026-12-09",
+      "imageHint": "https://x.com/LynAldenContact/status/2130662777593180553"
+    }
+  ]
+}
