@@ -1,0 +1,398 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-09-1834",
+  "generatedAt": "2026-12-09T23:35:43.990Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-09T17:20:00.000Z",
+    "to": "2026-12-09T23:35:43.990Z"
+  },
+  "sourceNotes": [
+    "X lanes read in 9 batched recency searches of up to 9 handles (original posts, no replies/reposts, since 17:20 UTC Dec 9) plus one query batch; 10 calls with follow-up pages, no errors. authorBaseline and reply capture not read (rate budget).",
+    "Skipped as low-substance or already covered: alexandr_wang Muse country launches, kunchenguid mobile post, steipete one-liners, ryancarson/Ronycoder/ThePrimeagen/AlexFinn promos, Valkai and Amca funding posts (Valkai already noted), beffjezos regulation posts (linked bill not identified), garrytan, nikitabier on Perfect app, bcherny sandwich post, Arav Multiplayer Teammates follow-up (in 2026-12-09-1232). design lane (MengTo) had no posts in the window. frontierCapital: only chart/link-only posts from TaviCosta, LynAlden, RayDalio; none kept.",
+    "Query batch returned mostly small-account promos and repeated reshares of the ClaudeDevs PR-review post; none kept beyond the primary source.",
+    "RSS: 13 of 13 feeds HTTP 200. Kept OpenAI Blog. Dropped Verge items on Matthew Prince/crypto and post-quantum cryptography (off-lens), Atlantic jailbreak pieces (headline only), Metaplanet Google News (Bitcoin sales item, muted topic).",
+    "Hacker News: 9 AI-relevant or high-score stories in the window; kept Kimi K3.1 Pro/AISI. Skipped Dario Amodei LibGen torrenting item (trending link, no primary source read), LibreOffice, France Monero bill, Theta weights foundation model (not read in depth).",
+    "arXiv: 8 recent agent papers read by title only; none read in depth, none kept."
+  ],
+  "candidates": [
+    {
+      "id": "pr-review-7x-revert-claudedevs",
+      "lens": "practical",
+      "summary": "ClaudeDevs says that from June to October it merged 7x as many changes across Claude Code and its apps while the revert rate fell by two thirds, and published how it decides which PRs still need human review.",
+      "facts": [
+        "Blog post 'Our PRs doubled every 45 days. Here's how code review kept up.' by Mohamed Hegazy, published Dec 8, 2026",
+        "Merged changes per week grew more than 12x in 23 weeks (June 1 to Nov 15, 2026)",
+        "The post cites a Harvard study of 655 firms: coding agents raised PR counts while time to approval went up, and 79% of those firms already used AI code review",
+        "Anthropic built Claude Approvals (beta), a deterministic system that runs checks on every change and defines who should approve it"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130803209757458886",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-09T23:14:08.000Z",
+      "metrics": {
+        "likes": 401,
+        "reposts": 19,
+        "replies": 30,
+        "views": 29987,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "imageHint": "https://x.com/ClaudeDevs/status/2130803209757458886",
+      "firstSeen": "2026-12-09",
+      "topic": "claude-pr-review",
+      "related": [
+        {
+          "name": "claude.dev blog post",
+          "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+        }
+      ]
+    },
+    {
+      "id": "async-tools-messages-api-claudedevs",
+      "lens": "practical",
+      "summary": "ClaudeDevs launched async tools on the Messages API and Claude Managed Agents so Claude can keep working instead of waiting for tools to finish.",
+      "facts": [
+        "Aimed at work that takes minutes, such as test suites, data ingestion jobs and complex searches",
+        "Announcement includes a demo video"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-09T20:38:01.000Z",
+      "metrics": {
+        "likes": 1945,
+        "reposts": 93,
+        "replies": 61,
+        "views": 137403,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://x.com/ClaudeDevs/status/2130763921577726006",
+      "firstSeen": "2026-12-09",
+      "topic": "claude-async-tools"
+    },
+    {
+      "id": "managed-agents-risk-detection-claudedevs",
+      "lens": "practical",
+      "summary": "ClaudeDevs expanded agent governance in self-hosted Claude Managed Agents with risk detection.",
+      "facts": [
+        "Credentials can already be kept in vaults and an agent can be paused",
+        "Claude can now review sessions daily and flag risky behavior, such as an agent misusing a credential or sending data outside the company",
+        "Announcement includes a demo video"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-09T17:58:57.000Z",
+      "metrics": {
+        "likes": 2017,
+        "reposts": 142,
+        "replies": 126,
+        "views": 174794,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://x.com/ClaudeDevs/status/2130723893526552608",
+      "firstSeen": "2026-12-09",
+      "topic": "claude-managed-agents-governance"
+    },
+    {
+      "id": "langsmith-managed-agents-langchain",
+      "lens": "practical",
+      "summary": "LangChain introduced LangSmith Managed Agents for shipping persistent agents without building the infrastructure.",
+      "facts": [
+        "Build in UI or code; built-in schedules, memory, sandboxes and per-user auth",
+        "Any model, on Cloud, BYOC or self-hosted",
+        "New users can build for free through 12/31",
+        "@hwchase17 says LangChain will ship off-the-shelf persistent agents with one-click setup, starting with a 'content design' agent and a general company harness agent"
+      ],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2130722471506596181",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "publishedAt": "2026-12-09T17:53:18.000Z",
+      "metrics": {
+        "likes": 201,
+        "reposts": 29,
+        "replies": 22,
+        "views": 54731,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/LangChain/status/2130722471506596181",
+      "firstSeen": "2026-12-09",
+      "topic": "persistent-agents",
+      "related": [
+        {
+          "name": "Harrison Chase on X",
+          "url": "https://x.com/hwchase17/status/2130724278219977095"
+        },
+        {
+          "name": "Try LangSmith Studio",
+          "url": "https://smith.langchain.com/try/studio/"
+        }
+      ]
+    },
+    {
+      "id": "claude-explore-artifacts-claudeai",
+      "lens": "practical",
+      "summary": "Claude launched Explore, a page for finding artifacts people share and making your own version.",
+      "facts": [
+        "Team and Enterprise companies get their own Explore page; anyone can browse a public one",
+        "In beta on web and desktop"
+      ],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2130738235211129256",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-12-09T18:55:57.000Z",
+      "metrics": {
+        "likes": 13104,
+        "reposts": 791,
+        "replies": 549,
+        "views": 1808600,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://x.com/claudeai/status/2130738235211129256",
+      "firstSeen": "2026-12-09",
+      "topic": "claude-explore",
+      "related": [
+        {
+          "name": "Greg Isenberg on X",
+          "url": "https://x.com/gregisenberg/status/2130751219031564391"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-in-hermes-google-ultra-nousresearch",
+      "lens": "practical",
+      "summary": "Nous Research says Gemini 4 models can now be used in Hermes directly from a Google AI Ultra plan, in partnership with Google.",
+      "facts": [
+        "First 30 days include bonus usage separate from existing limits",
+        "New Gmail connector lets Hermes read, search, draft and send emails",
+        "@rauchg (Vercel) announced a Google AI Ultra partnership the same evening; @kunchenguid reported Google suspended his AI Ultra subscription while praising the third-party integration change, saying he used a single account with no pooling or proxy"
+      ],
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2130794072285553120",
+        "type": "x",
+        "handle": "NousResearch"
+      },
+      "publishedAt": "2026-12-09T22:37:49.000Z",
+      "metrics": {
+        "likes": 1055,
+        "reposts": 96,
+        "replies": 91,
+        "views": 47116,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "imageHint": "https://x.com/NousResearch/status/2130794072285553120",
+      "firstSeen": "2026-12-09",
+      "topic": "google-ultra-third-party-agents",
+      "related": [
+        {
+          "name": "Guillermo Rauch on X",
+          "url": "https://x.com/rauchg/status/2130797506183467454"
+        },
+        {
+          "name": "kunchenguid on X",
+          "url": "https://x.com/kunchenguid/status/2130788395710562415"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-energy-water-report-openai",
+      "lens": "broad",
+      "summary": "OpenAI published a full technical report on the energy, water and greenhouse gas emissions used to answer a typical ChatGPT or Codex query.",
+      "facts": [
+        "Posted in response to questions about ChatGPT's power and water use",
+        "Post has a 16-image thread of charts"
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2130769873542205743",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-09T21:01:40.000Z",
+      "metrics": {
+        "likes": 11192,
+        "reposts": 1032,
+        "replies": 644,
+        "views": 802815,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "imageHint": "https://x.com/OpenAI/status/2130769873542205743",
+      "firstSeen": "2026-12-09",
+      "topic": "ai-energy-water"
+    },
+    {
+      "id": "pretraining-data-misalignment-anthropic",
+      "lens": "broad",
+      "summary": "Anthropic's Alignment Science blog presents several lines of evidence that pretraining data can contribute to model misalignment and recommends filtering high-risk data out of pretraining.",
+      "facts": [
+        "Source is Anthropic's own Alignment Science blog post, linked from the X post"
+      ],
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+        "type": "x",
+        "handle": "AnthropicAI"
+      },
+      "publishedAt": "2026-12-09T22:24:49.000Z",
+      "metrics": {
+        "likes": 1218,
+        "reposts": 112,
+        "replies": 189,
+        "views": 96107,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://x.com/AnthropicAI/status/2130790798488994004",
+      "firstSeen": "2026-12-09",
+      "topic": "pretraining-data-misalignment"
+    },
+    {
+      "id": "exa-500m-series-d-ycombinator",
+      "lens": "broad",
+      "summary": "Y Combinator congratulated Exa on a $500M Series D at a $7B valuation; Exa builds a search engine for AI agents.",
+      "facts": [
+        "Exa serves over 8,000 companies and 1 million developers (per the YC post)"
+      ],
+      "source": {
+        "name": "@ycombinator on X",
+        "url": "https://x.com/ycombinator/status/2130739136583917751",
+        "type": "x",
+        "handle": "ycombinator"
+      },
+      "publishedAt": "2026-12-09T18:59:32.000Z",
+      "metrics": {
+        "likes": 95,
+        "reposts": 11,
+        "replies": 12,
+        "views": 9911,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/ycombinator/status/2130739136583917751",
+      "firstSeen": "2026-12-09",
+      "topic": "exa-series-d",
+      "related": [
+        {
+          "name": "Exa on X mention by jxnlco",
+          "url": "https://x.com/jxnlco/status/2130735657563926646"
+        }
+      ]
+    },
+    {
+      "id": "ai-revenue-gross-vs-net-a16z",
+      "lens": "broad",
+      "summary": "a16z poses the question of whether an AI company that collects $100 and pays $90 to a model provider has $100 or $10 of revenue, and says the answer decides how investors see it.",
+      "facts": [
+        "a16z says the answer can mean $10M versus $100M of annual revenue",
+        "Post links to a longer a16z piece"
+      ],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2130746825628074292",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-09T19:30:05.000Z",
+      "metrics": {
+        "likes": 137,
+        "reposts": 13,
+        "replies": 20,
+        "views": 24143,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/a16z/status/2130746825628074292",
+      "firstSeen": "2026-12-09",
+      "topic": "ai-revenue-accounting"
+    },
+    {
+      "id": "kimi-k3-1-pro-cyber-ranges-aisi-hn",
+      "lens": "broad",
+      "summary": "The UK AI Security Institute blog says Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new cyber ranges; the post reached 256 points on Hacker News.",
+      "facts": [
+        "HN title: 'Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges'"
+      ],
+      "source": {
+        "name": "AISI blog via Hacker News",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "HN thread",
+          "url": "https://news.ycombinator.com/item?id=50826435"
+        }
+      ],
+      "publishedAt": "2026-12-09T15:00:00Z",
+      "metrics": {
+        "points": 256,
+        "capturedAt": "2026-12-09T23:35:43.990Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "firstSeen": "2026-12-09",
+      "topic": "kimi-k3-1-cyber"
+    },
+    {
+      "id": "openai-chatgpt-violence-interventions",
+      "lens": "broad",
+      "summary": "OpenAI and Moonshot announced earlier interventions in ChatGPT to help prevent violence-related harm, for conversations involving a risk of violence to others.",
+      "facts": [
+        "OpenAI Blog post published Dec 9, 2026 18:00 GMT",
+        "The Verge reported the new ChatGPT interventions for conversations involving a 'risk of violence' to others"
+      ],
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+        "type": "rss"
+      },
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        }
+      ],
+      "publishedAt": "2026-12-09T18:00:00Z",
+      "care": 2,
+      "proof": 4,
+      "firstSeen": "2026-12-09",
+      "topic": "chatgpt-violence-interventions"
+    }
+  ]
+}
