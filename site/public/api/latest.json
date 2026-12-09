@@ -1,344 +1,398 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-08-1300",
+  "id": "2026-12-08-1900",
   "date": "2026-12-08",
-  "publishedAt": "2026-12-08T18:13:52Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-09T00:10:54Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "muse-ember-1-1-alexandr-wang",
-      "headline": "Meta's Muse Ember 1.1 cuts cost per task by about half",
-      "whyItMatters": "Cheaper small models change agent budgets, so rerun your cost math on high-volume tasks."
+      "itemId": "harness-antipatterns-claudedevs",
+      "headline": "Anthropic says old agent harness rules now raise cost without gains",
+      "whyItMatters": "Your agent spend may include rituals that no longer help, so audit them before scaling."
     },
     {
-      "itemId": "quickbooks-in-claude-claudeai",
-      "headline": "Claude can now reconcile accounts and manage bills in QuickBooks",
-      "whyItMatters": "AI agents now touch company books, so decide who approves their changes."
+      "itemId": "openrouter-state-of-ai-2026-hn",
+      "headline": "Agents now send 79% of tokens on OpenRouter, up from 19%",
+      "whyItMatters": "AI spend is shifting to machines calling machines, so track agent usage as its own budget line."
     },
     {
-      "itemId": "microsoft-ai-safety-five-fronts-satyanadella",
-      "headline": "Microsoft wants a US AI safety law passed by mid-2027",
-      "whyItMatters": "Proposed rules would make cloud providers know who uses AI models, which reaches your vendors."
+      "itemId": "workload-authorization-grant-claudedevs",
+      "headline": "Each AI agent gets its own credential under a new open standard",
+      "whyItMatters": "Shared keys hide which agent did what, so ask vendors when they support per-agent identity."
     }
   ],
   "items": [
     {
-      "id": "nano-banana-3-googledeepmind",
-      "title": "Google's Nano Banana 3 edits images in layers, objects and exact colors",
-      "takeaway": "Google DeepMind launched Nano Banana 3 for step-by-step edits: isolate objects, split images into layers, set hex colors and fonts.",
-      "soWhat": "Teams can now fix one detail in a visual without regenerating the whole asset.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-08T17:02:42Z",
+      "id": "earshot-browser-transcription-simonw",
+      "title": "Cohere's speech model now transcribes live in a phone browser",
+      "takeaway": "Robert Wittams used Opus 5.5 to port Cohere Transcribe 2 Nano to ONNX at 4 bits (~290 MB); Simon Willison ran it on an iPhone.",
+      "soWhat": "Speech-to-text can now run on the device itself, inside an ordinary browser.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-08T22:38:00Z",
       "source": {
-        "name": "@GoogleDeepMind on X",
-        "url": "https://x.com/GoogleDeepMind/status/2130347348953845824"
+        "name": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/8/earshot/"
       },
       "related": [
         {
-          "name": "@sundarpichai on X",
-          "url": "https://x.com/sundarpichai/status/2130354457565421885"
+          "name": "@simonw on X",
+          "url": "https://x.com/simonw/status/2130396474257309968"
         },
         {
-          "name": "@GoogleAI on X",
-          "url": "https://x.com/GoogleAI/status/2130347339936088108"
+          "name": "Earshot demo (Hugging Face Spaces)",
+          "url": "https://huggingface.co/spaces/rjwittams/earshot"
         }
       ],
       "image": {
-        "src": "/img/nano-banana-3-googledeepmind.jpg",
-        "alt": "Image from @GoogleDeepMind on X"
+        "src": "/img/earshot-browser-transcription-simonw.jpg",
+        "alt": "Image from Simon Willison's Weblog"
       },
       "heat": {
-        "score": 27,
+        "score": 8,
+        "level": "none",
+        "metric": "14k views"
+      }
+    },
+    {
+      "id": "openai-nemesiis-vulnerability-response",
+      "title": "Codex helped find NemesIIS, a serious flaw in Exchange and SharePoint",
+      "takeaway": "Searchlight Cyber found the .NET Framework flaw with Codex and OpenAI's Daybreak models; Microsoft patched it, with OpenAI coordinating.",
+      "soWhat": "AI now finds serious flaws faster, so shorten your patch cycle for Exchange and SharePoint.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-08T22:31:03Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2130429982266843333"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-nemesiis-vulnerability-response.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "123k views"
+      }
+    },
+    {
+      "id": "anthropic-cryptanalysis-safeguards-verge",
+      "title": "Anthropic bans using Claude to find new ways to break cryptography",
+      "takeaway": "Its updated Usage Policy and safeguards cover Opus 5.5, Fable 5.2 and Mythos 5.2 and should affect under 0.006% of Opus sessions.",
+      "soWhat": "Teams doing number theory or cryptography design may see some legitimate work blocked.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-08T21:31:00Z",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      },
+      "related": [
+        {
+          "name": "Anthropic changelog: Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "name": "Simon Willison: A quote from Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        }
+      ],
+      "image": {
+        "src": "/img/anthropic-cryptanalysis-safeguards-verge.jpg",
+        "alt": "Image from The Verge AI"
+      }
+    },
+    {
+      "id": "california-ai-safety-bills-darioamodei",
+      "title": "Amodei: California AI safety bills arrive, and Congress may move next month",
+      "takeaway": "Several California bills, including the ASSURE Act, would lower the frontier compute threshold to 10^25; Amodei says it is too early to take a position.",
+      "soWhat": "More frontier models would fall under rules, while a revenue threshold keeps most startups exempt.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-08T21:07:54Z",
+      "source": {
+        "name": "@DarioAmodei on X",
+        "url": "https://x.com/DarioAmodei/status/2130409054237298715"
+      },
+      "related": [
+        {
+          "name": "@beffjezos on X (quote)",
+          "url": "https://x.com/beffjezos/status/2130434598517837875"
+        }
+      ],
+      "image": {
+        "src": "/img/california-ai-safety-bills-darioamodei.jpg",
+        "alt": "Profile image of @DarioAmodei"
+      },
+      "heat": {
+        "score": 26,
+        "level": "none",
+        "metric": "394k views"
+      }
+    },
+    {
+      "id": "hermes-agent-1-nousresearch",
+      "title": "Nous Research takes Hermes Agent out of beta with version 1.0",
+      "takeaway": "Hermes Agent 1.0 adds a redesigned desktop and web app, multi-machine group chats, local-to-cloud migration and ~15% lower API spend.",
+      "soWhat": "Agent tools outside the big labs are maturing into products that run locally or in the cloud.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-08T20:13:49Z",
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2130395444509323555"
+      },
+      "image": {
+        "src": "/img/hermes-agent-1-nousresearch.jpg",
+        "alt": "Profile image of @NousResearch"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "327k views"
+      }
+    },
+    {
+      "id": "vibe-directing-mattshumer",
+      "title": "Matt Shumer's 'vibe directing': agents make AI video until 10 look perfect",
+      "takeaway": "Shumer gives Fable 5.2 an idea and a reference film, connects Higgsfield MCP to Blender, and sets a /goal for 10 perfect outputs.",
+      "soWhat": "Agents can now carry the iteration, but he warns that without taste you get expensive slop.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-08T19:32:06Z",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2130384945474335173"
+      },
+      "image": {
+        "src": "/img/vibe-directing-mattshumer.jpg",
+        "alt": "Image from @mattshumer_ on X"
+      },
+      "heat": {
+        "score": 13,
+        "level": "none",
+        "metric": "42k views"
+      }
+    },
+    {
+      "id": "harness-antipatterns-claudedevs",
+      "title": "Anthropic: many agent harness best practices now add cost, not gains",
+      "takeaway": "On a toy benchmark, verification rituals, per-call reviewers and forced sub-agents raised cost 23% to 89% with no gain; new audit commands find them.",
+      "soWhat": "Audit your agent instructions before adding more rules; removing some may cut cost.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 10,
+      "publishedAt": "2026-12-08T19:04:11Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130377920824877172"
+      },
+      "related": [
+        {
+          "name": "claude.dev blog: Unhobbling agent harnesses",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+        }
+      ],
+      "image": {
+        "src": "/img/harness-antipatterns-claudedevs.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "778k views"
+      }
+    },
+    {
+      "id": "two-frontiers-satyanadella",
+      "title": "Nadella proposes two AI frontiers: sovereign and commercial",
+      "takeaway": "Nadella argues dual-use frontier models should bear the cost of safety, while open and closed models compete freely for commercial use.",
+      "soWhat": "If adopted, safety costs would sit with frontier labs, not with businesses that use AI.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-08T18:21:57Z",
+      "source": {
+        "name": "@satyanadella on X",
+        "url": "https://x.com/satyanadella/status/2130367291191968139"
+      },
+      "image": {
+        "src": "/img/two-frontiers-satyanadella.jpg",
+        "alt": "Profile image of @satyanadella"
+      },
+      "heat": {
+        "score": 23,
+        "level": "none",
+        "metric": "439k views"
+      }
+    },
+    {
+      "id": "persistent-agents-whitepaper-langchain",
+      "title": "LangChain defines persistent agents: always on and improving over time",
+      "takeaway": "A LangChain white paper describes agents that pursue long goals, wake on events, learn from past runs and work across surfaces.",
+      "soWhat": "More autonomy means you cannot script every step, so plan how you will observe and govern agents.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-08T17:54:50Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2130360468778999901"
+      },
+      "related": [
+        {
+          "name": "LangChain blog: Building Persistent Agents",
+          "url": "https://www.langchain.com/blog/building-persistent-agents"
+        },
+        {
+          "name": "@hwchase17 on X",
+          "url": "https://x.com/hwchase17/status/2130361119625879797"
+        }
+      ],
+      "image": {
+        "src": "/img/persistent-agents-whitepaper-langchain.jpg",
+        "alt": "Image from @LangChain on X"
+      },
+      "heat": {
+        "score": 16,
         "level": "none",
         "metric": "113k views"
       }
     },
     {
-      "id": "open-source-software-factory-garrytan",
-      "title": "Garry Tan open-sources his software factory built on Capy and gstack",
-      "takeaway": "Tan says gstack gives Capy's parallel cloud workers plans before building, cross-model code review, automated QA and merge-on-green.",
-      "soWhat": "The value sits in the checks around the agents, not in the factory label.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-12-08T16:29:39Z",
-      "source": {
-        "name": "@garrytan on X",
-        "url": "https://x.com/garrytan/status/2130339030223159538"
-      },
-      "related": [
-        {
-          "name": "@poteto on X (quoted)",
-          "url": "https://x.com/poteto/status/2130046873268334977"
-        }
-      ],
-      "image": {
-        "src": "/img/open-source-software-factory-garrytan.jpg",
-        "alt": "Image from @garrytan on X"
-      },
-      "heat": {
-        "score": 8,
-        "level": "none",
-        "metric": "21k views"
-      }
-    },
-    {
-      "id": "muse-ember-1-1-alexandr-wang",
-      "title": "Meta's Muse Ember 1.1 costs about half as much per task",
-      "takeaway": "Wang says Ember 1.1 improves agent, coding and multimodal work; input and output prices drop 30%, with no long-context premium.",
-      "soWhat": "Capable small models make high-volume subagent work cheaper, so recheck your model costs.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 8,
-      "publishedAt": "2026-12-08T16:02:34Z",
-      "source": {
-        "name": "@alexandr_wang on X",
-        "url": "https://x.com/alexandr_wang/status/2130332213539639763"
-      },
-      "related": [
-        {
-          "name": "Meta blog: Muse Ember 1.1",
-          "url": "https://research.meta.ai/blog/muse-ember-1-1"
-        },
-        {
-          "name": "Thread 2/ (pricing)",
-          "url": "https://x.com/alexandr_wang/status/2130332216169537717"
-        },
-        {
-          "name": "Thread 3/ (subagent)",
-          "url": "https://x.com/alexandr_wang/status/2130332217834709063"
-        }
-      ],
-      "image": {
-        "src": "/img/muse-ember-1-1-alexandr-wang.jpg",
-        "alt": "Image from @alexandr_wang on X"
-      },
-      "heat": {
-        "score": 23,
-        "level": "none",
-        "metric": "121k views"
-      }
-    },
-    {
-      "id": "knuth-ai-errata-amasad",
-      "title": "AI-found errors flood Donald Knuth, who suspends his bug bounty",
-      "takeaway": "A LessWrong post says error reports grew to emails with 91, then over 200 errors; LLM reports also answer his open research questions.",
-      "soWhat": "AI review can surface more issues than experts can triage, so plan review capacity first.",
+      "id": "workload-authorization-grant-claudedevs",
+      "title": "Claude agents get their own short-lived credentials via an open standard",
+      "takeaway": "Claude Managed Agents now support Workload Authorization Grants in beta, an IETF draft co-authored by engineers from Anthropic, OpenAI, Okta and others.",
+      "soWhat": "Agents stop sharing API keys, so each one can be scoped and cut off separately.",
       "lens": "practical",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-08T15:54:16Z",
-      "source": {
-        "name": "@amasad on X",
-        "url": "https://x.com/amasad/status/2130330124990222784"
-      },
-      "related": [
-        {
-          "name": "LessWrong: Donald Knuth, Near the End",
-          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
-        },
-        {
-          "name": "HN discussion",
-          "url": "https://news.ycombinator.com/item?id=50809071"
-        }
-      ],
-      "image": {
-        "src": "/img/knuth-ai-errata-amasad.jpg",
-        "alt": "Image from @amasad on X"
-      },
-      "heat": {
-        "score": 8,
-        "level": "none",
-        "metric": "19k views"
-      }
-    },
-    {
-      "id": "microsoft-ai-safety-five-fronts-satyanadella",
-      "title": "Microsoft urges Congress to pass an AI safety law by mid-2027",
-      "takeaway": "Nadella lists five fronts, including government evaluations of frontier models and requiring cloud providers to know who accesses AI models.",
-      "soWhat": "Know-your-customer rules for AI access could reach any company that resells or embeds models.",
-      "lens": "broad",
       "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-08T14:29:53Z",
+      "importance": 8,
+      "publishedAt": "2026-12-08T17:50:23Z",
       "source": {
-        "name": "@satyanadella on X",
-        "url": "https://x.com/satyanadella/status/2130308889682063790"
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130359349377986909"
       },
       "related": [
         {
-          "name": "Microsoft blog: AI safety can't wait",
-          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+          "name": "Claude blog: Workload Authorization Grant",
+          "url": "https://claude.com/blog/workload-authorization-grant"
         }
       ],
       "image": {
-        "src": "/img/microsoft-ai-safety-five-fronts-satyanadella.jpg",
-        "alt": "Image from @satyanadella on X"
+        "src": "/img/workload-authorization-grant-claudedevs.jpg",
+        "alt": "Image from @ClaudeDevs on X"
       },
       "heat": {
-        "score": 24,
+        "score": 22,
         "level": "none",
-        "metric": "272k views"
+        "metric": "213k views"
       }
     },
     {
-      "id": "gemini-decisions-api-gregisenberg-prompts",
-      "title": "Greg Isenberg's prompts turn Gemini's Decisions API into cheap file checks",
-      "takeaway": "One prompt has an agent answer 10 yes/no questions per file into a spreadsheet; a cited test ran 1,440 visual checks for 1.5 cents.",
-      "soWhat": "Repetitive checking work, not just writing, is now cheap enough to automate at scale.",
-      "lens": "practical",
-      "momentum": "shift",
-      "importance": 7,
-      "publishedAt": "2026-12-08T13:41:06Z",
-      "source": {
-        "name": "@gregisenberg on X",
-        "url": "https://x.com/gregisenberg/status/2130296613776048313"
-      },
-      "related": [
-        {
-          "name": "@timourxyz on X (quoted)",
-          "url": "https://twitter.com/timourxyz/status/2130049568788427189"
-        }
-      ],
-      "image": {
-        "src": "/img/gemini-decisions-api-gregisenberg-prompts.jpg",
-        "alt": "Image from @gregisenberg on X"
-      },
-      "heat": {
-        "score": 15,
-        "level": "none",
-        "metric": "46k views"
-      }
-    },
-    {
-      "id": "quickbooks-in-claude-claudeai",
-      "title": "Claude can now reconcile accounts and manage bills in QuickBooks",
-      "takeaway": "Users categorize transactions, reconcile accounts and manage bills from Claude, approving changes before they save; on all US Claude plans.",
-      "soWhat": "Agents are moving into the books, so set approval rules before finance teams adopt this.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 7,
-      "publishedAt": "2026-12-08T13:16:07Z",
-      "source": {
-        "name": "@claudeai on X",
-        "url": "https://x.com/claudeai/status/2130290328305565878"
-      },
-      "image": {
-        "src": "/img/quickbooks-in-claude-claudeai.jpg",
-        "alt": "Image from @claudeai on X"
-      },
-      "heat": {
-        "score": 31,
-        "level": "none",
-        "metric": "1.2M views"
-      }
-    },
-    {
-      "id": "deeper-not-bigger-prompt-rubenhassid",
-      "title": "Ruben Hassid's prompt makes Claude deepen a task before doing it",
-      "takeaway": "The prompt asks what a top professional would do, the rawest source material, the methods, and what would prove the result right.",
-      "soWhat": "Asks with a clear test for done get more out of the same AI tools.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-08T12:00:05Z",
-      "source": {
-        "name": "@rubenhassid on X",
-        "url": "https://x.com/rubenhassid/status/2130271192606998708"
-      },
-      "image": {
-        "src": "/img/deeper-not-bigger-prompt-rubenhassid.jpg",
-        "alt": "Image from @rubenhassid on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "3k views"
-      }
-    },
-    {
-      "id": "nyt-sues-spacex-grok-verge",
-      "title": "The New York Times sues SpaceX over Grok's use of its articles",
-      "takeaway": "Filed Dec 7 in San Francisco, the suit says Grok reproduces Times articles verbatim and SpaceX skipped an established licensing market.",
-      "soWhat": "Training data licensing stays a live legal risk for any company deploying AI models.",
+      "id": "openrouter-state-of-ai-2026-hn",
+      "title": "OpenRouter: agents sent 79% of its tokens by November",
+      "takeaway": "OpenRouter's State of AI 2026 covers 3.13 quadrillion tokens; agentic keys rose from 19% to 79% of tokens and average price per token fell 84%.",
+      "soWhat": "Agents, not people, now drive most AI usage, so budget and govern for machine traffic.",
       "lens": "broad",
-      "momentum": "shift",
-      "importance": 4,
-      "publishedAt": "2026-12-08T11:35:34Z",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-08T17:00:16Z",
       "source": {
-        "name": "The Verge AI",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        "name": "OpenRouter",
+        "url": "https://openrouter.ai/state-of-ai/2026"
       },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50810899"
+        }
+      ],
       "image": {
-        "src": "/img/nyt-sues-spacex-grok-verge.jpg",
-        "alt": "Image from The Verge AI"
+        "src": "/img/openrouter-state-of-ai-2026-hn.jpg",
+        "alt": "Image from OpenRouter"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@gregisenberg",
-      "quote": "Most AI so far has been about writing things, and these are about checking things, which is what a huge amount of real work is.",
-      "url": "https://x.com/gregisenberg/status/2130296613776048313"
+      "handle": "@ClaudeDevs",
+      "quote": "If work looks shallow, try higher effort before adding instructions.",
+      "url": "https://x.com/ClaudeDevs/status/2130377920824877172"
     },
     {
-      "handle": "@sundarpichai",
-      "quote": "Until now the challenge with image generation hasn't been creating something new, it's been changing one small thing without losing the things you liked.",
-      "url": "https://x.com/sundarpichai/status/2130354457565421885"
+      "handle": "@hwchase17",
+      "quote": "\"persistent agents\" are what every agent is becoming",
+      "url": "https://x.com/hwchase17/status/2130361119625879797"
     },
     {
-      "handle": "@garrytan",
-      "quote": "gstack gives those workers real engineering habits: plain-English plans before building, cross-model code review (models never grade their own homework), automated QA, and merge-on-green.",
-      "url": "https://x.com/garrytan/status/2130339030223159538"
+      "handle": "@DarioAmodei",
+      "quote": "Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole",
+      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "bestReply": {
+        "handle": "@beffjezos",
+        "quote": "aka banning competition from smaller players who will be strangled with red tape",
+        "url": "https://x.com/beffjezos/status/2130434598517837875"
+      }
     },
     {
-      "handle": "@rubenhassid",
-      "quote": "A goal needs something to verify its completion.",
-      "url": "https://x.com/rubenhassid/status/2130271192606998708"
+      "handle": "@satyanadella",
+      "quote": "The sovereign frontier should bear the cost of building safely and managing the risk",
+      "url": "https://x.com/satyanadella/status/2130367291191968139"
     },
     {
-      "handle": "@alexandr_wang",
-      "quote": "it's great as a subagent for high volume tasks. free for the first week on the meta model API.",
-      "url": "https://x.com/alexandr_wang/status/2130332217834709063"
+      "handle": "@mattshumer_",
+      "quote": "You still need taste, though. Without it, you end up with very expensive slop.",
+      "url": "https://x.com/mattshumer_/status/2130384945474335173"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/claudeai/status/2130290328305565878",
-      "handle": "@claudeai",
-      "text": "QuickBooks in Claude: categorize transactions, reconcile accounts and manage bills; you approve changes before they're saved.",
-      "metric": "6,826 likes",
-      "note": "Small businesses see an agent doing real bookkeeping inside a tool they already pay for."
+      "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "handle": "@ClaudeDevs",
+      "text": "Unhobbling agent harnesses: common anti-patterns that limit Claude, plus audit commands to find and fix them.",
+      "metric": "6,054 likes",
+      "note": "Builders learn that many habits they added to agents now cost money without helping."
     },
     {
-      "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
-      "handle": "@GoogleDeepMind",
-      "text": "Nano Banana 3: precise step-by-step image editing, isolating objects, splitting scenes into layers, transparent backgrounds.",
-      "metric": "3,848 likes",
-      "note": "Designers want to change one detail without losing the rest of the image."
+      "url": "https://x.com/NousResearch/status/2130395444509323555",
+      "handle": "@NousResearch",
+      "text": "Hermes Agent 1.0.0 is out of beta: redesigned desktop and web app, multi-machine group chats, ~15% lower API spend.",
+      "metric": "5,086 likes",
+      "note": "A popular agent tool reached a stable release with lower running costs."
     },
     {
-      "url": "https://x.com/alexandr_wang/status/2130332213539639763",
-      "handle": "@alexandr_wang",
-      "text": "Muse Ember 1.1: smarter at agents, coding and multimodal tasks, and costs about half as much per task.",
-      "metric": "2,199 likes",
-      "note": "Builders track cheap small models for high-volume subagent work."
+      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "handle": "@DarioAmodei",
+      "text": "State AI safety bills are starting to appear; several California bills would lower the frontier compute threshold to 10^25.",
+      "metric": "2,569 likes",
+      "note": "988 replies show a sharp split over whether these rules protect people or block smaller players."
     },
     {
-      "url": "https://x.com/satyanadella/status/2130308889682063790",
+      "url": "https://x.com/satyanadella/status/2130367291191968139",
       "handle": "@satyanadella",
-      "text": "AI safety can't wait: five fronts, from legal limits on dangerous capabilities to cloud providers knowing their customers.",
-      "metric": "1,762 likes",
-      "note": "A top AI vendor asking Congress for safety law drew 793 replies."
+      "text": "Two frontiers: a sovereign frontier with dual-use capabilities and a commercial frontier with broad diffusion.",
+      "metric": "1,943 likes",
+      "note": "Microsoft's CEO is shaping how safety costs might be split between labs and users."
     },
     {
-      "url": "https://x.com/gregisenberg/status/2130296613776048313",
-      "handle": "@gregisenberg",
-      "text": "Two prompts for the Gemini Decisions API: answer yes/no questions about every file, flag unsure answers, show cost first.",
-      "metric": "635 likes",
-      "note": "Cheap automated checking opens small business ideas people can try today."
+      "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+      "handle": "@ClaudeDevs",
+      "text": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants in beta, so agents get their own identity.",
+      "metric": "1,937 likes",
+      "note": "Security teams want to know which agent did what, without shared keys."
     }
   ]
 }

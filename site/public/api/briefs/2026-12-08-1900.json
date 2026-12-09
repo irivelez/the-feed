@@ -1,0 +1,398 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-08-1900",
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-09T00:10:54Z",
+  "edition": "Evening",
+  "top3": [
+    {
+      "itemId": "harness-antipatterns-claudedevs",
+      "headline": "Anthropic says old agent harness rules now raise cost without gains",
+      "whyItMatters": "Your agent spend may include rituals that no longer help, so audit them before scaling."
+    },
+    {
+      "itemId": "openrouter-state-of-ai-2026-hn",
+      "headline": "Agents now send 79% of tokens on OpenRouter, up from 19%",
+      "whyItMatters": "AI spend is shifting to machines calling machines, so track agent usage as its own budget line."
+    },
+    {
+      "itemId": "workload-authorization-grant-claudedevs",
+      "headline": "Each AI agent gets its own credential under a new open standard",
+      "whyItMatters": "Shared keys hide which agent did what, so ask vendors when they support per-agent identity."
+    }
+  ],
+  "items": [
+    {
+      "id": "earshot-browser-transcription-simonw",
+      "title": "Cohere's speech model now transcribes live in a phone browser",
+      "takeaway": "Robert Wittams used Opus 5.5 to port Cohere Transcribe 2 Nano to ONNX at 4 bits (~290 MB); Simon Willison ran it on an iPhone.",
+      "soWhat": "Speech-to-text can now run on the device itself, inside an ordinary browser.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-08T22:38:00Z",
+      "source": {
+        "name": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/8/earshot/"
+      },
+      "related": [
+        {
+          "name": "@simonw on X",
+          "url": "https://x.com/simonw/status/2130396474257309968"
+        },
+        {
+          "name": "Earshot demo (Hugging Face Spaces)",
+          "url": "https://huggingface.co/spaces/rjwittams/earshot"
+        }
+      ],
+      "image": {
+        "src": "/img/earshot-browser-transcription-simonw.jpg",
+        "alt": "Image from Simon Willison's Weblog"
+      },
+      "heat": {
+        "score": 8,
+        "level": "none",
+        "metric": "14k views"
+      }
+    },
+    {
+      "id": "openai-nemesiis-vulnerability-response",
+      "title": "Codex helped find NemesIIS, a serious flaw in Exchange and SharePoint",
+      "takeaway": "Searchlight Cyber found the .NET Framework flaw with Codex and OpenAI's Daybreak models; Microsoft patched it, with OpenAI coordinating.",
+      "soWhat": "AI now finds serious flaws faster, so shorten your patch cycle for Exchange and SharePoint.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-08T22:31:03Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2130429982266843333"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-nemesiis-vulnerability-response.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "123k views"
+      }
+    },
+    {
+      "id": "anthropic-cryptanalysis-safeguards-verge",
+      "title": "Anthropic bans using Claude to find new ways to break cryptography",
+      "takeaway": "Its updated Usage Policy and safeguards cover Opus 5.5, Fable 5.2 and Mythos 5.2 and should affect under 0.006% of Opus sessions.",
+      "soWhat": "Teams doing number theory or cryptography design may see some legitimate work blocked.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-08T21:31:00Z",
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      },
+      "related": [
+        {
+          "name": "Anthropic changelog: Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+          "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+        },
+        {
+          "name": "Simon Willison: A quote from Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/8/anthropic/"
+        }
+      ],
+      "image": {
+        "src": "/img/anthropic-cryptanalysis-safeguards-verge.jpg",
+        "alt": "Image from The Verge AI"
+      }
+    },
+    {
+      "id": "california-ai-safety-bills-darioamodei",
+      "title": "Amodei: California AI safety bills arrive, and Congress may move next month",
+      "takeaway": "Several California bills, including the ASSURE Act, would lower the frontier compute threshold to 10^25; Amodei says it is too early to take a position.",
+      "soWhat": "More frontier models would fall under rules, while a revenue threshold keeps most startups exempt.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-08T21:07:54Z",
+      "source": {
+        "name": "@DarioAmodei on X",
+        "url": "https://x.com/DarioAmodei/status/2130409054237298715"
+      },
+      "related": [
+        {
+          "name": "@beffjezos on X (quote)",
+          "url": "https://x.com/beffjezos/status/2130434598517837875"
+        }
+      ],
+      "image": {
+        "src": "/img/california-ai-safety-bills-darioamodei.jpg",
+        "alt": "Profile image of @DarioAmodei"
+      },
+      "heat": {
+        "score": 26,
+        "level": "none",
+        "metric": "394k views"
+      }
+    },
+    {
+      "id": "hermes-agent-1-nousresearch",
+      "title": "Nous Research takes Hermes Agent out of beta with version 1.0",
+      "takeaway": "Hermes Agent 1.0 adds a redesigned desktop and web app, multi-machine group chats, local-to-cloud migration and ~15% lower API spend.",
+      "soWhat": "Agent tools outside the big labs are maturing into products that run locally or in the cloud.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-08T20:13:49Z",
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2130395444509323555"
+      },
+      "image": {
+        "src": "/img/hermes-agent-1-nousresearch.jpg",
+        "alt": "Profile image of @NousResearch"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "327k views"
+      }
+    },
+    {
+      "id": "vibe-directing-mattshumer",
+      "title": "Matt Shumer's 'vibe directing': agents make AI video until 10 look perfect",
+      "takeaway": "Shumer gives Fable 5.2 an idea and a reference film, connects Higgsfield MCP to Blender, and sets a /goal for 10 perfect outputs.",
+      "soWhat": "Agents can now carry the iteration, but he warns that without taste you get expensive slop.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-08T19:32:06Z",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2130384945474335173"
+      },
+      "image": {
+        "src": "/img/vibe-directing-mattshumer.jpg",
+        "alt": "Image from @mattshumer_ on X"
+      },
+      "heat": {
+        "score": 13,
+        "level": "none",
+        "metric": "42k views"
+      }
+    },
+    {
+      "id": "harness-antipatterns-claudedevs",
+      "title": "Anthropic: many agent harness best practices now add cost, not gains",
+      "takeaway": "On a toy benchmark, verification rituals, per-call reviewers and forced sub-agents raised cost 23% to 89% with no gain; new audit commands find them.",
+      "soWhat": "Audit your agent instructions before adding more rules; removing some may cut cost.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 10,
+      "publishedAt": "2026-12-08T19:04:11Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130377920824877172"
+      },
+      "related": [
+        {
+          "name": "claude.dev blog: Unhobbling agent harnesses",
+          "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+        }
+      ],
+      "image": {
+        "src": "/img/harness-antipatterns-claudedevs.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "778k views"
+      }
+    },
+    {
+      "id": "two-frontiers-satyanadella",
+      "title": "Nadella proposes two AI frontiers: sovereign and commercial",
+      "takeaway": "Nadella argues dual-use frontier models should bear the cost of safety, while open and closed models compete freely for commercial use.",
+      "soWhat": "If adopted, safety costs would sit with frontier labs, not with businesses that use AI.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-08T18:21:57Z",
+      "source": {
+        "name": "@satyanadella on X",
+        "url": "https://x.com/satyanadella/status/2130367291191968139"
+      },
+      "image": {
+        "src": "/img/two-frontiers-satyanadella.jpg",
+        "alt": "Profile image of @satyanadella"
+      },
+      "heat": {
+        "score": 23,
+        "level": "none",
+        "metric": "439k views"
+      }
+    },
+    {
+      "id": "persistent-agents-whitepaper-langchain",
+      "title": "LangChain defines persistent agents: always on and improving over time",
+      "takeaway": "A LangChain white paper describes agents that pursue long goals, wake on events, learn from past runs and work across surfaces.",
+      "soWhat": "More autonomy means you cannot script every step, so plan how you will observe and govern agents.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-08T17:54:50Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2130360468778999901"
+      },
+      "related": [
+        {
+          "name": "LangChain blog: Building Persistent Agents",
+          "url": "https://www.langchain.com/blog/building-persistent-agents"
+        },
+        {
+          "name": "@hwchase17 on X",
+          "url": "https://x.com/hwchase17/status/2130361119625879797"
+        }
+      ],
+      "image": {
+        "src": "/img/persistent-agents-whitepaper-langchain.jpg",
+        "alt": "Image from @LangChain on X"
+      },
+      "heat": {
+        "score": 16,
+        "level": "none",
+        "metric": "113k views"
+      }
+    },
+    {
+      "id": "workload-authorization-grant-claudedevs",
+      "title": "Claude agents get their own short-lived credentials via an open standard",
+      "takeaway": "Claude Managed Agents now support Workload Authorization Grants in beta, an IETF draft co-authored by engineers from Anthropic, OpenAI, Okta and others.",
+      "soWhat": "Agents stop sharing API keys, so each one can be scoped and cut off separately.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-08T17:50:23Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130359349377986909"
+      },
+      "related": [
+        {
+          "name": "Claude blog: Workload Authorization Grant",
+          "url": "https://claude.com/blog/workload-authorization-grant"
+        }
+      ],
+      "image": {
+        "src": "/img/workload-authorization-grant-claudedevs.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 22,
+        "level": "none",
+        "metric": "213k views"
+      }
+    },
+    {
+      "id": "openrouter-state-of-ai-2026-hn",
+      "title": "OpenRouter: agents sent 79% of its tokens by November",
+      "takeaway": "OpenRouter's State of AI 2026 covers 3.13 quadrillion tokens; agentic keys rose from 19% to 79% of tokens and average price per token fell 84%.",
+      "soWhat": "Agents, not people, now drive most AI usage, so budget and govern for machine traffic.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-08T17:00:16Z",
+      "source": {
+        "name": "OpenRouter",
+        "url": "https://openrouter.ai/state-of-ai/2026"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50810899"
+        }
+      ],
+      "image": {
+        "src": "/img/openrouter-state-of-ai-2026-hn.jpg",
+        "alt": "Image from OpenRouter"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@ClaudeDevs",
+      "quote": "If work looks shallow, try higher effort before adding instructions.",
+      "url": "https://x.com/ClaudeDevs/status/2130377920824877172"
+    },
+    {
+      "handle": "@hwchase17",
+      "quote": "\"persistent agents\" are what every agent is becoming",
+      "url": "https://x.com/hwchase17/status/2130361119625879797"
+    },
+    {
+      "handle": "@DarioAmodei",
+      "quote": "Multiple bills reduce the compute threshold for frontier models from 10^26 to 10^25, closing an important loophole",
+      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "bestReply": {
+        "handle": "@beffjezos",
+        "quote": "aka banning competition from smaller players who will be strangled with red tape",
+        "url": "https://x.com/beffjezos/status/2130434598517837875"
+      }
+    },
+    {
+      "handle": "@satyanadella",
+      "quote": "The sovereign frontier should bear the cost of building safely and managing the risk",
+      "url": "https://x.com/satyanadella/status/2130367291191968139"
+    },
+    {
+      "handle": "@mattshumer_",
+      "quote": "You still need taste, though. Without it, you end up with very expensive slop.",
+      "url": "https://x.com/mattshumer_/status/2130384945474335173"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "handle": "@ClaudeDevs",
+      "text": "Unhobbling agent harnesses: common anti-patterns that limit Claude, plus audit commands to find and fix them.",
+      "metric": "6,054 likes",
+      "note": "Builders learn that many habits they added to agents now cost money without helping."
+    },
+    {
+      "url": "https://x.com/NousResearch/status/2130395444509323555",
+      "handle": "@NousResearch",
+      "text": "Hermes Agent 1.0.0 is out of beta: redesigned desktop and web app, multi-machine group chats, ~15% lower API spend.",
+      "metric": "5,086 likes",
+      "note": "A popular agent tool reached a stable release with lower running costs."
+    },
+    {
+      "url": "https://x.com/DarioAmodei/status/2130409054237298715",
+      "handle": "@DarioAmodei",
+      "text": "State AI safety bills are starting to appear; several California bills would lower the frontier compute threshold to 10^25.",
+      "metric": "2,569 likes",
+      "note": "988 replies show a sharp split over whether these rules protect people or block smaller players."
+    },
+    {
+      "url": "https://x.com/satyanadella/status/2130367291191968139",
+      "handle": "@satyanadella",
+      "text": "Two frontiers: a sovereign frontier with dual-use capabilities and a commercial frontier with broad diffusion.",
+      "metric": "1,943 likes",
+      "note": "Microsoft's CEO is shaping how safety costs might be split between labs and users."
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+      "handle": "@ClaudeDevs",
+      "text": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants in beta, so agents get their own identity.",
+      "metric": "1,937 likes",
+      "note": "Security teams want to know which agent did what, without shared keys."
+    }
+  ]
+}
