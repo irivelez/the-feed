@@ -1,257 +1,366 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-09-1300",
+  "id": "2026-12-09-1900",
   "date": "2026-12-09",
-  "publishedAt": "2026-12-09T18:05:34Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-10T00:05:33Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "mazda-astra-codex-car-design-openai",
-      "headline": "Mazda and OpenAI agents cut simulated drag 9.3% on a CX-5",
-      "whyItMatters": "Turn your engineering rules into agent skills, then keep experts checking results against higher-fidelity tests."
+      "itemId": "pr-review-7x-revert-claudedevs",
+      "headline": "Anthropic shipped 7x more code while cutting reverts by two thirds",
+      "whyItMatters": "Set rules for which changes need a human reviewer before agent output swamps your team."
     },
     {
-      "itemId": "gemini-agent-business-global-rollout-sundar",
-      "headline": "Google's Gemini agent for business goes global, with Claude models inside",
-      "whyItMatters": "Your workplace agent may no longer lock you into one lab, so compare models per task."
+      "itemId": "managed-agents-risk-detection-claudedevs",
+      "headline": "Claude now audits agent sessions daily for credential misuse and leaks",
+      "whyItMatters": "Name an owner for agent risk flags before agents touch company credentials."
     },
     {
-      "itemId": "metaview-90-ai-adoption-lenny",
-      "headline": "Metaview went from sub-20% to nearly 90% AI adoption within a year",
-      "whyItMatters": "Adoption rises when you measure it weekly and put agents where people already work."
+      "itemId": "kimi-k3-1-pro-cyber-ranges-aisi-hn",
+      "headline": "UK AISI: an open model now matches Mythos 5 on cyber tests",
+      "whyItMatters": "Assume attackers have frontier-level cyber help and fund defenses accordingly."
     }
   ],
   "items": [
     {
-      "id": "perplexity-multiplayer-teammates-arav",
-      "title": "Perplexity opens shared channels where humans and agents work together",
-      "takeaway": "Available today on the web to Max and Enterprise Pro and Max subscribers; an admin must enable Teammates.",
-      "soWhat": "Agents are moving into team channels, so define who assigns them work and reviews it.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 3,
-      "publishedAt": "2026-12-09T17:13:19Z",
+      "id": "pr-review-7x-revert-claudedevs",
+      "title": "Anthropic merged 7x more changes while reverts fell by two thirds",
+      "takeaway": "Anthropic explains how it decides which PRs still need a human reviewer, tested against a year of incidents.",
+      "soWhat": "Code review is the new bottleneck, so decide which changes truly need a human approver.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 10,
+      "publishedAt": "2026-12-09T23:14:08Z",
       "source": {
-        "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2130712408322896268"
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130803209757458886"
       },
       "related": [
         {
-          "name": "@AravSrinivas on X (follow-up)",
-          "url": "https://x.com/AravSrinivas/status/2130713258982281375"
+          "name": "claude.dev blog post",
+          "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
         }
       ],
       "image": {
-        "src": "/img/perplexity-multiplayer-teammates-arav.jpg",
-        "alt": "Image from @AravSrinivas on X"
+        "src": "/img/pr-review-7x-revert-claudedevs.jpg",
+        "alt": "Image from @ClaudeDevs on X"
       },
       "heat": {
-        "score": 0,
+        "score": 11,
         "level": "none",
-        "metric": "4k views"
+        "metric": "30k views"
       }
     },
     {
-      "id": "gemini-agent-business-global-rollout-sundar",
-      "title": "Google starts rolling out Gemini agent for business globally",
-      "takeaway": "Admins can opt in to Claude Opus 5.5 and Sonnet 5.5 today, with OpenAI models from next week.",
-      "soWhat": "Workplace buyers can now get one agent that runs rival labs' models, so revisit vendor plans.",
+      "id": "gemini-4-in-hermes-google-ultra-nousresearch",
+      "title": "Hermes agent now runs Gemini 4 on a Google AI Ultra plan",
+      "takeaway": "Nous Research partnered with Google; a new Gmail connector lets Hermes read, draft and send email.",
+      "soWhat": "Consumer AI plans are opening to third-party agents, so check terms before staff connect work accounts.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-09T22:37:49Z",
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2130794072285553120"
+      },
+      "related": [
+        {
+          "name": "Guillermo Rauch on X",
+          "url": "https://x.com/rauchg/status/2130797506183467454"
+        },
+        {
+          "name": "kunchenguid on X",
+          "url": "https://x.com/kunchenguid/status/2130788395710562415"
+        }
+      ],
+      "image": {
+        "src": "/img/gemini-4-in-hermes-google-ultra-nousresearch.jpg",
+        "alt": "Image from @NousResearch on X"
+      },
+      "heat": {
+        "score": 18,
+        "level": "none",
+        "metric": "47k views"
+      }
+    },
+    {
+      "id": "pretraining-data-misalignment-anthropic",
+      "title": "Anthropic links pretraining data to model misalignment",
+      "takeaway": "Its Alignment Science blog presents several lines of evidence and recommends filtering high-risk pretraining data.",
+      "soWhat": "Ask model vendors how they filter training data, not only how they test outputs.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-09T22:24:49Z",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2130790798488994004"
+      },
+      "image": {
+        "src": "/img/pretraining-data-misalignment-anthropic.jpg",
+        "alt": "Image from @AnthropicAI on X"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "96k views"
+      }
+    },
+    {
+      "id": "chatgpt-energy-water-report-openai",
+      "title": "OpenAI publishes the energy and water cost of a ChatGPT query",
+      "takeaway": "A full technical report covers energy, water and emissions for a typical ChatGPT or Codex query.",
+      "soWhat": "You now have vendor numbers to put AI use into your sustainability reporting.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-09T21:01:40Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2130769873542205743"
+      },
+      "image": {
+        "src": "/img/chatgpt-energy-water-report-openai.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 34,
+        "level": "none",
+        "metric": "803k views"
+      }
+    },
+    {
+      "id": "async-tools-messages-api-claudedevs",
+      "title": "Claude agents can keep working while slow tools run",
+      "takeaway": "Async tools on the Messages API and Managed Agents cover test suites, data jobs and complex searches.",
+      "soWhat": "Long-running agent work gets cheaper to build, so revisit tasks you ruled out as too slow.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-09T20:38:01Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130763921577726006"
+      },
+      "image": {
+        "src": "/img/async-tools-messages-api-claudedevs.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "137k views"
+      }
+    },
+    {
+      "id": "exa-500m-series-d-ycombinator",
+      "title": "Exa raises $500M at $7B to build search for AI agents",
+      "takeaway": "Per YC, Exa serves over 8,000 companies and passed $100M ARR, growing 10x yearly for three years.",
+      "soWhat": "Agents are becoming the main search customer, so make your data findable by them.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-09T18:59:32Z",
+      "source": {
+        "name": "@ycombinator on X",
+        "url": "https://x.com/ycombinator/status/2130739136583917751"
+      },
+      "image": {
+        "src": "/img/exa-500m-series-d-ycombinator.jpg",
+        "alt": "Image from @ycombinator on X"
+      },
+      "heat": {
+        "score": 2,
+        "level": "none",
+        "metric": "10k views"
+      }
+    },
+    {
+      "id": "claude-explore-artifacts-claudeai",
+      "title": "Claude launches Explore, a gallery of shared artifacts to remix",
+      "takeaway": "Team and Enterprise plans get a private company Explore page; in beta on web and desktop.",
+      "soWhat": "Your teams can share working AI tools internally, so seed the page with proven ones.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-09T18:55:57Z",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2130738235211129256"
+      },
+      "image": {
+        "src": "/img/claude-explore-artifacts-claudeai.jpg",
+        "alt": "Image from @claudeai on X"
+      },
+      "heat": {
+        "score": 35,
+        "level": "none",
+        "metric": "1.8M views"
+      }
+    },
+    {
+      "id": "openai-chatgpt-violence-interventions",
+      "title": "ChatGPT adds earlier interventions when conversations signal violence risk",
+      "takeaway": "OpenAI describes new interventions for conversations involving a risk of violence to others.",
+      "soWhat": "Assistant safety rules keep changing, so review how they apply to your customer-facing deployments.",
       "lens": "broad",
       "momentum": "new",
       "importance": 4,
-      "publishedAt": "2026-12-09T16:54:04Z",
+      "publishedAt": "2026-12-09T18:00:00Z",
       "source": {
-        "name": "@sundarpichai on X",
-        "url": "https://x.com/sundarpichai/status/2130707563381694577"
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
       },
       "related": [
         {
           "name": "The Verge",
-          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-chatgpt-violence-interventions.jpg",
+        "alt": "Image from OpenAI Blog"
+      }
+    },
+    {
+      "id": "managed-agents-risk-detection-claudedevs",
+      "title": "Claude now reviews agent sessions daily and flags risky behavior",
+      "takeaway": "Self-hosted Managed Agents add risk detection to credential vaults and the agent pause switch.",
+      "soWhat": "Agent oversight is becoming a product feature, so assign someone to read the flags.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 8,
+      "publishedAt": "2026-12-09T17:58:57Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130723893526552608"
+      },
+      "image": {
+        "src": "/img/managed-agents-risk-detection-claudedevs.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 22,
+        "level": "none",
+        "metric": "175k views"
+      }
+    },
+    {
+      "id": "langsmith-managed-agents-langchain",
+      "title": "LangChain launches managed hosting for persistent agents",
+      "takeaway": "Schedules, memory, sandboxes and per-user auth built in; any model, cloud or self-hosted.",
+      "soWhat": "Persistent agents no longer need months of infrastructure, so pilot one recurring job.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-09T17:53:18Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2130722471506596181"
+      },
+      "related": [
+        {
+          "name": "Try LangSmith Studio",
+          "url": "https://smith.langchain.com/try/studio/"
         },
         {
-          "name": "@ThomasOrTK on X",
-          "url": "https://x.com/ThomasOrTK/status/2130699146684412313"
+          "name": "Harrison Chase on X",
+          "url": "https://x.com/hwchase17/status/2130724278219977095"
         }
       ],
       "image": {
-        "src": "/img/gemini-agent-business-global-rollout-sundar.jpg",
-        "alt": "Image from @sundarpichai on X"
+        "src": "/img/langsmith-managed-agents-langchain.jpg",
+        "alt": "Image from @LangChain on X"
       },
       "heat": {
-        "score": 20,
+        "score": 7,
         "level": "none",
-        "metric": "78k views"
+        "metric": "55k views"
       }
     },
     {
-      "id": "formal-agent-security-series-a-ycombinator",
-      "title": "Formal raises $35M as AI writes 90% of its security policies",
-      "takeaway": "Y Combinator says Formal works with Cursor, Notion, Decagon and Mercury.",
-      "soWhat": "Agent access control is becoming its own budget line, so ask who governs your agents' permissions.",
+      "id": "kimi-k3-1-pro-cyber-ranges-aisi-hn",
+      "title": "UK AISI finds Kimi K3.1 Pro matches Claude Mythos 5 on cyber",
+      "takeaway": "The UK AI Security Institute tested both on its new cyber ranges; the post hit 256 points on HN.",
+      "soWhat": "Frontier-level cyber skill is reaching open models, so plan defenses assuming attackers have it.",
       "lens": "broad",
       "momentum": "building",
-      "importance": 3,
-      "publishedAt": "2026-12-09T16:08:52Z",
+      "importance": 7,
+      "publishedAt": "2026-12-09T15:00:00Z",
       "source": {
-        "name": "@ycombinator on X",
-        "url": "https://x.com/ycombinator/status/2130696186785100085"
-      },
-      "image": {
-        "src": "/img/formal-agent-security-series-a-ycombinator.jpg",
-        "alt": "Image from @ycombinator on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "9k views"
-      }
-    },
-    {
-      "id": "mazda-astra-codex-car-design-openai",
-      "title": "OpenAI agents found a Mazda CX-5 design with 9.3% lower drag",
-      "takeaway": "Astra in Codex used Mazda's guidelines as skills; one nose fix that looked good raised total drag in fuller simulation.",
-      "soWhat": "Agents can run engineering search loops, but your experts still decide which simulations to trust.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-09T16:00:00Z",
-      "source": {
-        "name": "OpenAI",
-        "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+        "name": "AISI blog",
+        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
       },
       "related": [
         {
-          "name": "@OpenAI on X",
-          "url": "https://x.com/OpenAI/status/2130698932653363576"
+          "name": "HN thread",
+          "url": "https://news.ycombinator.com/item?id=50826435"
         }
       ],
       "image": {
-        "src": "/img/mazda-astra-codex-car-design-openai.jpg",
-        "alt": "Image from OpenAI"
-      },
-      "heat": {
-        "score": 23,
-        "level": "none",
-        "metric": "162k views"
-      }
-    },
-    {
-      "id": "ai-2027-progress-check-mittr",
-      "title": "MIT Technology Review finds AI 2027 broadly right on the numbers",
-      "takeaway": "Revenue, power, data center spend and hacking forecasts held up; societal effects less so.",
-      "soWhat": "Plan for capability and spending curves to keep rising, even if social effects arrive more slowly.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 3,
-      "publishedAt": "2026-12-09T14:54:05Z",
-      "source": {
-        "name": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
-      },
-      "image": {
-        "src": "/img/ai-2027-progress-check-mittr.jpg",
-        "alt": "Image from MIT Technology Review"
-      }
-    },
-    {
-      "id": "dead-internet-ai-personalized-media-lynalden",
-      "title": "Lyn Alden: algorithms can increasingly feed people AI content made for them",
-      "takeaway": "She says algorithms already pull people into echo chambers.",
-      "soWhat": "If your brand relies on feeds, expect competition from content generated for each viewer.",
-      "lens": "frontier-capital",
-      "momentum": "new",
-      "importance": 3,
-      "publishedAt": "2026-12-09T13:56:06Z",
-      "source": {
-        "name": "@LynAldenContact on X",
-        "url": "https://x.com/LynAldenContact/status/2130662777593180553"
-      },
-      "related": [
-        {
-          "name": "@Perfect on X",
-          "url": "https://x.com/perfect/status/2130377192735711372"
-        }
-      ],
-      "image": {
-        "src": "/img/dead-internet-ai-personalized-media-lynalden.jpg",
-        "alt": "Image from @LynAldenContact on X"
-      },
-      "heat": {
-        "score": 13,
-        "level": "none",
-        "metric": "41k views"
-      }
-    },
-    {
-      "id": "metaview-90-ai-adoption-lenny",
-      "title": "Metaview took AI adoption from under 20% to nearly 90%",
-      "takeaway": "CTO Nick Mayhew shows the Claude Code setup, MCP connector and Slack agent; Rook has 1,600 merged PRs.",
-      "soWhat": "Measure weekly adoption by team and tool, then give people an agent inside Slack.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-09T13:02:44Z",
-      "source": {
-        "name": "Lenny's Newsletter",
-        "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company"
-      },
-      "image": {
-        "src": "/img/metaview-90-ai-adoption-lenny.jpg",
-        "alt": "Image from Lenny's Newsletter"
+        "src": "/img/kimi-k3-1-pro-cyber-ranges-aisi-hn.jpg",
+        "alt": "Image from AISI blog"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@ThomasOrTK",
-      "quote": "Today, we're expanding global access for companies of every size, along with new capabilities.",
-      "url": "https://x.com/ThomasOrTK/status/2130699146684412313"
+      "handle": "@ClaudeDevs",
+      "quote": "We wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.",
+      "url": "https://x.com/ClaudeDevs/status/2130803209757458886"
     },
     {
-      "handle": "@AravSrinivas",
-      "quote": "A shared channel in which humans and agents share context, assign roles, and get work done.",
-      "url": "https://x.com/AravSrinivas/status/2130712408322896268"
+      "handle": "@ClaudeDevs",
+      "quote": "Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or sending data outside your company.",
+      "url": "https://x.com/ClaudeDevs/status/2130723893526552608"
     },
     {
-      "handle": "@ycombinator",
-      "quote": "90% of the security policies on their platform are now generated by AI.",
-      "url": "https://x.com/ycombinator/status/2130696186785100085"
+      "handle": "@AnthropicAI",
+      "quote": "We recommend that AI developers filter high-risk data out of pretraining.",
+      "url": "https://x.com/AnthropicAI/status/2130790798488994004"
     },
     {
-      "handle": "@LynAldenContact",
-      "quote": "Now algos can increasingly feed people AI-generated content customized for them.",
-      "url": "https://x.com/LynAldenContact/status/2130662777593180553"
+      "handle": "@LangChain",
+      "quote": "Ship persistent agents without months of infra work.",
+      "url": "https://x.com/LangChain/status/2130722471506596181"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/OpenAI/status/2130698932653363576",
+      "url": "https://x.com/claudeai/status/2130738235211129256",
+      "handle": "@claudeai",
+      "text": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.",
+      "metric": "13k likes",
+      "note": "Sharing AI-built tools inside a company turns individual wins into team habits."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2130769873542205743",
       "handle": "@OpenAI",
-      "text": "How Mazda and OpenAI are rethinking automotive design with Astra agents in crash and aerodynamic simulation.",
+      "text": "A full technical report on the energy, water, and emissions used to answer a typical ChatGPT or Codex query.",
+      "metric": "11k likes",
+      "note": "AI's environmental cost is a common question, and this is the first vendor answer at query level."
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+      "handle": "@ClaudeDevs",
+      "text": "Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential.",
       "metric": "2k likes",
-      "note": "A carmaker shows agents doing real engineering search, not only code."
+      "note": "Teams want agents they can audit before giving them real credentials."
     },
     {
-      "url": "https://x.com/sundarpichai/status/2130707563381694577",
-      "handle": "@sundarpichai",
-      "text": "Excited for the interest in Gemini agent for business - we start rolling it out globally today.",
-      "metric": "1.4k likes",
-      "note": "Google's workplace agent goes global and lets admins add rival labs' models."
+      "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+      "handle": "@ClaudeDevs",
+      "text": "Async tools on the Messages API and Managed Agents: Claude can keep working instead of waiting for tools to finish.",
+      "metric": "1.9k likes",
+      "note": "Removes a common blocker for agents that run tests or data jobs."
     },
     {
-      "url": "https://x.com/LynAldenContact/status/2130662777593180553",
-      "handle": "@LynAldenContact",
-      "text": "Algos can increasingly feed people AI-generated content customized for them.",
-      "metric": "488 likes",
-      "note": "It names a risk for anyone whose reach depends on feeds."
-    },
-    {
-      "url": "https://x.com/ycombinator/status/2130696186785100085",
-      "handle": "@ycombinator",
-      "text": "@FormalHQ raised a $35 million Series A; 90% of the security policies on its platform are now generated by AI.",
-      "metric": "39 likes",
-      "note": "Security for agents is drawing venture money."
+      "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+      "handle": "@AnthropicAI",
+      "text": "Several lines of evidence that pretraining data can contribute to model misalignment.",
+      "metric": "1.2k likes",
+      "note": "It moves safety work upstream, from testing outputs to choosing training data."
     }
   ]
 }
