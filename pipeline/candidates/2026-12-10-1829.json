@@ -1,0 +1,518 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-10-1829",
+ "generatedAt": "2026-12-10T23:29:02.460Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-08T23:28:07Z",
+  "to": "2026-12-10T23:29:02.460Z"
+ },
+ "sourceNotes": [
+  "Ben Thompson (Stratechery) RSS: HTTP 403",
+  "Mitchell Hashimoto, Benedict Evans, One Useful Thing, Dwarkesh Patel RSS: nothing in last 72h",
+  "Metaplanet Google News items were price/treasury-sale stories (muted topic); skipped",
+  "X lane scan used batched from: searches (48h); config query list and Atlantic/arXiv items not mined this run",
+  "Gary Marcus, Lenny, Simon Willison, MIT TR, Verge, OpenAI blog RSS read OK; no web sources configured",
+  "authorBaseline set only where 8+ recent posts were readable"
+ ],
+ "candidates": [
+  {
+   "id": "claude-duet-claudeai",
+   "lens": "practical",
+   "topic": "claude-duet",
+   "summary": "Anthropic says Claude Duet is out of research preview: a proactive agent that checks connected tools like email and calendar and picks up tasks without being asked.",
+   "facts": [
+    "Available in more than 150 countries",
+    "Plans: Pro, Max, Ultra, Team; no waitlist"
+   ],
+   "source": {
+    "name": "@claudeai on X",
+    "url": "https://x.com/claudeai/status/2131090969177334183",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-10T18:17:35Z",
+   "metrics": {
+    "likes": 17861,
+    "reposts": 1190,
+    "replies": 879,
+    "views": 2334863,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 14087
+   },
+   "care": 5,
+   "proof": 4,
+   "imageHint": "https://x.com/claudeai/status/2131090969177334183",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "claude-duet-bcherny",
+   "lens": "practical",
+   "topic": "claude-duet",
+   "summary": "Boris Cherny (@bcherny) describes using Duet from a walk: he talks through his to-do list and returns to a working PR or landed code.",
+   "facts": [
+    "Can start a Project or Claude Code session, or check one running on his computer"
+   ],
+   "source": {
+    "name": "@bcherny on X",
+    "url": "https://x.com/bcherny/status/2131105499487887415",
+    "type": "x",
+    "handle": "bcherny"
+   },
+   "publishedAt": "2026-12-10T19:15:19Z",
+   "metrics": {
+    "likes": 1226,
+    "reposts": 40,
+    "replies": 207,
+    "views": 111435,
+    "capturedAt": "2026-12-10T23:29:02.460Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/bcherny/status/2131105499487887415",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "claude-async-tools-claudedevs",
+   "lens": "practical",
+   "topic": "claude-async-tools",
+   "summary": "ClaudeDevs launched async tools on the Messages API and Claude Managed Agents so Claude keeps working instead of waiting for tools to finish.",
+   "facts": [
+    "Aimed at work that takes minutes: test suites, data ingestion jobs, complex searches"
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-09T20:38:01Z",
+   "metrics": {
+    "likes": 3961,
+    "reposts": 199,
+    "replies": 136,
+    "views": 334946,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 3462
+   },
+   "care": 5,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2130763921577726006",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "claude-auto-mode-claudedevs",
+   "lens": "practical",
+   "topic": "claude-auto-mode",
+   "summary": "Auto mode in Claude Managed Agents reviews built-in and MCP tool calls before they run; now supported for custom tools.",
+   "facts": [
+    "App gets the result in `evaluated_permission` to decide whether to run the call"
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2130819221160431840",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-10T00:17:45Z",
+   "metrics": {
+    "likes": 1222,
+    "reposts": 83,
+    "replies": 128,
+    "views": 134410,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 3462
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2130819221160431840",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "anthropic-pr-review-claudedevs",
+   "lens": "practical",
+   "topic": "anthropic-pr-review",
+   "summary": "ClaudeDevs says Anthropic merged 7x as many changes across Claude Code and its apps from June to October while the revert rate fell by two thirds, and published how it decides which PRs still need human review.",
+   "facts": [
+    "Tested against a year of real incidents and reverts"
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2130803209757458886",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-09T23:14:08Z",
+   "metrics": {
+    "likes": 4351,
+    "reposts": 239,
+    "replies": 211,
+    "views": 559887,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 3462
+   },
+   "care": 5,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2130803209757458886",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "harness-debate-theo",
+   "lens": "practical",
+   "topic": "harness-debate",
+   "summary": "Theo lists what he thinks people over-think right now: compaction strategies, memory systems, model routing, subagent roles, token efficiency, harnesses.",
+   "facts": [],
+   "source": {
+    "name": "@theo on X",
+    "url": "https://x.com/theo/status/2131135651471057027",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-10T21:15:08Z",
+   "metrics": {
+    "likes": 1503,
+    "reposts": 31,
+    "replies": 194,
+    "views": 75456,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 1586
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/theo/status/2131135651471057027",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "claude-explore-claudeai",
+   "lens": "practical",
+   "topic": "claude-explore",
+   "summary": "Claude added Explore, a page for finding artifacts people share and making your own version.",
+   "facts": [
+    "Team and Enterprise companies get their own Explore page; anyone can browse a public one",
+    "Beta on web and desktop"
+   ],
+   "source": {
+    "name": "@claudeai on X",
+    "url": "https://x.com/claudeai/status/2130738235211129256",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-09T18:55:57Z",
+   "metrics": {
+    "likes": 24519,
+    "reposts": 1853,
+    "replies": 1018,
+    "views": 5161892,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 14087
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/claudeai/status/2130738235211129256",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "openai-astra-cryoem-openai",
+   "lens": "broad",
+   "topic": "openai-astra-cryoem",
+   "summary": "OpenAI says GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into a 3D protein map in hours, an analysis that usually takes weeks.",
+   "facts": [],
+   "source": {
+    "name": "@OpenAI on X",
+    "url": "https://x.com/OpenAI/status/2131129311134650805",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "publishedAt": "2026-12-10T20:49:56Z",
+   "metrics": {
+    "likes": 3363,
+    "reposts": 316,
+    "replies": 262,
+    "views": 244063,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 4313
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/OpenAI/status/2131129311134650805",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "gemini-transcribe-sundarpichai",
+   "lens": "broad",
+   "topic": "gemini-transcribe",
+   "summary": "Google launched Gemini Transcribe 1 and Gemini Transcribe Live 1, speech-to-text models for real-time voice agents and long-form audio.",
+   "facts": [
+    "Transcribe Live 1 ranks #1 on Voice Arena for streaming, per Sundar Pichai"
+   ],
+   "source": {
+    "name": "@sundarpichai on X",
+    "url": "https://x.com/sundarpichai/status/2131077945620086944",
+    "type": "x",
+    "handle": "sundarpichai"
+   },
+   "publishedAt": "2026-12-10T17:25:50Z",
+   "metrics": {
+    "likes": 4954,
+    "reposts": 300,
+    "replies": 281,
+    "views": 297497,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 11753
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/sundarpichai/status/2131077945620086944",
+   "firstSeen": "2026-12-10",
+   "related": [
+    {
+     "name": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+    }
+   ]
+  },
+  {
+   "id": "datacenter-moratorium-davidsacks",
+   "lens": "broad",
+   "topic": "datacenter-moratorium",
+   "summary": "David Sacks asks why most Democrats and some Republicans want a moratorium on US datacenter build-out if compute is a national security issue.",
+   "facts": [],
+   "source": {
+    "name": "@DavidSacks on X",
+    "url": "https://x.com/DavidSacks/status/2131095500732665969",
+    "type": "x",
+    "handle": "DavidSacks"
+   },
+   "publishedAt": "2026-12-10T18:35:35Z",
+   "metrics": {
+    "likes": 9058,
+    "reposts": 1038,
+    "replies": 783,
+    "views": 288845,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 8930
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/DavidSacks/status/2131095500732665969",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "alphafold-kinome-demishassabis",
+   "lens": "broad",
+   "topic": "alphafold-kinome",
+   "summary": "DeepMind released AlphaFold Kinome, built on AlphaFold 3, with all 150M+ predictions freely available.",
+   "facts": [],
+   "source": {
+    "name": "@demishassabis on X",
+    "url": "https://x.com/demishassabis/status/2131052223035810213",
+    "type": "x",
+    "handle": "demishassabis"
+   },
+   "publishedAt": "2026-12-10T15:43:37Z",
+   "metrics": {
+    "likes": 4323,
+    "reposts": 455,
+    "replies": 157,
+    "views": 143645,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 4466
+   },
+   "care": 2,
+   "proof": 4,
+   "imageHint": "https://x.com/demishassabis/status/2131052223035810213",
+   "firstSeen": "2026-12-10",
+   "related": [
+    {
+     "name": "DeepMind blog",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    }
+   ]
+  },
+  {
+   "id": "anthropic-survey-anthropicai",
+   "lens": "broad",
+   "topic": "anthropic-survey",
+   "summary": "Anthropic shared results from nearly half a million people in 180 countries on how AI is changing their lives, plus 187,098 transcripts released with permission.",
+   "facts": [],
+   "source": {
+    "name": "@AnthropicAI on X",
+    "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+    "type": "x",
+    "handle": "AnthropicAI"
+   },
+   "publishedAt": "2026-12-10T17:25:23Z",
+   "metrics": {
+    "likes": 2790,
+    "reposts": 279,
+    "replies": 345,
+    "views": 326067,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 10568
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/AnthropicAI/status/2131077830750732795",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "eth-post-quantum-vitalikbuterin",
+   "lens": "frontier-capital",
+   "topic": "eth-post-quantum",
+   "summary": "Vitalik Buterin: Ethereum core devs agreed to remove non-critical EIPs from H* to clear a fast path for a post-quantum upgrade; first major spec proposal discussed.",
+   "facts": [],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2131050822008263015",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-10T15:38:03Z",
+   "metrics": {
+    "likes": 1420,
+    "reposts": 231,
+    "replies": 165,
+    "views": 132166,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 2152
+   },
+   "care": 2,
+   "proof": 3,
+   "imageHint": "https://x.com/VitalikButerin/status/2131050822008263015",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "mengto-3d-tutorial-mengto",
+   "lens": "design",
+   "topic": "mengto-3d-tutorial",
+   "summary": "Meng To posted a 27-minute tutorial on building a 3D Mac app with three.js and Opus 5.5, with linked skills and resources.",
+   "facts": [
+    "Resources mentioned: Mobbin, Blender skills, Dream loop"
+   ],
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2130548559766593564",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-09T06:22:14Z",
+   "metrics": {
+    "likes": 1163,
+    "reposts": 99,
+    "replies": 45,
+    "views": 59983,
+    "capturedAt": "2026-12-10T23:29:02.460Z",
+    "authorBaseline": 478
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/MengTo/status/2130548559766593564",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "gitlab-prompt-injection",
+   "lens": "practical",
+   "topic": "agent-security",
+   "summary": "Blog post titled 'GitLab pushes a prompt injection to every instance'.",
+   "facts": [
+    "299 points on Hacker News"
+   ],
+   "source": {
+    "name": "dera.page blog",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50843712"
+    }
+   ],
+   "publishedAt": "2026-12-10T20:13:06Z",
+   "care": 4,
+   "proof": 3,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "kimi-k31-aisi-cyber",
+   "lens": "broad",
+   "topic": "kimi-cyber-aisi",
+   "summary": "UK AISI blog says Kimi K3.1 Pro performs comparably to Claude Mythos 5 on its new cyber ranges.",
+   "facts": [
+    "449 points on Hacker News"
+   ],
+   "source": {
+    "name": "UK AI Security Institute",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50826435"
+    }
+   ],
+   "publishedAt": "2026-12-09T18:24:12Z",
+   "care": 4,
+   "proof": 4,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "deepseek-ipo",
+   "lens": "broad",
+   "topic": "deepseek-ipo",
+   "summary": "Report says DeepSeek seeks a $250B valuation in a Shanghai IPO.",
+   "facts": [
+    "323 points on Hacker News",
+    "Reported, not confirmed in this run"
+   ],
+   "source": {
+    "name": "maccus.fr",
+    "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50842707"
+    }
+   ],
+   "publishedAt": "2026-12-10T19:11:45Z",
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "copilot-fusion",
+   "lens": "practical",
+   "topic": "copilot-fusion",
+   "summary": "GitHub post titled 'Copilot Fusion': claims #1 among coding agents at one third the cost (per URL slug).",
+   "facts": [
+    "225 points on Hacker News",
+    "Details not read in this run"
+   ],
+   "source": {
+    "name": "GitHub blog",
+    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50811663"
+    }
+   ],
+   "publishedAt": "2026-12-08T17:50:55Z",
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-10"
+  }
+ ]
+}
