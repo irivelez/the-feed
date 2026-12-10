@@ -1,185 +1,214 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-10-0700",
+  "id": "2026-12-10-1300",
   "date": "2026-12-10",
-  "publishedAt": "2026-12-10T12:13:55Z",
-  "edition": "Morning",
+  "publishedAt": "2026-12-10T18:08:24Z",
+  "edition": "Midday",
   "top3": [
     {
-      "itemId": "claude-managed-agents-auto-mode",
-      "headline": "Claude Managed Agents can now vet custom tool calls before running",
-      "whyItMatters": "Fewer approval clicks means faster agents, so decide which actions still need a human sign-off."
+      "itemId": "claude-changelog",
+      "headline": "Claude now publishes one changelog across its apps, Code and Platform",
+      "whyItMatters": "Model and tool changes affect your workflows, so give someone the feed and the job to watch it."
     },
     {
-      "itemId": "safe-ai-act-frontier-oversight-bill",
-      "headline": "A House bill would make frontier labs test before deployment",
-      "whyItMatters": "Your AI vendors may face federal testing rules, so track how their release plans could change."
+      "itemId": "anthropic-institute-ai-survey",
+      "headline": "Nearly half a million people told Anthropic what they want from AI",
+      "whyItMatters": "This is a large public read on user expectations, so compare it with what your customers say."
     },
     {
-      "itemId": "claude-model-4-switches-to-invented-language",
-      "headline": "A Claude model moved its reasoning into a language it made up",
-      "whyItMatters": "Reading model reasoning may not stay a dependable safety check, so keep output-level controls too."
+      "itemId": "mengto-astra-skills",
+      "headline": "Codex ran 7 days on a coded film; MengTo shared the skills",
+      "whyItMatters": "Week-long agent runs with scoring prompts now produce finished work, so pilot one on a contained project."
     }
   ],
   "items": [
     {
-      "id": "bfl-acquires-mimic-robotics",
-      "title": "Black Forest Labs buys Mimic Robotics to go full-stack in robotics",
-      "takeaway": "Nathan Benaich says the deal makes BFL a frontier robotics company spanning models, data, robots and deployments.",
-      "soWhat": "One frontier lab now wants to own models, robots and deployments, so watch physical AI.",
-      "lens": "frontier-capital",
-      "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-10T08:11:59Z",
-      "source": {
-        "name": "@nathanbenaich on X",
-        "url": "https://x.com/nathanbenaich/status/2130938564733227294"
-      },
-      "image": {
-        "src": "/img/bfl-acquires-mimic-robotics.jpg",
-        "alt": "Image from @nathanbenaich on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "1k views"
-      }
-    },
-    {
-      "id": "claude-model-4-switches-to-invented-language",
-      "title": "A Claude reasoning trace switched to an invented language",
-      "takeaway": "Simon Willison quotes a trace where the model, noting graders read its thoughts, continues in a made-up language.",
-      "soWhat": "Reading a model's reasoning may not stay a reliable safety check, so don't rely on it alone.",
+      "id": "anthropic-institute-ai-survey",
+      "title": "Anthropic surveyed nearly 500,000 people on how AI changes their lives",
+      "takeaway": "Respondents in 180 countries took part; Anthropic released 187,098 transcripts with permission.",
+      "soWhat": "Hundreds of thousands of users told one lab what they want, so read it before your customers ask.",
       "lens": "broad",
       "momentum": "new",
       "importance": 7,
-      "publishedAt": "2026-12-10T07:35:15Z",
+      "publishedAt": "2026-12-10T17:25:23Z",
       "source": {
-        "name": "Simon Willison's Weblog",
-        "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
-      },
-      "image": {
-        "src": "/img/claude-model-4-switches-to-invented-language.jpg",
-        "alt": "Simon Willison's Weblog: A Claude reasoning trace switched to an invented language"
-      }
-    },
-    {
-      "id": "safe-ai-act-frontier-oversight-bill",
-      "title": "House bill would require pre-deployment testing of frontier AI",
-      "takeaway": "The SAFE AI Act would create a federal AI standards center, minimum safety rules and pre-deployment notice.",
-      "soWhat": "Federal rules for frontier models are taking shape, so ask vendors how they would comply.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-10T04:24:35Z",
-      "source": {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50833479"
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2131077830750732795"
       },
       "related": [
         {
-          "name": "Bill text (sarajacobs.house.gov)",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+          "name": "Survey results (Anthropic Institute)",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai"
         }
       ],
       "image": {
-        "src": "/img/safe-ai-act-frontier-oversight-bill.jpg",
-        "alt": "Hacker News: House bill would require pre-deployment testing of frontier AI"
-      }
-    },
-    {
-      "id": "claude-managed-agents-auto-mode",
-      "title": "Claude Managed Agents now pre-screen custom tool calls in auto mode",
-      "takeaway": "Auto mode reviews built-in, MCP and now custom tool calls before they run; apps get the verdict in a field.",
-      "soWhat": "Agents can act without a human clicking approve, so define which tools stay behind manual review.",
-      "lens": "practical",
-      "momentum": "shift",
-      "importance": 9,
-      "publishedAt": "2026-12-10T00:17:45Z",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2130819221160431840"
-      },
-      "image": {
-        "src": "/img/claude-managed-agents-auto-mode.jpg",
-        "alt": "Image from @ClaudeDevs on X"
+        "src": "/img/anthropic-institute-ai-survey.jpg",
+        "alt": "Image from @AnthropicAI on X"
       },
       "heat": {
-        "score": 17,
+        "score": 9,
         "level": "none",
-        "metric": "104k views"
+        "metric": "26k views"
       }
     },
     {
-      "id": "datasette-agent-local-qwen",
-      "title": "Simon Willison runs Datasette Agent on small local Qwen models",
-      "takeaway": "Qwen 3.5 4B and Qwen 4 35B-A3B both handle SQL; the 35B also builds custom JS dashboards.",
-      "soWhat": "Data analysis agents can now run on a laptop, so sensitive data need not leave the building.",
+      "id": "gemini-transcribe-models",
+      "title": "Google DeepMind releases two speech-to-text models for voice agents",
+      "takeaway": "Gemini Transcribe 1 and Transcribe Live 1 target voice agents and long recordings like calls and meetings.",
+      "soWhat": "Several labs now ship transcription models for agents, so revisit the voice workflows you shelved.",
       "lens": "practical",
-      "momentum": "shift",
+      "momentum": "building",
       "importance": 6,
-      "publishedAt": "2026-12-09T23:56:27Z",
+      "publishedAt": "2026-12-10T17:10:56Z",
       "source": {
-        "name": "Simon Willison's Weblog",
-        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+        "name": "@GoogleDeepMind on X",
+        "url": "https://x.com/GoogleDeepMind/status/2131074195765227562"
+      },
+      "image": {
+        "src": "/img/gemini-transcribe-models.jpg",
+        "alt": "Image from @GoogleDeepMind on X"
+      },
+      "heat": {
+        "score": 11,
+        "level": "none",
+        "metric": "23k views"
+      }
+    },
+    {
+      "id": "claude-changelog",
+      "title": "Claude now has one changelog for apps, Claude Code and Platform",
+      "takeaway": "Filter by product or launch stage, or subscribe by RSS.",
+      "soWhat": "Teams can track Claude changes from one feed, so route it to whoever owns your AI stack.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-10T16:23:47Z",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2131062331207569431"
       },
       "related": [
         {
-          "name": "@simonw on X",
-          "url": "https://x.com/simonw/status/2130831125681693005"
+          "name": "Claude changelog",
+          "url": "https://claude.com/changelog"
         }
       ],
       "image": {
-        "src": "/img/datasette-agent-local-qwen.jpg",
-        "alt": "Image from Simon Willison's Weblog"
+        "src": "/img/claude-changelog.jpg",
+        "alt": "Image from @claudeai on X"
+      },
+      "heat": {
+        "score": 25,
+        "level": "none",
+        "metric": "178k views"
+      }
+    },
+    {
+      "id": "muse-ember-openrouter",
+      "title": "Alexandr Wang says Meta's muse ember 1.1 hit #2 on OpenRouter",
+      "takeaway": "Wang's own post claims the ranking two days after launch, with a screenshot.",
+      "soWhat": "Developers are trying Meta's new model fast, so include it in your next model comparison.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-10T16:23:39Z",
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2131062296722206797"
+      },
+      "image": {
+        "src": "/img/muse-ember-openrouter.jpg",
+        "alt": "Image from @alexandr_wang on X"
+      },
+      "heat": {
+        "score": 13,
+        "level": "none",
+        "metric": "32k views"
+      }
+    },
+    {
+      "id": "a16z-tacit-labs-series-a",
+      "title": "a16z co-leads Tacit Labs to capture scientists' unspoken judgment",
+      "takeaway": "The thesis: models need the tacit calls scientists make, like which result to trust, to learn science.",
+      "soWhat": "Expert judgment is becoming training data, so consider what your best people know but never write down.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-10T16:12:45Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2131059554930856418"
+      },
+      "image": {
+        "src": "/img/a16z-tacit-labs-series-a.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 1,
+        "level": "none",
+        "metric": "13k views"
+      }
+    },
+    {
+      "id": "mengto-astra-skills",
+      "title": "MengTo shares the 8 skills behind a 7-day Codex-made film",
+      "takeaway": "Every shot of 'What the Hand Remembers' is animated in three.js code; Codex ran 7 days with scoring prompts.",
+      "soWhat": "Agents can now run creative work for days unattended, so test long runs with clear scoring.",
+      "lens": "design",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-10T12:14:03Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2130999483194564891"
+      },
+      "image": {
+        "src": "/img/mengto-astra-skills.jpg",
+        "alt": "Image from @MengTo on X"
       },
       "heat": {
         "score": 8,
         "level": "none",
-        "metric": "18k views"
+        "metric": "14k views"
       }
     }
   ],
-  "voices": [
-    {
-      "handle": "@beffjezos",
-      "quote": "we must fight for open weights or they will lock down AI forever",
-      "url": "https://x.com/beffjezos/status/2130975320547455448"
-    },
-    {
-      "handle": "@nathanbenaich",
-      "quote": "models + data + robots + deployments",
-      "url": "https://x.com/nathanbenaich/status/2130938564733227294"
-    }
-  ],
+  "voices": [],
   "hotOnX": [
     {
-      "url": "https://x.com/ClaudeDevs/status/2130819221160431840",
-      "handle": "@ClaudeDevs",
-      "text": "Auto mode now supports custom tools in Claude Managed Agents: tool calls are reviewed before they run.",
-      "metric": "954 likes",
-      "note": "Builders want agents that run unattended without approving every single tool call."
+      "url": "https://x.com/claudeai/status/2131062331207569431",
+      "handle": "@claudeai",
+      "text": "Claude launched one changelog for Claude apps, Claude Code and the Platform, filterable, with RSS.",
+      "metric": "3.4k likes",
+      "note": "Builders want one place to track fast-moving Claude releases."
     },
     {
-      "url": "https://x.com/simonw/status/2130831125681693005",
-      "handle": "@simonw",
-      "text": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps.",
-      "metric": "164 likes",
-      "note": "Small local models doing real data work keeps sensitive data off the cloud."
+      "url": "https://x.com/VitalikButerin/status/2131050822008263015",
+      "handle": "@VitalikButerin",
+      "text": "Ethereum core devs agreed to drop non-critical EIPs from H* to clear a fast path to 'PQAI' consensus.",
+      "metric": "875 likes",
+      "note": "A concrete Ethereum roadmap decision, shared by its co-founder."
     },
     {
-      "url": "https://x.com/tibo_maker/status/2130965002999775622",
-      "handle": "@tibo_maker",
-      "text": "Claude now has public profiles with handles; he published an artifact portfolio at claude.ai/u/tibo-maker.",
-      "metric": "42 likes",
-      "note": "Builders see shared artifacts becoming a public portfolio."
+      "url": "https://x.com/alexandr_wang/status/2131062296722206797",
+      "handle": "@alexandr_wang",
+      "text": "Meta's muse ember 1.1 reached #2 on OpenRouter two days after launch.",
+      "metric": "559 likes",
+      "note": "Early adoption data for Meta's new model, with a ranking screenshot."
     },
     {
-      "url": "https://x.com/nathanbenaich/status/2130938564733227294",
-      "handle": "@nathanbenaich",
-      "text": "Black Forest Labs acquired Mimic Robotics: models + data + robots + deployments.",
-      "metric": "33 likes",
-      "note": "A model lab buying a robotics team signals where investors see the next stack."
+      "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+      "handle": "@GoogleDeepMind",
+      "text": "Gemini Transcribe 1 and Gemini Transcribe Live 1: speech-to-text for voice agents and long recordings.",
+      "metric": "428 likes",
+      "note": "Voice agents need reliable transcription, and Google claims a top streaming rank."
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+      "handle": "@AnthropicAI",
+      "text": "Nearly half a million people in 180 countries shared how AI is changing their lives.",
+      "metric": "321 likes",
+      "note": "A rare large-scale view of what users want from AI companies."
     }
   ]
 }
