@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-10-1230",
+  "generatedAt": "2026-12-10T17:31:29.868Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-10T11:30:00.000Z",
+    "to": "2026-12-10T17:31:29.868Z"
+  },
+  "sourceNotes": [
+    "X lanes read in batched originals-only searches since 11:30 UTC Dec 10; no errors. Reply capture and authorBaseline not read. Reposts omitted where X did not return them; views omitted where absent.",
+    "Skipped: DavidSacks opinion posts, rauchg/nikitabier one-liners, simonw agent transparency post (link-only, source not read), Ronycoder sponsored posts, AlphaFold Kinome (off-lens), Metaplanet Google News items (muted crypto price topic).",
+    "RSS: Stratechery HTTP 403 (blocked); other feeds returned 200 and nothing new beyond the kept items (Simon Willison 'Quoting Claude Model 4' not read, skipped).",
+    "Hacker News 200+ points: nothing new on lens since the last run (SAFE AI Act already captured).",
+    "arXiv not fetched this run."
+  ],
+  "candidates": [
+    {
+      "id": "claude-changelog",
+      "lens": "practical",
+      "summary": "Claude launched a changelog covering the Claude apps, Claude Code and the Claude Platform in one place, filterable by product or launch stage, with an RSS subscription.",
+      "facts": [
+        "Filter by product or launch stage",
+        "RSS subscription available",
+        "Page: claude.com/changelog"
+      ],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2131062331207569431",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-12-10T16:23:47.000Z",
+      "metrics": {
+        "likes": 3372,
+        "replies": 261,
+        "capturedAt": "2026-12-10T17:31:29.868Z",
+        "views": 178330
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://x.com/claudeai/status/2131062331207569431",
+      "firstSeen": "2026-12-10",
+      "topic": "claude-changelog"
+    },
+    {
+      "id": "gemini-transcribe-models",
+      "lens": "practical",
+      "summary": "Google DeepMind released two speech-to-text models, Gemini Transcribe 1 and Gemini Transcribe Live 1, built for voice agents and long-form recordings such as calls and meetings.",
+      "facts": [
+        "Sundar Pichai says Gemini Transcribe Live 1 ranks #1 on Voice Arena for streaming",
+        "Aimed at developers and enterprises"
+      ],
+      "source": {
+        "name": "@GoogleDeepMind on X",
+        "url": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+        "type": "x",
+        "handle": "GoogleDeepMind"
+      },
+      "publishedAt": "2026-12-10T17:10:56.000Z",
+      "metrics": {
+        "likes": 428,
+        "replies": 36,
+        "capturedAt": "2026-12-10T17:31:29.868Z",
+        "views": 22597
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/GoogleDeepMind/status/2131074195765227562",
+      "firstSeen": "2026-12-10",
+      "topic": "gemini-transcribe"
+    },
+    {
+      "id": "anthropic-institute-ai-survey",
+      "lens": "broad",
+      "summary": "Anthropic published results of a fall survey in which nearly half a million people in 180 countries described how AI is changing their lives and what they want from AI companies, and released 187,098 transcripts from consenting participants.",
+      "facts": [
+        "Nearly 500,000 respondents in 180 countries",
+        "187,098 transcripts released with permission",
+        "Results at institute.anthropic.com/your-thoughts-on-ai"
+      ],
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+        "type": "x",
+        "handle": "AnthropicAI"
+      },
+      "publishedAt": "2026-12-10T17:25:23.000Z",
+      "metrics": {
+        "likes": 321,
+        "replies": 38,
+        "capturedAt": "2026-12-10T17:31:29.868Z",
+        "views": 25969
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://x.com/AnthropicAI/status/2131077830750732795",
+      "firstSeen": "2026-12-10",
+      "topic": "anthropic-institute-survey"
+    },
+    {
+      "id": "muse-ember-openrouter",
+      "lens": "broad",
+      "summary": "Alexandr Wang says Meta's muse ember 1.1 reached #2 on OpenRouter two days after launch.",
+      "facts": [
+        "Claim from Alexandr Wang's own post; ranking screenshot attached to the post"
+      ],
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2131062296722206797",
+        "type": "x",
+        "handle": "alexandr_wang"
+      },
+      "publishedAt": "2026-12-10T16:23:39.000Z",
+      "metrics": {
+        "likes": 559,
+        "replies": 86,
+        "capturedAt": "2026-12-10T17:31:29.868Z",
+        "views": 31760
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/alexandr_wang/status/2131062296722206797",
+      "firstSeen": "2026-12-10",
+      "topic": "muse-ember"
+    },
+    {
+      "id": "a16z-tacit-labs-series-a",
+      "lens": "broad",
+      "summary": "a16z co-led Tacit Labs' Series A; its thesis is that frontier labs need the tacit judgment scientists can't fully put into words (which result to trust, which lead to chase) to teach models science.",
+      "facts": [
+        "Tacit Labs builds tests to capture drug chemists' intuition (per a16z's companion post)",
+        "Round size not stated in the post"
+      ],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2131059554930856418",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "publishedAt": "2026-12-10T16:12:45.000Z",
+      "metrics": {
+        "likes": 103,
+        "replies": 13,
+        "capturedAt": "2026-12-10T17:31:29.868Z",
+        "views": 12809
+      },
+      "care": 2,
+      "proof": 3,
+      "imageHint": "https://x.com/a16z/status/2131059554930856418",
+      "firstSeen": "2026-12-10",
+      "topic": "tacit-labs-series-a"
+    },
+    {
+      "id": "mengto-astra-skills",
+      "lens": "design",
+      "summary": "MengTo pushed Astra 6.2 in three.js with every shot animated in code, ran Codex in the background for 7 days on 'What the Hand Remembers', and open-sourced the 8 skills behind the film.",
+      "facts": [
+        "Runtime: Codex for 7 days with scoring prompts",
+        "8 skills open-sourced"
+      ],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2130999483194564891",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-10T12:14:03.000Z",
+      "metrics": {
+        "likes": 284,
+        "replies": 31,
+        "capturedAt": "2026-12-10T17:31:29.868Z",
+        "views": 14131
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://x.com/MengTo/status/2130999483194564891",
+      "firstSeen": "2026-12-10",
+      "topic": "mengto-astra-skills"
+    },
+    {
+      "id": "vitalik-pqai-consensus",
+      "lens": "frontier-capital",
+      "summary": "Vitalik Buterin reports Ethereum core devs agreed at the latest ACD call to remove non-critical EIPs from H* to clear a fast path to 'PQAI' consensus, and discussed the first detailed spec proposal for it.",
+      "facts": [
+        "Spec discussion linked: ethereum-magicians.org/t/the-fastest-path-to-pqai-consensus-pq-orbit/30718"
+      ],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2131050822008263015",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-10T15:38:03.000Z",
+      "metrics": {
+        "likes": 875,
+        "replies": 127,
+        "capturedAt": "2026-12-10T17:31:29.868Z",
+        "views": 88385
+      },
+      "care": 2,
+      "proof": 4,
+      "imageHint": "https://x.com/VitalikButerin/status/2131050822008263015",
+      "firstSeen": "2026-12-10",
+      "topic": "ethereum-pqai"
+    }
+  ]
+}
