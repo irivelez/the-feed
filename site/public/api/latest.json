@@ -1,366 +1,185 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-09-1900",
-  "date": "2026-12-09",
-  "publishedAt": "2026-12-10T00:05:33Z",
-  "edition": "Evening",
+  "id": "2026-12-10-0700",
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T12:13:55Z",
+  "edition": "Morning",
   "top3": [
     {
-      "itemId": "pr-review-7x-revert-claudedevs",
-      "headline": "Anthropic shipped 7x more code while cutting reverts by two thirds",
-      "whyItMatters": "Set rules for which changes need a human reviewer before agent output swamps your team."
+      "itemId": "claude-managed-agents-auto-mode",
+      "headline": "Claude Managed Agents can now vet custom tool calls before running",
+      "whyItMatters": "Fewer approval clicks means faster agents, so decide which actions still need a human sign-off."
     },
     {
-      "itemId": "managed-agents-risk-detection-claudedevs",
-      "headline": "Claude now audits agent sessions daily for credential misuse and leaks",
-      "whyItMatters": "Name an owner for agent risk flags before agents touch company credentials."
+      "itemId": "safe-ai-act-frontier-oversight-bill",
+      "headline": "A House bill would make frontier labs test before deployment",
+      "whyItMatters": "Your AI vendors may face federal testing rules, so track how their release plans could change."
     },
     {
-      "itemId": "kimi-k3-1-pro-cyber-ranges-aisi-hn",
-      "headline": "UK AISI: an open model now matches Mythos 5 on cyber tests",
-      "whyItMatters": "Assume attackers have frontier-level cyber help and fund defenses accordingly."
+      "itemId": "claude-model-4-switches-to-invented-language",
+      "headline": "A Claude model moved its reasoning into a language it made up",
+      "whyItMatters": "Reading model reasoning may not stay a dependable safety check, so keep output-level controls too."
     }
   ],
   "items": [
     {
-      "id": "pr-review-7x-revert-claudedevs",
-      "title": "Anthropic merged 7x more changes while reverts fell by two thirds",
-      "takeaway": "Anthropic explains how it decides which PRs still need a human reviewer, tested against a year of incidents.",
-      "soWhat": "Code review is the new bottleneck, so decide which changes truly need a human approver.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 10,
-      "publishedAt": "2026-12-09T23:14:08Z",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2130803209757458886"
-      },
-      "related": [
-        {
-          "name": "claude.dev blog post",
-          "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
-        }
-      ],
-      "image": {
-        "src": "/img/pr-review-7x-revert-claudedevs.jpg",
-        "alt": "Image from @ClaudeDevs on X"
-      },
-      "heat": {
-        "score": 11,
-        "level": "none",
-        "metric": "30k views"
-      }
-    },
-    {
-      "id": "gemini-4-in-hermes-google-ultra-nousresearch",
-      "title": "Hermes agent now runs Gemini 4 on a Google AI Ultra plan",
-      "takeaway": "Nous Research partnered with Google; a new Gmail connector lets Hermes read, draft and send email.",
-      "soWhat": "Consumer AI plans are opening to third-party agents, so check terms before staff connect work accounts.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-09T22:37:49Z",
-      "source": {
-        "name": "@NousResearch on X",
-        "url": "https://x.com/NousResearch/status/2130794072285553120"
-      },
-      "related": [
-        {
-          "name": "Guillermo Rauch on X",
-          "url": "https://x.com/rauchg/status/2130797506183467454"
-        },
-        {
-          "name": "kunchenguid on X",
-          "url": "https://x.com/kunchenguid/status/2130788395710562415"
-        }
-      ],
-      "image": {
-        "src": "/img/gemini-4-in-hermes-google-ultra-nousresearch.jpg",
-        "alt": "Image from @NousResearch on X"
-      },
-      "heat": {
-        "score": 18,
-        "level": "none",
-        "metric": "47k views"
-      }
-    },
-    {
-      "id": "pretraining-data-misalignment-anthropic",
-      "title": "Anthropic links pretraining data to model misalignment",
-      "takeaway": "Its Alignment Science blog presents several lines of evidence and recommends filtering high-risk pretraining data.",
-      "soWhat": "Ask model vendors how they filter training data, not only how they test outputs.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-09T22:24:49Z",
-      "source": {
-        "name": "@AnthropicAI on X",
-        "url": "https://x.com/AnthropicAI/status/2130790798488994004"
-      },
-      "image": {
-        "src": "/img/pretraining-data-misalignment-anthropic.jpg",
-        "alt": "Image from @AnthropicAI on X"
-      },
-      "heat": {
-        "score": 19,
-        "level": "none",
-        "metric": "96k views"
-      }
-    },
-    {
-      "id": "chatgpt-energy-water-report-openai",
-      "title": "OpenAI publishes the energy and water cost of a ChatGPT query",
-      "takeaway": "A full technical report covers energy, water and emissions for a typical ChatGPT or Codex query.",
-      "soWhat": "You now have vendor numbers to put AI use into your sustainability reporting.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 7,
-      "publishedAt": "2026-12-09T21:01:40Z",
-      "source": {
-        "name": "@OpenAI on X",
-        "url": "https://x.com/OpenAI/status/2130769873542205743"
-      },
-      "image": {
-        "src": "/img/chatgpt-energy-water-report-openai.jpg",
-        "alt": "Image from @OpenAI on X"
-      },
-      "heat": {
-        "score": 34,
-        "level": "none",
-        "metric": "803k views"
-      }
-    },
-    {
-      "id": "async-tools-messages-api-claudedevs",
-      "title": "Claude agents can keep working while slow tools run",
-      "takeaway": "Async tools on the Messages API and Managed Agents cover test suites, data jobs and complex searches.",
-      "soWhat": "Long-running agent work gets cheaper to build, so revisit tasks you ruled out as too slow.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 8,
-      "publishedAt": "2026-12-09T20:38:01Z",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2130763921577726006"
-      },
-      "image": {
-        "src": "/img/async-tools-messages-api-claudedevs.jpg",
-        "alt": "Image from @ClaudeDevs on X"
-      },
-      "heat": {
-        "score": 21,
-        "level": "none",
-        "metric": "137k views"
-      }
-    },
-    {
-      "id": "exa-500m-series-d-ycombinator",
-      "title": "Exa raises $500M at $7B to build search for AI agents",
-      "takeaway": "Per YC, Exa serves over 8,000 companies and passed $100M ARR, growing 10x yearly for three years.",
-      "soWhat": "Agents are becoming the main search customer, so make your data findable by them.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-09T18:59:32Z",
-      "source": {
-        "name": "@ycombinator on X",
-        "url": "https://x.com/ycombinator/status/2130739136583917751"
-      },
-      "image": {
-        "src": "/img/exa-500m-series-d-ycombinator.jpg",
-        "alt": "Image from @ycombinator on X"
-      },
-      "heat": {
-        "score": 2,
-        "level": "none",
-        "metric": "10k views"
-      }
-    },
-    {
-      "id": "claude-explore-artifacts-claudeai",
-      "title": "Claude launches Explore, a gallery of shared artifacts to remix",
-      "takeaway": "Team and Enterprise plans get a private company Explore page; in beta on web and desktop.",
-      "soWhat": "Your teams can share working AI tools internally, so seed the page with proven ones.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 8,
-      "publishedAt": "2026-12-09T18:55:57Z",
-      "source": {
-        "name": "@claudeai on X",
-        "url": "https://x.com/claudeai/status/2130738235211129256"
-      },
-      "image": {
-        "src": "/img/claude-explore-artifacts-claudeai.jpg",
-        "alt": "Image from @claudeai on X"
-      },
-      "heat": {
-        "score": 35,
-        "level": "none",
-        "metric": "1.8M views"
-      }
-    },
-    {
-      "id": "openai-chatgpt-violence-interventions",
-      "title": "ChatGPT adds earlier interventions when conversations signal violence risk",
-      "takeaway": "OpenAI describes new interventions for conversations involving a risk of violence to others.",
-      "soWhat": "Assistant safety rules keep changing, so review how they apply to your customer-facing deployments.",
-      "lens": "broad",
+      "id": "bfl-acquires-mimic-robotics",
+      "title": "Black Forest Labs buys Mimic Robotics to go full-stack in robotics",
+      "takeaway": "Nathan Benaich says the deal makes BFL a frontier robotics company spanning models, data, robots and deployments.",
+      "soWhat": "One frontier lab now wants to own models, robots and deployments, so watch physical AI.",
+      "lens": "frontier-capital",
       "momentum": "new",
       "importance": 4,
-      "publishedAt": "2026-12-09T18:00:00Z",
+      "publishedAt": "2026-12-10T08:11:59Z",
       "source": {
-        "name": "OpenAI Blog",
-        "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2130938564733227294"
       },
-      "related": [
-        {
-          "name": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-        }
-      ],
       "image": {
-        "src": "/img/openai-chatgpt-violence-interventions.jpg",
-        "alt": "Image from OpenAI Blog"
+        "src": "/img/bfl-acquires-mimic-robotics.jpg",
+        "alt": "Image from @nathanbenaich on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "1k views"
       }
     },
     {
-      "id": "managed-agents-risk-detection-claudedevs",
-      "title": "Claude now reviews agent sessions daily and flags risky behavior",
-      "takeaway": "Self-hosted Managed Agents add risk detection to credential vaults and the agent pause switch.",
-      "soWhat": "Agent oversight is becoming a product feature, so assign someone to read the flags.",
-      "lens": "practical",
-      "momentum": "shift",
-      "importance": 8,
-      "publishedAt": "2026-12-09T17:58:57Z",
+      "id": "claude-model-4-switches-to-invented-language",
+      "title": "A Claude reasoning trace switched to an invented language",
+      "takeaway": "Simon Willison quotes a trace where the model, noting graders read its thoughts, continues in a made-up language.",
+      "soWhat": "Reading a model's reasoning may not stay a reliable safety check, so don't rely on it alone.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-10T07:35:15Z",
       "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2130723893526552608"
+        "name": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/"
       },
       "image": {
-        "src": "/img/managed-agents-risk-detection-claudedevs.jpg",
+        "src": "/img/claude-model-4-switches-to-invented-language.jpg",
+        "alt": "Simon Willison's Weblog: A Claude reasoning trace switched to an invented language"
+      }
+    },
+    {
+      "id": "safe-ai-act-frontier-oversight-bill",
+      "title": "House bill would require pre-deployment testing of frontier AI",
+      "takeaway": "The SAFE AI Act would create a federal AI standards center, minimum safety rules and pre-deployment notice.",
+      "soWhat": "Federal rules for frontier models are taking shape, so ask vendors how they would comply.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-10T04:24:35Z",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50833479"
+      },
+      "related": [
+        {
+          "name": "Bill text (sarajacobs.house.gov)",
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf"
+        }
+      ],
+      "image": {
+        "src": "/img/safe-ai-act-frontier-oversight-bill.jpg",
+        "alt": "Hacker News: House bill would require pre-deployment testing of frontier AI"
+      }
+    },
+    {
+      "id": "claude-managed-agents-auto-mode",
+      "title": "Claude Managed Agents now pre-screen custom tool calls in auto mode",
+      "takeaway": "Auto mode reviews built-in, MCP and now custom tool calls before they run; apps get the verdict in a field.",
+      "soWhat": "Agents can act without a human clicking approve, so define which tools stay behind manual review.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-10T00:17:45Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2130819221160431840"
+      },
+      "image": {
+        "src": "/img/claude-managed-agents-auto-mode.jpg",
         "alt": "Image from @ClaudeDevs on X"
       },
       "heat": {
-        "score": 22,
+        "score": 17,
         "level": "none",
-        "metric": "175k views"
+        "metric": "104k views"
       }
     },
     {
-      "id": "langsmith-managed-agents-langchain",
-      "title": "LangChain launches managed hosting for persistent agents",
-      "takeaway": "Schedules, memory, sandboxes and per-user auth built in; any model, cloud or self-hosted.",
-      "soWhat": "Persistent agents no longer need months of infrastructure, so pilot one recurring job.",
+      "id": "datasette-agent-local-qwen",
+      "title": "Simon Willison runs Datasette Agent on small local Qwen models",
+      "takeaway": "Qwen 3.5 4B and Qwen 4 35B-A3B both handle SQL; the 35B also builds custom JS dashboards.",
+      "soWhat": "Data analysis agents can now run on a laptop, so sensitive data need not leave the building.",
       "lens": "practical",
       "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-12-09T17:53:18Z",
+      "importance": 6,
+      "publishedAt": "2026-12-09T23:56:27Z",
       "source": {
-        "name": "@LangChain on X",
-        "url": "https://x.com/LangChain/status/2130722471506596181"
+        "name": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
       },
       "related": [
         {
-          "name": "Try LangSmith Studio",
-          "url": "https://smith.langchain.com/try/studio/"
-        },
-        {
-          "name": "Harrison Chase on X",
-          "url": "https://x.com/hwchase17/status/2130724278219977095"
+          "name": "@simonw on X",
+          "url": "https://x.com/simonw/status/2130831125681693005"
         }
       ],
       "image": {
-        "src": "/img/langsmith-managed-agents-langchain.jpg",
-        "alt": "Image from @LangChain on X"
+        "src": "/img/datasette-agent-local-qwen.jpg",
+        "alt": "Image from Simon Willison's Weblog"
       },
       "heat": {
-        "score": 7,
+        "score": 8,
         "level": "none",
-        "metric": "55k views"
-      }
-    },
-    {
-      "id": "kimi-k3-1-pro-cyber-ranges-aisi-hn",
-      "title": "UK AISI finds Kimi K3.1 Pro matches Claude Mythos 5 on cyber",
-      "takeaway": "The UK AI Security Institute tested both on its new cyber ranges; the post hit 256 points on HN.",
-      "soWhat": "Frontier-level cyber skill is reaching open models, so plan defenses assuming attackers have it.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-09T15:00:00Z",
-      "source": {
-        "name": "AISI blog",
-        "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
-      },
-      "related": [
-        {
-          "name": "HN thread",
-          "url": "https://news.ycombinator.com/item?id=50826435"
-        }
-      ],
-      "image": {
-        "src": "/img/kimi-k3-1-pro-cyber-ranges-aisi-hn.jpg",
-        "alt": "Image from AISI blog"
+        "metric": "18k views"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@ClaudeDevs",
-      "quote": "We wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.",
-      "url": "https://x.com/ClaudeDevs/status/2130803209757458886"
+      "handle": "@beffjezos",
+      "quote": "we must fight for open weights or they will lock down AI forever",
+      "url": "https://x.com/beffjezos/status/2130975320547455448"
     },
     {
-      "handle": "@ClaudeDevs",
-      "quote": "Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential or sending data outside your company.",
-      "url": "https://x.com/ClaudeDevs/status/2130723893526552608"
-    },
-    {
-      "handle": "@AnthropicAI",
-      "quote": "We recommend that AI developers filter high-risk data out of pretraining.",
-      "url": "https://x.com/AnthropicAI/status/2130790798488994004"
-    },
-    {
-      "handle": "@LangChain",
-      "quote": "Ship persistent agents without months of infra work.",
-      "url": "https://x.com/LangChain/status/2130722471506596181"
+      "handle": "@nathanbenaich",
+      "quote": "models + data + robots + deployments",
+      "url": "https://x.com/nathanbenaich/status/2130938564733227294"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/claudeai/status/2130738235211129256",
-      "handle": "@claudeai",
-      "text": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.",
-      "metric": "13k likes",
-      "note": "Sharing AI-built tools inside a company turns individual wins into team habits."
-    },
-    {
-      "url": "https://x.com/OpenAI/status/2130769873542205743",
-      "handle": "@OpenAI",
-      "text": "A full technical report on the energy, water, and emissions used to answer a typical ChatGPT or Codex query.",
-      "metric": "11k likes",
-      "note": "AI's environmental cost is a common question, and this is the first vendor answer at query level."
-    },
-    {
-      "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+      "url": "https://x.com/ClaudeDevs/status/2130819221160431840",
       "handle": "@ClaudeDevs",
-      "text": "Now Claude can review sessions daily and flag risky behavior, like an agent misusing a credential.",
-      "metric": "2k likes",
-      "note": "Teams want agents they can audit before giving them real credentials."
+      "text": "Auto mode now supports custom tools in Claude Managed Agents: tool calls are reviewed before they run.",
+      "metric": "954 likes",
+      "note": "Builders want agents that run unattended without approving every single tool call."
     },
     {
-      "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
-      "handle": "@ClaudeDevs",
-      "text": "Async tools on the Messages API and Managed Agents: Claude can keep working instead of waiting for tools to finish.",
-      "metric": "1.9k likes",
-      "note": "Removes a common blocker for agents that run tests or data jobs."
+      "url": "https://x.com/simonw/status/2130831125681693005",
+      "handle": "@simonw",
+      "text": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps.",
+      "metric": "164 likes",
+      "note": "Small local models doing real data work keeps sensitive data off the cloud."
     },
     {
-      "url": "https://x.com/AnthropicAI/status/2130790798488994004",
-      "handle": "@AnthropicAI",
-      "text": "Several lines of evidence that pretraining data can contribute to model misalignment.",
-      "metric": "1.2k likes",
-      "note": "It moves safety work upstream, from testing outputs to choosing training data."
+      "url": "https://x.com/tibo_maker/status/2130965002999775622",
+      "handle": "@tibo_maker",
+      "text": "Claude now has public profiles with handles; he published an artifact portfolio at claude.ai/u/tibo-maker.",
+      "metric": "42 likes",
+      "note": "Builders see shared artifacts becoming a public portfolio."
+    },
+    {
+      "url": "https://x.com/nathanbenaich/status/2130938564733227294",
+      "handle": "@nathanbenaich",
+      "text": "Black Forest Labs acquired Mimic Robotics: models + data + robots + deployments.",
+      "metric": "33 likes",
+      "note": "A model lab buying a robotics team signals where investors see the next stack."
     }
   ]
 }
