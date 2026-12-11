@@ -1,0 +1,277 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-11-1300",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T18:12:51Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "claude-approvals-observe-mode",
+      "headline": "Claude can now trial PR approval rules before enforcing them",
+      "whyItMatters": "AI that approves code needs a dry run, so pilot the policy on real PRs first."
+    },
+    {
+      "itemId": "langchain-agent-engineering-survey-2027",
+      "headline": "Security now tops quality as the blocker for production agents",
+      "whyItMatters": "Agent plans will stall on security review, so staff that review early."
+    },
+    {
+      "itemId": "a16z-ai-adoption-gap",
+      "headline": "Most people try AI, but only 5 to 15% use it daily",
+      "whyItMatters": "Broad trial is not adoption, so track daily use inside your company."
+    }
+  ],
+  "items": [
+    {
+      "id": "a16z-ai-adoption-gap",
+      "title": "Evans and Sinofsky: AI use is broad but shallow",
+      "takeaway": "On a16z, Benedict Evans and Steven Sinofsky note 50 to 60% of people say they use AI, but only 5 to 15% daily.",
+      "soWhat": "Measure daily use, not sign-ups, when you judge your own AI rollout.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-11T16:05:05Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2131420012141510853"
+      },
+      "image": {
+        "src": "/img/a16z-ai-adoption-gap.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "13k views"
+      }
+    },
+    {
+      "id": "mengto-gemini-neon-floorplan-landing",
+      "title": "Meng To: Gemini Neon turns a floor plan into a 3D site",
+      "takeaway": "The page starts as an ink floor plan, folds up into a 3D tea-loft and shifts rooms on scroll, built with 3 skills.",
+      "soWhat": "Scroll-driven 3D pages are now a few skills away, so raise your landing page bar.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-11T06:56:37Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2131281987843608832"
+      },
+      "image": {
+        "src": "/img/mengto-gemini-neon-floorplan-landing.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 12,
+        "level": "none",
+        "metric": "25k views"
+      }
+    },
+    {
+      "id": "openface-open-model-archive",
+      "title": "OpenFace offers a permanent archive for open-source AI models",
+      "takeaway": "A Hacker News post on OpenFace, a permanent archive for open-source AI models, drew 493 points.",
+      "soWhat": "If you build on open models, know where you can still get the exact weights later.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": {
+        "name": "OpenFace",
+        "url": "https://openface.co/"
+      },
+      "related": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50850418"
+        }
+      ],
+      "image": {
+        "src": "/img/openface-open-model-archive.jpg",
+        "alt": "Image from OpenFace"
+      }
+    },
+    {
+      "id": "nvidia-retain-ownership-ai-cloud",
+      "title": "Huang says Nvidia will keep ownership of AI cloud systems",
+      "takeaway": "At a House hearing on Dec 10, Jensen Huang said Nvidia will retain ownership of AI cloud systems to combat chip smuggling.",
+      "soWhat": "Watch whether AI hardware shifts toward vendor-owned services as export pressure grows.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-10T21:28:16Z",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      },
+      "image": {
+        "src": "/img/nvidia-retain-ownership-ai-cloud.jpg",
+        "alt": "Image from The Verge"
+      }
+    },
+    {
+      "id": "claude-approvals-observe-mode",
+      "title": "Claude Approvals can trial PR sign-off rules before enforcing them",
+      "takeaway": "A policy file sets which PRs Claude may approve and who signs off; observe mode shows its calls first. Beta on Team and Enterprise.",
+      "soWhat": "Test AI code approval on real PRs in observe mode before you let it decide.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-10T19:51:12Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2131114528100237504"
+      },
+      "image": {
+        "src": "/img/claude-approvals-observe-mode.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 17,
+        "level": "none",
+        "metric": "158k views"
+      }
+    },
+    {
+      "id": "perplexity-agent-api-headless-browser",
+      "title": "Perplexity adds a headless browser tool to its Agent API",
+      "takeaway": "The custom Chromium browser lets agents pick product options to see prices, submit forms and open collapsed sections.",
+      "soWhat": "Agents can now act on web pages, not just read them, so review what they may submit.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-10T19:31:24Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2131109544562680080"
+      },
+      "image": {
+        "src": "/img/perplexity-agent-api-headless-browser.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 8,
+        "level": "none",
+        "metric": "37k views"
+      }
+    },
+    {
+      "id": "langchain-agent-engineering-survey-2027",
+      "title": "LangChain survey: security is now the top blocker for agents",
+      "takeaway": "Of 1,100+ surveyed, security passed quality as the top production blocker; 76% use an off-the-shelf harness.",
+      "soWhat": "Put security review at the start of agent projects, since it now stalls more than quality.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-10T17:59:09Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2131086329073066019"
+      },
+      "related": [
+        {
+          "name": "@hwchase17 on X",
+          "url": "https://x.com/hwchase17/status/2131144436881223877"
+        }
+      ],
+      "image": {
+        "src": "/img/langchain-agent-engineering-survey-2027.jpg",
+        "alt": "Image from @LangChain on X"
+      },
+      "heat": {
+        "score": 16,
+        "level": "none",
+        "metric": "41k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "mintlify-agents-docs-traffic",
+      "title": "Agents now make over 80% of Mintlify docs traffic, per @Ronycoder",
+      "takeaway": "Agents went from 12% to over 80% of docs traffic in a year; Mintlify V2 drafts the docs PR as code ships.",
+      "soWhat": "Your docs are now read mostly by agents, so stale pages mislead them silently.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-10T17:20:31Z",
+      "source": {
+        "name": "@Ronycoder on X",
+        "url": "https://x.com/Ronycoder/status/2131076609713246638"
+      },
+      "image": {
+        "src": "/img/mintlify-agents-docs-traffic.jpg",
+        "alt": "Image from @Ronycoder on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "36k views"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@ClaudeDevs",
+      "quote": "Run it in observe mode to see what it would decide on real PRs before you enforce it.",
+      "url": "https://x.com/ClaudeDevs/status/2131114528100237504"
+    },
+    {
+      "handle": "@hwchase17",
+      "quote": "the industry is moving towards persistent agents, and our annual survey backs it up",
+      "url": "https://x.com/hwchase17/status/2131144436881223877"
+    },
+    {
+      "handle": "@Ronycoder",
+      "quote": "and an agent can't tell when a page is stale.",
+      "url": "https://x.com/Ronycoder/status/2131076609713246638"
+    },
+    {
+      "handle": "@garrytan",
+      "quote": "Keep open weight models legal",
+      "url": "https://x.com/garrytan/status/2131265227027312837"
+    },
+    {
+      "handle": "@steipete",
+      "quote": "Pushing releases while ignoring security reports is pretty wild.",
+      "url": "https://x.com/steipete/status/2131220746634695036"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/claudeai/status/2131090969177334183",
+      "handle": "@claudeai",
+      "text": "Claude Duet is out of research preview: a proactive agent that checks connected tools and picks up tasks unasked.",
+      "metric": "25.6k likes",
+      "note": "A mainstream assistant acting without prompts raises access and approval questions for every team."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "handle": "@OpenAI",
+      "text": "GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into a 3D protein map in hours, not weeks.",
+      "metric": "8k likes",
+      "note": "Weeks of expert analysis compressed to hours is a claim leaders will hear repeated."
+    },
+    {
+      "url": "https://x.com/claudeai/status/2131062331207569431",
+      "handle": "@claudeai",
+      "text": "Claude now has a changelog across the Claude apps, Claude Code and the Claude Platform, filterable and on RSS.",
+      "metric": "6.9k likes",
+      "note": "One place to track fast-moving Claude changes saves teams guesswork."
+    },
+    {
+      "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+      "handle": "@GoogleDeepMind",
+      "text": "Meet AlphaFold Kinome: an AI model that predicts how cells process signals, a step toward a virtual cell.",
+      "metric": "6.2k likes",
+      "note": "AlphaFold's makers move from protein shapes to how cells communicate."
+    },
+    {
+      "url": "https://x.com/poteto/status/2131281895103385616",
+      "handle": "@poteto",
+      "text": "introducing software factories as code",
+      "metric": "4.2k likes",
+      "note": "A five-word launch drew 400k+ views as builders look for repeatable agent pipelines."
+    }
+  ]
+}
