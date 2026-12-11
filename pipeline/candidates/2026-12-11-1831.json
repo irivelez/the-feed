@@ -1,0 +1,480 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-11-1831",
+ "generatedAt": "2026-12-11T23:32:26.035Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-10T11:32:26.037Z",
+  "to": "2026-12-11T23:32:26.035Z"
+ },
+ "sourceNotes": [
+  "X handle search ran in groups of 6 handles over a 36h window, 25 results max per query; heavy posters (e.g. elonmusk) may have crowded out others.",
+  "One X query ('built and shipped with AI' group) failed on query syntax; other 11 queries ran, with min_faves:200.",
+  "authorBaseline omitted: not read within budget.",
+  "Stratechery, Benedict Evans, Lenny, Mollick, Dwarkesh, Marcus, Hashimoto, Metaplanet news, arXiv, Simon Willison items not used or not checked this run; only OpenAI, Verge, MIT TR, Atlantic, Simon Willison RSS and HN were read.",
+  "The Verge: 'OpenAI says GPT-6.3 Astra now natively understands video and audio' (Dec 11) seen as headline only.",
+  "config web list is empty.",
+  "MengTo MengTo post metrics read via search; other design posts were low engagement."
+ ],
+ "candidates": [
+  {
+   "id": "gpt-63-astra-launch",
+   "lens": "practical",
+   "summary": "@OpenAI on X: GPT-6.3 Astra can build things end to end, including its launch video. OpenAI says it sets the frontier across coding, visual design, and professional work. Rolling out today.",
+   "facts": [
+    "Plus, Pro and Business get 3x more usage (per the post; comparison baseline cut off in the text read)."
+   ],
+   "source": {
+    "name": "X @OpenAI",
+    "url": "https://x.com/OpenAI/status/2131466959531442389",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "publishedAt": "2026-12-11T19:11:38Z",
+   "metrics": {
+    "likes": 50353,
+    "reposts": 4899,
+    "replies": 2172,
+    "views": 6579041,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 5,
+   "proof": 5,
+   "imageHint": "https://x.com/OpenAI/status/2131466959531442389",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "gpt-63-astra-openai-post",
+   "lens": "practical",
+   "summary": "OpenAI blog post 'Introducing GPT-6.3 Astra', published Dec 11. Also on HN with 926 points.",
+   "facts": [
+    "HN thread: https://news.ycombinator.com/item?id=50857431"
+   ],
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T19:00:00Z",
+   "care": 5,
+   "proof": 5,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "theo-astra-best-model",
+   "lens": "practical",
+   "summary": "@theo on X: GPT-6.3 Astra is 'by far, the best model I have ever used' and now his default model for almost everything; says OpenAI went from 3rd place back to 1st.",
+   "source": {
+    "name": "X @theo",
+    "url": "https://x.com/theo/status/2131468497335316838",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-11T19:17:45Z",
+   "metrics": {
+    "likes": 11090,
+    "reposts": 376,
+    "replies": 574,
+    "views": 868782,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/theo/status/2131468497335316838",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "primeagen-astra-games",
+   "lens": "practical",
+   "summary": "@ThePrimeagen on X, counterpoint: he vibe coded 33 games with Astra 6.3 this morning and says they were not fun; 'Astra sucks'.",
+   "source": {
+    "name": "X @ThePrimeagen",
+    "url": "https://x.com/ThePrimeagen/status/2131480522866241877",
+    "type": "x",
+    "handle": "ThePrimeagen"
+   },
+   "publishedAt": "2026-12-11T20:05:32Z",
+   "metrics": {
+    "likes": 1139,
+    "reposts": 8,
+    "replies": 86,
+    "views": 78706,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/ThePrimeagen/status/2131480522866241877",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "claude-duet-claude-code",
+   "lens": "practical",
+   "summary": "@ClaudeDevs on X: Claude Duet also works with Claude Code. It can start new sessions and message running ones, in the cloud or locally through Remote Control.",
+   "source": {
+    "name": "X @ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2131092474659541373",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-10T18:23:34Z",
+   "metrics": {
+    "likes": 4410,
+    "reposts": 220,
+    "replies": 251,
+    "views": 375598,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2131092474659541373",
+   "topic": "claude-duet",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "bcherny-duet-workflow",
+   "lens": "practical",
+   "summary": "@bcherny on X describes his Duet workflow: he talks through his to-do list on walks and returns to a working PR or landed code. Says Duet is out of research preview, no waitlist on Pro, Max, Ultra and Team plans where available.",
+   "source": {
+    "name": "X @bcherny",
+    "url": "https://x.com/bcherny/status/2131105499487887415",
+    "type": "x",
+    "handle": "bcherny"
+   },
+   "publishedAt": "2026-12-10T19:15:19Z",
+   "metrics": {
+    "likes": 2379,
+    "reposts": 81,
+    "replies": 386,
+    "views": 238604,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/bcherny/status/2131105499487887415",
+   "topic": "claude-duet",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "claude-approvals-policy-file",
+   "lens": "practical",
+   "summary": "@ClaudeDevs on X: how to set up Claude Approvals (beta on Team and Enterprise). Start with a policy file that sets which PRs Claude can approve and who signs off; run in observe mode first to see decisions on real PRs before enforcing.",
+   "source": {
+    "name": "X @ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2131114528100237504",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-10T19:51:12Z",
+   "metrics": {
+    "likes": 1066,
+    "reposts": 44,
+    "replies": 98,
+    "views": 168311,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2131114528100237504",
+   "topic": "claude-approvals",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "claude-changelog",
+   "lens": "practical",
+   "summary": "@claudeai on X: Claude now has a changelog covering the Claude apps, Claude Code and the Claude Platform, filterable by product or launch stage, with an RSS subscription.",
+   "source": {
+    "name": "X @claudeai",
+    "url": "https://x.com/claudeai/status/2131062331207569431",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-10T16:23:47Z",
+   "metrics": {
+    "likes": 7207,
+    "reposts": 366,
+    "replies": 422,
+    "views": 522862,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/claudeai/status/2131062331207569431",
+   "topic": "claude-changelog",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "claude-status-page-requests",
+   "lens": "practical",
+   "summary": "@ClaudeDevs on X: the Claude status page now shows data based on the share of requests that succeed, rather than posted incidents.",
+   "source": {
+    "name": "X @ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-11T16:27:55Z",
+   "metrics": {
+    "likes": 1907,
+    "reposts": 67,
+    "replies": 104,
+    "views": 174563,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/ClaudeDevs/status/2131425756920304017",
+   "topic": "claude-status",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "unslop-skill-gregisenberg",
+   "lens": "practical",
+   "summary": "@gregisenberg on X: a free skill called Unslop for Claude Code, Google Antigravity or Codex, installed with one command from GitHub, aimed at making AI-designed apps look less obviously AI-made.",
+   "source": {
+    "name": "X @gregisenberg",
+    "url": "https://x.com/gregisenberg/status/2131082761897119926",
+    "type": "x",
+    "handle": "gregisenberg"
+   },
+   "publishedAt": "2026-12-10T17:44:58Z",
+   "metrics": {
+    "likes": 1293,
+    "reposts": 78,
+    "replies": 197,
+    "views": 86663,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/gregisenberg/status/2131082761897119926",
+   "topic": "design-skills",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "mit-dim-software-factories",
+   "lens": "practical",
+   "summary": "MIT Technology Review, Dec 11: 'Why dim software factories are the way forward'. Headline only read; article body not fetched.",
+   "source": {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T18:23:07Z",
+   "care": 4,
+   "proof": 2,
+   "topic": "software-factories",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "anthropic-risk-report-update",
+   "lens": "broad",
+   "summary": "@AnthropicAI on X: two updates to its August 2026 Risk Report, saying its latest internal models changed its assessment of two risks: automated AI research and misalignment.",
+   "source": {
+    "name": "X @AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+    "type": "x",
+    "handle": "AnthropicAI"
+   },
+   "publishedAt": "2026-12-11T00:35:17Z",
+   "metrics": {
+    "likes": 4582,
+    "reposts": 538,
+    "replies": 618,
+    "views": 1910393,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 4,
+   "proof": 5,
+   "imageHint": "https://x.com/AnthropicAI/status/2131186019987063040",
+   "topic": "anthropic-risk",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "musk-agents-1000x-tokens",
+   "lens": "broad",
+   "summary": "@elonmusk on X: 'Agents will use 1000X more tokens than humans within 2 to 3 years'. Opinion, no data attached in the text.",
+   "source": {
+    "name": "X @elonmusk",
+    "url": "https://x.com/elonmusk/status/2131482624455745896",
+    "type": "x",
+    "handle": "elonmusk"
+   },
+   "publishedAt": "2026-12-11T20:13:53Z",
+   "metrics": {
+    "likes": 9022,
+    "reposts": 1147,
+    "replies": 1236,
+    "views": 1108547,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/elonmusk/status/2131482624455745896",
+   "topic": "agent-tokens",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "gemini-transcribe-1",
+   "lens": "broad",
+   "summary": "@sundarpichai on X: Google introduces Gemini Transcribe 1 and Gemini Transcribe Live 1, speech-to-text models for real-time voice agents and long-form audio. Says Live 1 ranks #1 on Voice Arena for streaming.",
+   "facts": [
+    "Also on HN (578 points): https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+   ],
+   "source": {
+    "name": "X @sundarpichai",
+    "url": "https://x.com/sundarpichai/status/2131077945620086944",
+    "type": "x",
+    "handle": "sundarpichai"
+   },
+   "publishedAt": "2026-12-10T17:25:50Z",
+   "metrics": {
+    "likes": 7596,
+    "reposts": 475,
+    "replies": 431,
+    "views": 587773,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/sundarpichai/status/2131077945620086944",
+   "topic": "gemini-transcribe",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "garrytan-open-weights-legal",
+   "lens": "broad",
+   "summary": "@garrytan on X: 'Keep open weight models legal' (post with an attached link/image).",
+   "source": {
+    "name": "X @garrytan",
+    "url": "https://x.com/garrytan/status/2131265227027312837",
+    "type": "x",
+    "handle": "garrytan"
+   },
+   "publishedAt": "2026-12-11T05:50:01Z",
+   "metrics": {
+    "likes": 4371,
+    "reposts": 399,
+    "replies": 120,
+    "views": 161284,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "imageHint": "https://x.com/garrytan/status/2131265227027312837",
+   "topic": "open-weights-policy",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "hn-open-weight-bills",
+   "lens": "broad",
+   "summary": "HN (212 points): post claiming two House bills target open-weight AI with KYC checks and weight-release bans. Source is an X post; bill text not verified in this run.",
+   "facts": [
+    "HN item 50842509"
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://twitter.com/superalesha/status/2130956967006908910",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-11T12:00:00Z",
+   "care": 4,
+   "proof": 2,
+   "topic": "open-weights-policy",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "hn-deepseek-ipo",
+   "lens": "broad",
+   "summary": "Reuters via HN (348 points): DeepSeek weighs a $250B IPO valuation, filing by early February, per sources.",
+   "source": {
+    "name": "Hacker News / Reuters",
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-10T12:00:00Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "deepseek-ipo",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "lyn-alden-fed-tbill",
+   "lens": "frontier-capital",
+   "summary": "@LynAldenContact on X: the Fed announced $10 billion in new T-bill buying from mid-Dec to mid-Jan. She calls the amount trivial but a gradual trend shift after four months of a flat balance sheet.",
+   "source": {
+    "name": "X @LynAldenContact",
+    "url": "https://x.com/LynAldenContact/status/2131507018225602668",
+    "type": "x",
+    "handle": "LynAldenContact"
+   },
+   "publishedAt": "2026-12-11T21:50:49Z",
+   "metrics": {
+    "likes": 1365,
+    "reposts": 140,
+    "replies": 73,
+    "views": 60558,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/LynAldenContact/status/2131507018225602668",
+   "topic": "fed-balance-sheet",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "vitalik-pq-consensus",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin on X after the ACD call: core devs agreed to remove non-critical EIPs from H* to clear a fast path to a post-quantum consensus upgrade. He says BLS aggregation is dead as not quantum-safe, and STARK aggregation via leanVM is not mature yet, with 2027 the shared expectation.",
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2131050822008263015",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-10T15:38:03Z",
+   "metrics": {
+    "likes": 1775,
+    "reposts": 281,
+    "replies": 200,
+    "views": 201870,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/VitalikButerin/status/2131050822008263015",
+   "topic": "ethereum-pq",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "mengto-gemini-neon-landing",
+   "lens": "design",
+   "summary": "@MengTo on X: Gemini Neon turned a floor plan into a 3D landing page; it starts as an ink floor plan and folds up.",
+   "source": {
+    "name": "X @MengTo",
+    "url": "https://x.com/MengTo/status/2131281987843608832",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-11T06:56:37Z",
+   "metrics": {
+    "likes": 503,
+    "reposts": 43,
+    "replies": 38,
+    "views": 29562,
+    "capturedAt": "2026-12-11T23:32:26.035Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/MengTo/status/2131281987843608832",
+   "topic": "design-ai-landing",
+   "firstSeen": "2026-12-11"
+  }
+ ]
+}
