@@ -1,7 +1,40 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-09T12:06:32Z",
+  "updatedAt": "2026-12-11T18:13:13Z",
   "howtos": [
+    {
+      "id": "claude-approvals-policy-observe-mode",
+      "dedupeKey": "claude-approvals-policy-file-observe-mode",
+      "title": "Trial Claude PR approvals in observe mode first",
+      "what": "Set up Claude Approvals with a policy file, then watch its calls on real PRs before enforcing.",
+      "kind": "steps",
+      "copy": [
+        "Start with a policy file that sets which PRs Claude can approve and who signs off.",
+        "Run it in observe mode to see what it would decide on real PRs.",
+        "Enforce the policy once you trust its decisions."
+      ],
+      "whenToUse": "When your team on Claude Team or Enterprise wants Claude to approve some PRs without losing control.",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2131114528100237504"
+      },
+      "author": {
+        "name": "Claude Devs",
+        "handle": "ClaudeDevs"
+      },
+      "tags": [
+        "claude-code",
+        "code-review",
+        "governance"
+      ],
+      "quality": 4,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-11-1300",
+        "itemId": "claude-approvals-observe-mode"
+      },
+      "addedAt": "2026-12-11T18:13:13Z"
+    },
     {
       "id": "open-source-3d-video-effects-stack",
       "dedupeKey": "open-source-headless-3d-video-effects-stack",
