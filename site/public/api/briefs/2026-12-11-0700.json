@@ -1,0 +1,244 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-11-0700",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T12:09:08Z",
+  "edition": "Morning",
+  "top3": [
+    {
+      "itemId": "anthropic-risk-report-update",
+      "headline": "Anthropic revised its own risk view on AI research and misalignment",
+      "whyItMatters": "A frontier lab says its newest models changed its risk assessment, so revisit your AI risk assumptions."
+    },
+    {
+      "itemId": "claude-duet-claude-code",
+      "headline": "Claude Duet now hands work to Claude Code on request",
+      "whyItMatters": "Agents now delegate to other agents, so define who approves what before teams switch it on."
+    },
+    {
+      "itemId": "deepseek-ipo-valuation",
+      "headline": "DeepSeek weighs a $250B IPO, filing by early February, per Reuters",
+      "whyItMatters": "A low-cost Chinese lab may face public markets soon, so track it in vendor and pricing plans."
+    }
+  ],
+  "items": [
+    {
+      "id": "orjson-unpatched-vulns",
+      "title": "Trail of Bits reports unpatched critical vulnerabilities in orjson",
+      "takeaway": "Simon Willison flags a Trail of Bits post on critical orjson vulnerabilities that remain unpatched.",
+      "soWhat": "If your Python services parse JSON with orjson, ask engineering for exposure and a mitigation plan.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-11T08:30:19Z",
+      "source": {
+        "name": "Trail of Bits",
+        "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+      },
+      "related": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+        }
+      ],
+      "image": {
+        "src": "/img/orjson-unpatched-vulns.jpg",
+        "alt": "Image from Trail of Bits"
+      }
+    },
+    {
+      "id": "anthropic-risk-report-update",
+      "title": "Anthropic updates its risk report on AI research and misalignment",
+      "takeaway": "Anthropic says its latest internal models changed its assessment of two risks: automated AI research and misalignment.",
+      "soWhat": "When a lab revises its own risk view, review the AI risk assumptions in your plans.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-11T00:35:17Z",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2131186019987063040"
+      },
+      "image": {
+        "src": "/img/anthropic-risk-report-update.jpg",
+        "alt": "Image from @AnthropicAI on X"
+      },
+      "heat": {
+        "score": 27,
+        "level": "none",
+        "metric": "1.2M views"
+      }
+    },
+    {
+      "id": "nous-proof-finder",
+      "title": "Nous Research releases Proof Finder, a Hermes plugin for math",
+      "takeaway": "Nous released Proof Finder, a new plugin for its Hermes agent, and says research tools must be open to all.",
+      "soWhat": "Open research agents are arriving, so R&D teams should test them before buying closed ones.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-10T21:48:04Z",
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2131143940719903039"
+      },
+      "image": {
+        "src": "/img/nous-proof-finder.jpg",
+        "alt": "Image from @NousResearch on X"
+      },
+      "heat": {
+        "score": 25,
+        "level": "none",
+        "metric": "155k views"
+      }
+    },
+    {
+      "id": "gemini-ultra-agent-signin",
+      "title": "Gemini Ultra now signs into third-party agent tools like OpenCode",
+      "takeaway": "Per @theo, Gemini Ultra subscribers can sign into OpenCode, Hermes Agent, OpenClaw, Pi and more; he says there is a big catch.",
+      "soWhat": "Read the terms before standardizing teams on a subscription login for agent tools.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-10T20:19:10Z",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2131121564796264820"
+      },
+      "image": {
+        "src": "/img/gemini-ultra-agent-signin.jpg",
+        "alt": "Image from @theo on X"
+      },
+      "heat": {
+        "score": 17,
+        "level": "none",
+        "metric": "108k views"
+      }
+    },
+    {
+      "id": "deepseek-ipo-valuation",
+      "title": "DeepSeek weighs a $250B IPO valuation, Reuters sources say",
+      "takeaway": "Reuters reports, citing sources, that DeepSeek weighs a $250B IPO valuation with a filing by early February.",
+      "soWhat": "Watch whether a listed DeepSeek changes how you weigh low-cost Chinese models in vendor plans.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-10T19:11:45Z",
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50842707"
+        }
+      ],
+      "image": {
+        "src": "/img/deepseek-ipo-valuation.jpg",
+        "alt": "Reuters: DeepSeek weighs a $250B IPO valuation, Reuters sources say"
+      }
+    },
+    {
+      "id": "claude-duet-claude-code",
+      "title": "Claude Duet can start and steer Claude Code sessions",
+      "takeaway": "Duet can start Claude Code sessions and message running ones, in the cloud or locally via Remote Control.",
+      "soWhat": "Teams can route bug reports to coding agents by asking, so set limits on what it hands off.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-10T18:23:34Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2131092474659541373"
+      },
+      "image": {
+        "src": "/img/claude-duet-claude-code.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 36,
+        "level": "none",
+        "metric": "303k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "vitalik-128-bit-security",
+      "title": "Vitalik: secure the hardest-to-change primitives first",
+      "takeaway": "Vitalik notes a push for beyond-128-bit security in Ethereum and says the hardest-to-change primitives need it most.",
+      "soWhat": "Ask which of your systems would be hardest to change later and secure those first.",
+      "lens": "frontier-capital",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-10T01:03:58Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2130830849767829834"
+      },
+      "image": {
+        "src": "/img/vitalik-128-bit-security.jpg",
+        "alt": "Image from @VitalikButerin on X"
+      },
+      "heat": {
+        "score": 23,
+        "level": "none",
+        "metric": "256k views"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@ClaudeDevs",
+      "quote": "Just tell it to hand a bug report over to Claude Code, or check how your refactor is going.",
+      "url": "https://x.com/ClaudeDevs/status/2131092474659541373"
+    },
+    {
+      "handle": "@poteto",
+      "quote": "the language you choose is a form of agent harness",
+      "url": "https://x.com/poteto/status/2130810986537885779"
+    },
+    {
+      "handle": "@NousResearch",
+      "quote": "Science and math are opening up to anyone with a laptop and an agent.",
+      "url": "https://x.com/NousResearch/status/2131143940719903039"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/claudeai/status/2131090969177334183",
+      "handle": "@claudeai",
+      "text": "Claude Duet is out of research preview: a proactive agent that checks email and calendar and picks up tasks.",
+      "metric": "24.2k likes",
+      "note": "A mainstream assistant acting without prompts raises access and approval questions for every team."
+    },
+    {
+      "url": "https://x.com/poteto/status/2130810986537885779",
+      "handle": "@poteto",
+      "text": "i'm working on a new way to frame how the job of the software engineer is changing/evolving. does this resonate?",
+      "metric": "8.5k likes",
+      "note": "Builders are rethinking the engineer's job around agents, down to the programming language."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "handle": "@OpenAI",
+      "text": "GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into a 3D protein map in hours.",
+      "metric": "7k likes",
+      "note": "Weeks of expert analysis compressed to hours is a claim leaders will hear repeated."
+    },
+    {
+      "url": "https://x.com/sundarpichai/status/2131077945620086944",
+      "handle": "@sundarpichai",
+      "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: speech-to-text models for real-time voice agents and long-form audio.",
+      "metric": "6.7k likes",
+      "note": "Voice agents live or die on accurate transcription, including accented speech."
+    },
+    {
+      "url": "https://x.com/claudeai/status/2131062331207569431",
+      "handle": "@claudeai",
+      "text": "Claude now has a changelog across the Claude apps, Claude Code and the Claude Platform, filterable and on RSS.",
+      "metric": "6.6k likes",
+      "note": "One place to track fast-moving Claude changes saves teams from chasing scattered posts."
+    }
+  ]
+}

@@ -1,239 +1,244 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-10-1900",
-  "date": "2026-12-10",
-  "publishedAt": "2026-12-11T00:07:49Z",
-  "edition": "Evening",
+  "id": "2026-12-11-0700",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T12:09:08Z",
+  "edition": "Morning",
   "top3": [
     {
-      "itemId": "claude-duet-claudeai",
-      "headline": "Claude Duet is out of preview and acts without being asked",
-      "whyItMatters": "It reads email and calendar on its own, so decide what it may touch before rollout."
+      "itemId": "anthropic-risk-report-update",
+      "headline": "Anthropic revised its own risk view on AI research and misalignment",
+      "whyItMatters": "A frontier lab says its newest models changed its risk assessment, so revisit your AI risk assumptions."
     },
     {
-      "itemId": "gitlab-prompt-injection",
-      "headline": "A blog post says GitLab pushed a prompt injection to every instance",
-      "whyItMatters": "Vendor updates can carry agent attacks, so ask security whether your GitLab is exposed."
+      "itemId": "claude-duet-claude-code",
+      "headline": "Claude Duet now hands work to Claude Code on request",
+      "whyItMatters": "Agents now delegate to other agents, so define who approves what before teams switch it on."
     },
     {
-      "itemId": "openai-astra-cryoem-openai",
-      "headline": "OpenAI says Astra wrote its own software to map a protein",
-      "whyItMatters": "Weeks of expert analysis became hours, per OpenAI, so find a slow analysis you could pilot."
+      "itemId": "deepseek-ipo-valuation",
+      "headline": "DeepSeek weighs a $250B IPO, filing by early February, per Reuters",
+      "whyItMatters": "A low-cost Chinese lab may face public markets soon, so track it in vendor and pricing plans."
     }
   ],
   "items": [
     {
-      "id": "harness-debate-theo",
-      "title": "Theo: builders over-think memory, routing, subagents and harnesses",
-      "takeaway": "Theo lists compaction, memory systems, model routing, subagent roles, token efficiency and harnesses as over-thought.",
-      "soWhat": "Before funding elaborate agent plumbing, check whether a simpler setup already does the job.",
+      "id": "orjson-unpatched-vulns",
+      "title": "Trail of Bits reports unpatched critical vulnerabilities in orjson",
+      "takeaway": "Simon Willison flags a Trail of Bits post on critical orjson vulnerabilities that remain unpatched.",
+      "soWhat": "If your Python services parse JSON with orjson, ask engineering for exposure and a mitigation plan.",
       "lens": "practical",
-      "momentum": "shift",
-      "importance": 4,
-      "publishedAt": "2026-12-10T21:15:08Z",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-11T08:30:19Z",
+      "source": {
+        "name": "Trail of Bits",
+        "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+      },
+      "related": [
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/"
+        }
+      ],
+      "image": {
+        "src": "/img/orjson-unpatched-vulns.jpg",
+        "alt": "Image from Trail of Bits"
+      }
+    },
+    {
+      "id": "anthropic-risk-report-update",
+      "title": "Anthropic updates its risk report on AI research and misalignment",
+      "takeaway": "Anthropic says its latest internal models changed its assessment of two risks: automated AI research and misalignment.",
+      "soWhat": "When a lab revises its own risk view, review the AI risk assumptions in your plans.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-11T00:35:17Z",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2131186019987063040"
+      },
+      "image": {
+        "src": "/img/anthropic-risk-report-update.jpg",
+        "alt": "Image from @AnthropicAI on X"
+      },
+      "heat": {
+        "score": 27,
+        "level": "none",
+        "metric": "1.2M views"
+      }
+    },
+    {
+      "id": "nous-proof-finder",
+      "title": "Nous Research releases Proof Finder, a Hermes plugin for math",
+      "takeaway": "Nous released Proof Finder, a new plugin for its Hermes agent, and says research tools must be open to all.",
+      "soWhat": "Open research agents are arriving, so R&D teams should test them before buying closed ones.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-10T21:48:04Z",
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2131143940719903039"
+      },
+      "image": {
+        "src": "/img/nous-proof-finder.jpg",
+        "alt": "Image from @NousResearch on X"
+      },
+      "heat": {
+        "score": 25,
+        "level": "none",
+        "metric": "155k views"
+      }
+    },
+    {
+      "id": "gemini-ultra-agent-signin",
+      "title": "Gemini Ultra now signs into third-party agent tools like OpenCode",
+      "takeaway": "Per @theo, Gemini Ultra subscribers can sign into OpenCode, Hermes Agent, OpenClaw, Pi and more; he says there is a big catch.",
+      "soWhat": "Read the terms before standardizing teams on a subscription login for agent tools.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-10T20:19:10Z",
       "source": {
         "name": "@theo on X",
-        "url": "https://x.com/theo/status/2131135651471057027"
+        "url": "https://x.com/theo/status/2131121564796264820"
       },
       "image": {
-        "src": "/img/harness-debate-theo.jpg",
-        "alt": "Profile image of @theo"
+        "src": "/img/gemini-ultra-agent-signin.jpg",
+        "alt": "Image from @theo on X"
       },
       "heat": {
-        "score": 20,
+        "score": 17,
         "level": "none",
-        "metric": "75k views"
+        "metric": "108k views"
       }
     },
     {
-      "id": "openai-astra-cryoem-openai",
-      "title": "OpenAI says GPT-6.2 Astra built a protein map in hours",
-      "takeaway": "OpenAI says the model wrote its own software to turn raw cryo-EM images into a 3D protein map, work that usually takes weeks.",
-      "soWhat": "Agents that write their own analysis tools can compress research timelines, so ask where yours waits weeks.",
+      "id": "deepseek-ipo-valuation",
+      "title": "DeepSeek weighs a $250B IPO valuation, Reuters sources say",
+      "takeaway": "Reuters reports, citing sources, that DeepSeek weighs a $250B IPO valuation with a filing by early February.",
+      "soWhat": "Watch whether a listed DeepSeek changes how you weigh low-cost Chinese models in vendor plans.",
       "lens": "broad",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-10T20:49:56Z",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-10T19:11:45Z",
       "source": {
-        "name": "@OpenAI on X",
-        "url": "https://x.com/OpenAI/status/2131129311134650805"
+        "name": "Reuters",
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
       },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50842707"
+        }
+      ],
       "image": {
-        "src": "/img/openai-astra-cryoem-openai.jpg",
-        "alt": "Image from @OpenAI on X"
-      },
-      "heat": {
-        "score": 26,
-        "level": "none",
-        "metric": "244k views"
+        "src": "/img/deepseek-ipo-valuation.jpg",
+        "alt": "Reuters: DeepSeek weighs a $250B IPO valuation, Reuters sources say"
       }
     },
     {
-      "id": "gitlab-prompt-injection",
-      "title": "A blog post says GitLab pushed a prompt injection to every instance",
-      "takeaway": "The dera.page post drew 299 points on Hacker News; the details are in the post.",
-      "soWhat": "If your teams run GitLab with AI features, have security review this claim this week.",
+      "id": "claude-duet-claude-code",
+      "title": "Claude Duet can start and steer Claude Code sessions",
+      "takeaway": "Duet can start Claude Code sessions and message running ones, in the cloud or locally via Remote Control.",
+      "soWhat": "Teams can route bug reports to coding agents by asking, so set limits on what it hands off.",
       "lens": "practical",
       "momentum": "building",
       "importance": 7,
-      "publishedAt": "2026-12-10T20:13:06Z",
+      "publishedAt": "2026-12-10T18:23:34Z",
       "source": {
-        "name": "dera.page blog",
-        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2131092474659541373"
       },
-      "related": [
-        {
-          "name": "Hacker News",
-          "url": "https://news.ycombinator.com/item?id=50843712"
-        }
-      ],
       "image": {
-        "src": "/img/gitlab-prompt-injection.jpg",
-        "alt": "Image from dera.page blog"
-      }
-    },
-    {
-      "id": "claude-duet-claudeai",
-      "title": "Claude Duet leaves preview: an agent that picks up tasks unasked",
-      "takeaway": "It checks connected tools like email and calendar; available in 150+ countries on Pro, Max, Ultra and Team.",
-      "soWhat": "Proactive agents act on your data without a prompt, so set access rules before staff switch it on.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 9,
-      "publishedAt": "2026-12-10T18:17:35Z",
-      "source": {
-        "name": "@claudeai on X",
-        "url": "https://x.com/claudeai/status/2131090969177334183"
-      },
-      "related": [
-        {
-          "name": "@bcherny on X: using Duet",
-          "url": "https://x.com/bcherny/status/2131105499487887415"
-        }
-      ],
-      "image": {
-        "src": "/img/claude-duet-claudeai.jpg",
-        "alt": "Image from @claudeai on X"
+        "src": "/img/claude-duet-claude-code.jpg",
+        "alt": "Image from @ClaudeDevs on X"
       },
       "heat": {
-        "score": 47,
-        "level": "warm",
-        "metric": "2.3M views",
+        "score": 36,
+        "level": "none",
+        "metric": "303k views",
         "voices": 2
       }
     },
     {
-      "id": "alphafold-kinome-demishassabis",
-      "title": "DeepMind releases AlphaFold Kinome with 150M+ free predictions",
-      "takeaway": "Built on AlphaFold 3; all predictions are freely available.",
-      "soWhat": "If you fund life-science work, ask your teams whether these free predictions replace paid lab steps.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-10T15:43:37Z",
-      "source": {
-        "name": "@demishassabis on X",
-        "url": "https://x.com/demishassabis/status/2131052223035810213"
-      },
-      "related": [
-        {
-          "name": "DeepMind blog",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
-        }
-      ],
-      "image": {
-        "src": "/img/alphafold-kinome-demishassabis.jpg",
-        "alt": "Image from @demishassabis on X"
-      },
-      "heat": {
-        "score": 28,
-        "level": "none",
-        "metric": "144k views"
-      }
-    },
-    {
-      "id": "eth-post-quantum-vitalikbuterin",
-      "title": "Vitalik: Ethereum clears a fast path to a post-quantum upgrade",
-      "takeaway": "Core devs agreed to drop non-critical EIPs from H*; the first major spec proposal was discussed.",
-      "soWhat": "A major network is reordering its roadmap for quantum risk, so check where yours stands.",
+      "id": "vitalik-128-bit-security",
+      "title": "Vitalik: secure the hardest-to-change primitives first",
+      "takeaway": "Vitalik notes a push for beyond-128-bit security in Ethereum and says the hardest-to-change primitives need it most.",
+      "soWhat": "Ask which of your systems would be hardest to change later and secure those first.",
       "lens": "frontier-capital",
-      "momentum": "shift",
+      "momentum": "building",
       "importance": 4,
-      "publishedAt": "2026-12-10T15:38:03Z",
+      "publishedAt": "2026-12-10T01:03:58Z",
       "source": {
         "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2131050822008263015"
+        "url": "https://x.com/VitalikButerin/status/2130830849767829834"
       },
       "image": {
-        "src": "/img/eth-post-quantum-vitalikbuterin.jpg",
+        "src": "/img/vitalik-128-bit-security.jpg",
         "alt": "Image from @VitalikButerin on X"
       },
       "heat": {
-        "score": 21,
+        "score": 23,
         "level": "none",
-        "metric": "132k views"
-      }
-    },
-    {
-      "id": "mengto-3d-tutorial-mengto",
-      "title": "Meng To posts a 27-minute tutorial on a 3D Mac app",
-      "takeaway": "Built with three.js and Opus 5.5; he links skills and resources, including Mobbin and Blender skills.",
-      "soWhat": "Give designers this tutorial to test whether agents can carry a 3D concept to a working app.",
-      "lens": "design",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-09T06:22:14Z",
-      "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2130548559766593564"
-      },
-      "image": {
-        "src": "/img/mengto-3d-tutorial-mengto.jpg",
-        "alt": "Image from @MengTo on X"
-      },
-      "heat": {
-        "score": 39,
-        "level": "none",
-        "metric": "60k views"
+        "metric": "256k views"
       }
     }
   ],
-  "voices": [],
-  "hotOnX": [
+  "voices": [
     {
-      "url": "https://x.com/claudeai/status/2130738235211129256",
-      "handle": "@claudeai",
-      "text": "Claude added Explore, a page for finding artifacts people share and making your own version.",
-      "metric": "24.5k likes",
-      "note": "Shared, remixable artifacts could make Claude a place where teams reuse each other's work."
+      "handle": "@ClaudeDevs",
+      "quote": "Just tell it to hand a bug report over to Claude Code, or check how your refactor is going.",
+      "url": "https://x.com/ClaudeDevs/status/2131092474659541373"
     },
+    {
+      "handle": "@poteto",
+      "quote": "the language you choose is a form of agent harness",
+      "url": "https://x.com/poteto/status/2130810986537885779"
+    },
+    {
+      "handle": "@NousResearch",
+      "quote": "Science and math are opening up to anyone with a laptop and an agent.",
+      "url": "https://x.com/NousResearch/status/2131143940719903039"
+    }
+  ],
+  "hotOnX": [
     {
       "url": "https://x.com/claudeai/status/2131090969177334183",
       "handle": "@claudeai",
-      "text": "Claude Duet is out of research preview: a proactive agent that checks your tools and picks up tasks unasked.",
-      "metric": "17.9k likes",
-      "note": "A broad release of an assistant that starts work without a prompt."
+      "text": "Claude Duet is out of research preview: a proactive agent that checks email and calendar and picks up tasks.",
+      "metric": "24.2k likes",
+      "note": "A mainstream assistant acting without prompts raises access and approval questions for every team."
+    },
+    {
+      "url": "https://x.com/poteto/status/2130810986537885779",
+      "handle": "@poteto",
+      "text": "i'm working on a new way to frame how the job of the software engineer is changing/evolving. does this resonate?",
+      "metric": "8.5k likes",
+      "note": "Builders are rethinking the engineer's job around agents, down to the programming language."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "handle": "@OpenAI",
+      "text": "GPT-6.2 Astra wrote its own software to turn raw cryo-EM images into a 3D protein map in hours.",
+      "metric": "7k likes",
+      "note": "Weeks of expert analysis compressed to hours is a claim leaders will hear repeated."
     },
     {
       "url": "https://x.com/sundarpichai/status/2131077945620086944",
       "handle": "@sundarpichai",
-      "text": "Google launched Gemini Transcribe 1 and Transcribe Live 1, speech-to-text models for voice agents and long audio.",
-      "metric": "4.9k likes",
-      "note": "Voice agents need fast transcription, and Google claims the top streaming rank."
+      "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: speech-to-text models for real-time voice agents and long-form audio.",
+      "metric": "6.7k likes",
+      "note": "Voice agents live or die on accurate transcription, including accented speech."
     },
     {
-      "url": "https://x.com/ClaudeDevs/status/2130803209757458886",
-      "handle": "@ClaudeDevs",
-      "text": "Anthropic merged 7x more changes in Claude Code and its apps while reverts fell by two thirds.",
-      "metric": "4.4k likes",
-      "note": "A rare hard number on shipping faster with AI review without breaking more."
-    },
-    {
-      "url": "https://x.com/demishassabis/status/2131052223035810213",
-      "handle": "@demishassabis",
-      "text": "DeepMind released AlphaFold Kinome, built on AlphaFold 3, with all 150M+ predictions free.",
-      "metric": "4.3k likes",
-      "note": "Free, large-scale biology data from a lab with a track record."
+      "url": "https://x.com/claudeai/status/2131062331207569431",
+      "handle": "@claudeai",
+      "text": "Claude now has a changelog across the Claude apps, Claude Code and the Claude Platform, filterable and on RSS.",
+      "metric": "6.6k likes",
+      "note": "One place to track fast-moving Claude changes saves teams from chasing scattered posts."
     }
   ]
 }
