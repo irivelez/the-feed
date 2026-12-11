@@ -1,0 +1,626 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-11-0633",
+ "generatedAt": "2026-12-11T11:33:25.656Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-09T23:32:31.851Z",
+  "to": "2026-12-11T11:33:25.656Z"
+ },
+ "sourceNotes": [
+  "Ben Thompson (Stratechery) RSS returned HTTP 403.",
+  "No posts from design lane (MengTo) in the 36h window.",
+  "arXiv not collected this run.",
+  "authorBaseline omitted: not read within budget.",
+  "Frontier-capital: only Vitalik posts in window; Metaplanet Google News item is crypto price-move/treasury news (muted topic), skipped.",
+  "config web list is empty."
+ ],
+ "candidates": [
+  {
+   "id": "claude-duet-out-of-preview",
+   "lens": "practical",
+   "summary": "@claudeai on X: Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+   "source": {
+    "name": "X @claudeai",
+    "url": "https://x.com/claudeai/status/2131090969177334183",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-10T18:17:35Z",
+   "metrics": {
+    "likes": 24186,
+    "reposts": 1800,
+    "replies": 1256,
+    "views": 4263102,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "imageHint": "https://x.com/claudeai/status/2131090969177334183",
+   "topic": "claude-duet",
+   "firstSeen": "2026-12-10",
+   "facts": [
+    "Available in more than 150 countries for Pro, Max, Ultra and Team plans, no waitlist (per the post)."
+   ],
+   "related": [
+    {
+     "name": "@ClaudeDevs: Duet works with Claude Code",
+     "url": "https://x.com/ClaudeDevs/status/2131092474659541373"
+    }
+   ]
+  },
+  {
+   "id": "claude-duet-claude-code",
+   "lens": "practical",
+   "summary": "@ClaudeDevs on X: If you're trying Claude Duet today, it also works with Claude Code!\n\nIt can start new sessions and message the ones already running, in the cloud or locally through Remote Control. Just tell it to hand a bug report over to Claude Code, or check how your refactor is going.",
+   "source": {
+    "name": "X @ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2131092474659541373",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-10T18:23:34Z",
+   "metrics": {
+    "likes": 3738,
+    "reposts": 195,
+    "replies": 216,
+    "views": 303367,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2131092474659541373",
+   "topic": "claude-duet",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "managed-agents-auto-mode-custom-tools",
+   "lens": "practical",
+   "summary": "@ClaudeDevs on X: Auto mode in Claude Managed Agents reviews built-in and MCP tool calls before they run, so you don't have to approve each one.\n\nToday we're launching auto mode support for custom tools. Your app gets the result in `evaluated_permission`, so it knows whether to run the call.",
+   "source": {
+    "name": "X @ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2130819221160431840",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-10T00:17:45Z",
+   "metrics": {
+    "likes": 1258,
+    "reposts": 84,
+    "replies": 129,
+    "views": 141471,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2130819221160431840",
+   "topic": "claude-agents-permissions",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "claude-changelog",
+   "lens": "practical",
+   "summary": "@claudeai on X: Claude now has a changelog.\n\nSee what's new across the Claude apps, Claude Code, and the Claude Platform in one place. Filter by product or launch stage, or subscribe by RSS.",
+   "source": {
+    "name": "X @claudeai",
+    "url": "https://x.com/claudeai/status/2131062331207569431",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-10T16:23:47Z",
+   "metrics": {
+    "likes": 6572,
+    "reposts": 333,
+    "replies": 405,
+    "views": 460913,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/claudeai/status/2131062331207569431",
+   "topic": "claude-changelog",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "gemini-ultra-signin-agent-tools",
+   "lens": "practical",
+   "summary": "@theo on X: Google now lets you sign into tools like OpenCode, Hermes Agent, OpenClaw, Pi and more with your Gemini Ultra subscription.\n\nSadly, there's a big catch.",
+   "source": {
+    "name": "X @theo",
+    "url": "https://x.com/theo/status/2131121564796264820",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-10T20:19:10Z",
+   "metrics": {
+    "likes": 1028,
+    "reposts": 27,
+    "replies": 89,
+    "views": 107757,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/theo/status/2131121564796264820",
+   "topic": "gemini-ultra-agent-signin",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "poteto-engineer-job-agent-harness",
+   "lens": "practical",
+   "summary": "@poteto on X: i'm working on a new way to frame how the job of the software engineer is changing/evolving. does this resonate?\n\nit's also why i'm creating a new programming language: the language you choose is a form of agent harness",
+   "source": {
+    "name": "X @poteto",
+    "url": "https://x.com/poteto/status/2130810986537885779",
+    "type": "x",
+    "handle": "poteto"
+   },
+   "publishedAt": "2026-12-09T23:45:02Z",
+   "metrics": {
+    "likes": 8453,
+    "reposts": 518,
+    "replies": 544,
+    "views": 559786,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/poteto/status/2130810986537885779",
+   "topic": "engineer-role-shift",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "theo-overthought-agent-topics",
+   "lens": "practical",
+   "summary": "@theo on X: Things people think about too much right now:\n- Compaction and compaction strategies\n- \"Memory systems\"\n- Model routing\n- Subagent \"roles\" (these are just stupid)\n- Token efficiency\n- Harnesses",
+   "source": {
+    "name": "X @theo",
+    "url": "https://x.com/theo/status/2131135651471057027",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-10T21:15:08Z",
+   "metrics": {
+    "likes": 3463,
+    "reposts": 80,
+    "replies": 374,
+    "views": 258192,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/theo/status/2131135651471057027",
+   "topic": "agent-harness-debate",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "shumer-agent-harness-predictions",
+   "lens": "practical",
+   "summary": "@mattshumer_ on X: Some thoughts:\n\n- local models are dumb\n- custom agent harness are stupid\n- native video/image gen models are going to die\n- 99% of people are working on shit the models will eat within 12mo\n- we’re all going to use 100x more tokens next year than we did this year\n- because of",
+   "source": {
+    "name": "X @mattshumer_",
+    "url": "https://x.com/mattshumer_/status/2130814483815936274",
+    "type": "x",
+    "handle": "mattshumer_"
+   },
+   "publishedAt": "2026-12-09T23:58:56Z",
+   "metrics": {
+    "likes": 1679,
+    "reposts": 52,
+    "replies": 299,
+    "views": 184481,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/mattshumer_/status/2130814483815936274",
+   "topic": "agent-harness-debate",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "three-person-80m-run-rate-agents",
+   "lens": "practical",
+   "summary": "@gregisenberg on X: There's a startup that went from $0 to an $80M run rate in 7 months, and the team is 3 people plus a bunch of departments made of AI agents\n\nOne of the craziest stories!\n\nHere's how you can have a similar AI agent setup too (fleets, memory, skills, self improvement loops etc):",
+   "source": {
+    "name": "X @gregisenberg",
+    "url": "https://x.com/gregisenberg/status/2130819494444679182",
+    "type": "x",
+    "handle": "gregisenberg"
+   },
+   "publishedAt": "2026-12-10T00:18:50Z",
+   "metrics": {
+    "likes": 2061,
+    "reposts": 146,
+    "replies": 275,
+    "views": 234552,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/gregisenberg/status/2130819494444679182",
+   "topic": "ai-agent-startup",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "nous-hermes-proof-finder",
+   "lens": "practical",
+   "summary": "@NousResearch on X: Science and math are opening up to anyone with a laptop and an agent. We believe this will have an immensely positive impact on human flourishing, and that access to the necessary tools must be open to all.\n\nToday we're releasing Proof Finder, a new Hermes plugin for autonomous",
+   "source": {
+    "name": "X @NousResearch",
+    "url": "https://x.com/NousResearch/status/2131143940719903039",
+    "type": "x",
+    "handle": "NousResearch"
+   },
+   "publishedAt": "2026-12-10T21:48:04Z",
+   "metrics": {
+    "likes": 2951,
+    "reposts": 298,
+    "replies": 116,
+    "views": 155327,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/NousResearch/status/2131143940719903039",
+   "topic": "hermes-proof-finder",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "openai-gpt62-astra-cryo-em",
+   "lens": "broad",
+   "summary": "@OpenAI on X: GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the",
+   "source": {
+    "name": "X @OpenAI",
+    "url": "https://x.com/OpenAI/status/2131129311134650805",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "publishedAt": "2026-12-10T20:49:56Z",
+   "metrics": {
+    "likes": 7038,
+    "reposts": 778,
+    "replies": 491,
+    "views": 868026,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/OpenAI/status/2131129311134650805",
+   "topic": "gpt-62-astra",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "anthropic-risk-report-updates",
+   "lens": "broad",
+   "summary": "@AnthropicAI on X: We’re publishing two updates to our August 2026 Risk Report. These updates reflect how our latest internal models have changed our assessment of two risks: automated AI research and misalignment.\n\nIn this post, we summarize these updates, and describe our approach to reducing",
+   "source": {
+    "name": "X @AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+    "type": "x",
+    "handle": "AnthropicAI"
+   },
+   "publishedAt": "2026-12-11T00:35:17Z",
+   "metrics": {
+    "likes": 3629,
+    "reposts": 425,
+    "replies": 494,
+    "views": 1220884,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/AnthropicAI/status/2131186019987063040",
+   "topic": "anthropic-risk-report",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "anthropic-survey-500k-people",
+   "lens": "broad",
+   "summary": "@AnthropicAI on X: This fall, nearly half a million people in 180 countries told us how AI is changing their lives and what they want from the companies building it.\n\nWe're sharing the results, along with 187,098 transcripts from people who gave us permission.",
+   "source": {
+    "name": "X @AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2131077830750732795",
+    "type": "x",
+    "handle": "AnthropicAI"
+   },
+   "publishedAt": "2026-12-10T17:25:23Z",
+   "metrics": {
+    "likes": 3616,
+    "reposts": 357,
+    "replies": 424,
+    "views": 512954,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/AnthropicAI/status/2131077830750732795",
+   "topic": "anthropic-survey",
+   "firstSeen": "2026-12-10",
+   "facts": [
+    "187,098 transcripts shared from people who gave permission (per the post)."
+   ]
+  },
+  {
+   "id": "gemini-transcribe-1",
+   "lens": "broad",
+   "summary": "@sundarpichai on X: Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini",
+   "source": {
+    "name": "X @sundarpichai",
+    "url": "https://x.com/sundarpichai/status/2131077945620086944",
+    "type": "x",
+    "handle": "sundarpichai"
+   },
+   "publishedAt": "2026-12-10T17:25:50Z",
+   "metrics": {
+    "likes": 6714,
+    "reposts": 417,
+    "replies": 381,
+    "views": 476206,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/sundarpichai/status/2131077945620086944",
+   "topic": "gemini-transcribe",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "sacks-compute-datacenter-moratorium",
+   "lens": "broad",
+   "summary": "@DavidSacks on X: If compute is a national security issue and the goal is to beat China, why are most Democrats and some Republicans trying to impose a moratorium on the build-out of datacenters in the U.S.?",
+   "source": {
+    "name": "X @DavidSacks",
+    "url": "https://x.com/DavidSacks/status/2131095500732665969",
+    "type": "x",
+    "handle": "DavidSacks"
+   },
+   "publishedAt": "2026-12-10T18:35:35Z",
+   "metrics": {
+    "likes": 17012,
+    "reposts": 1731,
+    "replies": 1269,
+    "views": 753497,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/DavidSacks/status/2131095500732665969",
+   "topic": "compute-policy",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "alphafold-kinome",
+   "lens": "broad",
+   "summary": "@GoogleDeepMind on X: AlphaFold mapped the 3D shapes of 200M+ proteins. Now we're decoding how they communicate with each other.\n\nMeet AlphaFold Kinome: an AI model that predicts how cells process signals - bringing us one step closer to creating a virtual cell. 🧵",
+   "source": {
+    "name": "X @GoogleDeepMind",
+    "url": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+    "type": "x",
+    "handle": "GoogleDeepMind"
+   },
+   "publishedAt": "2026-12-10T14:01:59Z",
+   "metrics": {
+    "likes": 5924,
+    "reposts": 853,
+    "replies": 272,
+    "views": 561839,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/GoogleDeepMind/status/2131026645905551768",
+   "topic": "alphafold-kinome",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "rowan-48-hours-ai-roundup",
+   "lens": "broad",
+   "summary": "@rowancheung on X: Another massive 48 hours in AI, with big news from Anthropic, Google, OpenAI, and Alibaba.\n\nHere's everything going on in AI right now:\n\n1. TIME named Dario Amodei its 2026 Person of the Year, calling him \"the author of this dizzying moment.\" Last year the title went to a group",
+   "source": {
+    "name": "X @rowancheung",
+    "url": "https://x.com/rowancheung/status/2131187896363499563",
+    "type": "x",
+    "handle": "rowancheung"
+   },
+   "publishedAt": "2026-12-11T00:42:44Z",
+   "metrics": {
+    "likes": 1346,
+    "reposts": 105,
+    "replies": 124,
+    "views": 241780,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "imageHint": "https://x.com/rowancheung/status/2131187896363499563",
+   "topic": "ai-roundup-dec-11",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "vitalik-128-bit-security",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin on X: There is recently strong mood for greater than 128 bit security in Ethereum. It's worth following through on the full set of implications of this.\n\nThe primitives that are most important to make unreasonably ultra-secure are the primitives that are hardest to change. Signature",
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2130830849767829834",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-10T01:03:58Z",
+   "metrics": {
+    "likes": 2168,
+    "reposts": 228,
+    "replies": 289,
+    "views": 256138,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/VitalikButerin/status/2130830849767829834",
+   "topic": "ethereum-security",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "hn-open-weight-ban-claim",
+   "lens": "broad",
+   "summary": "HN: US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "facts": [
+    "Links to an X post by franzbruckhoff; claim is the poster's, not confirmed by a primary source here."
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50847856",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Linked source",
+     "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241"
+    }
+   ],
+   "publishedAt": "2026-12-11T02:39:54Z",
+   "metrics": {
+    "points": 645,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "open-weight-policy",
+   "firstSeen": "2026-12-11"
+  },
+  {
+   "id": "hn-house-bills-open-weight",
+   "lens": "broad",
+   "summary": "HN: Two House bills target open-weight AI with KYC checks and weight-release bans",
+   "facts": [
+    "Links to an X post by superalesha."
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50842509",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Linked source",
+     "url": "https://twitter.com/superalesha/status/2130956967006908910"
+    }
+   ],
+   "publishedAt": "2026-12-10T18:59:11Z",
+   "metrics": {
+    "points": 203,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "open-weight-policy",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "hn-gitlab-prompt-injection",
+   "lens": "practical",
+   "summary": "HN: GitLab pushes a prompt injection to every instance",
+   "facts": [],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50843712",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Linked source",
+     "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    }
+   ],
+   "publishedAt": "2026-12-10T20:13:06Z",
+   "metrics": {
+    "points": 658,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "agent-security",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "hn-aisi-kimi-cyber-ranges",
+   "lens": "broad",
+   "summary": "HN: Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges (UK AISI)",
+   "facts": [
+    "Primary source is the UK AISI blog."
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50826435",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Linked source",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    }
+   ],
+   "publishedAt": "2026-12-09T18:24:12Z",
+   "metrics": {
+    "points": 454,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "ai-cyber-evals",
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "id": "hn-deepseek-ipo",
+   "lens": "broad",
+   "summary": "HN: DeepSeek weighs $250B IPO valuation, filing by early February, sources say (Reuters)",
+   "facts": [
+    "Reuters, citing sources."
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50842707",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Linked source",
+     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+    }
+   ],
+   "publishedAt": "2026-12-10T19:11:45Z",
+   "metrics": {
+    "points": 348,
+    "capturedAt": "2026-12-11T11:33:25.656Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "deepseek-ipo",
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "id": "simonw-orjson-vulnerabilities",
+   "lens": "practical",
+   "summary": "Simon Willison: Unpatched critical vulnerabilities in orjson (links Trail of Bits post).",
+   "source": {
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "type": "rss"
+   },
+   "related": [
+    {
+     "name": "Trail of Bits",
+     "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"
+    }
+   ],
+   "publishedAt": "2026-12-11T08:30:19Z",
+   "care": 2,
+   "proof": 3,
+   "topic": "orjson-vulns",
+   "firstSeen": "2026-12-11"
+  }
+ ]
+}
