@@ -1,0 +1,481 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-12-1828",
+ "generatedAt": "2026-12-12T23:29:47.286Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-11T17:29:06.171Z",
+  "to": "2026-12-12T23:29:47.286Z"
+ },
+ "sourceNotes": [
+  "X lanes searched in groups of 5 handles, 30h window, 25 results per query, relevancy order, no reply capture; elonmusk crowds the bigPicture lane with non-AI posts.",
+  "authorBaseline omitted: not read within budget.",
+  "The 12 X queries were not run this fire; lane searches only.",
+  "RSS feeds not fetched this fire; HN (Algolia, >200 points, 2 days) and one blog/web page read directly.",
+  "arXiv not checked this fire. config web list is empty.",
+  "Many top posts are GPT-6.3 Astra reactions; same topic slug used."
+ ],
+ "candidates": [
+  {
+   "id": "openai-gpt-63-astra-launch",
+   "lens": "broad",
+   "summary": "@OpenAI announced GPT-6.3 Astra, saying it builds things end to end across coding, visual design and professional work. Rolling out with 3x more usage for Plus, Pro and Business versus GPT-6.2.",
+   "source": {
+    "name": "X @OpenAI",
+    "url": "https://x.com/OpenAI/status/2131466959531442389",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "publishedAt": "2026-12-11T19:11:38Z",
+   "metrics": {
+    "likes": 86979,
+    "reposts": 8522,
+    "replies": 3347,
+    "views": 17000649,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "imageHint": "https://x.com/OpenAI/status/2131466959531442389",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "sama-astra-3x-limits",
+   "lens": "broad",
+   "summary": "@sama says GPT-6.3 Astra is token efficient and subscription limits are 3x those of GPT-6.2.",
+   "source": {
+    "name": "X @sama",
+    "url": "https://x.com/sama/status/2131470545187221862",
+    "type": "x",
+    "handle": "sama"
+   },
+   "publishedAt": "2026-12-11T19:25:53Z",
+   "metrics": {
+    "likes": 21479,
+    "reposts": 709,
+    "replies": 889,
+    "views": 934105,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/sama/status/2131470545187221862",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "poteto-astra-swarm-prompt",
+   "lens": "practical",
+   "summary": "@poteto shared a long multi-agent prompt for building a game: spawn agents to build 5 versions in parallel and keep the best, swarm 10,000 headless bots to find crashes and dupes, save each crash as a replay seed, and run at max effort to prove loop invariants or return counterexamples.",
+   "source": {
+    "name": "X @poteto",
+    "url": "https://x.com/poteto/status/2131783153215766591",
+    "type": "x",
+    "handle": "poteto"
+   },
+   "publishedAt": "2026-12-12T16:08:04Z",
+   "metrics": {
+    "likes": 8278,
+    "reposts": 330,
+    "replies": 432,
+    "views": 287286,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/poteto/status/2131783153215766591",
+   "topic": "astra-multi-agent-workflows",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "shumer-opus-orchestrates-astra",
+   "lens": "practical",
+   "summary": "@mattshumer_ says the new meta is Opus 5.5 orchestrating GPT-6.3 Astra workers.",
+   "facts": [
+    "Opinion, no benchmark attached"
+   ],
+   "source": {
+    "name": "X @mattshumer_",
+    "url": "https://x.com/mattshumer_/status/2131543156097167558",
+    "type": "x",
+    "handle": "mattshumer_"
+   },
+   "publishedAt": "2026-12-12T00:14:25Z",
+   "metrics": {
+    "likes": 891,
+    "reposts": 12,
+    "replies": 129,
+    "views": 90952,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/mattshumer_/status/2131543156097167558",
+   "topic": "astra-multi-agent-workflows",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "aravind-fable-orchestrates-astra-perplexity",
+   "lens": "practical",
+   "summary": "@AravSrinivas posted a Perplexity run where Fable 5.2 orchestrates GPT-6.3 Astra (max effort) subagents to render an Arctic town in pure code (Three.js + GLSL shaders on cloud GPUs), with music from the 11labs API.",
+   "facts": [
+    "Demo video in the post"
+   ],
+   "source": {
+    "name": "X @AravSrinivas",
+    "url": "https://x.com/AravSrinivas/status/2131794295946686700",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-12T16:52:21Z",
+   "metrics": {
+    "likes": 531,
+    "reposts": 22,
+    "replies": 90,
+    "views": 33351,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/AravSrinivas/status/2131794295946686700",
+   "topic": "astra-multi-agent-workflows",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "gregisenberg-astra-10m-arr-demo",
+   "lens": "practical",
+   "summary": "@gregisenberg asked GPT-6.3 Astra to invent a $10M ARR business around a product that doesn't exist. He reports it sketched a soda can, designed the packaging, built a store, wrote the tweet and made 108 ads in 3 languages, and caught and fixed a mistake on its own site.",
+   "facts": [
+    "Demo video in the post",
+    "Single user's test, not a benchmark"
+   ],
+   "source": {
+    "name": "X @gregisenberg",
+    "url": "https://x.com/gregisenberg/status/2131501087408407006",
+    "type": "x",
+    "handle": "gregisenberg"
+   },
+   "publishedAt": "2026-12-11T21:27:15Z",
+   "metrics": {
+    "likes": 865,
+    "reposts": 35,
+    "replies": 138,
+    "views": 124014,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/gregisenberg/status/2131501087408407006",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "theo-anthropic-third-place",
+   "lens": "broad",
+   "summary": "@theo posted that Anthropic is now in 3rd place.",
+   "facts": [
+    "Image attached; the post text gives no detail"
+   ],
+   "source": {
+    "name": "X @theo",
+    "url": "https://x.com/theo/status/2131578895006892119",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-12T02:36:26Z",
+   "metrics": {
+    "likes": 10759,
+    "reposts": 220,
+    "replies": 458,
+    "views": 941108,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "imageHint": "https://x.com/theo/status/2131578895006892119",
+   "topic": "lab-ranking",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "sacks-hugging-face-open-model-defended",
+   "lens": "broad",
+   "summary": "@DavidSacks argues that in the Hugging Face episode behind the latest regulatory push, Hugging Face was defended by an open model and attacked by unreleased closed models being trained and evaluated at OpenAI without adequate sandboxing or monitoring.",
+   "facts": [
+    "Text is the opening of the post; claim is his own"
+   ],
+   "source": {
+    "name": "X @DavidSacks",
+    "url": "https://x.com/DavidSacks/status/2131789822461370401",
+    "type": "x",
+    "handle": "DavidSacks"
+   },
+   "publishedAt": "2026-12-12T16:34:35Z",
+   "metrics": {
+    "likes": 13118,
+    "reposts": 2743,
+    "replies": 394,
+    "views": 388250,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/DavidSacks/status/2131789822461370401",
+   "topic": "open-models-regulation",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "musk-agents-1000x-tokens",
+   "lens": "broad",
+   "summary": "@elonmusk predicts agents will use 1000X more tokens than humans within 2 to 3 years.",
+   "facts": [
+    "Prediction, no data attached"
+   ],
+   "source": {
+    "name": "X @elonmusk",
+    "url": "https://x.com/elonmusk/status/2131482624455745896",
+    "type": "x",
+    "handle": "elonmusk"
+   },
+   "publishedAt": "2026-12-11T20:13:53Z",
+   "metrics": {
+    "likes": 24274,
+    "reposts": 3042,
+    "replies": 2234,
+    "views": 2879973,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 3,
+   "proof": 1,
+   "imageHint": "https://x.com/elonmusk/status/2131482624455745896",
+   "topic": "inference-cost",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "wang-psival-agent-benchmark",
+   "lens": "broad",
+   "summary": "@alexandr_wang introduced PSIVal, a new benchmark for personal AI agents. It tests memory, adaptivity and discretion over simulated weeks and months.",
+   "source": {
+    "name": "X @alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2131448634575376877",
+    "type": "x",
+    "handle": "alexandr_wang"
+   },
+   "publishedAt": "2026-12-11T17:58:49Z",
+   "metrics": {
+    "likes": 1658,
+    "reposts": 118,
+    "replies": 149,
+    "views": 172663,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/alexandr_wang/status/2131448634575376877",
+   "topic": "agent-benchmarks",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "lyn-alden-fed-tbill-buying",
+   "lens": "frontier-capital",
+   "summary": "@LynAldenContact says the Fed announced $10 billion in new T-bill buying from mid-Dec to mid-Jan. She calls the amount trivial but a gradual trend shift after four months of a flat balance sheet.",
+   "source": {
+    "name": "X @LynAldenContact",
+    "url": "https://x.com/LynAldenContact/status/2131507018225602668",
+    "type": "x",
+    "handle": "LynAldenContact"
+   },
+   "publishedAt": "2026-12-11T21:50:49Z",
+   "metrics": {
+    "likes": 4623,
+    "reposts": 465,
+    "replies": 197,
+    "views": 300452,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 2,
+   "proof": 3,
+   "imageHint": "https://x.com/LynAldenContact/status/2131507018225602668",
+   "topic": "fed-balance-sheet",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "vitalik-open-source-bunkers",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin says it deeply disappoints him that none of the doomsday bunkers built by newly wealthy tech people are open source.",
+   "facts": [
+    "Text is the opening of the post"
+   ],
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2131642587962646899",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-12T06:49:31Z",
+   "metrics": {
+    "likes": 4367,
+    "reposts": 482,
+    "replies": 323,
+    "views": 372932,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "imageHint": "https://x.com/VitalikButerin/status/2131642587962646899",
+   "topic": "vitalik-open-source",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "vitalik-backdoors-cyber-apocalypse",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin argues mandatory backdoor proposals are worse now because databases everywhere are getting hacked in what he calls a cybersecurity apocalypse.",
+   "facts": [
+    "Text is the opening of the post"
+   ],
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2131663586212606177",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-12T08:12:58Z",
+   "metrics": {
+    "likes": 2778,
+    "reposts": 453,
+    "replies": 193,
+    "views": 210678,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/VitalikButerin/status/2131663586212606177",
+   "topic": "encryption-backdoors",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "aa-astra-number-two-intelligence",
+   "lens": "practical",
+   "summary": "Artificial Analysis ranks GPT-6.3 Astra #2 in its Intelligence Index at 64, one point behind Claude Fable 5.2 (65) and ahead of Gemini 4 Neon (62).",
+   "facts": [
+    "At max effort it costs $6.13 per Intelligence Index task vs $26.54 for Claude Fable 5.2, with ~6x fewer output tokens",
+    "Priced $8/$40 below 272K input tokens; $16/$60 above, applied to the full request",
+    "FrontierCode-AA 2.0: 48%, 1 point behind Fable 5.2",
+    "Codex with GPT-6.3 Astra scores 55 in the Coding Agent Index",
+    "AA-Omniscience hallucination rate rises 5 points to 64"
+   ],
+   "source": {
+    "name": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "type": "web"
+   },
+   "related": [
+    {
+     "name": "HN discussion (495 points)",
+     "url": "https://news.ycombinator.com/item?id=50859326"
+    }
+   ],
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "metrics": {
+    "points": 495,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 5,
+   "proof": 5,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "shapiro-search-smuggling",
+   "lens": "practical",
+   "summary": "Dan Shapiro describes 'search smuggling': when asked a research question, GPT Astra 6.2, Gemini Carbon and Claude Fable 5.2 guessed an answer first, then searched for pages that support the guess.",
+   "facts": [
+    "His test: the 95th percentile of hourly therapist rates in Seattle; ChatGPT answered $250",
+    "He found it only by asking the model what it had searched for"
+   ],
+   "source": {
+    "name": "Dan Shapiro's Blog",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "type": "blog"
+   },
+   "related": [
+    {
+     "name": "HN discussion (692 points)",
+     "url": "https://news.ycombinator.com/item?id=50863065"
+    }
+   ],
+   "publishedAt": "2026-12-08T00:00:00Z",
+   "metrics": {
+    "points": 692,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "agent-research-reliability",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "hn-trace-act-open-llms",
+   "lens": "broad",
+   "summary": "A Hacker News post (2,073 points) asks whether Dario Amodei wants to destroy open LLMs through the TRACE Act; a related HN post (341 points) carries notes on the act.",
+   "facts": [
+    "Source is a Substack opinion piece; claim is the author's"
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50852005",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Substack post",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+    },
+    {
+     "name": "Notes on the TRACE Act",
+     "url": "https://neilmacintyre.com/posts/trace-act/"
+    }
+   ],
+   "publishedAt": "2026-12-11T12:28:05Z",
+   "metrics": {
+    "points": 2073,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "open-models-regulation",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "hn-openai-abc-conjecture",
+   "lens": "broad",
+   "summary": "OpenAI posted a preprint on the abc conjecture dated December 11, 2026 in its GitHub math repo; it reached 438 points on Hacker News.",
+   "facts": [
+    "Preprint is not yet independently verified in the sources read"
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50867875",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Preprint PDF",
+     "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+    }
+   ],
+   "publishedAt": "2026-12-12T18:11:14Z",
+   "metrics": {
+    "points": 438,
+    "capturedAt": "2026-12-12T23:29:47.286Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  }
+ ]
+}
