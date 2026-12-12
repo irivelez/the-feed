@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-11",
+  "publishedAt": "2026-12-12T00:13:34Z",
+  "window": {
+    "from": "2026-12-05",
+    "to": "2026-12-11"
+  },
+  "headline": "Agents now act unasked; your job is deciding what they may approve",
+  "summary": "This week AI stopped waiting to be asked: Claude Duet left preview, checks connected tools like email and calendar, and can start Claude Code sessions on its own. The control point is moving to approvals, as Anthropic now decides which PRs still need a human reviewer, trials Claude Approvals in observe mode, and reviews tool calls before they run in auto mode. Security is the bottleneck: in LangChain's survey of 1,100+ builders, it passed quality as the top blocker for production agents. Meanwhile the model race restarted with GPT-6.3 Astra, and Anthropic said its latest internal models changed its view of automated AI research and misalignment risk. Before you buy the next model, decide which actions your agents may take alone, pilot those rules in observe mode, and staff the security review now.",
+  "threads": [
+    {
+      "title": "Agents that don't wait",
+      "line": "Proactive agents now start work from connected tools, so what they can reach is a leadership decision.",
+      "evidence": [
+        {
+          "briefId": "2026-12-10-1900",
+          "itemId": "claude-duet-claudeai"
+        },
+        {
+          "briefId": "2026-12-11-0700",
+          "itemId": "claude-duet-claude-code"
+        },
+        {
+          "briefId": "2026-12-09-1900",
+          "itemId": "async-tools-messages-api-claudedevs"
+        }
+      ]
+    },
+    {
+      "title": "Approval is the new interface",
+      "line": "Rules decide what AI may approve alone; trial them on real work before you enforce them.",
+      "evidence": [
+        {
+          "briefId": "2026-12-09-1900",
+          "itemId": "pr-review-7x-revert-claudedevs"
+        },
+        {
+          "briefId": "2026-12-11-1300",
+          "itemId": "claude-approvals-observe-mode"
+        },
+        {
+          "briefId": "2026-12-10-0700",
+          "itemId": "claude-managed-agents-auto-mode"
+        },
+        {
+          "briefId": "2026-12-09-1900",
+          "itemId": "managed-agents-risk-detection-claudedevs"
+        }
+      ]
+    },
+    {
+      "title": "Security is the bottleneck",
+      "line": "Security now blocks more agent rollouts than quality, and injection and unpatched flaws keep surfacing.",
+      "evidence": [
+        {
+          "briefId": "2026-12-11-1300",
+          "itemId": "langchain-agent-engineering-survey-2027"
+        },
+        {
+          "briefId": "2026-12-10-1900",
+          "itemId": "gitlab-prompt-injection"
+        },
+        {
+          "briefId": "2026-12-09-1900",
+          "itemId": "kimi-k3-1-pro-cyber-ranges-aisi-hn"
+        },
+        {
+          "briefId": "2026-12-11-0700",
+          "itemId": "orjson-unpatched-vulns"
+        }
+      ]
+    },
+    {
+      "title": "The race restarts",
+      "line": "A new frontier model and revised lab risk views mean your evals and vendor reviews need fresh dates.",
+      "evidence": [
+        {
+          "briefId": "2026-12-11-1900",
+          "itemId": "gpt-63-astra-launch"
+        },
+        {
+          "briefId": "2026-12-11-0700",
+          "itemId": "anthropic-risk-report-update"
+        },
+        {
+          "briefId": "2026-12-10-1900",
+          "itemId": "openai-astra-cryoem-openai"
+        },
+        {
+          "briefId": "2026-12-08-1300",
+          "itemId": "muse-ember-1-1-alexandr-wang"
+        }
+      ]
+    },
+    {
+      "title": "Rules reach the weights",
+      "line": "Frontier oversight bills and the open-weight fight put your model supply on the policy agenda.",
+      "evidence": [
+        {
+          "briefId": "2026-12-10-0700",
+          "itemId": "safe-ai-act-frontier-oversight-bill"
+        },
+        {
+          "briefId": "2026-12-11-1900",
+          "itemId": "garrytan-open-weights-legal"
+        },
+        {
+          "briefId": "2026-12-07-0700",
+          "itemId": "amodei-anthropic-five-guardrails"
+        },
+        {
+          "briefId": "2026-12-11-1300",
+          "itemId": "nvidia-retain-ownership-ai-cloud"
+        }
+      ]
+    }
+  ]
+}
