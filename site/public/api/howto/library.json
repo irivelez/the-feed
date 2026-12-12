@@ -1,7 +1,40 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-11T18:13:13Z",
+  "updatedAt": "2026-12-12T18:07:53Z",
   "howtos": [
+    {
+      "id": "parallel-versions-then-bot-swarm",
+      "dedupeKey": "parallel-versions-then-adversarial-bot-swarm",
+      "title": "Build five versions in parallel, then swarm bots to break the best",
+      "what": "Have agents build several versions at once, keep the strongest, then attack it with many headless bots.",
+      "kind": "steps",
+      "copy": [
+        "Spawn many agents to build 5 versions of the game in parallel.",
+        "Keep the best version.",
+        "Swarm thousands of headless bots to break the map."
+      ],
+      "whenToUse": "When a strong model can build fast and you want quality from selection plus adversarial testing.",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2131783153215766591"
+      },
+      "author": {
+        "name": "poteto",
+        "handle": "poteto"
+      },
+      "tags": [
+        "multi-agent",
+        "testing",
+        "prompting"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-12-1300",
+        "itemId": "poteto-astra-swarm-prompt"
+      },
+      "addedAt": "2026-12-12T18:07:53Z"
+    },
     {
       "id": "claude-approvals-policy-observe-mode",
       "dedupeKey": "claude-approvals-policy-file-observe-mode",

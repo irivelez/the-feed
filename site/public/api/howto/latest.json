@@ -1,40 +1,40 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-11T18:13:13Z",
-  "runId": "2026-12-11-1300",
+  "updatedAt": "2026-12-12T18:07:53Z",
+  "runId": "2026-12-12-1300",
   "howtos": [
     {
-      "id": "claude-approvals-policy-observe-mode",
-      "dedupeKey": "claude-approvals-policy-file-observe-mode",
-      "title": "Trial Claude PR approvals in observe mode first",
-      "what": "Set up Claude Approvals with a policy file, then watch its calls on real PRs before enforcing.",
+      "id": "parallel-versions-then-bot-swarm",
+      "dedupeKey": "parallel-versions-then-adversarial-bot-swarm",
+      "title": "Build five versions in parallel, then swarm bots to break the best",
+      "what": "Have agents build several versions at once, keep the strongest, then attack it with many headless bots.",
       "kind": "steps",
       "copy": [
-        "Start with a policy file that sets which PRs Claude can approve and who signs off.",
-        "Run it in observe mode to see what it would decide on real PRs.",
-        "Enforce the policy once you trust its decisions."
+        "Spawn many agents to build 5 versions of the game in parallel.",
+        "Keep the best version.",
+        "Swarm thousands of headless bots to break the map."
       ],
-      "whenToUse": "When your team on Claude Team or Enterprise wants Claude to approve some PRs without losing control.",
+      "whenToUse": "When a strong model can build fast and you want quality from selection plus adversarial testing.",
       "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2131114528100237504"
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2131783153215766591"
       },
       "author": {
-        "name": "Claude Devs",
-        "handle": "ClaudeDevs"
+        "name": "poteto",
+        "handle": "poteto"
       },
       "tags": [
-        "claude-code",
-        "code-review",
-        "governance"
+        "multi-agent",
+        "testing",
+        "prompting"
       ],
-      "quality": 4,
+      "quality": 3,
       "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-11-1300",
-        "itemId": "claude-approvals-observe-mode"
+        "briefId": "2026-12-12-1300",
+        "itemId": "poteto-astra-swarm-prompt"
       },
-      "addedAt": "2026-12-11T18:13:13Z"
+      "addedAt": "2026-12-12T18:07:53Z"
     }
   ]
 }
