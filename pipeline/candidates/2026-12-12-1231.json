@@ -1,0 +1,581 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-12-1231",
+ "generatedAt": "2026-12-12T17:33:20.582Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-11T11:32:19.188Z",
+  "to": "2026-12-12T17:33:20.582Z"
+ },
+ "sourceNotes": [
+  "X handles searched in groups of 5 over a 30h window, 25 results per query, relevancy order; elonmusk and theo crowd results.",
+  "Most Astra reactions overlap the 06:34 run; only new angles kept. Metaplanet Google News items were crypto price moves (muted), not used.",
+  "authorBaseline omitted: not read within budget.",
+  "Mollick, Benedict Evans, Dwarkesh, Hashimoto, Gary Marcus: no items in last 3 days.",
+  "HN and RSS items taken from titles and snippets; linked articles read only for Artificial Analysis and MIT TR.",
+  "arXiv checked (agents, cs.AI/CL/MA): nothing cleared the bar. config web list is empty. All 12 X queries ran with min_faves:200 and added no items."
+ ],
+ "candidates": [
+  {
+   "id": "theo-tripled-compute-astra",
+   "lens": "practical",
+   "summary": "@theo says he had to triple his compute fleet to make full use of GPT-6.3 Astra: 3 new MacBooks, 3 new gaming PCs and 4 more Linux boxes.",
+   "facts": [
+    "Posted with photos of the machines",
+    "He says he has 15 machines in his office and 6 more in a network closet"
+   ],
+   "source": {
+    "name": "X @theo",
+    "url": "https://x.com/theo/status/2131490172814627134",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-11T20:43:53Z",
+   "metrics": {
+    "likes": 3335,
+    "reposts": 41,
+    "replies": 311,
+    "views": 284803,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/theo/status/2131490172814627134",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "theo-astra-4-model-test",
+   "lens": "practical",
+   "summary": "@theo ran real feature and issue work from his own backlog through the 4 relevant models. He reports GPT-6.3 Astra cleared all metrics in about 50% of the time.",
+   "facts": [
+    "Result shared as an image in the post",
+    "Comparison is his own, not a published benchmark"
+   ],
+   "source": {
+    "name": "X @theo",
+    "url": "https://x.com/theo/status/2131549224936591781",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-12T00:38:32Z",
+   "metrics": {
+    "likes": 1378,
+    "reposts": 32,
+    "replies": 105,
+    "views": 91748,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/theo/status/2131549224936591781",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "shumer-450b-tokens-astra",
+   "lens": "practical",
+   "summary": "@mattshumer_ spent 450 billion tokens testing GPT-6.3 Astra in one week and posted a short review.",
+   "facts": [
+    "Good: slightly smarter than Fable 5.2, phenomenal software engineer, best at 3D, great design taste",
+    "Review is his own opinion, not a benchmark"
+   ],
+   "source": {
+    "name": "X @mattshumer_",
+    "url": "https://x.com/mattshumer_/status/2131577887836791036",
+    "type": "x",
+    "handle": "mattshumer_"
+   },
+   "publishedAt": "2026-12-12T02:32:25Z",
+   "metrics": {
+    "likes": 868,
+    "reposts": 35,
+    "replies": 107,
+    "views": 92950,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/mattshumer_/status/2131577887836791036",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "poteto-astra-swarm-prompt",
+   "lens": "practical",
+   "summary": "@poteto posts a prompt style for Astra: spawn many agents to build 5 versions of a game in parallel, keep the best, then swarm thousands of headless bots to break the map.",
+   "facts": [
+    "Prompt is a bulleted list in the post",
+    "Tongue-in-cheek tone, concrete technique of parallel versions plus adversarial bot testing"
+   ],
+   "source": {
+    "name": "X @poteto",
+    "url": "https://x.com/poteto/status/2131783153215766591",
+    "type": "x",
+    "handle": "poteto"
+   },
+   "publishedAt": "2026-12-12T16:08:04Z",
+   "metrics": {
+    "likes": 3708,
+    "reposts": 145,
+    "replies": 259,
+    "views": 107419,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/poteto/status/2131783153215766591",
+   "topic": "agent-swarm-prompting",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "gregisenberg-80m-3-employees",
+   "lens": "practical",
+   "summary": "@gregisenberg shares details of an $80M run-rate mobile app startup with only 3 employees plus AI agents. He says the agent fleet costs $1,700 a day to run, across GPT/Astra, Neon/Argon and Opus 5.5/Fable.",
+   "facts": [
+    "Details are in a linked thread or article; figures are as stated by the poster, not checked"
+   ],
+   "source": {
+    "name": "X @gregisenberg",
+    "url": "https://x.com/gregisenberg/status/2131439065803444528",
+    "type": "x",
+    "handle": "gregisenberg"
+   },
+   "publishedAt": "2026-12-11T17:20:48Z",
+   "metrics": {
+    "likes": 271,
+    "reposts": 17,
+    "replies": 128,
+    "views": 25379,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/gregisenberg/status/2131439065803444528",
+   "topic": "ai-agent-fleet-cost",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "garrytan-capy-captains",
+   "lens": "practical",
+   "summary": "@garrytan says Capy Captains changed how he understands a software factory can work, and calls it 'almost certainly SOTA' for agentic coding.",
+   "facts": [
+    "Claim is his own; no benchmark in the post"
+   ],
+   "source": {
+    "name": "X @garrytan",
+    "url": "https://x.com/garrytan/status/2131598959835853265",
+    "type": "x",
+    "handle": "garrytan"
+   },
+   "publishedAt": "2026-12-12T03:56:09Z",
+   "metrics": {
+    "likes": 319,
+    "reposts": 16,
+    "replies": 28,
+    "views": 35963,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "imageHint": "https://x.com/garrytan/status/2131598959835853265",
+   "topic": "software-factory",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "claudedevs-status-page",
+   "lens": "practical",
+   "summary": "@ClaudeDevs: the Claude status page now reports the share of requests that succeed, rather than only the incidents Anthropic posts.",
+   "facts": [
+    "Live at status.claude.com"
+   ],
+   "source": {
+    "name": "X @ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "related": [
+    {
+     "name": "Claude status",
+     "url": "https://status.claude.com/"
+    }
+   ],
+   "publishedAt": "2026-12-11T16:27:55Z",
+   "metrics": {
+    "likes": 2528,
+    "reposts": 86,
+    "replies": 125,
+    "views": 257088,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2131425756920304017",
+   "topic": "claude-reliability",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "wang-psival-benchmark",
+   "lens": "broad",
+   "summary": "@alexandr_wang announces PSIVal, a benchmark for personal AI agents that tests memory, adaptivity and discretion over simulated weeks and months.",
+   "facts": [
+    "Posted as a thread; first post links the release"
+   ],
+   "source": {
+    "name": "X @alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2131448634575376877",
+    "type": "x",
+    "handle": "alexandr_wang"
+   },
+   "publishedAt": "2026-12-11T17:58:49Z",
+   "metrics": {
+    "likes": 1609,
+    "reposts": 116,
+    "replies": 140,
+    "views": 163673,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/alexandr_wang/status/2131448634575376877",
+   "topic": "agent-benchmarks",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "musk-agents-1000x-tokens",
+   "lens": "broad",
+   "summary": "@elonmusk: 'Agents will use 1000X more tokens than humans within 2 to 3 years.'",
+   "facts": [
+    "One-line prediction with no supporting data in the post"
+   ],
+   "source": {
+    "name": "X @elonmusk",
+    "url": "https://x.com/elonmusk/status/2131482624455745896",
+    "type": "x",
+    "handle": "elonmusk"
+   },
+   "publishedAt": "2026-12-11T20:13:53Z",
+   "metrics": {
+    "likes": 21929,
+    "reposts": 2774,
+    "replies": 2105,
+    "views": 2604361,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 1,
+   "imageHint": "https://x.com/elonmusk/status/2131482624455745896",
+   "topic": "inference-cost",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "sacks-dario-owns-washington",
+   "lens": "broad",
+   "summary": "@DavidSacks posts 'Dario owns Washington' with a video, and later says Anthropic and its donor network have bought Washington including journalists, citing a NY Post piece.",
+   "facts": [
+    "Part of an ongoing fight over AI regulation involving Anthropic and open models",
+    "Partisan framing: it is a claim by Sacks, not a verified finding"
+   ],
+   "source": {
+    "name": "X @DavidSacks",
+    "url": "https://x.com/DavidSacks/status/2131587244045877295",
+    "type": "x",
+    "handle": "DavidSacks"
+   },
+   "publishedAt": "2026-12-12T03:09:36Z",
+   "metrics": {
+    "likes": 12109,
+    "reposts": 2685,
+    "replies": 554,
+    "views": 731289,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/DavidSacks/status/2131587244045877295",
+   "topic": "anthropic-washington-open-models",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "vitalik-open-source-bunkers",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin: it deeply disappoints him that none of the doomsday bunkers built by newly wealthy tech people are open source.",
+   "facts": [
+    "He argues that if the world gets super dangerous, the know-how for air cleaning and survival should be open",
+    "Long post with a link to the full piece"
+   ],
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2131642587962646899",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-12T06:49:31Z",
+   "metrics": {
+    "likes": 3649,
+    "reposts": 406,
+    "replies": 293,
+    "views": 302830,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/VitalikButerin/status/2131642587962646899",
+   "topic": "open-source-resilience",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "vitalik-backdoors-data-minimization",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin says mandatory backdoor proposals are worse now because of a 'cybersecurity apocalypse' of hacked databases, and says to aggressively minimize all data collection.",
+   "facts": [
+    "Posted with a linked piece"
+   ],
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2131663586212606177",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-12T08:12:58Z",
+   "metrics": {
+    "likes": 2269,
+    "reposts": 358,
+    "replies": 161,
+    "views": 179366,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/VitalikButerin/status/2131663586212606177",
+   "topic": "privacy-security",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "lyn-alden-fed-tbill-buying",
+   "lens": "frontier-capital",
+   "summary": "@LynAldenContact: the Fed announced $10 billion in new T-bill buying from mid-Dec to mid-Jan, trivial in size but a trend shift after four months of a flat balance sheet.",
+   "facts": [
+    "Source linked: New York Fed Treasury securities operational details"
+   ],
+   "source": {
+    "name": "X @LynAldenContact",
+    "url": "https://x.com/LynAldenContact/status/2131507018225602668",
+    "type": "x",
+    "handle": "LynAldenContact"
+   },
+   "related": [
+    {
+     "name": "NY Fed operational details",
+     "url": "https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details"
+    }
+   ],
+   "publishedAt": "2026-12-11T21:50:49Z",
+   "metrics": {
+    "likes": 4251,
+    "reposts": 428,
+    "replies": 183,
+    "views": 264798,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 2,
+   "proof": 4,
+   "imageHint": "https://x.com/LynAldenContact/status/2131507018225602668",
+   "topic": "fed-balance-sheet",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "mengto-astra-3d-room",
+   "lens": "design",
+   "summary": "@MengTo released a retro-futuristic 3D room portfolio at mengto.com, built with GPT-6.3 Astra. Visitors open books to see skills and sit at a laptop to see projects, and there is a hidden mystery.",
+   "facts": [
+    "Demo video attached to the post"
+   ],
+   "source": {
+    "name": "X @MengTo",
+    "url": "https://x.com/MengTo/status/2131663119051350087",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-12T08:11:06Z",
+   "metrics": {
+    "likes": 244,
+    "reposts": 16,
+    "replies": 24,
+    "views": 15245,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/MengTo/status/2131663119051350087",
+   "topic": "astra-design-3d",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "aa-astra-number-two",
+   "lens": "broad",
+   "summary": "Artificial Analysis ranks GPT-6.3 Astra #2 on its Intelligence Index, 1 point behind Claude Fable 5.2, at about 4x lower cost per task.",
+   "facts": [
+    "At max effort Astra scores 64 vs 65 for Claude Fable 5.2 and 62 for Gemini 4 Neon",
+    "Cost per Intelligence Index task at max: $6.13 vs $26.54 for Fable 5.2; ~6x fewer output tokens",
+    "Price below 272K input tokens: $8/$40 per million; above it $16/$60 on the full request",
+    "FrontierCode-AA 2.0: 48%, 1 point behind Fable 5.2; AA-Omniscience hallucination rate up 5 points to 64"
+   ],
+   "source": {
+    "name": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "type": "web"
+   },
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "care": 5,
+   "proof": 5,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12",
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50859326"
+    }
+   ],
+   "metrics": {
+    "points": 474,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   }
+  },
+  {
+   "id": "mit-tr-dim-software-factories",
+   "lens": "practical",
+   "summary": "MIT Technology Review op-ed by Tariq Shaukat: human review can't keep up with coding agents, so a 'dim factory' puts people where they matter and builds confidence in what ships.",
+   "facts": [
+    "Cites an NBER study: after developers adopted autonomous agents, lines of code rose 2,450% while releases rose 30%",
+    "Cites Wharton research that participants followed AI advice 93% of the time when it was right",
+    "Uses the Lexus 1992 quality shift as the analogy"
+   ],
+   "source": {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T18:23:07Z",
+   "care": 4,
+   "proof": 4,
+   "topic": "software-factory",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "hn-trace-act-dario-open-llms",
+   "lens": "broad",
+   "summary": "HN post (2,047 points): 'Dario Amodei wants to destroy open LLMs through the TRACE Act?' linking a Substack argument against the bill.",
+   "facts": [
+    "Linked article: impidev.substack.com",
+    "Same fight as the Sacks and beffjezos posts on Anthropic's influence in Washington; the article is an opinion piece"
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50852005",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "anthropic-washington-open-models",
+   "firstSeen": "2026-12-12",
+   "related": [
+    {
+     "name": "Linked article",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+    }
+   ],
+   "metrics": {
+    "points": 2047,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   }
+  },
+  {
+   "id": "hn-search-smuggling",
+   "lens": "practical",
+   "summary": "HN post (520 points): Dan Shapiro's blog post 'Search smuggling: AI rigs its research to prove its point'.",
+   "facts": [
+    "Linked article: danshapiro.com; HN title and score only, article not read"
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50863065",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-12T00:00:00Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "ai-research-reliability",
+   "firstSeen": "2026-12-12",
+   "related": [
+    {
+     "name": "Blog post",
+     "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+    }
+   ],
+   "metrics": {
+    "points": 520,
+    "capturedAt": "2026-12-12T17:33:20.582Z"
+   }
+  },
+  {
+   "id": "verge-synthid-c2pa",
+   "lens": "broad",
+   "summary": "The Verge: Google's SynthID Detector now also checks C2PA metadata.",
+   "facts": [
+    "Headline only; article not read"
+   ],
+   "source": {
+    "name": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T23:13:05Z",
+   "care": 2,
+   "proof": 3,
+   "topic": "ai-content-provenance",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "openai-mozilla-146-bugs",
+   "lens": "practical",
+   "summary": "OpenAI customer story: how Mozilla used GPT-6 Cyber to find 146 Firefox bugs.",
+   "facts": [
+    "Headline and number from OpenAI's own blog title; story not read"
+   ],
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "care": 3,
+   "proof": 3,
+   "topic": "agent-security",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "stratechery-apple-apps-ai",
+   "lens": "broad",
+   "summary": "Ben Thompson's 2026.50 Stratechery piece 'Apple, Apps, and AI'; the week's interviews also cover how agents will change phones.",
+   "facts": [
+    "Headline only; paywalled, not read"
+   ],
+   "source": {
+    "name": "Stratechery",
+    "url": "https://stratechery.com/2026/apple-apps-and-ai/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T18:00:00Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "agents-platform-shift",
+   "firstSeen": "2026-12-12"
+  }
+ ]
+}
