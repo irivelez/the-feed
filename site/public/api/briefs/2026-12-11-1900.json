@@ -1,0 +1,241 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-11-1900",
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-12T00:12:38Z",
+  "edition": "Evening",
+  "top3": [
+    {
+      "itemId": "gpt-63-astra-launch",
+      "headline": "OpenAI launches GPT-6.3 Astra and claims the frontier in coding",
+      "whyItMatters": "Early builder reactions split, so test it on your own workloads before switching defaults."
+    },
+    {
+      "itemId": "garrytan-open-weights-legal",
+      "headline": "Garry Tan rallies builders to keep open-weight models legal",
+      "whyItMatters": "Claims of bills against open weights are unverified, but know which systems depend on them."
+    },
+    {
+      "itemId": "claude-status-page-requests",
+      "headline": "Claude's status page now measures request success, not posted incidents",
+      "whyItMatters": "Ask every AI vendor for request-level reliability data, not incident lists."
+    }
+  ],
+  "items": [
+    {
+      "id": "lyn-alden-fed-tbill",
+      "title": "Lyn Alden sees a quiet turn in the Fed's balance sheet",
+      "takeaway": "The Fed plans $10 billion in T-bill buying from mid-December to mid-January; Alden calls it trivial but a trend shift after four flat months.",
+      "soWhat": "Small liquidity shifts move funding conditions slowly, so watch whether purchases keep growing.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-11T21:50:49Z",
+      "source": {
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2131507018225602668"
+      },
+      "image": {
+        "src": "/img/lyn-alden-fed-tbill.jpg",
+        "alt": "@LynAldenContact on X: Lyn Alden sees a quiet turn in the Fed's balance sheet"
+      },
+      "heat": {
+        "score": 20,
+        "level": "none",
+        "metric": "61k views"
+      }
+    },
+    {
+      "id": "musk-agents-1000x-tokens",
+      "title": "Musk predicts agents will use 1000x more tokens than humans",
+      "takeaway": "Elon Musk posted that agents will use 1000X more tokens than humans within 2 to 3 years, with no data attached.",
+      "soWhat": "Treat it as opinion, but model your AI bill if agent usage multiplies.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-11T20:13:53Z",
+      "source": {
+        "name": "@elonmusk on X",
+        "url": "https://x.com/elonmusk/status/2131482624455745896"
+      },
+      "image": {
+        "src": "/img/musk-agents-1000x-tokens.jpg",
+        "alt": "Image from @elonmusk on X"
+      },
+      "heat": {
+        "score": 34,
+        "level": "none",
+        "metric": "1.1M views"
+      }
+    },
+    {
+      "id": "gpt-63-astra-launch",
+      "title": "OpenAI ships GPT-6.3 Astra, claiming the lead in coding and design",
+      "takeaway": "OpenAI says GPT-6.3 Astra builds end to end and is rolling out today, with 3x more usage on Plus, Pro and Business.",
+      "soWhat": "Rerun your own coding and design evals this week before switching default models.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 9,
+      "publishedAt": "2026-12-11T19:11:38Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2131466959531442389"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Introducing GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50857431"
+        }
+      ],
+      "image": {
+        "src": "/img/gpt-63-astra-launch.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 75,
+        "level": "hot",
+        "metric": "6.6M views",
+        "voices": 4
+      }
+    },
+    {
+      "id": "claude-status-page-requests",
+      "title": "Claude's status page now tracks successful requests, not incidents",
+      "takeaway": "The Claude status page now reports the share of requests that succeed instead of posted incidents.",
+      "soWhat": "Put request success rates in vendor SLAs, since they show what users actually feel.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-11T16:27:55Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2131425756920304017"
+      },
+      "image": {
+        "src": "/img/claude-status-page-requests.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "175k views"
+      }
+    },
+    {
+      "id": "garrytan-open-weights-legal",
+      "title": "Garry Tan pushes to keep open-weight models legal",
+      "takeaway": "Garry Tan posted 'Keep open weight models legal' as an HN thread discussed an unverified claim of House bills targeting open weights.",
+      "soWhat": "If your stack relies on open weights, map a fallback in case US rules tighten.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-11T05:50:01Z",
+      "source": {
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2131265227027312837"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50842509"
+        }
+      ],
+      "image": {
+        "src": "/img/garrytan-open-weights-legal.jpg",
+        "alt": "Profile image of @garrytan"
+      },
+      "heat": {
+        "score": 38,
+        "level": "none",
+        "metric": "161k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "unslop-skill-gregisenberg",
+      "title": "Greg Isenberg shares Unslop, a free skill against generic AI design",
+      "takeaway": "Unslop installs with one command from GitHub for Claude Code, Antigravity or Codex to make AI-built apps look less AI-made.",
+      "soWhat": "Generic AI look is a known problem, so give agents design guidance they can follow.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-10T17:44:58Z",
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2131082761897119926"
+      },
+      "image": {
+        "src": "/img/unslop-skill-gregisenberg.jpg",
+        "alt": "Image from @gregisenberg on X"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "87k views"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@theo",
+      "quote": "by far, the best model I have ever used",
+      "url": "https://x.com/theo/status/2131468497335316838"
+    },
+    {
+      "handle": "@ThePrimeagen",
+      "quote": "Astra sucks",
+      "url": "https://x.com/ThePrimeagen/status/2131480522866241877"
+    },
+    {
+      "handle": "@elonmusk",
+      "quote": "Agents will use 1000X more tokens than humans within 2 to 3 years",
+      "url": "https://x.com/elonmusk/status/2131482624455745896"
+    },
+    {
+      "handle": "@garrytan",
+      "quote": "Keep open weight models legal",
+      "url": "https://x.com/garrytan/status/2131265227027312837"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "handle": "@OpenAI",
+      "text": "GPT-6.3 Astra builds things end to end, even its launch video; OpenAI says it sets the frontier in coding and design.",
+      "metric": "50.4k likes",
+      "note": "The day's biggest launch; leaders will be asked whether to switch models."
+    },
+    {
+      "url": "https://x.com/theo/status/2131468497335316838",
+      "handle": "@theo",
+      "text": "GPT-6.3 Astra is 'by far, the best model I have ever used', now his default for almost everything.",
+      "metric": "11.1k likes",
+      "note": "A widely followed builder says OpenAI went from third place back to first."
+    },
+    {
+      "url": "https://x.com/elonmusk/status/2131482624455745896",
+      "handle": "@elonmusk",
+      "text": "Agents will use 1000X more tokens than humans within 2 to 3 years",
+      "metric": "9k likes",
+      "note": "A bold compute-demand forecast from a lab owner, with no data attached."
+    },
+    {
+      "url": "https://x.com/sundarpichai/status/2131077945620086944",
+      "handle": "@sundarpichai",
+      "text": "Google introduces Gemini Transcribe 1 and Transcribe Live 1, speech-to-text models for voice agents and long audio.",
+      "metric": "7.6k likes",
+      "note": "Voice agents depend on transcription; Google claims the top streaming rank on Voice Arena."
+    },
+    {
+      "url": "https://x.com/claudeai/status/2131062331207569431",
+      "handle": "@claudeai",
+      "text": "Claude now has a changelog across the Claude apps, Claude Code and the Claude Platform, filterable and on RSS.",
+      "metric": "7.2k likes",
+      "note": "One feed to track fast Claude changes saves teams guesswork."
+    }
+  ]
+}
