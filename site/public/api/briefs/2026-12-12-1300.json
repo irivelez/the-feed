@@ -1,0 +1,288 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-12-1300",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-12T18:07:27Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "mit-tr-dim-software-factories",
+      "headline": "Coding agents outpace human review, so build a 'dim factory'",
+      "whyItMatters": "Code volume no longer means shipped value, so put people where review matters most."
+    },
+    {
+      "itemId": "openai-mozilla-146-bugs",
+      "headline": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "whyItMatters": "AI bug hunting is reaching production code, so ask security teams to pilot it."
+    },
+    {
+      "itemId": "theo-astra-4-model-test",
+      "headline": "One developer's backlog test puts Astra ahead in half the time",
+      "whyItMatters": "Test models on your own backlog before switching, since one person's results may not transfer."
+    }
+  ],
+  "items": [
+    {
+      "id": "vitalik-backdoors-data-minimization",
+      "title": "Vitalik Buterin says hacked databases make mandated backdoors worse",
+      "takeaway": "He calls for aggressive minimization of all data collection.",
+      "soWhat": "Every stored record is now a liability, so review what data you keep and why.",
+      "lens": "frontier-capital",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-12T08:12:58Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2131663586212606177"
+      },
+      "image": {
+        "src": "/img/vitalik-backdoors-data-minimization.jpg",
+        "alt": "Profile image of @VitalikButerin"
+      },
+      "heat": {
+        "score": 24,
+        "level": "none",
+        "metric": "179k views"
+      }
+    },
+    {
+      "id": "vitalik-open-source-bunkers",
+      "title": "Vitalik Buterin wants survival know-how open, not private bunkers",
+      "takeaway": "He is disappointed that no tech bunker is open source; resilience know-how should be shared.",
+      "soWhat": "Resilience built in private helps few, so consider which safety knowledge you could share.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-12T06:49:31Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2131642587962646899"
+      },
+      "image": {
+        "src": "/img/vitalik-open-source-bunkers.jpg",
+        "alt": "Image from @VitalikButerin on X"
+      },
+      "heat": {
+        "score": 27,
+        "level": "none",
+        "metric": "303k views"
+      }
+    },
+    {
+      "id": "poteto-astra-swarm-prompt",
+      "title": "poteto shares a prompt to build five versions, then attack them",
+      "takeaway": "Spawn agents to build 5 versions in parallel, keep the best, then swarm bots to break it.",
+      "soWhat": "Parallel drafts plus adversarial testing is a cheap way to raise quality of agent output.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-12T16:08:04Z",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2131783153215766591"
+      },
+      "image": {
+        "src": "/img/poteto-astra-swarm-prompt.jpg",
+        "alt": "Profile image of @poteto"
+      },
+      "heat": {
+        "score": 26,
+        "level": "none",
+        "metric": "107k views"
+      }
+    },
+    {
+      "id": "shumer-450b-tokens-astra",
+      "title": "Matt Shumer spent 450 billion tokens testing Astra in a week",
+      "takeaway": "His view: slightly smarter than Fable 5.2, strong at software, 3D and design.",
+      "soWhat": "Heavy users rate Astra close to Fable, so a two-model strategy is worth testing.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-12T02:32:25Z",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2131577887836791036"
+      },
+      "image": {
+        "src": "/img/shumer-450b-tokens-astra.jpg",
+        "alt": "Image from @mattshumer_ on X"
+      },
+      "heat": {
+        "score": 36,
+        "level": "none",
+        "metric": "93k views",
+        "voices": 3
+      }
+    },
+    {
+      "id": "theo-astra-4-model-test",
+      "title": "Theo's backlog test puts Astra ahead in about half the time",
+      "takeaway": "He ran real features and issues through 4 models; his own comparison, not a benchmark.",
+      "soWhat": "Run your own backlog through candidate models before you change defaults.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-12T00:38:32Z",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2131549224936591781"
+      },
+      "image": {
+        "src": "/img/theo-astra-4-model-test.jpg",
+        "alt": "Image from @theo on X"
+      },
+      "heat": {
+        "score": 39,
+        "level": "none",
+        "metric": "92k views",
+        "voices": 3
+      }
+    },
+    {
+      "id": "verge-synthid-c2pa",
+      "title": "Google's SynthID Detector now also checks C2PA metadata",
+      "takeaway": "One tool now reads both Google's watermark and the industry provenance standard.",
+      "soWhat": "Provenance checks are consolidating, so ask comms which standard your content should carry.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-11T23:13:05Z",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+      },
+      "image": {
+        "src": "/img/verge-synthid-c2pa.jpg",
+        "alt": "Image from The Verge"
+      }
+    },
+    {
+      "id": "mit-tr-dim-software-factories",
+      "title": "Human review can't keep up with coding agents, says MIT TR op-ed",
+      "takeaway": "Cited NBER study: after agent adoption, lines of code rose 2,450% but releases only 30%.",
+      "soWhat": "Measure releases and quality, not code volume, when you judge agent rollouts.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 8,
+      "publishedAt": "2026-12-11T18:23:07Z",
+      "source": {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+      },
+      "image": {
+        "src": "/img/mit-tr-dim-software-factories.jpg",
+        "alt": "Image from MIT Technology Review"
+      }
+    },
+    {
+      "id": "stratechery-apple-apps-ai",
+      "title": "Ben Thompson examines what AI agents mean for Apple and apps",
+      "takeaway": "Stratechery's week covers Apple, apps and how agents will change phones.",
+      "soWhat": "If agents bypass apps, your mobile channel strategy may need a rethink.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-11T18:00:00Z",
+      "source": {
+        "name": "Stratechery",
+        "url": "https://stratechery.com/2026/apple-apps-and-ai/"
+      },
+      "image": {
+        "src": "/img/stratechery-apple-apps-ai.jpg",
+        "alt": "Image from Stratechery"
+      }
+    },
+    {
+      "id": "openai-mozilla-146-bugs",
+      "title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "takeaway": "OpenAI customer story on Mozilla's security work with GPT-6 Cyber.",
+      "soWhat": "AI-assisted bug hunting now works on major codebases, so pilot it on yours.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+      },
+      "image": {
+        "src": "/img/openai-mozilla-146-bugs.jpg",
+        "alt": "Image from OpenAI Blog"
+      }
+    },
+    {
+      "id": "trace-act-open-llms-fight",
+      "title": "Fight over Anthropic and the TRACE Act heats up",
+      "takeaway": "An opinion piece claims Anthropic's CEO backs the TRACE Act to curb open LLMs; 2,047 HN points. David Sacks escalates on X.",
+      "soWhat": "Open-model rules are in play, so map which of your tools depend on open weights.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50852005"
+      },
+      "related": [
+        {
+          "name": "Substack: the TRACE Act argument",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+        }
+      ],
+      "image": {
+        "src": "/img/trace-act-open-llms-fight.jpg",
+        "alt": "Image from impidev.substack.com"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@elonmusk",
+      "quote": "Agents will use 1000X more tokens than humans within 2 to 3 years.",
+      "url": "https://x.com/elonmusk/status/2131482624455745896"
+    },
+    {
+      "handle": "@DavidSacks",
+      "quote": "Dario owns Washington",
+      "url": "https://x.com/DavidSacks/status/2131587244045877295"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/elonmusk/status/2131482624455745896",
+      "handle": "@elonmusk",
+      "text": "Agents will use 1000X more tokens than humans within 2 to 3 years.",
+      "metric": "22k likes",
+      "note": "A bold token-demand forecast, with no data behind it."
+    },
+    {
+      "url": "https://x.com/DavidSacks/status/2131587244045877295",
+      "handle": "@DavidSacks",
+      "text": "'Dario owns Washington', later saying Anthropic and its donors bought Washington.",
+      "metric": "12k likes",
+      "note": "A charged claim in the open-model regulation fight, not a verified finding."
+    },
+    {
+      "url": "https://x.com/LynAldenContact/status/2131507018225602668",
+      "handle": "@LynAldenContact",
+      "text": "Fed to buy $10B in T-bills mid-Dec to mid-Jan: trivial size, but a trend shift.",
+      "metric": "4.3k likes",
+      "note": "A respected macro voice flags an early turn in liquidity."
+    },
+    {
+      "url": "https://x.com/poteto/status/2131783153215766591",
+      "handle": "@poteto",
+      "text": "Prompt: spawn agents to build 5 versions in parallel, keep the best, swarm bots to break it.",
+      "metric": "3.7k likes",
+      "note": "A copyable pattern for parallel agent work and adversarial testing."
+    },
+    {
+      "url": "https://x.com/VitalikButerin/status/2131642587962646899",
+      "handle": "@VitalikButerin",
+      "text": "Disappointed that none of the tech elite's doomsday bunkers are open source.",
+      "metric": "3.6k likes",
+      "note": "Reframes resilience as a public good rather than a private hedge."
+    }
+  ]
+}
