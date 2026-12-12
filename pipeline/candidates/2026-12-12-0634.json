@@ -1,0 +1,460 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-12-0634",
+ "generatedAt": "2026-12-12T11:34:10.286Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-10T23:33:22.754Z",
+  "to": "2026-12-12T11:34:10.286Z"
+ },
+ "sourceNotes": [
+  "X handles searched in groups of 6 over a 36h window, 25 results per query, relevancy order; heavy posters (elonmusk) can crowd out others.",
+  "All 12 X queries ran with min_faves:200; most returned low-engagement or promo posts, none used.",
+  "authorBaseline omitted: not read within budget.",
+  "Stratechery RSS returned HTTP 403.",
+  "Gary Marcus, Mollick, Hashimoto, Benedict Evans, Dwarkesh: no items in last 3 days.",
+  "Lenny, Verge, MIT TR, Simon Willison, Atlantic feeds read; only some items used. Metaplanet Google News items were crypto price moves (muted topic), not used.",
+  "arXiv not checked this run. config web list is empty.",
+  "HN items taken from title and score only; linked articles were not read."
+ ],
+ "candidates": [
+  {
+   "id": "gpt-63-astra-launch",
+   "lens": "practical",
+   "summary": "@OpenAI on X: GPT-6.3 Astra can build things end to end that no model could before, including its own launch video. OpenAI says it sets the frontier across coding, visual design and professional work.",
+   "source": {
+    "name": "X @OpenAI",
+    "url": "https://x.com/OpenAI/status/2131466959531442389",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "related": [
+    {
+     "name": "OpenAI Blog: Introducing GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    }
+   ],
+   "publishedAt": "2026-12-11T19:11:38Z",
+   "metrics": {
+    "likes": 78371,
+    "reposts": 7701,
+    "replies": 3012,
+    "views": 13194232,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 5,
+   "proof": 5,
+   "imageHint": "https://x.com/OpenAI/status/2131466959531442389",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "altman-astra-launch",
+   "lens": "broad",
+   "summary": "@sama: GPT-6.3 Astra is here. 'Please forgive us for the last model.' Says it made its own launch video.",
+   "source": {
+    "name": "X @sama",
+    "url": "https://x.com/sama/status/2131470192236515461",
+    "type": "x",
+    "handle": "sama"
+   },
+   "publishedAt": "2026-12-11T19:24:29Z",
+   "metrics": {
+    "likes": 50961,
+    "reposts": 2694,
+    "replies": 2319,
+    "views": 3169171,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/sama/status/2131470192236515461",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "theo-astra-best-model",
+   "lens": "practical",
+   "summary": "@theo, developer and creator, calls GPT-6.3 Astra 'by far, the best model I have ever used'. Later posts claim it is strong at design, 3D, architecture and game dev, and that he stopped choosing Fable for dev work.",
+   "facts": [
+    "Follow-up post (https://x.com/theo/status/2131469859150270801) lists coherence, design, 3d, architecture, game dev, orchestration as strengths. Anecdotal, not a benchmark."
+   ],
+   "source": {
+    "name": "X @theo",
+    "url": "https://x.com/theo/status/2131468497335316838",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-11T19:17:45Z",
+   "metrics": {
+    "likes": 14738,
+    "reposts": 500,
+    "replies": 692,
+    "views": 1423417,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/theo/status/2131468497335316838",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "astra-vs-fable-cost",
+   "lens": "practical",
+   "summary": "Artificial Analysis, via HN (423 points): GPT-6.3 Astra is 1 point behind Claude Fable 5.2 on its intelligence index at about 4x lower cost per task (title as posted on HN).",
+   "facts": [
+    "HN thread: https://news.ycombinator.com/item?id=50859326",
+    "Details of the index and cost method are in the linked article; not read in this run."
+   ],
+   "source": {
+    "name": "Artificial Analysis (via HN)",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-11T21:12:51Z",
+   "metrics": {
+    "points": 423,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "gpt-63-astra-openai-post",
+   "lens": "practical",
+   "summary": "OpenAI blog post 'Introducing GPT-6.3 Astra', Dec 11. HN thread has 1491 points. The Verge reports it now natively understands video and audio.",
+   "facts": [
+    "HN thread: https://news.ycombinator.com/item?id=50857431"
+   ],
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "type": "rss"
+   },
+   "related": [
+    {
+     "name": "The Verge: GPT-6.3 Astra understands video and audio",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "name": "Simon Willison: GPT-6.3 Astra",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
+    {
+     "name": "Lenny: I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.",
+     "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+    }
+   ],
+   "publishedAt": "2026-12-11T19:00:00Z",
+   "metrics": {
+    "points": 1491,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 5,
+   "proof": 5,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "agents-10x-tokens-openrouter",
+   "lens": "broad",
+   "summary": "@a16z chart of the week: agents passed humans as AI's biggest users in February and now burn close to 10x more tokens. Weekly tokens on OpenRouter: agents 203T, humans 24T, mixed 23T.",
+   "source": {
+    "name": "X @a16z",
+    "url": "https://x.com/a16z/status/2131457241001902146",
+    "type": "x",
+    "handle": "a16z"
+   },
+   "related": [
+    {
+     "name": "X @elonmusk: 'Agents will use 1000X more tokens than humans within 2 to 3 years'",
+     "url": "https://x.com/elonmusk/status/2131482624455745896"
+    }
+   ],
+   "publishedAt": "2026-12-11T18:33:01Z",
+   "metrics": {
+    "likes": 1494,
+    "reposts": 295,
+    "replies": 181,
+    "views": 1490312,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "imageHint": "https://x.com/a16z/status/2131457241001902146",
+   "topic": "agent-token-usage",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "anthropic-risk-report-update",
+   "lens": "broad",
+   "summary": "@AnthropicAI published two updates to its August 2026 Risk Report. It says its latest internal models changed its assessment of two risks: automated AI research and misalignment.",
+   "source": {
+    "name": "X @AnthropicAI",
+    "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+    "type": "x",
+    "handle": "AnthropicAI"
+   },
+   "publishedAt": "2026-12-11T00:35:17Z",
+   "metrics": {
+    "likes": 4815,
+    "reposts": 565,
+    "replies": 647,
+    "views": 2167323,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 3,
+   "proof": 5,
+   "imageHint": "https://x.com/AnthropicAI/status/2131186019987063040",
+   "topic": "anthropic-risk-report",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "open-weights-policy-fight",
+   "lens": "broad",
+   "summary": "Open-weight models are a live policy fight. HN threads: 'Dario Amodei wants to destroy open LLMs through the TRACE Act?' (2000 points) and 'US govt and frontier AI labs plotting to kill off open-weight AI models?' (950 points). @DavidSacks posted 'Dario owns Washington.' @garrytan posted 'Keep open weight models legal'.",
+   "facts": [
+    "HN titles are question-framed claims from the linked authors; the underlying bill text was not read in this run."
+   ],
+   "source": {
+    "name": "HN: TRACE Act thread",
+    "url": "https://news.ycombinator.com/item?id=50852005",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "Substack post behind the HN thread",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants-to-destroy-open-llms"
+    },
+    {
+     "name": "X @DavidSacks",
+     "url": "https://x.com/DavidSacks/status/2131587244045877295"
+    },
+    {
+     "name": "X @garrytan",
+     "url": "https://x.com/garrytan/status/2131265227027312837"
+    }
+   ],
+   "publishedAt": "2026-12-11T12:28:05Z",
+   "metrics": {
+    "points": 2000,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "open-weights-policy",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "scale-psival-agent-benchmark",
+   "lens": "practical",
+   "summary": "@alexandr_wang: sharing PSIVal, a new benchmark for personal AI agents. It tests memory, adaptivity and discretion over simulated weeks and months.",
+   "source": {
+    "name": "X @alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2131448634575376877",
+    "type": "x",
+    "handle": "alexandr_wang"
+   },
+   "publishedAt": "2026-12-11T17:58:49Z",
+   "metrics": {
+    "likes": 1498,
+    "reposts": 105,
+    "replies": 126,
+    "views": 148232,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/alexandr_wang/status/2131448634575376877",
+   "topic": "agent-benchmarks",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "claude-status-page-success-rate",
+   "lens": "practical",
+   "summary": "@ClaudeDevs: the Claude status page now reports the share of requests that succeed, rather than the incidents Anthropic posts.",
+   "source": {
+    "name": "X @ClaudeDevs",
+    "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-11T16:27:55Z",
+   "metrics": {
+    "likes": 2363,
+    "reposts": 81,
+    "replies": 117,
+    "views": 234101,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "imageHint": "https://x.com/ClaudeDevs/status/2131425756920304017",
+   "topic": "claude-reliability",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "gitlab-prompt-injection-all-instances",
+   "lens": "practical",
+   "summary": "HN (777 points): blog post 'GitLab pushes a prompt injection to every instance'.",
+   "facts": [
+    "Only the title and HN score were read in this run; details are in the linked post."
+   ],
+   "source": {
+    "name": "dera.page blog (via HN)",
+    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+    "type": "hn"
+   },
+   "related": [
+    {
+     "name": "HN thread",
+     "url": "https://news.ycombinator.com/item?id=50843712"
+    }
+   ],
+   "publishedAt": "2026-12-10T20:13:06Z",
+   "metrics": {
+    "points": 777,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 4,
+   "proof": 2,
+   "topic": "agent-security",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "software-factories-poteto-talk",
+   "lens": "practical",
+   "summary": "@mattyp posted a long discussion with @poteto on software factories. Chapters: future of engineering, taste, what is a software factory, verification at scale, the poteto pyramid v2, DevEx, 'Ship at 85%'.",
+   "facts": [
+    "Same week, MIT Technology Review ran 'Why dim software factories are the way forward'."
+   ],
+   "source": {
+    "name": "X @mattyp",
+    "url": "https://x.com/mattyp/status/2131403649116979420",
+    "type": "x",
+    "handle": "mattyp"
+   },
+   "related": [
+    {
+     "name": "MIT Tech Review: Why dim software factories are the way forward",
+     "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
+    }
+   ],
+   "publishedAt": "2026-12-11T15:00:04Z",
+   "metrics": {
+    "likes": 3581,
+    "reposts": 305,
+    "replies": 93,
+    "views": 216086,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/mattyp/status/2131403649116979420",
+   "topic": "software-factories",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "mengto-gemini-floorplan-3d",
+   "lens": "design",
+   "summary": "@MengTo: Gemini Neon turned a floor plan into a 3D landing page. It starts as an ink floor plan, folds up into a 3D Kyoto tea-loft and shifts between room sections.",
+   "source": {
+    "name": "X @MengTo",
+    "url": "https://x.com/MengTo/status/2131281987843608832",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-11T06:56:37Z",
+   "metrics": {
+    "likes": 556,
+    "reposts": 50,
+    "replies": 41,
+    "views": 33898,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/MengTo/status/2131281987843608832",
+   "topic": "ai-3d-landing-pages",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "mengto-astra-3d-room",
+   "lens": "design",
+   "summary": "@MengTo released a retro-futuristic 3D room built with GPT-6.3 Astra: open the books to explore skills and game cartridges.",
+   "source": {
+    "name": "X @MengTo",
+    "url": "https://x.com/MengTo/status/2131663119051350087",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-12T08:11:06Z",
+   "metrics": {
+    "likes": 135,
+    "reposts": 6,
+    "replies": 19,
+    "views": 8328,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 2,
+   "proof": 3,
+   "imageHint": "https://x.com/MengTo/status/2131663119051350087",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "alden-fed-tbill-buying",
+   "lens": "frontier-capital",
+   "summary": "@LynAldenContact: the Fed announced $10 billion in new T-bill buying from mid-December to mid-January. She says the amount is trivial but marks a gradual trend shift after four months of a flat balance sheet.",
+   "source": {
+    "name": "X @LynAldenContact",
+    "url": "https://x.com/LynAldenContact/status/2131507018225602668",
+    "type": "x",
+    "handle": "LynAldenContact"
+   },
+   "publishedAt": "2026-12-11T21:50:49Z",
+   "metrics": {
+    "likes": 3653,
+    "reposts": 363,
+    "replies": 157,
+    "views": 209369,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 2,
+   "proof": 3,
+   "imageHint": "https://x.com/LynAldenContact/status/2131507018225602668",
+   "topic": "fed-balance-sheet",
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "id": "vitalik-open-source-bunkers",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin: says it deeply disappoints him that none of the doomsday bunkers newly wealthy tech people are building are open source.",
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2131642587962646899",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-12T06:49:31Z",
+   "metrics": {
+    "likes": 2228,
+    "reposts": 254,
+    "replies": 213,
+    "views": 169907,
+    "capturedAt": "2026-12-12T11:34:10.286Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "imageHint": "https://x.com/VitalikButerin/status/2131642587962646899",
+   "topic": "open-source-resilience",
+   "firstSeen": "2026-12-12"
+  }
+ ]
+}
