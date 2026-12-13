@@ -1,0 +1,435 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-13-0635",
+ "generatedAt": "2026-12-13T11:36:03.452Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-12T05:35:19.402Z",
+  "to": "2026-12-13T11:36:03.452Z"
+ },
+ "sourceNotes": [
+  "X lanes searched in groups of 5 handles, 30h window, 25 results per query, relevancy order, replies not captured; elonmusk crowds bigPicture with non-AI posts.",
+  "authorBaseline omitted: not read within budget.",
+  "Query 'built and shipped with AI' returned an X invalid-parameter error; other 11 queries ran, results mostly spam or low-signal.",
+  "RSS: Stratechery HTTP 403; Gary Marcus, Mitchell Hashimoto, One Useful Thing, Benedict Evans, Dwarkesh Patel had nothing in 3 days. RSS and web items are title-level reads only.",
+  "arXiv not checked this run. config web list is empty. HN via Algolia, >200 points, 2 days.",
+  "design lane (MengTo): no posts in window.",
+  "Many top posts are GPT-6.3 Astra reactions; same topic slug used."
+ ],
+ "candidates": [
+  {
+   "id": "sama-astra-capabilities",
+   "lens": "broad",
+   "summary": "@sama posted: \"6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad\"",
+   "source": {
+    "name": "X @sama",
+    "url": "https://x.com/sama/status/2131870791688175710",
+    "type": "x",
+    "handle": "sama"
+   },
+   "publishedAt": "2026-12-12T21:56:19Z",
+   "metrics": {
+    "likes": 21070,
+    "reposts": 894,
+    "replies": 1549,
+    "views": 1001561,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/sama/status/2131870791688175710",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "openai-introducing-gpt-63-astra",
+   "lens": "broad",
+   "summary": "OpenAI published \"Introducing GPT-6.3 Astra\". Hacker News post reached 1729 points.",
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "type": "blog"
+   },
+   "publishedAt": "2026-12-11T19:00:00Z",
+   "care": 5,
+   "proof": 4,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13",
+   "facts": [
+    "The Verge reports OpenAI says GPT-6.3 Astra now natively understands video and audio."
+   ],
+   "related": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50857431"
+    }
+   ],
+   "metrics": {
+    "points": 1729,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   }
+  },
+  {
+   "id": "aa-astra-near-fable-lower-cost",
+   "lens": "broad",
+   "summary": "Artificial Analysis article titled \"GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task\". Hacker News post at 510 points.",
+   "source": {
+    "name": "Artificial Analysis via HN",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+    "type": "web"
+   },
+   "publishedAt": "2026-12-12T00:00:00Z",
+   "care": 4,
+   "proof": 4,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13",
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50859326"
+    }
+   ],
+   "metrics": {
+    "points": 510,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   }
+  },
+  {
+   "id": "poteto-astra-swarm-prompt",
+   "lens": "practical",
+   "summary": "@poteto posted: \"rageprompt like a super overlord • spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others • mass swarm 10,000 headless bots to grief the map until they clip through walls, dupe loot, or crash the server. save\"",
+   "source": {
+    "name": "X @poteto",
+    "url": "https://x.com/poteto/status/2131783153215766591",
+    "type": "x",
+    "handle": "poteto"
+   },
+   "publishedAt": "2026-12-12T16:08:04Z",
+   "metrics": {
+    "likes": 11242,
+    "reposts": 501,
+    "replies": 548,
+    "views": 506585,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/poteto/status/2131783153215766591",
+   "topic": "astra-multi-agent-workflows",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "simonw-astra-release-cadence",
+   "lens": "practical",
+   "summary": "@simonw posted: \"It seems notable to me that Astra 6.2 came out on November 17th and Astra 6.3 on December 11th - that's three and a half weeks between releases 6.3 feels like a HUGE upgrade on 6.2 - any credible commentary out there on how OpenAI may have pulled that off in less than a month?\" He notes Astra 6.2 came out on November 17th and 6.3 on December 11th.",
+   "source": {
+    "name": "X @simonw",
+    "url": "https://x.com/simonw/status/2131886021113713028",
+    "type": "x",
+    "handle": "simonw"
+   },
+   "publishedAt": "2026-12-12T22:56:50Z",
+   "metrics": {
+    "likes": 1576,
+    "reposts": 26,
+    "replies": 245,
+    "views": 122650,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/simonw/status/2131886021113713028",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "primeagen-astra-asks-questions",
+   "lens": "practical",
+   "summary": "@ThePrimeagen posted: \"My first real piece of feedback about Astra 6.3 is that it's very willing to stop executing to ask a question I really dislike setting up a plan, tell it to go, and then just have it stop mid way through \"Are you sure pushing to master won't update prod?\" First model ever to\"",
+   "source": {
+    "name": "X @ThePrimeagen",
+    "url": "https://x.com/ThePrimeagen/status/2131859385513128427",
+    "type": "x",
+    "handle": "ThePrimeagen"
+   },
+   "publishedAt": "2026-12-12T21:11:00Z",
+   "metrics": {
+    "likes": 1224,
+    "reposts": 9,
+    "replies": 91,
+    "views": 106989,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/ThePrimeagen/status/2131859385513128427",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "hwchase17-routing-cut-costs-42",
+   "lens": "practical",
+   "summary": "@hwchase17 posted: \"we reduced costs by 42% by routing on task interestingly, the way we decided to split tasks was based on how *well specified* the request was the more open ended, the more it required frontier intelligence intuitive but impactful!\" Post links media; no benchmark text in the post itself.",
+   "source": {
+    "name": "X @hwchase17",
+    "url": "https://x.com/hwchase17/status/2131822875237912928",
+    "type": "x",
+    "handle": "hwchase17"
+   },
+   "publishedAt": "2026-12-12T18:45:55Z",
+   "metrics": {
+    "likes": 152,
+    "reposts": 10,
+    "replies": 72,
+    "views": 14022,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/hwchase17/status/2131822875237912928",
+   "topic": "inference-cost-routing",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "hwchase17-claude-tag-slack-harness",
+   "lens": "practical",
+   "summary": "@hwchase17 posted: \"I didn’t get it when it launched, but Claude tag’s identity/permission/memory model is actually the best way to expose your company harness in slack\"",
+   "source": {
+    "name": "X @hwchase17",
+    "url": "https://x.com/hwchase17/status/2131868348388688226",
+    "type": "x",
+    "handle": "hwchase17"
+   },
+   "publishedAt": "2026-12-12T21:46:37Z",
+   "metrics": {
+    "likes": 175,
+    "reposts": 8,
+    "replies": 55,
+    "views": 19113,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/hwchase17/status/2131868348388688226",
+   "topic": "agent-harness-slack",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "aravind-fable-orchestrating-astra-subagents",
+   "lens": "practical",
+   "summary": "@AravSrinivas posted: \"A fun exploration of Fable 5.2 orchestrating GPT 6.3 Astra (Max effort) subagents in Perplexity. Pure code render of a town in the Arctic. No blender or video generation models. Just raw code: Three.js + GLSL shaders rendered on cloud GPUs. Music with 11labs API. Video generation\"",
+   "source": {
+    "name": "X @AravSrinivas",
+    "url": "https://x.com/AravSrinivas/status/2131794295946686700",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-12T16:52:21Z",
+   "metrics": {
+    "likes": 779,
+    "reposts": 30,
+    "replies": 120,
+    "views": 50413,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/AravSrinivas/status/2131794295946686700",
+   "topic": "astra-multi-agent-workflows",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "aravind-astra-100b-tokens-perplexity",
+   "lens": "broad",
+   "summary": "@AravSrinivas posted: \"GPT 6.3 Astra has crossed 100B tokens (external usage) in a little over 24 hours on Perplexity. Growing super fast in terms of users explicitly picking on model selector.\"",
+   "source": {
+    "name": "X @AravSrinivas",
+    "url": "https://x.com/AravSrinivas/status/2131988660384076176",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-13T05:44:41Z",
+   "metrics": {
+    "likes": 657,
+    "reposts": 11,
+    "replies": 93,
+    "views": 33671,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/AravSrinivas/status/2131988660384076176",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "openai-mozilla-146-firefox-bugs",
+   "lens": "practical",
+   "summary": "OpenAI customer story: \"How Mozilla used GPT-6 Cyber to find 146 Firefox bugs\". Title only read; body not fetched.",
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "type": "blog"
+   },
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "ai-security-bug-finding",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "mit-tr-dim-software-factories",
+   "lens": "practical",
+   "summary": "MIT Technology Review published \"Why dim software factories are the way forward\". Title only read.",
+   "source": {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T18:23:07Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "software-factories",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "lenny-gpt62-hated-astra-changed-mind",
+   "lens": "practical",
+   "summary": "Lenny Rachitsky published \"I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.\" Title only read.",
+   "source": {
+    "name": "Lenny's Newsletter",
+    "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T19:15:38Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "hn-trace-act-amodei-open-llms",
+   "lens": "broad",
+   "summary": "Substack post titled \"Dario Amodei wants to destroy open LLMs through the TRACE Act?\" reached 2086 points on Hacker News. The claim is the author's; not verified against the bill text.",
+   "source": {
+    "name": "impidev Substack via HN",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "type": "web"
+   },
+   "publishedAt": "2026-12-12T00:00:00Z",
+   "care": 4,
+   "proof": 2,
+   "topic": "trace-act",
+   "firstSeen": "2026-12-13",
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50852005"
+    },
+    {
+     "name": "Notes on the TRACE Act",
+     "url": "https://neilmacintyre.com/posts/trace-act/"
+    }
+   ],
+   "metrics": {
+    "points": 2086,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   }
+  },
+  {
+   "id": "openai-abc-conjecture-preprint",
+   "lens": "broad",
+   "summary": "A preprint titled \"The abc conjecture\" dated December 11, 2026 sits in the openai/math GitHub repo; 566 points on Hacker News. Title and location only read.",
+   "source": {
+    "name": "openai/math on GitHub via HN",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "type": "web"
+   },
+   "publishedAt": "2026-12-12T00:00:00Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "ai-math",
+   "firstSeen": "2026-12-13",
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50867875"
+    }
+   ],
+   "metrics": {
+    "points": 566,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   }
+  },
+  {
+   "id": "vitalik-minimize-data-collection",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin posted: \"One reason why these mandatory backdoor proposals are an even more awful idea now than before is that we're currently going through a cybersecurity apocalypse, and lots of databases everywhere are getting hacked. We should be AGGRESSIVELY MINIMIZING ALL DATA COLLECTION, period.\"",
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2131663586212606177",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-12T08:12:58Z",
+   "metrics": {
+    "likes": 3243,
+    "reposts": 518,
+    "replies": 209,
+    "views": 244079,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/VitalikButerin/status/2131663586212606177",
+   "topic": "data-privacy",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "vitalik-open-source-bunkers",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin posted: \"One thing that, unironically, deeply disappoints me about these newly wealthy tech people building doomsday bunkers is that none of the bunkers are open source. If you believe the world will become super dangerous and we will need extreme air cleaning, the ability to survive for\"",
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2131642587962646899",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-12T06:49:31Z",
+   "metrics": {
+    "likes": 5070,
+    "reposts": 564,
+    "replies": 359,
+    "views": 458399,
+    "capturedAt": "2026-12-13T11:36:03.452Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "imageHint": "https://x.com/VitalikButerin/status/2131642587962646899",
+   "topic": "open-source-resilience",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "metaplanet-superplanet-preferred",
+   "lens": "frontier-capital",
+   "summary": "Headline: \"Metaplanet buys $2.5 million of Superplanet preferred shares\". Headline only read.",
+   "source": {
+    "name": "Investing.com via Google News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMER3STQwMDFZN1hxWVJrbjZPd2YwOGFvZFVFMXQ3SkRoeUJNZlAzVVNkTjIxSFFqNUlQX180eFFYYzNMV29LUHpuV2ZlWlRSdXNoTjZ3RHBuU1p0VjhqZlNnUzk3bVljbUNyRERnUnlfV2JVejR6Q0xGaGxYVUdNWUxxRXdDcmtyNG1OWHZKLWNFOG9tUVl2UndYQVNHN2Jrb0NhcHphYTRpMnpvNWl3bXpuX3FZNmtyUTlLV0ROUng?oc=5",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T21:34:17Z",
+   "care": 2,
+   "proof": 2,
+   "topic": "metaplanet",
+   "firstSeen": "2026-12-13"
+  }
+ ]
+}
