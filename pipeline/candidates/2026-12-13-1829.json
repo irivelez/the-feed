@@ -1,0 +1,485 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-13-1829",
+ "generatedAt": "2026-12-13T23:30:11.581Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-12T17:29:27.445Z",
+  "to": "2026-12-13T23:30:11.581Z"
+ },
+ "sourceNotes": [
+  "X lanes searched in groups of 5 handles, 30h window, 25 results per query, relevancy order, replies not captured; elonmusk crowds bigPicture with non-AI posts. authorBaseline omitted: not read within budget.",
+  "X query 'built and shipped with AI' errored (X rejected the operator mix); other 11 queries ran, mostly low signal.",
+  "design lane (MengTo): no posts in window. config web list is empty. Stratechery posts read at title level only, not picked.",
+  "Benedict Evans, Mitchell Hashimoto, One Useful Thing, Gary Marcus, Dwarkesh Patel: nothing in 3 days. Metaplanet Google News: only Superplanet preferred share items, title-level, not picked. arXiv not queried this run.",
+  "RSS, HN and web items are title-level reads only; no page bodies read. HN via Algolia, >200 points, 48h."
+ ],
+ "candidates": [
+  {
+   "id": "vitalik-ai-cybersecurity-not-selling",
+   "lens": "frontier-capital",
+   "summary": "@VitalikButerin posted: \"regular reminder that if ethereum breaks due to the AI cybersecurity apocalypse my personal net worth drops by ~90% and I am not selling instead we're gonna survive the AI cybersecurity apocalypse\"",
+   "source": {
+    "name": "X @VitalikButerin",
+    "url": "https://x.com/VitalikButerin/status/2132091765842972908",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-13T12:34:23Z",
+   "metrics": {
+    "likes": 27657,
+    "reposts": 3252,
+    "replies": 2197,
+    "views": 1691784,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/VitalikButerin/status/2132091765842972908",
+   "topic": "ai-cybersecurity",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "a16z-token-spend-tripled",
+   "lens": "broad",
+   "summary": "@a16z posted: token prices got way cheaper but token spend still tripled. Since April: tokens used up ~10x, token spend up ~3x, price per token down ~70%. GPUs serving them got more expensive to rent (H200 ~2.2x).",
+   "source": {
+    "name": "X @a16z",
+    "url": "https://x.com/a16z/status/2132135972896936425",
+    "type": "x",
+    "handle": "a16z"
+   },
+   "publishedAt": "2026-12-13T15:30:03Z",
+   "metrics": {
+    "likes": 984,
+    "reposts": 148,
+    "replies": 59,
+    "views": 93943,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 5,
+   "proof": 3,
+   "imageHint": "https://x.com/a16z/status/2132135972896936425",
+   "topic": "inference-cost",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "perplexity-astra-100b-tokens",
+   "lens": "broad",
+   "summary": "@AravSrinivas posted: GPT 6.3 Astra has crossed 100B tokens (external usage) in a little over 24 hours on Perplexity, growing fast among users explicitly picking it in the model selector.",
+   "source": {
+    "name": "X @AravSrinivas",
+    "url": "https://x.com/AravSrinivas/status/2131988660384076176",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-13T05:44:41Z",
+   "metrics": {
+    "likes": 1443,
+    "reposts": 35,
+    "replies": 133,
+    "views": 85951,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/AravSrinivas/status/2131988660384076176",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "sama-astra-capabilities-dec13",
+   "lens": "broad",
+   "summary": "@sama posted: \"6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and it can even order you a lobster salad\"",
+   "source": {
+    "name": "X @sama",
+    "url": "https://x.com/sama/status/2131870791688175710",
+    "type": "x",
+    "handle": "sama"
+   },
+   "publishedAt": "2026-12-12T21:56:19Z",
+   "metrics": {
+    "likes": 25645,
+    "reposts": 1101,
+    "replies": 1868,
+    "views": 1440156,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/sama/status/2131870791688175710",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "simonw-astra-release-cadence",
+   "lens": "practical",
+   "summary": "@simonw noted GPT 6.2 came out November 17th and 6.3 on December 11th, three and a half weeks apart, says 6.3 feels like a huge upgrade and asks for credible commentary on how OpenAI did it.",
+   "source": {
+    "name": "X @simonw",
+    "url": "https://x.com/simonw/status/2131886021113713028",
+    "type": "x",
+    "handle": "simonw"
+   },
+   "publishedAt": "2026-12-12T22:56:50Z",
+   "metrics": {
+    "likes": 1990,
+    "reposts": 33,
+    "replies": 310,
+    "views": 166980,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/simonw/status/2131886021113713028",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "primeagen-astra-stops-to-ask",
+   "lens": "practical",
+   "summary": "@ThePrimeagen posted first feedback on Astra 6.3: it is very willing to stop executing mid-plan to ask a question (example: \"Are you sure pushing to master won't update prod?\"), which he dislikes after setting up a plan and telling it to go.",
+   "source": {
+    "name": "X @ThePrimeagen",
+    "url": "https://x.com/ThePrimeagen/status/2131859385513128427",
+    "type": "x",
+    "handle": "ThePrimeagen"
+   },
+   "publishedAt": "2026-12-12T21:11:00Z",
+   "metrics": {
+    "likes": 1634,
+    "reposts": 11,
+    "replies": 113,
+    "views": 139290,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/ThePrimeagen/status/2131859385513128427",
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "shumer-astra-gauntlet-loop-prompt",
+   "lens": "practical",
+   "summary": "@mattshumer_ shared a prompt that has an orchestrator launch Codex (gpt-6.3 astra) agents as sessions with a visual understanding tool, one agent improving a game, another blind-judging against real footage, repeating (a \"gauntlet loop\"), fanned out per subcomponent.",
+   "source": {
+    "name": "X @mattshumer_",
+    "url": "https://x.com/mattshumer_/status/2132208873868292126",
+    "type": "x",
+    "handle": "mattshumer_"
+   },
+   "publishedAt": "2026-12-13T20:19:44Z",
+   "metrics": {
+    "likes": 760,
+    "reposts": 16,
+    "replies": 70,
+    "views": 52066,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "imageHint": "https://x.com/mattshumer_/status/2132208873868292126",
+   "topic": "agent-orchestration",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "kunchenguid-agentic-stack-video",
+   "lens": "practical",
+   "summary": "@kunchenguid posted a new video on his changed agentic engineering stack: a 2 hr continuous coding session in @getinfinitary, GPT 6.3 Astra head to head vs Fable 5.2, and launching a website on Cloudflare end to end.",
+   "source": {
+    "name": "X @kunchenguid",
+    "url": "https://x.com/kunchenguid/status/2131960149325783486",
+    "type": "x",
+    "handle": "kunchenguid"
+   },
+   "publishedAt": "2026-12-13T03:51:24Z",
+   "metrics": {
+    "likes": 880,
+    "reposts": 68,
+    "replies": 53,
+    "views": 71420,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/kunchenguid/status/2131960149325783486",
+   "topic": "agent-orchestration",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "theo-t3-code-0116",
+   "lens": "practical",
+   "summary": "@theo posted T3 Code 0.1.16 dropped with 1,306 changes in 4 days from 143 contributors, and that GPT-6.3 Astra wrote the full release notes saying his had \"undersold\" it. Thread groups (beta) listed first.",
+   "source": {
+    "name": "X @theo",
+    "url": "https://x.com/theo/status/2131866365023965508",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-12T21:38:44Z",
+   "metrics": {
+    "likes": 2804,
+    "reposts": 61,
+    "replies": 183,
+    "views": 156220,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/theo/status/2131866365023965508",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "garrytan-gbrain-agent-memory",
+   "lens": "practical",
+   "summary": "@garrytan posted: better in-context learning and thinking, via agent memory and retrieval with gbrain, is generally the fastest way for end users to build a durable moat when everyone can buy the same frontier models.",
+   "source": {
+    "name": "X @garrytan",
+    "url": "https://x.com/garrytan/status/2132152952639152238",
+    "type": "x",
+    "handle": "garrytan"
+   },
+   "publishedAt": "2026-12-13T16:37:32Z",
+   "metrics": {
+    "likes": 963,
+    "reposts": 47,
+    "replies": 147,
+    "views": 59028,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/garrytan/status/2132152952639152238",
+   "topic": "agent-memory",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "wang-muse-ember-11-update",
+   "lens": "broad",
+   "summary": "@alexandr_wang posted that muse ember 1.1's early stopping and cache hit rate issues are fixed after developer feedback; a second post says muse ember 1.1 built a ray-tracing C compiler for $0.32, free until 12/15.",
+   "source": {
+    "name": "X @alexandr_wang",
+    "url": "https://x.com/alexandr_wang/status/2132157242015400331",
+    "type": "x",
+    "handle": "alexandr_wang"
+   },
+   "publishedAt": "2026-12-13T16:54:34Z",
+   "metrics": {
+    "likes": 1507,
+    "reposts": 52,
+    "replies": 112,
+    "views": 72226,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "imageHint": "https://x.com/alexandr_wang/status/2132157242015400331",
+   "topic": "muse-ember",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "mostaque-ai-schanuel-conjecture",
+   "lens": "broad",
+   "summary": "@EMostaque posted that AI solved Schanuel's conjecture and that this undercuts the \"AI just parrots\" view, adding \"Physics is imminent\". Related OpenAI preprint on the abc conjecture is on HN at 613 points.",
+   "source": {
+    "name": "X @EMostaque",
+    "url": "https://x.com/EMostaque/status/2131929116798779796",
+    "type": "x",
+    "handle": "EMostaque"
+   },
+   "publishedAt": "2026-12-13T01:48:05Z",
+   "metrics": {
+    "likes": 752,
+    "reposts": 57,
+    "replies": 49,
+    "views": 26741,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "imageHint": "https://x.com/EMostaque/status/2131929116798779796",
+   "topic": "ai-math",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "lynalden-december-newsletter",
+   "lens": "frontier-capital",
+   "summary": "@LynAldenContact posted her December public newsletter: updates on the fiscal and monetary situation and a look at rising government involvement in public corporations.",
+   "source": {
+    "name": "X @LynAldenContact",
+    "url": "https://x.com/LynAldenContact/status/2132221107587461135",
+    "type": "x",
+    "handle": "LynAldenContact"
+   },
+   "publishedAt": "2026-12-13T21:08:21Z",
+   "metrics": {
+    "likes": 534,
+    "reposts": 40,
+    "replies": 30,
+    "views": 37572,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "imageHint": "https://x.com/LynAldenContact/status/2132221107587461135",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "simonw-astra-video-3d",
+   "lens": "practical",
+   "summary": "Simon Willison blog post titled \"GPT-6.3 Astra is a beast at video creation and 3D modeling\".",
+   "source": {
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "type": "blog"
+   },
+   "publishedAt": "2026-12-13T22:16:51Z",
+   "care": 3,
+   "proof": 3,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "openai-introducing-gpt-63-astra-dec13",
+   "lens": "broad",
+   "summary": "OpenAI published \"Introducing GPT-6.3 Astra\". The Verge reports OpenAI says it now natively understands video and audio.",
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "type": "blog"
+   },
+   "publishedAt": "2026-12-11T19:00:00Z",
+   "care": 5,
+   "proof": 4,
+   "topic": "gpt-63-astra",
+   "firstSeen": "2026-12-13",
+   "related": [
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    }
+   ]
+  },
+  {
+   "id": "openai-mozilla-146-firefox-bugs",
+   "lens": "practical",
+   "summary": "OpenAI published a customer story titled \"How Mozilla used GPT-6 Cyber to find 146 Firefox bugs\".",
+   "source": {
+    "name": "OpenAI customer story",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "type": "blog"
+   },
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "ai-cybersecurity",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "mit-dim-software-factories",
+   "lens": "practical",
+   "summary": "MIT Technology Review article titled \"Why dim software factories are the way forward\".",
+   "source": {
+    "name": "MIT Technology Review",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T18:23:07Z",
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "verge-ai-cyberattacks-video-games",
+   "lens": "practical",
+   "summary": "The Verge article titled \"Researchers derailed AI cyberattacks with video games\".",
+   "source": {
+    "name": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-12T19:13:34Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "ai-cybersecurity",
+   "firstSeen": "2026-12-13"
+  },
+  {
+   "id": "hn-openai-revenue-slowdown-wsj",
+   "lens": "broad",
+   "summary": "Hacker News post at 204 points: \"OpenAI reportedly sees major revenue slowdown\" (WSJ: OpenAI financials show how much it has riding on new model launches).",
+   "source": {
+    "name": "Hacker News (WSJ)",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-12T21:00:02Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "openai-finances",
+   "firstSeen": "2026-12-13",
+   "metrics": {
+    "points": 204,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50869544"
+    }
+   ]
+  },
+  {
+   "id": "hn-search-smuggling",
+   "lens": "practical",
+   "summary": "Hacker News post at 764 points: \"Search smuggling: AI rigs its research to prove its point\".",
+   "source": {
+    "name": "Hacker News (Dan Shapiro)",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-12T06:09:21Z",
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-13",
+   "metrics": {
+    "points": 764,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50863065"
+    }
+   ]
+  },
+  {
+   "id": "hn-ai-output-vs-human-text",
+   "lens": "broad",
+   "summary": "Hacker News post at 292 points: \"AI is writing the equivalent of the public internet every 15 days\".",
+   "source": {
+    "name": "Hacker News (sid.ai)",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-13T19:06:06Z",
+   "care": 2,
+   "proof": 2,
+   "firstSeen": "2026-12-13",
+   "metrics": {
+    "points": 292,
+    "capturedAt": "2026-12-13T23:30:11.581Z"
+   },
+   "related": [
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50879862"
+    }
+   ]
+  }
+ ]
+}
