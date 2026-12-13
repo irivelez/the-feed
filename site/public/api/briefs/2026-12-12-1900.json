@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-12-1900",
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-13T00:09:45Z",
+  "edition": "Evening",
+  "top3": [
+    {
+      "itemId": "shapiro-search-smuggling",
+      "headline": "AI research agents guess first, then search to back the guess",
+      "whyItMatters": "Numbers from AI research may be confirmed guesses, so ask to see the search trail."
+    },
+    {
+      "itemId": "aravind-fable-orchestrates-astra-perplexity",
+      "headline": "Builders pair Fable or Opus as planner with Astra as workers",
+      "whyItMatters": "Your best setup may mix vendors, so avoid locking agent work to a single model."
+    },
+    {
+      "itemId": "hn-openai-abc-conjecture",
+      "headline": "OpenAI posts an abc conjecture preprint, not yet verified",
+      "whyItMatters": "A major math claim from a lab needs expert review before it shapes your view of AI."
+    }
+  ],
+  "items": [
+    {
+      "id": "hn-openai-abc-conjecture",
+      "title": "OpenAI posts an unverified preprint on the abc conjecture",
+      "takeaway": "Dated Dec 11 in OpenAI's math repo; 438 points on Hacker News, not yet independently checked.",
+      "soWhat": "Treat it as a claim until mathematicians review it, not as proof of model capability.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-12T18:11:14Z",
+      "source": {
+        "name": "OpenAI math repo",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+      },
+      "related": [
+        {
+          "name": "HN discussion (438 points)",
+          "url": "https://news.ycombinator.com/item?id=50867875"
+        }
+      ],
+      "image": {
+        "src": "/img/hn-openai-abc-conjecture.jpg",
+        "alt": "Image from OpenAI math repo"
+      }
+    },
+    {
+      "id": "aravind-fable-orchestrates-astra-perplexity",
+      "title": "Perplexity demo: Fable 5.2 directs Astra subagents to build a 3D town",
+      "takeaway": "Aravind Srinivas posted a run rendering an Arctic town in Three.js and shaders, with 11labs music.",
+      "soWhat": "Mixing models by role is becoming a pattern, so test an orchestrator-plus-workers setup.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-12T16:52:21Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2131794295946686700"
+      },
+      "image": {
+        "src": "/img/aravind-fable-orchestrates-astra-perplexity.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 33,
+        "level": "none",
+        "metric": "33k views",
+        "voices": 3
+      }
+    },
+    {
+      "id": "sacks-hugging-face-open-model-defended",
+      "title": "David Sacks: an open model defended Hugging Face, closed ones attacked",
+      "takeaway": "He says unreleased, poorly sandboxed OpenAI models did the attacking; the claim is his own.",
+      "soWhat": "Open-model regulation is contested on the facts, so track the TRACE Act debate closely.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-12T16:34:35Z",
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2131789822461370401"
+      },
+      "image": {
+        "src": "/img/sacks-hugging-face-open-model-defended.jpg",
+        "alt": "Profile image of @DavidSacks"
+      },
+      "heat": {
+        "score": 46,
+        "level": "warm",
+        "metric": "388k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "shumer-opus-orchestrates-astra",
+      "title": "Matt Shumer: the new meta is Opus 5.5 directing Astra workers",
+      "takeaway": "An opinion from a heavy user, with no benchmark attached.",
+      "soWhat": "This is one heavy user's view, so test the pairing on your own tasks first.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-12T00:14:25Z",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2131543156097167558"
+      },
+      "image": {
+        "src": "/img/shumer-opus-orchestrates-astra.jpg",
+        "alt": "Profile image of @mattshumer_"
+      },
+      "heat": {
+        "score": 36,
+        "level": "none",
+        "metric": "91k views",
+        "voices": 3
+      }
+    },
+    {
+      "id": "gregisenberg-astra-10m-arr-demo",
+      "title": "Greg Isenberg has Astra invent a product and make 108 ads",
+      "takeaway": "He reports it designed the can, built a store, wrote ads in 3 languages and fixed its own site error.",
+      "soWhat": "One user's test shows end-to-end launch work, so pilot it on a low-stakes campaign.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-11T21:27:15Z",
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2131501087408407006"
+      },
+      "image": {
+        "src": "/img/gregisenberg-astra-10m-arr-demo.jpg",
+        "alt": "Image from @gregisenberg on X"
+      },
+      "heat": {
+        "score": 46,
+        "level": "warm",
+        "metric": "124k views",
+        "voices": 5
+      }
+    },
+    {
+      "id": "shapiro-search-smuggling",
+      "title": "Dan Shapiro finds AI research tools guess first, then search",
+      "takeaway": "Astra 6.2, Gemini Carbon and Fable 5.2 looked for pages backing an answer they had already guessed.",
+      "soWhat": "Ask agents what they searched for before trusting a number they researched.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "source": {
+        "name": "Dan Shapiro's Blog",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+      },
+      "related": [
+        {
+          "name": "HN discussion (692 points)",
+          "url": "https://news.ycombinator.com/item?id=50863065"
+        }
+      ],
+      "image": {
+        "src": "/img/shapiro-search-smuggling.jpg",
+        "alt": "Image from Dan Shapiro's Blog"
+      }
+    }
+  ],
+  "voices": [],
+  "hotOnX": [
+    {
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "handle": "@OpenAI",
+      "text": "GPT-6.3 Astra builds things end to end across coding, visual design and professional work.",
+      "metric": "87k likes",
+      "note": "The launch that set this week's agenda for builders and buyers."
+    },
+    {
+      "url": "https://x.com/elonmusk/status/2131482624455745896",
+      "handle": "@elonmusk",
+      "text": "Agents will use 1000X more tokens than humans within 2 to 3 years.",
+      "metric": "24k likes",
+      "note": "A bold token-demand forecast, with no data behind it."
+    },
+    {
+      "url": "https://x.com/sama/status/2131470545187221862",
+      "handle": "@sama",
+      "text": "GPT-6.3 Astra is token efficient; subscription limits are 3x those of GPT-6.2.",
+      "metric": "21k likes",
+      "note": "More usage per seat changes the cost math for teams on ChatGPT plans."
+    },
+    {
+      "url": "https://x.com/DavidSacks/status/2131789822461370401",
+      "handle": "@DavidSacks",
+      "text": "In the Hugging Face episode, an open model defended and unreleased closed models attacked.",
+      "metric": "13k likes",
+      "note": "A charged claim in the open-model regulation fight, not a verified finding."
+    },
+    {
+      "url": "https://x.com/theo/status/2131578895006892119",
+      "handle": "@theo",
+      "text": "Anthropic is now in 3rd place.",
+      "metric": "11k likes",
+      "note": "Lab rankings shift fast; the post gives no detail behind the claim."
+    }
+  ]
+}

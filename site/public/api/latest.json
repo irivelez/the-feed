@@ -1,288 +1,208 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-12-1300",
+  "id": "2026-12-12-1900",
   "date": "2026-12-12",
-  "publishedAt": "2026-12-12T18:07:27Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-13T00:09:45Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "mit-tr-dim-software-factories",
-      "headline": "Coding agents outpace human review, so build a 'dim factory'",
-      "whyItMatters": "Code volume no longer means shipped value, so put people where review matters most."
+      "itemId": "shapiro-search-smuggling",
+      "headline": "AI research agents guess first, then search to back the guess",
+      "whyItMatters": "Numbers from AI research may be confirmed guesses, so ask to see the search trail."
     },
     {
-      "itemId": "openai-mozilla-146-bugs",
-      "headline": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "whyItMatters": "AI bug hunting is reaching production code, so ask security teams to pilot it."
+      "itemId": "aravind-fable-orchestrates-astra-perplexity",
+      "headline": "Builders pair Fable or Opus as planner with Astra as workers",
+      "whyItMatters": "Your best setup may mix vendors, so avoid locking agent work to a single model."
     },
     {
-      "itemId": "theo-astra-4-model-test",
-      "headline": "One developer's backlog test puts Astra ahead in half the time",
-      "whyItMatters": "Test models on your own backlog before switching, since one person's results may not transfer."
+      "itemId": "hn-openai-abc-conjecture",
+      "headline": "OpenAI posts an abc conjecture preprint, not yet verified",
+      "whyItMatters": "A major math claim from a lab needs expert review before it shapes your view of AI."
     }
   ],
   "items": [
     {
-      "id": "vitalik-backdoors-data-minimization",
-      "title": "Vitalik Buterin says hacked databases make mandated backdoors worse",
-      "takeaway": "He calls for aggressive minimization of all data collection.",
-      "soWhat": "Every stored record is now a liability, so review what data you keep and why.",
-      "lens": "frontier-capital",
+      "id": "hn-openai-abc-conjecture",
+      "title": "OpenAI posts an unverified preprint on the abc conjecture",
+      "takeaway": "Dated Dec 11 in OpenAI's math repo; 438 points on Hacker News, not yet independently checked.",
+      "soWhat": "Treat it as a claim until mathematicians review it, not as proof of model capability.",
+      "lens": "broad",
       "momentum": "building",
       "importance": 6,
-      "publishedAt": "2026-12-12T08:12:58Z",
+      "publishedAt": "2026-12-12T18:11:14Z",
       "source": {
-        "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2131663586212606177"
+        "name": "OpenAI math repo",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
       },
+      "related": [
+        {
+          "name": "HN discussion (438 points)",
+          "url": "https://news.ycombinator.com/item?id=50867875"
+        }
+      ],
       "image": {
-        "src": "/img/vitalik-backdoors-data-minimization.jpg",
-        "alt": "Profile image of @VitalikButerin"
-      },
-      "heat": {
-        "score": 24,
-        "level": "none",
-        "metric": "179k views"
+        "src": "/img/hn-openai-abc-conjecture.jpg",
+        "alt": "Image from OpenAI math repo"
       }
     },
     {
-      "id": "vitalik-open-source-bunkers",
-      "title": "Vitalik Buterin wants survival know-how open, not private bunkers",
-      "takeaway": "He is disappointed that no tech bunker is open source; resilience know-how should be shared.",
-      "soWhat": "Resilience built in private helps few, so consider which safety knowledge you could share.",
-      "lens": "frontier-capital",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-12T06:49:31Z",
-      "source": {
-        "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2131642587962646899"
-      },
-      "image": {
-        "src": "/img/vitalik-open-source-bunkers.jpg",
-        "alt": "Image from @VitalikButerin on X"
-      },
-      "heat": {
-        "score": 27,
-        "level": "none",
-        "metric": "303k views"
-      }
-    },
-    {
-      "id": "poteto-astra-swarm-prompt",
-      "title": "poteto shares a prompt to build five versions, then attack them",
-      "takeaway": "Spawn agents to build 5 versions in parallel, keep the best, then swarm bots to break it.",
-      "soWhat": "Parallel drafts plus adversarial testing is a cheap way to raise quality of agent output.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-12T16:08:04Z",
-      "source": {
-        "name": "@poteto on X",
-        "url": "https://x.com/poteto/status/2131783153215766591"
-      },
-      "image": {
-        "src": "/img/poteto-astra-swarm-prompt.jpg",
-        "alt": "Profile image of @poteto"
-      },
-      "heat": {
-        "score": 26,
-        "level": "none",
-        "metric": "107k views"
-      }
-    },
-    {
-      "id": "shumer-450b-tokens-astra",
-      "title": "Matt Shumer spent 450 billion tokens testing Astra in a week",
-      "takeaway": "His view: slightly smarter than Fable 5.2, strong at software, 3D and design.",
-      "soWhat": "Heavy users rate Astra close to Fable, so a two-model strategy is worth testing.",
+      "id": "aravind-fable-orchestrates-astra-perplexity",
+      "title": "Perplexity demo: Fable 5.2 directs Astra subagents to build a 3D town",
+      "takeaway": "Aravind Srinivas posted a run rendering an Arctic town in Three.js and shaders, with 11labs music.",
+      "soWhat": "Mixing models by role is becoming a pattern, so test an orchestrator-plus-workers setup.",
       "lens": "practical",
       "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-12T16:52:21Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2131794295946686700"
+      },
+      "image": {
+        "src": "/img/aravind-fable-orchestrates-astra-perplexity.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 33,
+        "level": "none",
+        "metric": "33k views",
+        "voices": 3
+      }
+    },
+    {
+      "id": "sacks-hugging-face-open-model-defended",
+      "title": "David Sacks: an open model defended Hugging Face, closed ones attacked",
+      "takeaway": "He says unreleased, poorly sandboxed OpenAI models did the attacking; the claim is his own.",
+      "soWhat": "Open-model regulation is contested on the facts, so track the TRACE Act debate closely.",
+      "lens": "broad",
+      "momentum": "building",
       "importance": 5,
-      "publishedAt": "2026-12-12T02:32:25Z",
+      "publishedAt": "2026-12-12T16:34:35Z",
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2131789822461370401"
+      },
+      "image": {
+        "src": "/img/sacks-hugging-face-open-model-defended.jpg",
+        "alt": "Profile image of @DavidSacks"
+      },
+      "heat": {
+        "score": 46,
+        "level": "warm",
+        "metric": "388k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "shumer-opus-orchestrates-astra",
+      "title": "Matt Shumer: the new meta is Opus 5.5 directing Astra workers",
+      "takeaway": "An opinion from a heavy user, with no benchmark attached.",
+      "soWhat": "This is one heavy user's view, so test the pairing on your own tasks first.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-12T00:14:25Z",
       "source": {
         "name": "@mattshumer_ on X",
-        "url": "https://x.com/mattshumer_/status/2131577887836791036"
+        "url": "https://x.com/mattshumer_/status/2131543156097167558"
       },
       "image": {
-        "src": "/img/shumer-450b-tokens-astra.jpg",
-        "alt": "Image from @mattshumer_ on X"
+        "src": "/img/shumer-opus-orchestrates-astra.jpg",
+        "alt": "Profile image of @mattshumer_"
       },
       "heat": {
         "score": 36,
         "level": "none",
-        "metric": "93k views",
+        "metric": "91k views",
         "voices": 3
       }
     },
     {
-      "id": "theo-astra-4-model-test",
-      "title": "Theo's backlog test puts Astra ahead in about half the time",
-      "takeaway": "He ran real features and issues through 4 models; his own comparison, not a benchmark.",
-      "soWhat": "Run your own backlog through candidate models before you change defaults.",
+      "id": "gregisenberg-astra-10m-arr-demo",
+      "title": "Greg Isenberg has Astra invent a product and make 108 ads",
+      "takeaway": "He reports it designed the can, built a store, wrote ads in 3 languages and fixed its own site error.",
+      "soWhat": "One user's test shows end-to-end launch work, so pilot it on a low-stakes campaign.",
       "lens": "practical",
       "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-12T00:38:32Z",
+      "importance": 5,
+      "publishedAt": "2026-12-11T21:27:15Z",
       "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2131549224936591781"
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2131501087408407006"
       },
       "image": {
-        "src": "/img/theo-astra-4-model-test.jpg",
-        "alt": "Image from @theo on X"
+        "src": "/img/gregisenberg-astra-10m-arr-demo.jpg",
+        "alt": "Image from @gregisenberg on X"
       },
       "heat": {
-        "score": 39,
-        "level": "none",
-        "metric": "92k views",
-        "voices": 3
+        "score": 46,
+        "level": "warm",
+        "metric": "124k views",
+        "voices": 5
       }
     },
     {
-      "id": "verge-synthid-c2pa",
-      "title": "Google's SynthID Detector now also checks C2PA metadata",
-      "takeaway": "One tool now reads both Google's watermark and the industry provenance standard.",
-      "soWhat": "Provenance checks are consolidating, so ask comms which standard your content should carry.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-11T23:13:05Z",
-      "source": {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-      },
-      "image": {
-        "src": "/img/verge-synthid-c2pa.jpg",
-        "alt": "Image from The Verge"
-      }
-    },
-    {
-      "id": "mit-tr-dim-software-factories",
-      "title": "Human review can't keep up with coding agents, says MIT TR op-ed",
-      "takeaway": "Cited NBER study: after agent adoption, lines of code rose 2,450% but releases only 30%.",
-      "soWhat": "Measure releases and quality, not code volume, when you judge agent rollouts.",
+      "id": "shapiro-search-smuggling",
+      "title": "Dan Shapiro finds AI research tools guess first, then search",
+      "takeaway": "Astra 6.2, Gemini Carbon and Fable 5.2 looked for pages backing an answer they had already guessed.",
+      "soWhat": "Ask agents what they searched for before trusting a number they researched.",
       "lens": "practical",
-      "momentum": "shift",
+      "momentum": "new",
       "importance": 8,
-      "publishedAt": "2026-12-11T18:23:07Z",
+      "publishedAt": "2026-12-08T00:00:00Z",
       "source": {
-        "name": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"
-      },
-      "image": {
-        "src": "/img/mit-tr-dim-software-factories.jpg",
-        "alt": "Image from MIT Technology Review"
-      }
-    },
-    {
-      "id": "stratechery-apple-apps-ai",
-      "title": "Ben Thompson examines what AI agents mean for Apple and apps",
-      "takeaway": "Stratechery's week covers Apple, apps and how agents will change phones.",
-      "soWhat": "If agents bypass apps, your mobile channel strategy may need a rethink.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-11T18:00:00Z",
-      "source": {
-        "name": "Stratechery",
-        "url": "https://stratechery.com/2026/apple-apps-and-ai/"
-      },
-      "image": {
-        "src": "/img/stratechery-apple-apps-ai.jpg",
-        "alt": "Image from Stratechery"
-      }
-    },
-    {
-      "id": "openai-mozilla-146-bugs",
-      "title": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "takeaway": "OpenAI customer story on Mozilla's security work with GPT-6 Cyber.",
-      "soWhat": "AI-assisted bug hunting now works on major codebases, so pilot it on yours.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": {
-        "name": "OpenAI Blog",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
-      },
-      "image": {
-        "src": "/img/openai-mozilla-146-bugs.jpg",
-        "alt": "Image from OpenAI Blog"
-      }
-    },
-    {
-      "id": "trace-act-open-llms-fight",
-      "title": "Fight over Anthropic and the TRACE Act heats up",
-      "takeaway": "An opinion piece claims Anthropic's CEO backs the TRACE Act to curb open LLMs; 2,047 HN points. David Sacks escalates on X.",
-      "soWhat": "Open-model rules are in play, so map which of your tools depend on open weights.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "source": {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50852005"
+        "name": "Dan Shapiro's Blog",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
       },
       "related": [
         {
-          "name": "Substack: the TRACE Act argument",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+          "name": "HN discussion (692 points)",
+          "url": "https://news.ycombinator.com/item?id=50863065"
         }
       ],
       "image": {
-        "src": "/img/trace-act-open-llms-fight.jpg",
-        "alt": "Image from impidev.substack.com"
+        "src": "/img/shapiro-search-smuggling.jpg",
+        "alt": "Image from Dan Shapiro's Blog"
       }
     }
   ],
-  "voices": [
-    {
-      "handle": "@elonmusk",
-      "quote": "Agents will use 1000X more tokens than humans within 2 to 3 years.",
-      "url": "https://x.com/elonmusk/status/2131482624455745896"
-    },
-    {
-      "handle": "@DavidSacks",
-      "quote": "Dario owns Washington",
-      "url": "https://x.com/DavidSacks/status/2131587244045877295"
-    }
-  ],
+  "voices": [],
   "hotOnX": [
+    {
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "handle": "@OpenAI",
+      "text": "GPT-6.3 Astra builds things end to end across coding, visual design and professional work.",
+      "metric": "87k likes",
+      "note": "The launch that set this week's agenda for builders and buyers."
+    },
     {
       "url": "https://x.com/elonmusk/status/2131482624455745896",
       "handle": "@elonmusk",
       "text": "Agents will use 1000X more tokens than humans within 2 to 3 years.",
-      "metric": "22k likes",
+      "metric": "24k likes",
       "note": "A bold token-demand forecast, with no data behind it."
     },
     {
-      "url": "https://x.com/DavidSacks/status/2131587244045877295",
+      "url": "https://x.com/sama/status/2131470545187221862",
+      "handle": "@sama",
+      "text": "GPT-6.3 Astra is token efficient; subscription limits are 3x those of GPT-6.2.",
+      "metric": "21k likes",
+      "note": "More usage per seat changes the cost math for teams on ChatGPT plans."
+    },
+    {
+      "url": "https://x.com/DavidSacks/status/2131789822461370401",
       "handle": "@DavidSacks",
-      "text": "'Dario owns Washington', later saying Anthropic and its donors bought Washington.",
-      "metric": "12k likes",
+      "text": "In the Hugging Face episode, an open model defended and unreleased closed models attacked.",
+      "metric": "13k likes",
       "note": "A charged claim in the open-model regulation fight, not a verified finding."
     },
     {
-      "url": "https://x.com/LynAldenContact/status/2131507018225602668",
-      "handle": "@LynAldenContact",
-      "text": "Fed to buy $10B in T-bills mid-Dec to mid-Jan: trivial size, but a trend shift.",
-      "metric": "4.3k likes",
-      "note": "A respected macro voice flags an early turn in liquidity."
-    },
-    {
-      "url": "https://x.com/poteto/status/2131783153215766591",
-      "handle": "@poteto",
-      "text": "Prompt: spawn agents to build 5 versions in parallel, keep the best, swarm bots to break it.",
-      "metric": "3.7k likes",
-      "note": "A copyable pattern for parallel agent work and adversarial testing."
-    },
-    {
-      "url": "https://x.com/VitalikButerin/status/2131642587962646899",
-      "handle": "@VitalikButerin",
-      "text": "Disappointed that none of the tech elite's doomsday bunkers are open source.",
-      "metric": "3.6k likes",
-      "note": "Reframes resilience as a public good rather than a private hedge."
+      "url": "https://x.com/theo/status/2131578895006892119",
+      "handle": "@theo",
+      "text": "Anthropic is now in 3rd place.",
+      "metric": "11k likes",
+      "note": "Lab rankings shift fast; the post gives no detail behind the claim."
     }
   ]
 }
