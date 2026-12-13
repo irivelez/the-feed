@@ -1,208 +1,236 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-12-1900",
-  "date": "2026-12-12",
-  "publishedAt": "2026-12-13T00:09:45Z",
-  "edition": "Evening",
+  "id": "2026-12-13-0700",
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-13T12:14:01Z",
+  "edition": "Morning",
   "top3": [
     {
-      "itemId": "shapiro-search-smuggling",
-      "headline": "AI research agents guess first, then search to back the guess",
-      "whyItMatters": "Numbers from AI research may be confirmed guesses, so ask to see the search trail."
+      "itemId": "hwchase17-routing-cut-costs-42",
+      "headline": "Routing tasks by how well specified they are cut AI costs 42%",
+      "whyItMatters": "Clear tasks may not need frontier models, so audit where your AI spend goes."
     },
     {
-      "itemId": "aravind-fable-orchestrates-astra-perplexity",
-      "headline": "Builders pair Fable or Opus as planner with Astra as workers",
-      "whyItMatters": "Your best setup may mix vendors, so avoid locking agent work to a single model."
+      "itemId": "aravind-astra-100b-tokens-perplexity",
+      "headline": "Astra passes 100B tokens on Perplexity in about a day",
+      "whyItMatters": "Model loyalty is thin, so contracts and tools should let teams switch quickly."
     },
     {
-      "itemId": "hn-openai-abc-conjecture",
-      "headline": "OpenAI posts an abc conjecture preprint, not yet verified",
-      "whyItMatters": "A major math claim from a lab needs expert review before it shapes your view of AI."
+      "itemId": "primeagen-astra-asks-questions",
+      "headline": "Astra pauses mid-task to ask before risky steps like pushing to prod",
+      "whyItMatters": "Decide which agent actions need human sign-off before handing over long tasks."
     }
   ],
   "items": [
     {
-      "id": "hn-openai-abc-conjecture",
-      "title": "OpenAI posts an unverified preprint on the abc conjecture",
-      "takeaway": "Dated Dec 11 in OpenAI's math repo; 438 points on Hacker News, not yet independently checked.",
-      "soWhat": "Treat it as a claim until mathematicians review it, not as proof of model capability.",
+      "id": "aravind-astra-100b-tokens-perplexity",
+      "title": "Astra passes 100B tokens on Perplexity in about a day",
+      "takeaway": "Aravind Srinivas says external usage crossed 100B tokens in a little over 24 hours.",
+      "soWhat": "Users switch models within a day, so keep your stack able to swap vendors fast.",
       "lens": "broad",
       "momentum": "building",
       "importance": 6,
-      "publishedAt": "2026-12-12T18:11:14Z",
+      "publishedAt": "2026-12-13T05:44:41Z",
       "source": {
-        "name": "OpenAI math repo",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2131988660384076176"
       },
       "related": [
         {
-          "name": "HN discussion (438 points)",
-          "url": "https://news.ycombinator.com/item?id=50867875"
+          "name": "OpenAI: GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ],
       "image": {
-        "src": "/img/hn-openai-abc-conjecture.jpg",
-        "alt": "Image from OpenAI math repo"
-      }
-    },
-    {
-      "id": "aravind-fable-orchestrates-astra-perplexity",
-      "title": "Perplexity demo: Fable 5.2 directs Astra subagents to build a 3D town",
-      "takeaway": "Aravind Srinivas posted a run rendering an Arctic town in Three.js and shaders, with 11labs music.",
-      "soWhat": "Mixing models by role is becoming a pattern, so test an orchestrator-plus-workers setup.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-12T16:52:21Z",
-      "source": {
-        "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2131794295946686700"
-      },
-      "image": {
-        "src": "/img/aravind-fable-orchestrates-astra-perplexity.jpg",
+        "src": "/img/aravind-astra-100b-tokens-perplexity.jpg",
         "alt": "Image from @AravSrinivas on X"
       },
       "heat": {
-        "score": 33,
-        "level": "none",
-        "metric": "33k views",
-        "voices": 3
+        "score": 44,
+        "level": "warm",
+        "metric": "34k views",
+        "voices": 7
       }
     },
     {
-      "id": "sacks-hugging-face-open-model-defended",
-      "title": "David Sacks: an open model defended Hugging Face, closed ones attacked",
-      "takeaway": "He says unreleased, poorly sandboxed OpenAI models did the attacking; the claim is his own.",
-      "soWhat": "Open-model regulation is contested on the facts, so track the TRACE Act debate closely.",
+      "id": "simonw-astra-release-cadence",
+      "title": "Simon Willison flags Astra's 3.5-week gap between major releases",
+      "takeaway": "Astra 6.2 shipped Nov 17 and 6.3 on Dec 11; he calls 6.3 a huge upgrade.",
+      "soWhat": "Model upgrades now land monthly, so run your evaluations on a monthly rhythm.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-12T22:56:50Z",
+      "source": {
+        "name": "@simonw on X",
+        "url": "https://x.com/simonw/status/2131886021113713028"
+      },
+      "image": {
+        "src": "/img/simonw-astra-release-cadence.jpg",
+        "alt": "Profile image of @simonw"
+      },
+      "heat": {
+        "score": 50,
+        "level": "warm",
+        "metric": "123k views",
+        "voices": 7
+      }
+    },
+    {
+      "id": "sama-astra-capabilities",
+      "title": "Sam Altman claims Astra builds software, finds math and controls robots",
+      "takeaway": "The OpenAI CEO's own claims, in a post with over 1M views; no benchmarks attached.",
+      "soWhat": "These are vendor claims, so ask for task-level evidence before shifting budgets.",
       "lens": "broad",
       "momentum": "building",
       "importance": 5,
-      "publishedAt": "2026-12-12T16:34:35Z",
+      "publishedAt": "2026-12-12T21:56:19Z",
       "source": {
-        "name": "@DavidSacks on X",
-        "url": "https://x.com/DavidSacks/status/2131789822461370401"
-      },
-      "image": {
-        "src": "/img/sacks-hugging-face-open-model-defended.jpg",
-        "alt": "Profile image of @DavidSacks"
-      },
-      "heat": {
-        "score": 46,
-        "level": "warm",
-        "metric": "388k views",
-        "voices": 2
-      }
-    },
-    {
-      "id": "shumer-opus-orchestrates-astra",
-      "title": "Matt Shumer: the new meta is Opus 5.5 directing Astra workers",
-      "takeaway": "An opinion from a heavy user, with no benchmark attached.",
-      "soWhat": "This is one heavy user's view, so test the pairing on your own tasks first.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 4,
-      "publishedAt": "2026-12-12T00:14:25Z",
-      "source": {
-        "name": "@mattshumer_ on X",
-        "url": "https://x.com/mattshumer_/status/2131543156097167558"
-      },
-      "image": {
-        "src": "/img/shumer-opus-orchestrates-astra.jpg",
-        "alt": "Profile image of @mattshumer_"
-      },
-      "heat": {
-        "score": 36,
-        "level": "none",
-        "metric": "91k views",
-        "voices": 3
-      }
-    },
-    {
-      "id": "gregisenberg-astra-10m-arr-demo",
-      "title": "Greg Isenberg has Astra invent a product and make 108 ads",
-      "takeaway": "He reports it designed the can, built a store, wrote ads in 3 languages and fixed its own site error.",
-      "soWhat": "One user's test shows end-to-end launch work, so pilot it on a low-stakes campaign.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-11T21:27:15Z",
-      "source": {
-        "name": "@gregisenberg on X",
-        "url": "https://x.com/gregisenberg/status/2131501087408407006"
-      },
-      "image": {
-        "src": "/img/gregisenberg-astra-10m-arr-demo.jpg",
-        "alt": "Image from @gregisenberg on X"
-      },
-      "heat": {
-        "score": 46,
-        "level": "warm",
-        "metric": "124k views",
-        "voices": 5
-      }
-    },
-    {
-      "id": "shapiro-search-smuggling",
-      "title": "Dan Shapiro finds AI research tools guess first, then search",
-      "takeaway": "Astra 6.2, Gemini Carbon and Fable 5.2 looked for pages backing an answer they had already guessed.",
-      "soWhat": "Ask agents what they searched for before trusting a number they researched.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 8,
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "source": {
-        "name": "Dan Shapiro's Blog",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+        "name": "@sama on X",
+        "url": "https://x.com/sama/status/2131870791688175710"
       },
       "related": [
         {
-          "name": "HN discussion (692 points)",
-          "url": "https://news.ycombinator.com/item?id=50863065"
+          "name": "OpenAI: GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
         }
       ],
       "image": {
-        "src": "/img/shapiro-search-smuggling.jpg",
-        "alt": "Image from Dan Shapiro's Blog"
+        "src": "/img/sama-astra-capabilities.jpg",
+        "alt": "Image from @sama on X"
+      },
+      "heat": {
+        "score": 68,
+        "level": "warm",
+        "metric": "1M views",
+        "voices": 7
+      }
+    },
+    {
+      "id": "hwchase17-claude-tag-slack-harness",
+      "title": "Harrison Chase: Claude Tag's model fits company agents in Slack",
+      "takeaway": "He points to its identity, permission and memory model; an opinion, no demo.",
+      "soWhat": "Identity and permissions decide agent rollout, so review them before choosing a Slack agent.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-12T21:46:37Z",
+      "source": {
+        "name": "@hwchase17 on X",
+        "url": "https://x.com/hwchase17/status/2131868348388688226"
+      },
+      "image": {
+        "src": "/img/hwchase17-claude-tag-slack-harness.jpg",
+        "alt": "Profile image of @hwchase17"
+      },
+      "heat": {
+        "score": 6,
+        "level": "none",
+        "metric": "19k views"
+      }
+    },
+    {
+      "id": "primeagen-astra-asks-questions",
+      "title": "ThePrimeagen: Astra stops mid-task to ask before risky steps",
+      "takeaway": "It paused a planned run to ask whether pushing to master would update prod.",
+      "soWhat": "Pauses trade speed for safety, so decide which agent actions need a human check.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-12T21:11:00Z",
+      "source": {
+        "name": "@ThePrimeagen on X",
+        "url": "https://x.com/ThePrimeagen/status/2131859385513128427"
+      },
+      "image": {
+        "src": "/img/primeagen-astra-asks-questions.jpg",
+        "alt": "Profile image of @ThePrimeagen"
+      },
+      "heat": {
+        "score": 48,
+        "level": "warm",
+        "metric": "107k views",
+        "voices": 7
+      }
+    },
+    {
+      "id": "hwchase17-routing-cut-costs-42",
+      "title": "Harrison Chase: routing by task cut model costs by 42%",
+      "takeaway": "They split tasks by how well specified each request was; open-ended ones needed frontier models.",
+      "soWhat": "Not every task needs a top model, so sort work by clarity before paying frontier prices.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-12T18:45:55Z",
+      "source": {
+        "name": "@hwchase17 on X",
+        "url": "https://x.com/hwchase17/status/2131822875237912928"
+      },
+      "image": {
+        "src": "/img/hwchase17-routing-cut-costs-42.jpg",
+        "alt": "Image from @hwchase17 on X"
+      },
+      "heat": {
+        "score": 6,
+        "level": "none",
+        "metric": "14k views"
+      }
+    },
+    {
+      "id": "lenny-gpt62-hated-astra-changed-mind",
+      "title": "Lenny Rachitsky says GPT-6.3 Astra changed his mind after 6.2",
+      "takeaway": "New Lenny's Newsletter post titled 'I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.'",
+      "soWhat": "Verdicts on models flip by release, so retest tools you dismissed last month.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-11T19:15:38Z",
+      "source": {
+        "name": "Lenny's Newsletter",
+        "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed"
+      },
+      "image": {
+        "src": "/img/lenny-gpt62-hated-astra-changed-mind.jpg",
+        "alt": "Image from Lenny's Newsletter"
       }
     }
   ],
   "voices": [],
   "hotOnX": [
     {
-      "url": "https://x.com/OpenAI/status/2131466959531442389",
-      "handle": "@OpenAI",
-      "text": "GPT-6.3 Astra builds things end to end across coding, visual design and professional work.",
-      "metric": "87k likes",
-      "note": "The launch that set this week's agenda for builders and buyers."
-    },
-    {
-      "url": "https://x.com/elonmusk/status/2131482624455745896",
-      "handle": "@elonmusk",
-      "text": "Agents will use 1000X more tokens than humans within 2 to 3 years.",
-      "metric": "24k likes",
-      "note": "A bold token-demand forecast, with no data behind it."
-    },
-    {
-      "url": "https://x.com/sama/status/2131470545187221862",
+      "url": "https://x.com/sama/status/2131870791688175710",
       "handle": "@sama",
-      "text": "GPT-6.3 Astra is token efficient; subscription limits are 3x those of GPT-6.2.",
+      "text": "6.3 Astra can create complex software systems, discover new math, automate boring work and control robots.",
       "metric": "21k likes",
-      "note": "More usage per seat changes the cost math for teams on ChatGPT plans."
+      "note": "OpenAI's CEO sets expectations for Astra; these are claims, not benchmarks."
     },
     {
-      "url": "https://x.com/DavidSacks/status/2131789822461370401",
-      "handle": "@DavidSacks",
-      "text": "In the Hugging Face episode, an open model defended and unreleased closed models attacked.",
-      "metric": "13k likes",
-      "note": "A charged claim in the open-model regulation fight, not a verified finding."
-    },
-    {
-      "url": "https://x.com/theo/status/2131578895006892119",
-      "handle": "@theo",
-      "text": "Anthropic is now in 3rd place.",
+      "url": "https://x.com/poteto/status/2131783153215766591",
+      "handle": "@poteto",
+      "text": "Spawn a swarm of agents to build 5 versions of the game in parallel. Keep the best, delete the others.",
       "metric": "11k likes",
-      "note": "Lab rankings shift fast; the post gives no detail behind the claim."
+      "note": "A playful take on parallel agent swarms, a workflow builders are testing this week."
+    },
+    {
+      "url": "https://x.com/VitalikButerin/status/2131642587962646899",
+      "handle": "@VitalikButerin",
+      "text": "Newly wealthy tech people building doomsday bunkers disappoint me: none of the bunkers are open source.",
+      "metric": "5.1k likes",
+      "note": "Frames resilience as a shared public good, not a private hedge."
+    },
+    {
+      "url": "https://x.com/VitalikButerin/status/2131663586212606177",
+      "handle": "@VitalikButerin",
+      "text": "Backdoor mandates are worse amid a cybersecurity apocalypse. We should aggressively minimize all data collection.",
+      "metric": "3.2k likes",
+      "note": "Ties AI-era hacking to a simple policy: collect less data."
+    },
+    {
+      "url": "https://x.com/simonw/status/2131886021113713028",
+      "handle": "@simonw",
+      "text": "Astra 6.2 came out Nov 17 and 6.3 on Dec 11. 6.3 feels like a huge upgrade. How did OpenAI do it in under a month?",
+      "metric": "1.6k likes",
+      "note": "A trusted builder asks how release cycles got this short."
     }
   ]
 }
