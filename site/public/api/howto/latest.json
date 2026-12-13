@@ -1,40 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-12T18:07:53Z",
-  "runId": "2026-12-12-1300",
+  "updatedAt": "2026-12-13T12:14:31Z",
+  "runId": "2026-12-13-0635",
   "howtos": [
     {
-      "id": "parallel-versions-then-bot-swarm",
-      "dedupeKey": "parallel-versions-then-adversarial-bot-swarm",
-      "title": "Build five versions in parallel, then swarm bots to break the best",
-      "what": "Have agents build several versions at once, keep the strongest, then attack it with many headless bots.",
+      "id": "route-tasks-by-specification",
+      "dedupeKey": "route-model-by-task-specification",
+      "title": "Route model calls by how well specified the task is",
+      "what": "Split work by how clear the request is; open-ended tasks get frontier models. He reports a 42% cost cut.",
       "kind": "steps",
       "copy": [
-        "Spawn many agents to build 5 versions of the game in parallel.",
-        "Keep the best version.",
-        "Swarm thousands of headless bots to break the map."
+        "Split tasks by how well specified the request is.",
+        "Send the more open-ended requests to frontier models."
       ],
-      "whenToUse": "When a strong model can build fast and you want quality from selection plus adversarial testing.",
+      "whenToUse": "An agent or app paying frontier prices for every call, with a mix of clear and open-ended requests.",
       "source": {
-        "name": "@poteto on X",
-        "url": "https://x.com/poteto/status/2131783153215766591"
+        "name": "@hwchase17 on X",
+        "url": "https://x.com/hwchase17/status/2131822875237912928"
       },
       "author": {
-        "name": "poteto",
-        "handle": "poteto"
+        "name": "Harrison Chase",
+        "handle": "hwchase17"
       },
       "tags": [
-        "multi-agent",
-        "testing",
-        "prompting"
+        "routing",
+        "cost"
       ],
       "quality": 3,
       "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-12-1300",
-        "itemId": "poteto-astra-swarm-prompt"
+        "briefId": "2026-12-13-0700",
+        "itemId": "hwchase17-routing-cut-costs-42"
       },
-      "addedAt": "2026-12-12T18:07:53Z"
+      "addedAt": "2026-12-13T12:14:31Z"
     }
   ]
 }

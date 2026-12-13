@@ -1,7 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-12T18:07:53Z",
+  "updatedAt": "2026-12-13T12:14:31Z",
   "howtos": [
+    {
+      "id": "route-tasks-by-specification",
+      "dedupeKey": "route-model-by-task-specification",
+      "title": "Route model calls by how well specified the task is",
+      "what": "Split work by how clear the request is; open-ended tasks get frontier models. He reports a 42% cost cut.",
+      "kind": "steps",
+      "copy": [
+        "Split tasks by how well specified the request is.",
+        "Send the more open-ended requests to frontier models."
+      ],
+      "whenToUse": "An agent or app paying frontier prices for every call, with a mix of clear and open-ended requests.",
+      "source": {
+        "name": "@hwchase17 on X",
+        "url": "https://x.com/hwchase17/status/2131822875237912928"
+      },
+      "author": {
+        "name": "Harrison Chase",
+        "handle": "hwchase17"
+      },
+      "tags": [
+        "routing",
+        "cost"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-13-0700",
+        "itemId": "hwchase17-routing-cut-costs-42"
+      },
+      "addedAt": "2026-12-13T12:14:31Z"
+    },
     {
       "id": "parallel-versions-then-bot-swarm",
       "dedupeKey": "parallel-versions-then-adversarial-bot-swarm",
