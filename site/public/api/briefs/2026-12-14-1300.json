@@ -1,0 +1,187 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-14-1300",
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T18:10:41Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "skills-plugin-hurts-frontier-models",
+      "headline": "A skills plugin cut solve rates for stronger coding models",
+      "whyItMatters": "More rules can make good agents worse; measure add-ons on your own tasks."
+    },
+    {
+      "itemId": "deepseek-v41-flash-1214",
+      "headline": "DeepSeek releases V4.1-Flash, claiming stronger agentic work",
+      "whyItMatters": "Open models keep gaining on agent work; compare them before locking in vendor contracts."
+    },
+    {
+      "itemId": "claude-code-background-autocompact",
+      "headline": "Claude Code now prepares context summaries before the window fills",
+      "whyItMatters": "Fewer stalls in long agent sessions, for slightly more plan usage."
+    }
+  ],
+  "items": [
+    {
+      "id": "claude-code-background-autocompact",
+      "title": "Claude Code now compacts context in the background",
+      "takeaway": "Local sessions only; uses slightly more of the plan; can be turned off in /config.",
+      "soWhat": "Long agent sessions stall less, at a small cost to plan usage.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-14T16:29:00Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132513194094846332"
+      },
+      "image": {
+        "src": "/img/claude-code-background-autocompact.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "84k views"
+      }
+    },
+    {
+      "id": "perplexity-year-end-update",
+      "title": "Perplexity CEO: revenue up 4.5x, burn down 47% this year",
+      "takeaway": "Self-reported; over half of revenue is now usage-based; last round closed at $35B.",
+      "soWhat": "Usage-based pricing is now most of its revenue; expect AI bills to vary with use.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-14T15:55:53Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2132504862579716497"
+      },
+      "image": {
+        "src": "/img/perplexity-year-end-update.jpg",
+        "alt": "Profile image of @AravSrinivas"
+      },
+      "heat": {
+        "score": 18,
+        "level": "none",
+        "metric": "77k views"
+      }
+    },
+    {
+      "id": "deepseek-v41-flash-1214",
+      "title": "DeepSeek ships V4.1-Flash, claiming stronger agent skills",
+      "takeaway": "Live on web, app and API with no API changes; parallel tool calls; admits a gap to top proprietary models.",
+      "soWhat": "Open models keep improving at agent tasks; compare them before your next vendor renewal.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-14T12:28:35Z",
+      "source": {
+        "name": "@deepseek_ai on X",
+        "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+      },
+      "related": [
+        {
+          "name": "DeepSeek API update notes",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        }
+      ],
+      "image": {
+        "src": "/img/deepseek-v41-flash-1214.jpg",
+        "alt": "Image from @deepseek_ai on X"
+      },
+      "heat": {
+        "score": 43,
+        "level": "warm",
+        "metric": "2.6M views"
+      }
+    },
+    {
+      "id": "mengto-astra-blender-30h",
+      "title": "Meng To: Astra ran Blender for 30 hours on one project",
+      "takeaway": "Persistent mode built an Elden Ring theme park: characters, 3D scenes, rigging via Tripo3D; 91-second demo.",
+      "soWhat": "Agents can now run long creative production jobs, not just quick design tasks.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-14T06:55:04Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2132368758350225447"
+      },
+      "image": {
+        "src": "/img/mengto-astra-blender-30h.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 36,
+        "level": "none",
+        "metric": "56k views",
+        "voices": 3
+      }
+    },
+    {
+      "id": "skills-plugin-hurts-frontier-models",
+      "title": "A skills plugin made stronger coding models worse and costlier",
+      "takeaway": "Test of 42 real issues: Sol fell from 65.5% to 54.8% solved; median cost per issue rose from $0.75 to $2.19.",
+      "soWhat": "Test agent add-ons on your own tasks; keep only checks that verify the result.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "source": {
+        "name": "Ajay Chavda's blog",
+        "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50872677"
+        }
+      ],
+      "image": {
+        "src": "/img/skills-plugin-hurts-frontier-models.jpg",
+        "alt": "Ajay Chavda's blog: A skills plugin made stronger coding models worse and costlier"
+      }
+    }
+  ],
+  "voices": [],
+  "hotOnX": [
+    {
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "handle": "@deepseek_ai",
+      "text": "DeepSeek-V4.1-Flash-1214 is live on web, app and API: stronger agentic capability, shorter task time via parallel tool calls.",
+      "metric": "35.8k likes",
+      "note": "An open model claims faster agent work; builders are testing whether it holds."
+    },
+    {
+      "url": "https://x.com/VitalikButerin/status/2132091765842972908",
+      "handle": "@VitalikButerin",
+      "text": "If Ethereum breaks due to an AI cybersecurity apocalypse, my net worth drops ~90%. Not selling.",
+      "metric": "34.1k likes",
+      "note": "A major builder bets his wealth on surviving AI-era attacks."
+    },
+    {
+      "url": "https://x.com/mattshumer_/status/2132208873868292126",
+      "handle": "@mattshumer_",
+      "text": "A 'gauntlet loop' prompt: Codex agents improve a game while another agent blind-judges it against reference footage.",
+      "metric": "2.3k likes",
+      "note": "A copyable pattern for running builder and judge agents on one project."
+    },
+    {
+      "url": "https://x.com/alexandr_wang/status/2132157242015400331",
+      "handle": "@alexandr_wang",
+      "text": "Muse Ember 1.1 fixes the early-stopping and cache-hit-rate issues developers reported.",
+      "metric": "2.1k likes",
+      "note": "Developers watch whether Meta's model is fixing reliability fast."
+    },
+    {
+      "url": "https://x.com/theo/status/2132359448148766784",
+      "handle": "@theo",
+      "text": "GPT-6.3 Astra beats Claude Fable 5.2 and is cheaper than Opus 5.5 for most real work, and Codex plans go further.",
+      "metric": "1.7k likes",
+      "note": "Builders are weighing which model and plan gives the most work per dollar."
+    }
+  ]
+}

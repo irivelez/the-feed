@@ -1,194 +1,187 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-14-0700",
+  "id": "2026-12-14-1300",
   "date": "2026-12-14",
-  "publishedAt": "2026-12-14T12:05:43Z",
-  "edition": "Morning",
+  "publishedAt": "2026-12-14T18:10:41Z",
+  "edition": "Midday",
   "top3": [
     {
-      "itemId": "hn-agent-cracks-hdcp",
-      "headline": "An AI agent reportedly broke HDMI's HDCP 2.x copy protection",
-      "whyItMatters": "Agents turn old leaked keys into working attacks, so treat past leaks as live risk."
+      "itemId": "skills-plugin-hurts-frontier-models",
+      "headline": "A skills plugin cut solve rates for stronger coding models",
+      "whyItMatters": "More rules can make good agents worse; measure add-ons on your own tasks."
     },
     {
-      "itemId": "warren-ai-banking-chair",
-      "headline": "Warren plans to use the Banking chair to rein in AI",
-      "whyItMatters": "AI leaders in finance may face personal legal exposure, not just fines."
+      "itemId": "deepseek-v41-flash-1214",
+      "headline": "DeepSeek releases V4.1-Flash, claiming stronger agentic work",
+      "whyItMatters": "Open models keep gaining on agent work; compare them before locking in vendor contracts."
     },
     {
-      "itemId": "simonw-shot-scraper-video",
-      "headline": "Simon Willison ships shot-scraper video so agents record their work",
-      "whyItMatters": "A short video of agent output is a cheap way to check the work."
+      "itemId": "claude-code-background-autocompact",
+      "headline": "Claude Code now prepares context summaries before the window fills",
+      "whyItMatters": "Fewer stalls in long agent sessions, for slightly more plan usage."
     }
   ],
   "items": [
     {
-      "id": "theo-t3-code-137x",
-      "title": "Theo says T3 Code loads long threads up to 137x faster",
-      "takeaway": "Self-reported, after a database-layer optimization, measured on his real threads.",
-      "soWhat": "Agent coding tools now compete on handling long sessions, not just model choice.",
+      "id": "claude-code-background-autocompact",
+      "title": "Claude Code now compacts context in the background",
+      "takeaway": "Local sessions only; uses slightly more of the plan; can be turned off in /config.",
+      "soWhat": "Long agent sessions stall less, at a small cost to plan usage.",
       "lens": "practical",
-      "momentum": "building",
-      "importance": 4,
-      "publishedAt": "2026-12-13T23:43:09Z",
-      "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2132260064023261506"
-      },
-      "image": {
-        "src": "/img/theo-t3-code-137x.jpg",
-        "alt": "Image from @theo on X"
-      },
-      "heat": {
-        "score": 30,
-        "level": "none",
-        "metric": "50k views",
-        "voices": 2
-      }
-    },
-    {
-      "id": "rauchg-non-coders-build",
-      "title": "Guillermo Rauch: people who never coded are building impressive things",
-      "takeaway": "Opinion post; he expects many more non-coders to build.",
-      "soWhat": "Expect builders across your company, not only in engineering, and plan guardrails.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-13T19:37:12Z",
-      "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2132198167341109454"
-      },
-      "image": {
-        "src": "/img/rauchg-non-coders-build.jpg",
-        "alt": "Profile image of @rauchg"
-      },
-      "heat": {
-        "score": 22,
-        "level": "none",
-        "metric": "136k views"
-      }
-    },
-    {
-      "id": "garrytan-own-gstack-gbrain",
-      "title": "Garry Tan: taste, agency and your own skill files are moats",
-      "takeaway": "Also names company brain and deterministic tests for agent output.",
-      "soWhat": "Your own skills, tests and company knowledge are what models cannot copy.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-13T18:06:46Z",
-      "source": {
-        "name": "@garrytan on X",
-        "url": "https://x.com/garrytan/status/2132175412239483178"
-      },
-      "image": {
-        "src": "/img/garrytan-own-gstack-gbrain.jpg",
-        "alt": "Profile image of @garrytan"
-      },
-      "heat": {
-        "score": 24,
-        "level": "none",
-        "metric": "271k views"
-      }
-    },
-    {
-      "id": "simonw-shot-scraper-video",
-      "title": "Simon Willison ships shot-scraper video for agents",
-      "takeaway": "A way to help agents make videos of their work; includes a walkthrough.",
-      "soWhat": "Ask agents to show finished work on video, not only in logs.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-13T12:00:00Z",
-      "source": {
-        "name": "Simon Willison's blog",
-        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
-      },
-      "image": {
-        "src": "/img/simonw-shot-scraper-video.jpg",
-        "alt": "Image from Simon Willison's blog"
-      }
-    },
-    {
-      "id": "hn-agent-cracks-hdcp",
-      "title": "AI agent reportedly cracks HDCP 2.x with keys from 303 monitors",
-      "takeaway": "Reported by mlq.ai; 625 points on Hacker News.",
-      "soWhat": "Leaked hardware keys stay exploitable, and agents can now put them to use.",
-      "lens": "broad",
       "momentum": "building",
       "importance": 7,
-      "publishedAt": "2026-12-12T21:18:38Z",
+      "publishedAt": "2026-12-14T16:29:00Z",
       "source": {
-        "name": "mlq.ai",
-        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132513194094846332"
+      },
+      "image": {
+        "src": "/img/claude-code-background-autocompact.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "84k views"
+      }
+    },
+    {
+      "id": "perplexity-year-end-update",
+      "title": "Perplexity CEO: revenue up 4.5x, burn down 47% this year",
+      "takeaway": "Self-reported; over half of revenue is now usage-based; last round closed at $35B.",
+      "soWhat": "Usage-based pricing is now most of its revenue; expect AI bills to vary with use.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-14T15:55:53Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2132504862579716497"
+      },
+      "image": {
+        "src": "/img/perplexity-year-end-update.jpg",
+        "alt": "Profile image of @AravSrinivas"
+      },
+      "heat": {
+        "score": 18,
+        "level": "none",
+        "metric": "77k views"
+      }
+    },
+    {
+      "id": "deepseek-v41-flash-1214",
+      "title": "DeepSeek ships V4.1-Flash, claiming stronger agent skills",
+      "takeaway": "Live on web, app and API with no API changes; parallel tool calls; admits a gap to top proprietary models.",
+      "soWhat": "Open models keep improving at agent tasks; compare them before your next vendor renewal.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-14T12:28:35Z",
+      "source": {
+        "name": "@deepseek_ai on X",
+        "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+      },
+      "related": [
+        {
+          "name": "DeepSeek API update notes",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        }
+      ],
+      "image": {
+        "src": "/img/deepseek-v41-flash-1214.jpg",
+        "alt": "Image from @deepseek_ai on X"
+      },
+      "heat": {
+        "score": 43,
+        "level": "warm",
+        "metric": "2.6M views"
+      }
+    },
+    {
+      "id": "mengto-astra-blender-30h",
+      "title": "Meng To: Astra ran Blender for 30 hours on one project",
+      "takeaway": "Persistent mode built an Elden Ring theme park: characters, 3D scenes, rigging via Tripo3D; 91-second demo.",
+      "soWhat": "Agents can now run long creative production jobs, not just quick design tasks.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-14T06:55:04Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2132368758350225447"
+      },
+      "image": {
+        "src": "/img/mengto-astra-blender-30h.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 36,
+        "level": "none",
+        "metric": "56k views",
+        "voices": 3
+      }
+    },
+    {
+      "id": "skills-plugin-hurts-frontier-models",
+      "title": "A skills plugin made stronger coding models worse and costlier",
+      "takeaway": "Test of 42 real issues: Sol fell from 65.5% to 54.8% solved; median cost per issue rose from $0.75 to $2.19.",
+      "soWhat": "Test agent add-ons on your own tasks; keep only checks that verify the result.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "source": {
+        "name": "Ajay Chavda's blog",
+        "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
       },
       "related": [
         {
           "name": "Hacker News thread",
-          "url": "https://news.ycombinator.com/item?id=50869724"
+          "url": "https://news.ycombinator.com/item?id=50872677"
         }
       ],
       "image": {
-        "src": "/img/hn-agent-cracks-hdcp.jpg",
-        "alt": "Image from mlq.ai"
-      }
-    },
-    {
-      "id": "warren-ai-banking-chair",
-      "title": "Warren vows to rein in AI as incoming Banking chair",
-      "takeaway": "Says she will use the role to curb AI, including threatening executives with prison.",
-      "soWhat": "If you run AI in financial services, expect sharper Senate scrutiny.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-11T12:00:00Z",
-      "source": {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang"
-      },
-      "image": {
-        "src": "/img/warren-ai-banking-chair.jpg",
-        "alt": "Image from The Verge"
+        "src": "/img/skills-plugin-hurts-frontier-models.jpg",
+        "alt": "Ajay Chavda's blog: A skills plugin made stronger coding models worse and costlier"
       }
     }
   ],
   "voices": [],
   "hotOnX": [
     {
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "handle": "@deepseek_ai",
+      "text": "DeepSeek-V4.1-Flash-1214 is live on web, app and API: stronger agentic capability, shorter task time via parallel tool calls.",
+      "metric": "35.8k likes",
+      "note": "An open model claims faster agent work; builders are testing whether it holds."
+    },
+    {
       "url": "https://x.com/VitalikButerin/status/2132091765842972908",
       "handle": "@VitalikButerin",
-      "text": "If Ethereum breaks due to the AI cybersecurity apocalypse, my net worth drops ~90%. Not selling. We're gonna survive.",
-      "metric": "33k likes",
+      "text": "If Ethereum breaks due to an AI cybersecurity apocalypse, my net worth drops ~90%. Not selling.",
+      "metric": "34.1k likes",
       "note": "A major builder bets his wealth on surviving AI-era attacks."
-    },
-    {
-      "url": "https://x.com/garrytan/status/2132175412239483178",
-      "handle": "@garrytan",
-      "text": "You still have moats: taste, agency, your brain, your own skill files, deterministic tests for agent output.",
-      "metric": "2.8k likes",
-      "note": "Builders want to know what still differentiates them when agents write code."
-    },
-    {
-      "url": "https://x.com/a16z/status/2132135972896936425",
-      "handle": "@a16z",
-      "text": "Since April: tokens used up ~10x, token spend up ~3x, price per token down ~70%.",
-      "metric": "2.2k likes",
-      "note": "Cheaper tokens are not cutting AI bills; usage is outrunning price drops."
     },
     {
       "url": "https://x.com/mattshumer_/status/2132208873868292126",
       "handle": "@mattshumer_",
-      "text": "1000x your game with this prompt: 'your job is to orchestrate codex (gpt-6.3 astra) agents to 1000x this game...'",
-      "metric": "2k likes",
-      "note": "A copyable prompt for running many coding agents on one project."
+      "text": "A 'gauntlet loop' prompt: Codex agents improve a game while another agent blind-judges it against reference footage.",
+      "metric": "2.3k likes",
+      "note": "A copyable pattern for running builder and judge agents on one project."
     },
     {
       "url": "https://x.com/alexandr_wang/status/2132157242015400331",
       "handle": "@alexandr_wang",
-      "text": "Muse Ember 1.1 fixes early stopping and cache hit rate issues developers reported.",
-      "metric": "2k likes",
+      "text": "Muse Ember 1.1 fixes the early-stopping and cache-hit-rate issues developers reported.",
+      "metric": "2.1k likes",
       "note": "Developers watch whether Meta's model is fixing reliability fast."
+    },
+    {
+      "url": "https://x.com/theo/status/2132359448148766784",
+      "handle": "@theo",
+      "text": "GPT-6.3 Astra beats Claude Fable 5.2 and is cheaper than Opus 5.5 for most real work, and Codex plans go further.",
+      "metric": "1.7k likes",
+      "note": "Builders are weighing which model and plan gives the most work per dollar."
     }
   ]
 }
