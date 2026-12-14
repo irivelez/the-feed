@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-14",
+  "publishedAt": "2026-12-14T13:04:58Z",
+  "window": {
+    "from": "2026-12-08",
+    "to": "2026-12-14"
+  },
+  "headline": "Everyone rents the same models. Your edge is what wraps them.",
+  "summary": "The model is no longer your moat; the system around it is. On Hugging Face's Harness Leaderboard the models stay fixed and only the harness changes, and Satya Nadella says the harness makes the difference. Agents are also becoming the main customer: they sent 79% of OpenRouter's tokens by November and now make over 80% of Mintlify's docs traffic. More scaffolding is not the answer. Anthropic found popular rituals like per-call reviewers raised cost 23% to 89% with no gain, and a LangChain survey of 1,100+ builders names security, not quality, as the top blocker. Before you shop for the next model, audit what your agents can touch and what each step in their workflow actually earns.",
+  "threads": [
+    {
+      "title": "The wrapper is the product",
+      "line": "Same models, different results: put budget into your harness, tests and skill files before switching vendors.",
+      "evidence": [
+        {
+          "briefId": "2026-12-08-0700",
+          "itemId": "copilot-cli-harness-leaderboard-satyanadella"
+        },
+        {
+          "briefId": "2026-12-08-0700",
+          "itemId": "software-factory-harnesses-kunchenguid"
+        },
+        {
+          "briefId": "2026-12-13-1900",
+          "itemId": "garrytan-gbrain-agent-memory"
+        },
+        {
+          "briefId": "2026-12-14-0700",
+          "itemId": "garrytan-own-gstack-gbrain"
+        }
+      ]
+    },
+    {
+      "title": "More scaffolding, less return",
+      "line": "Extra reviewers and sub-agents can add cost with no gain; make every step in an agent workflow prove its worth.",
+      "evidence": [
+        {
+          "briefId": "2026-12-08-1900",
+          "itemId": "harness-antipatterns-claudedevs"
+        },
+        {
+          "briefId": "2026-12-10-1900",
+          "itemId": "harness-debate-theo"
+        },
+        {
+          "briefId": "2026-12-13-0700",
+          "itemId": "hwchase17-routing-cut-costs-42"
+        }
+      ]
+    },
+    {
+      "title": "Your next customer is an agent",
+      "line": "Agents now drive most tokens and docs traffic, so your docs, APIs and pricing need to work for machine readers.",
+      "evidence": [
+        {
+          "briefId": "2026-12-08-1900",
+          "itemId": "openrouter-state-of-ai-2026-hn"
+        },
+        {
+          "briefId": "2026-12-11-1300",
+          "itemId": "mintlify-agents-docs-traffic"
+        },
+        {
+          "briefId": "2026-12-09-1900",
+          "itemId": "exa-500m-series-d-ycombinator"
+        },
+        {
+          "briefId": "2026-12-11-1300",
+          "itemId": "perplexity-agent-api-headless-browser"
+        }
+      ]
+    },
+    {
+      "title": "A badge, not the master key",
+      "line": "Security now blocks more agents than quality does; give each one short-lived credentials and screened actions.",
+      "evidence": [
+        {
+          "briefId": "2026-12-11-1300",
+          "itemId": "langchain-agent-engineering-survey-2027"
+        },
+        {
+          "briefId": "2026-12-08-1900",
+          "itemId": "workload-authorization-grant-claudedevs"
+        },
+        {
+          "briefId": "2026-12-10-0700",
+          "itemId": "claude-managed-agents-auto-mode"
+        },
+        {
+          "briefId": "2026-12-09-1900",
+          "itemId": "managed-agents-risk-detection-claudedevs"
+        },
+        {
+          "briefId": "2026-12-10-1900",
+          "itemId": "gitlab-prompt-injection"
+        }
+      ]
+    }
+  ]
+}
