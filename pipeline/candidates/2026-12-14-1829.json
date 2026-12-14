@@ -1,0 +1,334 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-14-1829",
+ "generatedAt": "2026-12-14T23:30:48.705Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-13T17:29:55.519Z",
+  "to": "2026-12-14T23:30:48.705Z"
+ },
+ "sourceNotes": [
+  "Stratechery, Benedict Evans, Dwarkesh, Gary Marcus, Mollick, Mitchell Hashimoto, Atlantic feeds not read this run (time budget); Simon Willison, Verge, Lenny, OpenAI, MIT TR, HN read.",
+  "One X query returned an ambiguous-operator error from X; other query lanes returned few posts at min_faves:100.",
+  "authorBaseline omitted: not read to save X rate budget.",
+  "elonmusk, theo, poteto, ThePrimeagen posts in window mostly non-substantive or jokes; skipped.",
+  "Metaplanet feed items are price/treasury news (muted topic); skipped. arXiv not read this run."
+ ],
+ "candidates": [
+  {
+   "id": "openai-skydive-chatgpt-desktop",
+   "lens": "practical",
+   "summary": "OpenAI introduced Skydive in ChatGPT, a way to use your computer by speaking or typing and watching it act; rolling out in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK and some other regions.",
+   "facts": [
+    "Hit 873 points on Hacker News.",
+    "Mattshumer_ calls it fast but says the underlying model is a bit dumb (his words: 'when it works, it feels like I'm Tony Stark using Jarvis').",
+    "The Verge: OpenAI claims it will use your computer faster than you can."
+   ],
+   "source": {
+    "name": "@OpenAI on X",
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "related": [
+    {
+     "name": "OpenAI: Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+     "name": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50895017"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    }
+   ],
+   "publishedAt": "2026-12-14T19:24:14.000Z",
+   "metrics": {
+    "likes": 51990,
+    "reposts": 4289,
+    "replies": 2341,
+    "views": 8633694,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "topic": "openai-skydive",
+   "imageHint": "https://x.com/OpenAI/status/2132557293476823050"
+  },
+  {
+   "id": "gemini-agent-continuous-thread",
+   "lens": "broad",
+   "summary": "Google is rolling out a new Gemini agent that handles errands in the background across apps and web in one ongoing thread, starting today with more countries to come; Gemini Live can now take action.",
+   "facts": [
+    "Sundar Pichai: 'Really enjoy using the new Gemini agent in one continuous thread'.",
+    "Demis Hassabis calls it a big step towards a universal assistant.",
+    "358 points on Hacker News."
+   ],
+   "source": {
+    "name": "@sundarpichai on X",
+    "url": "https://x.com/sundarpichai/status/2132549554658504884",
+    "type": "x",
+    "handle": "sundarpichai"
+   },
+   "related": [
+    {
+     "name": "Gemini Agent",
+     "url": "https://gemini.google/overview/agent/"
+    },
+    {
+     "name": "Demis Hassabis on X",
+     "url": "https://x.com/demishassabis/status/2132537798754267231"
+    }
+   ],
+   "publishedAt": "2026-12-14T18:53:29.000Z",
+   "metrics": {
+    "likes": 2710,
+    "reposts": 154,
+    "replies": 225,
+    "views": 143173,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "gemini-agent"
+  },
+  {
+   "id": "deepseek-v41-flash-1214",
+   "lens": "broad",
+   "summary": "DeepSeek released V4.1-Flash-1214 on Web, App and API with stronger agentic capabilities; it cuts end-to-end task time through parallel tool calls at comparable output lengths. API calls remain unchanged.",
+   "facts": [
+    "DeepSeek says it rivals open-source models several times its size, with a gap remaining to leading proprietary models.",
+    "1775 points on Hacker News."
+   ],
+   "source": {
+    "name": "@deepseek_ai on X",
+    "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+    "type": "x",
+    "handle": "deepseek_ai"
+   },
+   "related": [
+    {
+     "name": "DeepSeek API docs update",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    }
+   ],
+   "publishedAt": "2026-12-14T12:28:35.000Z",
+   "metrics": {
+    "likes": 41421,
+    "reposts": 4636,
+    "replies": 2190,
+    "views": 3588976,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "deepseek-v41-flash"
+  },
+  {
+   "id": "claude-home-screen-widgets",
+   "lens": "practical",
+   "summary": "Claude can now build Home Screen widgets from a description (e.g. meeting notes, a pickleball scoreboard); widgets can pull from a connected app and stay up to date. Beta on iOS and Android.",
+   "source": {
+    "name": "@claudeai on X",
+    "url": "https://x.com/claudeai/status/2132534213522149429",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-14T17:52:31.000Z",
+   "metrics": {
+    "likes": 50724,
+    "reposts": 2526,
+    "replies": 984,
+    "views": 5013079,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "claude-widgets",
+   "imageHint": "https://x.com/claudeai/status/2132534213522149429"
+  },
+  {
+   "id": "claude-code-background-autocompact",
+   "lens": "practical",
+   "summary": "Auto-compact now starts in the background in local Claude Code sessions: Claude writes the summary before the context fills, so it is usually ready when needed. It can use slightly more of your plan.",
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-14T16:29:00.000Z",
+   "metrics": {
+    "likes": 3608,
+    "reposts": 161,
+    "replies": 202,
+    "views": 213910,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "claude-code",
+   "imageHint": "https://x.com/ClaudeDevs/status/2132513194094846332"
+  },
+  {
+   "id": "perplexity-year-end-update",
+   "lens": "broad",
+   "summary": "Aravind Srinivas posted Perplexity's year-end numbers: revenue up 4.5X YoY, burn down 47%, gross margins up 19 points, more than 50% of revenue usage-based. Last round closed at $35B with substantial NVIDIA backing.",
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2132504862579716497",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-14T15:55:53.000Z",
+   "metrics": {
+    "likes": 2845,
+    "reposts": 136,
+    "replies": 167,
+    "views": 320302,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "perplexity-numbers"
+  },
+  {
+   "id": "sacks-anthropic-rsi-framing",
+   "lens": "broad",
+   "summary": "David Sacks says Dario Amodei on 60 Minutes presented Recursive Self-Improvement as a civilizational risk justifying industry-wide regulation, and argues this is not how Anthropic presented RSI on its IPO roadshow.",
+   "facts": [
+    "Sacks says even he agrees full RSI would be worrisome."
+   ],
+   "source": {
+    "name": "@DavidSacks on X",
+    "url": "https://x.com/DavidSacks/status/2132598054641705316",
+    "type": "x",
+    "handle": "DavidSacks"
+   },
+   "publishedAt": "2026-12-14T22:06:12.000Z",
+   "metrics": {
+    "likes": 2839,
+    "reposts": 426,
+    "replies": 112,
+    "views": 86673,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "anthropic-rsi-regulation"
+  },
+  {
+   "id": "steipete-astra-native-audio-video",
+   "lens": "practical",
+   "summary": "Peter Steinberger says many use cases got better, faster and cheaper now that GPT-6.3 Astra understands audio and video natively instead of relying on tricks or transcription.",
+   "facts": [
+    "Simon Willison posted 'GPT-6.3 Astra is a beast at video creation and 3D modeling' on Dec 13.",
+    "MengTo reports Astra driving Blender for 30 hours in persistent mode to build an Elden Ring theme park with rigged characters."
+   ],
+   "source": {
+    "name": "@steipete on X",
+    "url": "https://x.com/steipete/status/2132570587646365909",
+    "type": "x",
+    "handle": "steipete"
+   },
+   "related": [
+    {
+     "name": "Simon Willison: Astra is a beast",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+     "name": "MengTo on X",
+     "url": "https://x.com/MengTo/status/2132368758350225447"
+    }
+   ],
+   "publishedAt": "2026-12-14T20:17:03.000Z",
+   "metrics": {
+    "likes": 1591,
+    "reposts": 48,
+    "replies": 93,
+    "views": 75999,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "gpt-63-astra"
+  },
+  {
+   "id": "antigravity-cli-287gb-log",
+   "lens": "practical",
+   "summary": "GitHub issue reports Google Antigravity CLI wrote 287 GB in about 3.5 hours for a 25 MB background task log.",
+   "facts": [
+    "467 points on Hacker News.",
+    "kunchenguid separately posted updates on Google banning his account when using Antigravity in a custom setup."
+   ],
+   "source": {
+    "name": "GitHub issue (via Hacker News)",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+    "type": "web"
+   },
+   "related": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50890747"
+    }
+   ],
+   "publishedAt": "2026-12-14T10:40:00Z",
+   "metrics": {
+    "points": 467,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "antigravity-cli"
+  },
+  {
+   "id": "mengto-astra-blender-30h",
+   "lens": "design",
+   "summary": "Meng To reports GPT-6.3 Astra in persistent mode working with Blender for 30 hours: asked for an Elden Ring theme park, it generated characters and 3D scenes and rigged them using Tripo3D.",
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2132368758350225447",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-14T06:55:04.000Z",
+   "metrics": {
+    "likes": 953,
+    "reposts": 66,
+    "replies": 83,
+    "views": 70618,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "gpt-63-astra"
+  },
+  {
+   "id": "lynalden-december-newsletter",
+   "lens": "frontier-capital",
+   "summary": "Lyn Alden's December public newsletter covers the fiscal and monetary situation and rising government involvement in public corporations.",
+   "source": {
+    "name": "@LynAldenContact on X",
+    "url": "https://x.com/LynAldenContact/status/2132221107587461135",
+    "type": "x",
+    "handle": "LynAldenContact"
+   },
+   "publishedAt": "2026-12-13T21:08:21.000Z",
+   "metrics": {
+    "likes": 1640,
+    "reposts": 144,
+    "replies": 84,
+    "views": 142964,
+    "capturedAt": "2026-12-14T23:30:48.705Z"
+   },
+   "care": 2,
+   "proof": 3,
+   "topic": "lyn-alden-dec"
+  }
+ ]
+}
