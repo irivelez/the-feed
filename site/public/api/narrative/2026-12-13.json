@@ -1,0 +1,103 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-13",
+  "publishedAt": "2026-12-14T00:06:56Z",
+  "window": {
+    "from": "2026-12-07",
+    "to": "2026-12-13"
+  },
+  "headline": "Tokens got cheaper; your AI bill and review queue did not",
+  "summary": "Price per token fell about 70% since April, yet a16z says token spend tripled, because agents now burn close to 10x more tokens than people. GPT-6.3 Astra reset the frontier's price: Artificial Analysis puts it one point behind Claude Fable 5.2 at about 4x lower cost, and it passed 100B tokens on Perplexity in about a day. Output is no longer your constraint, review is: one cited study found lines of code rose 2,450% after agent adoption while releases rose only 30%. Vendors feel the squeeze too, with the WSJ reporting a major OpenAI revenue slowdown that leaves it riding on new launches. This week, route work by how well it is specified (one team cut costs 42%), budget for usage rather than price, and put your next hire on verification, not generation.",
+  "threads": [
+    {
+      "title": "Cheap tokens, bigger bills",
+      "line": "Agents multiply usage faster than prices fall, so AI budgets must track volume, not rate cards.",
+      "evidence": [
+        {
+          "briefId": "2026-12-13-1300",
+          "itemId": "a16z-token-spend-tripled"
+        },
+        {
+          "briefId": "2026-12-12-0700",
+          "itemId": "agents-10x-tokens-openrouter"
+        },
+        {
+          "briefId": "2026-12-13-0700",
+          "itemId": "hwchase17-routing-cut-costs-42"
+        }
+      ]
+    },
+    {
+      "title": "The frontier went on sale",
+      "line": "A near-top model at a quarter of the cost, weeks after the last, means model choices now expire monthly.",
+      "evidence": [
+        {
+          "briefId": "2026-12-12-0700",
+          "itemId": "astra-vs-fable-cost"
+        },
+        {
+          "briefId": "2026-12-11-1900",
+          "itemId": "gpt-63-astra-launch"
+        },
+        {
+          "briefId": "2026-12-13-0700",
+          "itemId": "aravind-astra-100b-tokens-perplexity"
+        },
+        {
+          "briefId": "2026-12-13-0700",
+          "itemId": "simonw-astra-release-cadence"
+        }
+      ]
+    },
+    {
+      "title": "Review is the bottleneck",
+      "line": "Agents write far more than people can check, so builders now set agents to judge agents.",
+      "evidence": [
+        {
+          "briefId": "2026-12-12-1300",
+          "itemId": "mit-tr-dim-software-factories"
+        },
+        {
+          "briefId": "2026-12-13-1300",
+          "itemId": "theo-t3-code-0116"
+        },
+        {
+          "briefId": "2026-12-12-1300",
+          "itemId": "poteto-astra-swarm-prompt"
+        },
+        {
+          "briefId": "2026-12-13-1900",
+          "itemId": "shumer-astra-gauntlet-loop-prompt"
+        }
+      ]
+    },
+    {
+      "title": "Approval is the new interface",
+      "line": "Agents now act unasked; decide what they may approve alone and trial those rules before enforcing them.",
+      "evidence": [
+        {
+          "briefId": "2026-12-10-1900",
+          "itemId": "claude-duet-claudeai"
+        },
+        {
+          "briefId": "2026-12-11-1300",
+          "itemId": "claude-approvals-observe-mode"
+        },
+        {
+          "briefId": "2026-12-09-1900",
+          "itemId": "pr-review-7x-revert-claudedevs"
+        }
+      ]
+    },
+    {
+      "title": "Your vendor's balance sheet",
+      "line": "A reported OpenAI revenue slowdown ties its fortunes to launches; keep a second model ready for core work.",
+      "evidence": [
+        {
+          "briefId": "2026-12-13-1900",
+          "itemId": "hn-openai-revenue-slowdown-wsj"
+        }
+      ]
+    }
+  ]
+}
