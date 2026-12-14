@@ -1,0 +1,410 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-14-1229",
+ "generatedAt": "2026-12-14T17:30:27.423Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-13T11:29:32.323Z",
+  "to": "2026-12-14T17:30:27.423Z"
+ },
+ "sourceNotes": [
+  "Stratechery RSS returned HTTP 403.",
+  "Benedict Evans, Mitchell Hashimoto, Dwarkesh, Gary Marcus, Mollick feeds had nothing new in the last 3 days.",
+  "Query lanes 'Claude skills build', 'step-by-step agentic guide', 'agent SDK production', 'built and shipped with AI', 'build SaaS with Claude Code' returned 0 posts at min_faves:100.",
+  "elonmusk and poteto posts in window had no AI substance; skipped.",
+  "authorBaseline omitted: not read to save X rate budget.",
+  "Metaplanet feed items are price/treasury news (muted topic); skipped."
+ ],
+ "candidates": [
+  {
+   "id": "claude-code-background-autocompact",
+   "lens": "practical",
+   "summary": "Claude Code now starts auto-compact in the background in local sessions, so the context summary is usually ready before the window fills.",
+   "facts": [
+    "Can use slightly more of the plan.",
+    "Can be turned off in /config."
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-14T16:29:00.308Z",
+   "metrics": {
+    "likes": 1668,
+    "reposts": 78,
+    "replies": 119,
+    "views": 83838,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "claude-code",
+   "imageHint": "https://x.com/ClaudeDevs/status/2132513194094846332"
+  },
+  {
+   "id": "shumer-gauntlet-loop-prompt",
+   "lens": "practical",
+   "summary": "Matt Shumer shares a prompt that has Codex (GPT-6.3 Astra, persistent mode) orchestrate agents in a loop: one agent improves a game, another blind-judges it against real reference footage, repeat; fan out per subcomponent if tokens allow.",
+   "facts": [
+    "Prompt calls the pattern a 'gauntlet loop'.",
+    "Agents get a visual understanding tool so they can play the game."
+   ],
+   "source": {
+    "name": "@mattshumer_ on X",
+    "url": "https://x.com/mattshumer_/status/2132208873868292126",
+    "type": "x",
+    "handle": "mattshumer_"
+   },
+   "publishedAt": "2026-12-13T20:19:44.712Z",
+   "metrics": {
+    "likes": 2272,
+    "reposts": 75,
+    "replies": 136,
+    "views": 206950,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "agent-loops",
+   "imageHint": "https://x.com/mattshumer_/status/2132208873868292126"
+  },
+  {
+   "id": "skills-plugin-hurts-frontier-models",
+   "lens": "practical",
+   "summary": "Blog post reports Randal Olson's test of 42 real issues through Codex with three models, with and without the Superpowers plugin; the plugin lowered solve rate for the two stronger models and raised cost. Author's own logs show 3,787 blocked tool calls where models broke written skill rules.",
+   "facts": [
+    "With Superpowers, Sol solved 54.8% vs 65.5% without; median cost per issue rose from $0.75 to $2.19.",
+    "Terra slipped from 56.0% to 53.6%; the weakest model, Luna, improved from 27.4% to 34.5%.",
+    "Author recommends keeping only checks that test the result (exit-code gates)."
+   ],
+   "source": {
+    "name": "Ajay Chavda (via Hacker News, 289 points)",
+    "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "type": "blog"
+   },
+   "publishedAt": "2026-12-13T12:00:00Z",
+   "care": 5,
+   "proof": 3,
+   "topic": "agent-skills",
+   "metrics": {
+    "points": 289,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "related": [
+    {
+     "name": "Hacker News thread",
+     "url": "https://news.ycombinator.com/item?id=50872677"
+    }
+   ]
+  },
+  {
+   "id": "mit-dim-software-factories",
+   "lens": "practical",
+   "summary": "Article argues human review can't keep up with coding agents and proposes a 'dim factory' that puts people where they matter and builds confidence in what ships. Provided by Sonar (sponsored content).",
+   "facts": [
+    "Cites an NBER study: after developers adopted autonomous agents, lines of code rose 2,450% while releases rose 30%."
+   ],
+   "source": {
+    "name": "MIT Technology Review (sponsored by Sonar)",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T18:23:07Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "agent-verification"
+  },
+  {
+   "id": "willison-shot-scraper-video",
+   "lens": "practical",
+   "summary": "Simon Willison released shot-scraper video, a tool to help coding agents make videos of their work (Datasette Advent Day 13).",
+   "facts": [],
+   "source": {
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-13T23:45:15Z",
+   "care": 3,
+   "proof": 4,
+   "topic": "agent-tooling"
+  },
+  {
+   "id": "theo-astra-vs-fable-cost",
+   "lens": "practical",
+   "summary": "Theo says GPT-6.3 Astra beats Claude Fable 5.2 and is cheaper than Opus 5.5 for most real work, and that Codex plans go further.",
+   "facts": [
+    "Post references a '$10,474' figure shown in an attached post; not verified here."
+   ],
+   "source": {
+    "name": "@theo on X",
+    "url": "https://x.com/theo/status/2132359448148766784",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-14T06:18:04.418Z",
+   "metrics": {
+    "likes": 1743,
+    "reposts": 30,
+    "replies": 130,
+    "views": 95280,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "gpt-63-astra",
+   "imageHint": "https://x.com/theo/status/2132359448148766784"
+  },
+  {
+   "id": "openai-gpt-63-astra",
+   "lens": "broad",
+   "summary": "OpenAI launched GPT-6.3 Astra as its new flagship, claiming it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at one-tenth of Fable's cost per task.",
+   "facts": [
+    "Terminal-Bench 4.1: Astra 67.3% ($4.40) vs Opus 5.5 65.8% ($14.30), Fable 5.2 65.8% ($49.98), Gemini 4 Neon 61.2% ($5.82).",
+    "Vals Index v2.3: Astra 71.7% vs Fable 70.4%.",
+    "AA Intelligence Index v5.0.2: Astra 64.0 vs Fable 64.8 (Fable higher, at $26.54 vs $6.13).",
+    "Benchmarks are vendor-reported."
+   ],
+   "source": {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T19:00:00Z",
+   "care": 5,
+   "proof": 4,
+   "topic": "gpt-63-astra",
+   "related": [
+    {
+     "name": "Simon Willison on Astra",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    }
+   ]
+  },
+  {
+   "id": "deepseek-v41-flash-1214",
+   "lens": "broad",
+   "summary": "DeepSeek released V4.1-Flash-1214, live on web, app and API with the API unchanged; it claims stronger agentic capability and shorter task time via parallel tool calls.",
+   "facts": [
+    "Claims it rivals open-source models several times its size; admits a gap remains with leading proprietary models.",
+    "Also at HN (1,201 points)."
+   ],
+   "source": {
+    "name": "@deepseek_ai on X",
+    "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+    "type": "x",
+    "handle": "deepseek_ai"
+   },
+   "publishedAt": "2026-12-14T12:28:35.901Z",
+   "metrics": {
+    "likes": 35777,
+    "reposts": 4074,
+    "replies": 1989,
+    "views": 2566210,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "deepseek",
+   "imageHint": "https://x.com/deepseek_ai/status/2132452693746864478",
+   "related": [
+    {
+     "name": "DeepSeek API update notes",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    }
+   ]
+  },
+  {
+   "id": "perplexity-year-end-update",
+   "lens": "broad",
+   "summary": "Perplexity CEO reports year-end numbers: revenue up 4.5x YoY, burn down 47%, gross margin up 19 points.",
+   "facts": [
+    "More than 50% of revenue is now usage-based.",
+    "Last round closed at $35B with substantial NVIDIA backing.",
+    "Self-reported."
+   ],
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2132504862579716497",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-14T15:55:53.920Z",
+   "metrics": {
+    "likes": 1154,
+    "reposts": 60,
+    "replies": 71,
+    "views": 76859,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "perplexity",
+   "imageHint": "https://x.com/AravSrinivas/status/2132504862579716497"
+  },
+  {
+   "id": "alexandr-wang-muse-ember-fix",
+   "lens": "broad",
+   "summary": "Alexandr Wang says Muse Ember 1.1 now fixes early-stopping and cache-hit-rate issues developers reported.",
+   "facts": [
+    "Separate post: Muse Ember 1.1 built a ray-tracing C compiler for $0.32, free until 12/15."
+   ],
+   "source": {
+    "name": "@alexandr_wang on X",
+    "url": "https://x.com/alexandr_wang/status/2132157242015400331",
+    "type": "x",
+    "handle": "alexandr_wang"
+   },
+   "publishedAt": "2026-12-13T16:54:34.719Z",
+   "metrics": {
+    "likes": 2109,
+    "reposts": 86,
+    "replies": 151,
+    "views": 145404,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "muse-ember",
+   "imageHint": "https://x.com/alexandr_wang/status/2132157242015400331",
+   "related": [
+    {
+     "name": "Compiler post",
+     "url": "https://x.com/alexandr_wang/status/2132162563165343992"
+    }
+   ]
+  },
+  {
+   "id": "hn-ai-agent-hdcp-crack",
+   "lens": "broad",
+   "summary": "Report that an AI agent cracked HDMI's HDCP 2.x encryption using private keys from 303 monitor models.",
+   "facts": [
+    "Headline claim only; article body not read in this run."
+   ],
+   "source": {
+    "name": "Hacker News (682 points) / mlq.ai",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-13T12:00:00Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "agent-security",
+   "metrics": {
+    "points": 682,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "related": [
+    {
+     "name": "Hacker News thread",
+     "url": "https://news.ycombinator.com/item?id=50869724"
+    }
+   ]
+  },
+  {
+   "id": "hn-openai-revenue-slowdown",
+   "lens": "broad",
+   "summary": "WSJ reports OpenAI financials show a major revenue slowdown and how much it has riding on new model launches.",
+   "facts": [
+    "Headline only; paywalled, not read."
+   ],
+   "source": {
+    "name": "Hacker News (213 points) / WSJ",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-13T12:00:00Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "openai-finance",
+   "metrics": {
+    "points": 213,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "related": [
+    {
+     "name": "Hacker News thread",
+     "url": "https://news.ycombinator.com/item?id=50869544"
+    }
+   ]
+  },
+  {
+   "id": "vitalik-ai-cybersecurity-apocalypse",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin says that if Ethereum breaks due to an 'AI cybersecurity apocalypse' his net worth drops about 90%, and he is not selling.",
+   "facts": [],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2132091765842972908",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-13T12:34:23.983Z",
+   "metrics": {
+    "likes": 34110,
+    "reposts": 3955,
+    "replies": 2702,
+    "views": 2589944,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "agent-security",
+   "imageHint": "https://x.com/VitalikButerin/status/2132091765842972908"
+  },
+  {
+   "id": "lyn-alden-december-newsletter",
+   "lens": "frontier-capital",
+   "summary": "Lyn Alden's December public newsletter is out, covering the fiscal and monetary situation and rising government involvement in public companies.",
+   "facts": [],
+   "source": {
+    "name": "@LynAldenContact on X",
+    "url": "https://x.com/LynAldenContact/status/2132221107587461135",
+    "type": "x",
+    "handle": "LynAldenContact"
+   },
+   "publishedAt": "2026-12-13T21:08:21.458Z",
+   "metrics": {
+    "likes": 1448,
+    "replies": 76,
+    "views": 109189,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 2,
+   "proof": 3,
+   "topic": "macro",
+   "imageHint": "https://x.com/LynAldenContact/status/2132221107587461135"
+  },
+  {
+   "id": "mengto-astra-blender-30h",
+   "lens": "design",
+   "summary": "Meng To says GPT-6.3 Astra in persistent mode worked with Blender for 30 hours on an Elden Ring theme park, generating characters and 3D scenes and rigging them with Tripo3D.",
+   "facts": [
+    "Includes a 91-second demo video."
+   ],
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2132368758350225447",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-14T06:55:04.143Z",
+   "metrics": {
+    "likes": 774,
+    "reposts": 55,
+    "replies": 74,
+    "views": 55560,
+    "capturedAt": "2026-12-14T17:30:27.423Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "gpt-63-astra",
+   "imageHint": "https://x.com/MengTo/status/2132368758350225447"
+  }
+ ]
+}
