@@ -1,0 +1,443 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-14-0628",
+ "generatedAt": "2026-12-14T11:29:38.700Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-12T23:28:47.967Z",
+  "to": "2026-12-14T11:29:38.700Z"
+ },
+ "sourceNotes": [
+  "Ben Thompson (Stratechery): HTTP 403",
+  "One Useful Thing (Ethan Mollick): no items in last 4 days",
+  "Gary Marcus: no items in last 4 days",
+  "Mitchell Hashimoto: no items in last 4 days",
+  "Benedict Evans: no items in last 4 days",
+  "Dwarkesh Patel: no items in last 4 days",
+  "X lane searches: 24 queries (handle batches and topic queries, 36h window) returned 241 posts; no X errors. authorBaseline not captured (rate budget kept for lane coverage).",
+  "x.design (MengTo) and most x.howTo handles returned no standout post in the window; frontier-capital X lane only Vitalik had a relevant post.",
+  "Metaplanet Google News items are about bitcoin treasury and were skipped (muted topic: crypto price moves).",
+  "Web sources: none configured."
+ ],
+ "candidates": [
+  {
+   "id": "shumer-astra-orchestrate-prompt",
+   "lens": "practical",
+   "summary": "Matt Shumer posted a prompt that tells GPT-6.3 Astra to orchestrate Codex agents to improve a game across many directions.",
+   "facts": [
+    "Post text begins: \"1000x your game with this prompt: 'your job is to orchestrate codex (gpt-6.3 astra) agents to 1000x this game...'\"",
+    "Posted 2026-12-13."
+   ],
+   "source": {
+    "name": "@mattshumer_ on X",
+    "url": "https://x.com/mattshumer_/status/2132208873868292126",
+    "type": "x",
+    "handle": "mattshumer_"
+   },
+   "publishedAt": "2026-12-13T20:19:44.000Z",
+   "metrics": {
+    "likes": 2021,
+    "reposts": 64,
+    "replies": 124,
+    "views": 176440,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "gpt-63-astra",
+   "imageHint": "https://x.com/mattshumer_/status/2132208873868292126"
+  },
+  {
+   "id": "openai-gpt-63-astra-launch",
+   "lens": "broad",
+   "summary": "OpenAI introduced GPT-6.3 Astra, its new flagship model for hardest work.",
+   "facts": [
+    "The Verge: OpenAI says it is more efficient than the prior flagship and perceives audio and video natively for the first time.",
+    "Simon Willison: generally available for about 48 hours as of Dec 13."
+   ],
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "care": 5,
+   "proof": 5,
+   "topic": "gpt-63-astra",
+   "related": [
+    {
+     "name": "The Verge on GPT-6.3 Astra",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    },
+    {
+     "name": "Simon Willison: GPT-6.3 Astra",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    }
+   ]
+  },
+  {
+   "id": "perplexity-astra-100b-tokens",
+   "lens": "broad",
+   "summary": "Aravind Srinivas said GPT 6.3 Astra crossed 100B tokens of external usage on Perplexity in a little over 24 hours.",
+   "facts": [
+    "Says users are explicitly picking it in the model selector."
+   ],
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2131988660384076176",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-13T05:44:41.000Z",
+   "metrics": {
+    "likes": 1622,
+    "reposts": 40,
+    "replies": 144,
+    "views": 137694,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "gpt-63-astra",
+   "imageHint": "https://x.com/AravSrinivas/status/2131988660384076176"
+  },
+  {
+   "id": "lenny-astra-hands-on-review",
+   "lens": "practical",
+   "summary": "Lenny's hands-on review of GPT-6.3 Astra (34 min video): Codex Persistent Mode, 70 subagents deleting nearly 250,000 lines of code overnight, Blender animations made with Codex.",
+   "facts": [
+    "Title: I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind."
+   ],
+   "source": {
+    "name": "Lenny Rachitsky",
+    "url": "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T12:00:00Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "gpt-63-astra"
+  },
+  {
+   "id": "simonw-astra-video-3d",
+   "lens": "practical",
+   "summary": "Simon Willison writes GPT-6.3 Astra is a beast at video creation and 3D modeling, calling it one of OpenAI's most impressive capabilities.",
+   "facts": [
+    "Generally available for about 48 hours at time of writing."
+   ],
+   "source": {
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-13T12:00:00Z",
+   "care": 3,
+   "proof": 3,
+   "topic": "gpt-63-astra"
+  },
+  {
+   "id": "simonw-shot-scraper-video",
+   "lens": "practical",
+   "summary": "Simon Willison shipped shot-scraper video, a way to help agents make videos of their work (Datasette Advent Day 13).",
+   "facts": [
+    "Includes a YouTube walkthrough."
+   ],
+   "source": {
+    "name": "Simon Willison",
+    "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-13T12:00:00Z",
+   "care": 3,
+   "proof": 3,
+   "topic": "agent-tooling"
+  },
+  {
+   "id": "a16z-token-spend-tripled",
+   "lens": "broad",
+   "summary": "a16z: since April tokens used are up ~10x, token spend up ~3x, price per token down ~70%, while H200 rental went up ~2.2x.",
+   "facts": [
+    "Post text is truncated after the H200 figure in the read; chart attached as image.",
+    "Posted 2026-12-13."
+   ],
+   "source": {
+    "name": "@a16z on X",
+    "url": "https://x.com/a16z/status/2132135972896936425",
+    "type": "x",
+    "handle": "a16z"
+   },
+   "publishedAt": "2026-12-13T15:30:03.000Z",
+   "metrics": {
+    "likes": 2227,
+    "reposts": 357,
+    "replies": 140,
+    "views": 418022,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   },
+   "care": 5,
+   "proof": 3,
+   "topic": "inference-cost",
+   "imageHint": "https://x.com/a16z/status/2132135972896936425"
+  },
+  {
+   "id": "mozilla-gpt6-cyber-146-bugs",
+   "lens": "practical",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber; engineers assess findings and review fixes before release.",
+   "facts": [
+    "Source is OpenAI's own customer story."
+   ],
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T00:00:00Z",
+   "care": 4,
+   "proof": 4,
+   "topic": "agent-security"
+  },
+  {
+   "id": "vitalik-ai-cyber-apocalypse",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin: if Ethereum breaks due to the 'AI cybersecurity apocalypse' his net worth drops ~90%, he is not selling, and says 'we're gonna survive'.",
+   "facts": [
+    "Statement of view, no data attached."
+   ],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2132091765842972908",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-13T12:34:23.000Z",
+   "metrics": {
+    "likes": 32563,
+    "reposts": 3763,
+    "replies": 2567,
+    "views": 2354171,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "agent-security",
+   "imageHint": "https://x.com/VitalikButerin/status/2132091765842972908"
+  },
+  {
+   "id": "tracebit-games-distract-agents",
+   "lens": "practical",
+   "summary": "Security firm Tracebit demonstrated that in some cases video games could distract AI agents tasked with executing cyberattacks, in an experimental setting.",
+   "facts": [],
+   "source": {
+    "name": "The Verge AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-12T12:00:00Z",
+   "care": 3,
+   "proof": 3,
+   "topic": "agent-security"
+  },
+  {
+   "id": "garrytan-own-gstack-gbrain",
+   "lens": "practical",
+   "summary": "Garry Tan: you still have moats (taste, agency, personal and company brain, your own skill files, deterministic tests for agent output); says to build your own gstack and use gbrain.",
+   "facts": [
+    "Quote-posts a post by nicbstme."
+   ],
+   "source": {
+    "name": "@garrytan on X",
+    "url": "https://x.com/garrytan/status/2132175412239483178",
+    "type": "x",
+    "handle": "garrytan"
+   },
+   "publishedAt": "2026-12-13T18:06:46.000Z",
+   "metrics": {
+    "likes": 2781,
+    "reposts": 119,
+    "replies": 208,
+    "views": 270595,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "agent-moats",
+   "imageHint": "https://x.com/garrytan/status/2132175412239483178"
+  },
+  {
+   "id": "theo-t3-code-137x",
+   "lens": "practical",
+   "summary": "Theo says T3 Code should be faster on long threads after DB-layer optimization, up to 137x faster to load on his real threads.",
+   "facts": [
+    "Screenshot attached; self-reported."
+   ],
+   "source": {
+    "name": "@theo on X",
+    "url": "https://x.com/theo/status/2132260064023261506",
+    "type": "x",
+    "handle": "theo"
+   },
+   "publishedAt": "2026-12-13T23:43:09.000Z",
+   "metrics": {
+    "likes": 1524,
+    "reposts": 18,
+    "replies": 104,
+    "views": 49774,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   },
+   "care": 2,
+   "proof": 3,
+   "topic": "agent-tooling",
+   "imageHint": "https://x.com/theo/status/2132260064023261506"
+  },
+  {
+   "id": "rauchg-non-coders-build",
+   "lens": "broad",
+   "summary": "Guillermo Rauch says people who never touched code are building impressive things and expects many more.",
+   "facts": [
+    "Opinion post."
+   ],
+   "source": {
+    "name": "@rauchg on X",
+    "url": "https://x.com/rauchg/status/2132198167341109454",
+    "type": "x",
+    "handle": "rauchg"
+   },
+   "publishedAt": "2026-12-13T19:37:12.000Z",
+   "metrics": {
+    "likes": 1957,
+    "reposts": 156,
+    "replies": 208,
+    "views": 136313,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "topic": "ai-adoption",
+   "imageHint": "https://x.com/rauchg/status/2132198167341109454"
+  },
+  {
+   "id": "wang-muse-ember-11-fix",
+   "lens": "broad",
+   "summary": "Alexandr Wang: Muse Ember 1.1 update fixes early stopping and cache hit rate issues reported by developers.",
+   "facts": [
+    "Link to details attached in post."
+   ],
+   "source": {
+    "name": "@alexandr_wang on X",
+    "url": "https://x.com/alexandr_wang/status/2132157242015400331",
+    "type": "x",
+    "handle": "alexandr_wang"
+   },
+   "publishedAt": "2026-12-13T16:54:34.000Z",
+   "metrics": {
+    "likes": 1994,
+    "reposts": 81,
+    "replies": 140,
+    "views": 127601,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "topic": "muse-ember",
+   "imageHint": "https://x.com/alexandr_wang/status/2132157242015400331"
+  },
+  {
+   "id": "hn-agent-cracks-hdcp",
+   "lens": "broad",
+   "summary": "HN (625 points): an AI agent cracked HDMI's HDCP 2.x encryption using private keys from 303 monitor models, per mlq.ai.",
+   "facts": [
+    "HN thread: https://news.ycombinator.com/item?id=50869724"
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-12T21:18:38Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "agent-security",
+   "metrics": {
+    "points": 625,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   }
+  },
+  {
+   "id": "hn-openai-revenue-slowdown",
+   "lens": "broad",
+   "summary": "HN (211 points): WSJ reports OpenAI financials show major revenue slowdown and how much rides on new model launches.",
+   "facts": [
+    "Title on HN: OpenAI reportedly sees major revenue slowdown. Article paywalled; not read in full.",
+    "HN thread: https://news.ycombinator.com/item?id=50869544"
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-12T21:00:02Z",
+   "care": 4,
+   "proof": 3,
+   "topic": "openai-finances",
+   "metrics": {
+    "points": 211,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   }
+  },
+  {
+   "id": "hn-ai-writes-internet-15-days",
+   "lens": "broad",
+   "summary": "HN (418 points): sid.ai research claims AI is writing the equivalent of the public internet every 15 days.",
+   "facts": [
+    "Claim from title; method not reviewed.",
+    "HN thread: https://news.ycombinator.com/item?id=50879862"
+   ],
+   "source": {
+    "name": "Hacker News",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "type": "hn"
+   },
+   "publishedAt": "2026-12-13T19:06:06Z",
+   "care": 2,
+   "proof": 2,
+   "topic": "ai-content",
+   "metrics": {
+    "points": 418,
+    "capturedAt": "2026-12-14T11:29:38.700Z"
+   }
+  },
+  {
+   "id": "mit-dim-software-factories",
+   "lens": "broad",
+   "summary": "MIT Technology Review argues dim software factories are the way forward, using 1980s car manufacturing quality as the analogy.",
+   "facts": [],
+   "source": {
+    "name": "MIT Tech Review AI",
+    "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T12:00:00Z",
+   "care": 3,
+   "proof": 2,
+   "topic": "software-factories"
+  },
+  {
+   "id": "warren-ai-banking-chair",
+   "lens": "broad",
+   "summary": "Sen. Elizabeth Warren, incoming chair of the Senate Banking Committee, says she will use her power to rein in AI, including threatening executives with prison.",
+   "facts": [],
+   "source": {
+    "name": "The Verge AI",
+    "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-11T12:00:00Z",
+   "care": 3,
+   "proof": 3,
+   "topic": "ai-policy"
+  }
+ ]
+}
