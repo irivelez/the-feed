@@ -1,205 +1,218 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-13-1300",
+  "id": "2026-12-13-1900",
   "date": "2026-12-13",
-  "publishedAt": "2026-12-13T18:05:53Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-14T00:05:45Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "a16z-token-spend-tripled",
-      "headline": "Token prices fell about 70%, yet AI token spend tripled",
-      "whyItMatters": "Cheaper tokens will not shrink AI bills, so plan budgets around usage, not price."
+      "itemId": "hn-openai-revenue-slowdown-wsj",
+      "headline": "OpenAI reportedly sees a major revenue slowdown, says WSJ",
+      "whyItMatters": "Your AI vendor's growth now rides on launches, so keep a second model ready."
     },
     {
-      "itemId": "theo-t3-code-0116",
-      "headline": "T3 Code ships 1,306 changes in 4 days, release notes by Astra",
-      "whyItMatters": "Agent-assisted work now moves at contributor scale, so review and release processes must keep pace."
+      "itemId": "shumer-astra-gauntlet-loop-prompt",
+      "headline": "One agent builds, another blind-judges: the gauntlet loop",
+      "whyItMatters": "Independent judge agents raise output quality without adding human review time."
     },
     {
-      "itemId": "vitalik-ai-cybersecurity-apocalypse",
-      "headline": "Vitalik Buterin bets his net worth on surviving AI cyberattacks",
-      "whyItMatters": "Treat AI-driven hacking as a present risk and check how exposed your critical systems are."
+      "itemId": "simonw-astra-video-3d",
+      "headline": "Simon Willison says GPT-6.3 Astra excels at video and 3D",
+      "whyItMatters": "If your teams make video or 3D, test Astra before the next creative budget."
     }
   ],
   "items": [
     {
-      "id": "muse-ember-update",
-      "title": "Muse Ember 1.1 update fixes early stopping and cache hit rate",
-      "takeaway": "Alexandr Wang says developer feedback drove the fix.",
-      "soWhat": "If your team ruled out Ember over these issues, retest it before deciding.",
+      "id": "simonw-astra-video-3d",
+      "title": "Simon Willison calls GPT-6.3 Astra a beast at video and 3D",
+      "takeaway": "His blog post: Astra is a beast at video creation and 3D modeling.",
+      "soWhat": "If your team makes video or 3D assets, run a trial on Astra this week.",
       "lens": "practical",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-13T22:16:51Z",
+      "source": {
+        "name": "Simon Willison's blog",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+      },
+      "image": {
+        "src": "/img/simonw-astra-video-3d.jpg",
+        "alt": "Image from Simon Willison's blog"
+      }
+    },
+    {
+      "id": "lynalden-december-newsletter",
+      "title": "Lyn Alden's December letter tracks government's growing role in companies",
+      "takeaway": "Her public newsletter also updates the fiscal and monetary picture.",
+      "soWhat": "Factor rising state influence into partner, supplier and market bets.",
+      "lens": "frontier-capital",
       "momentum": "new",
       "importance": 3,
-      "publishedAt": "2026-12-13T16:54:34Z",
+      "publishedAt": "2026-12-13T21:08:21Z",
       "source": {
-        "name": "@alexandr_wang on X",
-        "url": "https://x.com/alexandr_wang/status/2132157242015400331"
+        "name": "@LynAldenContact on X",
+        "url": "https://x.com/LynAldenContact/status/2132221107587461135"
       },
       "image": {
-        "src": "/img/muse-ember-update.jpg",
-        "alt": "Profile image of @alexandr_wang"
+        "src": "/img/lynalden-december-newsletter.jpg",
+        "alt": "Image from @LynAldenContact on X"
       },
       "heat": {
-        "score": 11,
+        "score": 13,
         "level": "none",
-        "metric": "22k views"
+        "metric": "38k views"
       }
     },
     {
-      "id": "a16z-token-spend-tripled",
-      "title": "Token prices fell about 70%, yet AI token spend tripled",
-      "takeaway": "a16z: since April tokens used rose about 10x; renting GPUs to serve them got pricier (H200 about 2.2x).",
-      "soWhat": "Cheaper tokens will not shrink your AI bill, so budget for usage growth.",
-      "lens": "broad",
+      "id": "shumer-astra-gauntlet-loop-prompt",
+      "title": "Matt Shumer's gauntlet loop: one agent builds, another blind-judges",
+      "takeaway": "An orchestrator launches Astra agents per subcomponent; one improves a game, another judges it against real footage, repeat.",
+      "soWhat": "Pair every builder agent with an independent judge to raise quality without more human review.",
+      "lens": "practical",
       "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-13T15:30:03Z",
+      "importance": 7,
+      "publishedAt": "2026-12-13T20:19:44Z",
       "source": {
-        "name": "@a16z on X",
-        "url": "https://x.com/a16z/status/2132135972896936425"
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2132208873868292126"
       },
       "image": {
-        "src": "/img/a16z-token-spend-tripled.jpg",
-        "alt": "Image from @a16z on X"
+        "src": "/img/shumer-astra-gauntlet-loop-prompt.jpg",
+        "alt": "Profile image of @mattshumer_"
       },
       "heat": {
-        "score": 12,
+        "score": 25,
         "level": "none",
-        "metric": "31k views"
-      }
-    },
-    {
-      "id": "vitalik-ai-cybersecurity-apocalypse",
-      "title": "Vitalik Buterin bets his net worth on surviving AI cyberattacks",
-      "takeaway": "He says about 90% of his net worth rides on Ethereum surviving, and he is not selling.",
-      "soWhat": "A leading builder treats AI-driven hacking as a near-term threat; review your own exposure.",
-      "lens": "frontier-capital",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-13T12:34:23Z",
-      "source": {
-        "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2132091765842972908"
-      },
-      "image": {
-        "src": "/img/vitalik-ai-cybersecurity-apocalypse.jpg",
-        "alt": "Profile image of @VitalikButerin"
-      },
-      "heat": {
-        "score": 49,
-        "level": "warm",
-        "metric": "979k views",
+        "metric": "52k views",
         "voices": 2
       }
     },
     {
-      "id": "kunchenguid-agentic-stack-video",
-      "title": "Builder shares his new agentic stack: Astra versus Fable, end to end",
-      "takeaway": "Video covers a 2-hour coding session, a head-to-head test and a Cloudflare site launch.",
-      "soWhat": "Watch real side-by-side runs before picking a default coding model for your team.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-13T03:51:24Z",
+      "id": "hn-ai-output-vs-human-text",
+      "title": "AI now writes the equivalent of the public internet every 15 days",
+      "takeaway": "Research from sid.ai, discussed on Hacker News at 292 points.",
+      "soWhat": "Expect more synthetic text in your sources, and weigh verified firsthand data more heavily.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-13T19:06:06Z",
       "source": {
-        "name": "@kunchenguid on X",
-        "url": "https://x.com/kunchenguid/status/2131960149325783486"
+        "name": "sid.ai research",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text"
       },
+      "related": [
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50879862"
+        }
+      ],
       "image": {
-        "src": "/img/kunchenguid-agentic-stack-video.jpg",
-        "alt": "Image from @kunchenguid on X"
-      },
-      "heat": {
-        "score": 45,
-        "level": "warm",
-        "metric": "48k views",
-        "voices": 8
+        "src": "/img/hn-ai-output-vs-human-text.jpg",
+        "alt": "sid.ai research: AI now writes the equivalent of the public internet every 15 days"
       }
     },
     {
-      "id": "theo-t3-code-0116",
-      "title": "T3 Code ships 1,306 changes in 4 days from 143 contributors",
-      "takeaway": "Theo says GPT-6.3 Astra wrote the release notes; thread groups are in beta.",
-      "soWhat": "Open-source agent tools change weekly, so test them often rather than lock in early.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-12T21:38:44Z",
-      "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2131866365023965508"
-      },
-      "image": {
-        "src": "/img/theo-t3-code-0116.jpg",
-        "alt": "Image from @theo on X"
-      },
-      "heat": {
-        "score": 54,
-        "level": "warm",
-        "metric": "146k views",
-        "voices": 8
-      }
-    },
-    {
-      "id": "0xjmori-agent-harness-loop-graph",
-      "title": "An agent is three layers around the model: harness, loop, graph",
-      "takeaway": "A write-up on what each layer owns, how they nest and how to tell which one broke.",
-      "soWhat": "When an agent fails, find the broken layer before blaming or swapping the model.",
+      "id": "garrytan-gbrain-agent-memory",
+      "title": "Garry Tan: agent memory is the moat when models are shared",
+      "takeaway": "He argues memory and retrieval, via his gbrain tool, build durable advantage.",
+      "soWhat": "Everyone can buy the same models; your captured company context is what rivals cannot copy.",
       "lens": "practical",
       "momentum": "new",
       "importance": 4,
-      "publishedAt": "2026-12-12T12:51:44Z",
+      "publishedAt": "2026-12-13T16:37:32Z",
       "source": {
-        "name": "@0xjmori on X",
-        "url": "https://x.com/0xjmori/status/2131733742292963674"
+        "name": "@garrytan on X",
+        "url": "https://x.com/garrytan/status/2132152952639152238"
       },
       "image": {
-        "src": "/img/0xjmori-agent-harness-loop-graph.jpg",
-        "alt": "Profile image of @0xjmori"
+        "src": "/img/garrytan-gbrain-agent-memory.jpg",
+        "alt": "Profile image of @garrytan"
       },
       "heat": {
-        "score": 5,
+        "score": 17,
         "level": "none",
-        "metric": "217k views"
+        "metric": "59k views"
+      }
+    },
+    {
+      "id": "hn-openai-revenue-slowdown-wsj",
+      "title": "WSJ: OpenAI reportedly sees a major revenue slowdown",
+      "takeaway": "WSJ says OpenAI's financials show how much rides on new model launches.",
+      "soWhat": "Your main AI vendor's finances now matter; keep a second model ready for key workflows.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-12T21:00:02Z",
+      "source": {
+        "name": "The Wall Street Journal",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98"
+      },
+      "related": [
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50869544"
+        }
+      ],
+      "image": {
+        "src": "/img/hn-openai-revenue-slowdown-wsj.jpg",
+        "alt": "The Wall Street Journal: WSJ: OpenAI reportedly sees a major revenue slowdown"
+      }
+    },
+    {
+      "id": "verge-ai-cyberattacks-video-games",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "takeaway": "The Verge reports researchers used video games to throw AI-driven attacks off course.",
+      "soWhat": "AI attackers can be misled, so ask your security team how it tests defenses against agents.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-12T19:13:34Z",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+      },
+      "image": {
+        "src": "/img/verge-ai-cyberattacks-video-games.jpg",
+        "alt": "Image from The Verge"
       }
     }
   ],
   "voices": [],
   "hotOnX": [
     {
-      "url": "https://x.com/sama/status/2131870791688175710",
-      "handle": "@sama",
-      "text": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots",
-      "metric": "24k likes",
-      "note": "OpenAI's CEO sets the bar for Astra; these are claims, not benchmarks."
-    },
-    {
-      "url": "https://x.com/DavidSacks/status/2131789822461370401",
-      "handle": "@DavidSacks",
-      "text": "In the Hugging Face episode, an open model defended it and unreleased closed OpenAI models attacked it.",
-      "metric": "22k likes",
-      "note": "Feeds the open versus closed model fight in the regulatory debate; his claim only."
-    },
-    {
       "url": "https://x.com/VitalikButerin/status/2132091765842972908",
       "handle": "@VitalikButerin",
       "text": "If ethereum breaks due to the AI cybersecurity apocalypse my net worth drops ~90%. I am not selling.",
-      "metric": "20k likes",
+      "metric": "28k likes",
       "note": "A top builder stakes his wealth on defending against AI-era attacks."
     },
     {
-      "url": "https://x.com/poteto/status/2131783153215766591",
-      "handle": "@poteto",
-      "text": "Spawn a swarm of agents to build 5 versions of the game in parallel, keep the best, then swarm 10,000 bots to test.",
-      "metric": "12k likes",
-      "note": "Parallel agent swarms are a workflow builders keep testing this week."
+      "url": "https://x.com/sama/status/2131870791688175710",
+      "handle": "@sama",
+      "text": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots",
+      "metric": "26k likes",
+      "note": "OpenAI's CEO sets the bar for Astra; these are claims, not benchmarks."
     },
     {
       "url": "https://x.com/theo/status/2131866365023965508",
       "handle": "@theo",
       "text": "T3 Code 0.1.16: 1,306 changes in 4 days from 143 contributors. GPT-6.3 Astra wrote the release notes.",
-      "metric": "2.7k likes",
-      "note": "Shows how fast open-source agent tools now ship."
+      "metric": "2.8k likes",
+      "note": "Shows how fast agent-assisted open source now ships."
+    },
+    {
+      "url": "https://x.com/simonw/status/2131886021113713028",
+      "handle": "@simonw",
+      "text": "GPT 6.2 came out November 17th, 6.3 on December 11th. 6.3 feels like a huge upgrade. How did OpenAI do it?",
+      "metric": "2.0k likes",
+      "note": "Release cycles of weeks force teams to re-evaluate models far more often."
+    },
+    {
+      "url": "https://x.com/ThePrimeagen/status/2131859385513128427",
+      "handle": "@ThePrimeagen",
+      "text": "Astra 6.3 is very willing to stop mid-plan to ask: \"Are you sure pushing to master won't update prod?\"",
+      "metric": "1.6k likes",
+      "note": "Builders split on agents that pause to confirm versus ones that just execute."
     }
   ]
 }
