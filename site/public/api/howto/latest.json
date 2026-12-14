@@ -1,38 +1,42 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-13T12:14:31Z",
-  "runId": "2026-12-13-0635",
+  "updatedAt": "2026-12-14T00:06:15Z",
+  "runId": "2026-12-13-1900",
   "howtos": [
     {
-      "id": "route-tasks-by-specification",
-      "dedupeKey": "route-model-by-task-specification",
-      "title": "Route model calls by how well specified the task is",
-      "what": "Split work by how clear the request is; open-ended tasks get frontier models. He reports a 42% cost cut.",
+      "id": "gauntlet-loop-builder-blind-judge",
+      "dedupeKey": "gauntlet-loop-builder-and-blind-judge-agents",
+      "title": "Run a gauntlet loop: builder agent plus blind judge",
+      "what": "An orchestrator pairs an agent that improves the work with one that blind-judges it against a real reference, and repeats.",
       "kind": "steps",
       "copy": [
-        "Split tasks by how well specified the request is.",
-        "Send the more open-ended requests to frontier models."
+        "Have an orchestrator launch Codex (GPT-6.3 Astra) agents as sessions, each with a visual understanding tool.",
+        "One agent improves the game.",
+        "Another agent blind-judges the result against real footage.",
+        "Repeat the loop.",
+        "Fan out one loop per subcomponent."
       ],
-      "whenToUse": "An agent or app paying frontier prices for every call, with a mix of clear and open-ended requests.",
+      "whenToUse": "Visual or interactive builds where quality can be judged against real reference material.",
       "source": {
-        "name": "@hwchase17 on X",
-        "url": "https://x.com/hwchase17/status/2131822875237912928"
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2132208873868292126"
       },
       "author": {
-        "name": "Harrison Chase",
-        "handle": "hwchase17"
+        "name": "Matt Shumer",
+        "handle": "mattshumer_"
       },
       "tags": [
-        "routing",
-        "cost"
+        "multi-agent",
+        "evaluation",
+        "orchestration"
       ],
       "quality": 3,
       "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-13-0700",
-        "itemId": "hwchase17-routing-cut-costs-42"
+        "briefId": "2026-12-13-1900",
+        "itemId": "shumer-astra-gauntlet-loop-prompt"
       },
-      "addedAt": "2026-12-13T12:14:31Z"
+      "addedAt": "2026-12-14T00:06:15Z"
     }
   ]
 }

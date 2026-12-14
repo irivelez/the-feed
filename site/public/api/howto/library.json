@@ -1,7 +1,42 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-13T12:14:31Z",
+  "updatedAt": "2026-12-14T00:06:15Z",
   "howtos": [
+    {
+      "id": "gauntlet-loop-builder-blind-judge",
+      "dedupeKey": "gauntlet-loop-builder-and-blind-judge-agents",
+      "title": "Run a gauntlet loop: builder agent plus blind judge",
+      "what": "An orchestrator pairs an agent that improves the work with one that blind-judges it against a real reference, and repeats.",
+      "kind": "steps",
+      "copy": [
+        "Have an orchestrator launch Codex (GPT-6.3 Astra) agents as sessions, each with a visual understanding tool.",
+        "One agent improves the game.",
+        "Another agent blind-judges the result against real footage.",
+        "Repeat the loop.",
+        "Fan out one loop per subcomponent."
+      ],
+      "whenToUse": "Visual or interactive builds where quality can be judged against real reference material.",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2132208873868292126"
+      },
+      "author": {
+        "name": "Matt Shumer",
+        "handle": "mattshumer_"
+      },
+      "tags": [
+        "multi-agent",
+        "evaluation",
+        "orchestration"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-13-1900",
+        "itemId": "shumer-astra-gauntlet-loop-prompt"
+      },
+      "addedAt": "2026-12-14T00:06:15Z"
+    },
     {
       "id": "route-tasks-by-specification",
       "dedupeKey": "route-model-by-task-specification",
