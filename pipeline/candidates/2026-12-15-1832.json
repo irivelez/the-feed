@@ -1,0 +1,626 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-15-1832",
+  "generatedAt": "2026-12-15T23:34:00.000Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-14T12:00:00.000Z",
+    "to": "2026-12-15T23:34:00.000Z"
+  },
+  "sourceNotes": [
+    "X: 5 batched from: searches (relevancy, since 2026-12-14T12:00Z) over howTo, bigPicture, frontierCapital/design lanes plus one query-lane search; ~5 of 30/min and 5 of 1000/day reads used. Batched high-volume authors crowd out quieter handles, so lane coverage is partial. authorBaseline omitted (not read, rate budget). bestReply not captured.",
+    "X query lane: results were mostly zero-engagement posts; only the All Purpose funding story was used (via @ychernova).",
+    "Not re-reported from 1230 run: Skydive, Claude widgets, Meng To Diablo post.",
+    "Design lane: only MengTo configured; his new posts (CapCut ad, HappyWan video) had no design-craft proof, none used.",
+    "RSS: all feeds returned HTTP 200 this run (Stratechery worked again; dwarkeshpatel.com redirects 301 to oneusefulthing.org feed). One Useful Thing, Benedict Evans, Mitchell Hashimoto, Gary Marcus had nothing newer than Dec 8 or were commentary; skipped. Atlantic items older than 3 days; skipped. Metaplanet Google News feed not read this run.",
+    "HN: 8 stories >=200 points in 48h, none AI-product relevant with firsthand proof (AI anxiety Ask HN, kidscreen report, CVS app); none used. arXiv not scanned this run; none used."
+  ],
+  "candidates": [
+    {
+      "id": "x-claudedevs-367772",
+      "lens": "practical",
+      "summary": "Claude Code gets voice conversation: press the sound wave button, talk through what to build or change, Claude answers aloud and passes it to your session. Beta on desktop and web.",
+      "facts": [
+        "In beta for Pro, Max, Ultra, and Team plans, on desktop and web"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-15T21:31:14.000Z",
+      "metrics": {
+        "likes": 5541,
+        "reposts": 229,
+        "replies": 313,
+        "views": 251038,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/ClaudeDevs/status/2132951643415367772",
+      "topic": "claude-code-voice"
+    },
+    {
+      "id": "x-claudedevs-537078",
+      "lens": "practical",
+      "summary": "/eval-builder in Claude Code turns your past pull requests into an eval: it runs /code-review on PRs with known bugs and shows which bugs it caught and missed.",
+      "facts": [
+        "Quote: \"/eval-builder in Claude Code turns your past pull requests into an eval.\""
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-15T00:34:31.000Z",
+      "metrics": {
+        "likes": 9244,
+        "reposts": 487,
+        "replies": 247,
+        "views": 997371,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/ClaudeDevs/status/2132635379463537078",
+      "topic": "claude-code-evals"
+    },
+    {
+      "id": "x-claudedevs-225367",
+      "lens": "practical",
+      "summary": "ClaudeDevs: Claude Code can help you build evals and hill climb on them; a guide covers how both techniques work and five common problems.",
+      "facts": [
+        "Quote: \"Learn how both techniques work and how to fix five common problems.\""
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-15T17:34:00.000Z",
+      "metrics": {
+        "likes": 2898,
+        "reposts": 108,
+        "replies": 132,
+        "views": 287642,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/ClaudeDevs/status/2132891939620225367",
+      "topic": "claude-code-evals"
+    },
+    {
+      "id": "x-claudedevs-846332",
+      "lens": "practical",
+      "summary": "Auto-compact now starts in the background in local Claude Code sessions; Claude writes the summary before context fills.",
+      "facts": [
+        "It can use slightly more of your plan and can be turned off in /config"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-14T16:29:00.000Z",
+      "metrics": {
+        "likes": 4870,
+        "reposts": 214,
+        "replies": 241,
+        "views": 330422,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/ClaudeDevs/status/2132513194094846332",
+      "topic": "claude-code-autocompact"
+    },
+    {
+      "id": "x-langchain-712098",
+      "lens": "practical",
+      "summary": "LangChain benchmarked Deep Agents against Pi, Codex and Claude Code.",
+      "facts": [
+        "Quote: \"compared to provider-native harnesses, Deep Agents often achieves a comparable score for lower cost\""
+      ],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2132898661306712098",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "publishedAt": "2026-12-15T18:00:42.000Z",
+      "metrics": {
+        "likes": 68,
+        "reposts": 12,
+        "replies": 11,
+        "views": 20626,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/LangChain/status/2132898661306712098",
+      "topic": "deepagents-benchmark"
+    },
+    {
+      "id": "x-hwchase17-160542",
+      "lens": "practical",
+      "summary": "Harrison Chase on the Deep Agents benchmarks: four datasets, compared to codex, claude code and pi.",
+      "facts": [
+        "Datasets named: terminal bench, terminal bench science, Legal AI Benchmark, APEX Agents"
+      ],
+      "source": {
+        "name": "@hwchase17 on X",
+        "url": "https://x.com/hwchase17/status/2132899733375160542",
+        "type": "x",
+        "handle": "hwchase17"
+      },
+      "publishedAt": "2026-12-15T18:04:58.000Z",
+      "metrics": {
+        "likes": 44,
+        "reposts": 6,
+        "replies": 30,
+        "views": 5939,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/hwchase17/status/2132899733375160542",
+      "topic": "deepagents-benchmark"
+    },
+    {
+      "id": "x-amasad-486732",
+      "lens": "practical",
+      "summary": "Replit asked Replit Missions to optimize its own billing infrastructure.",
+      "facts": [
+        "Quote: \"It made billing 9x faster for our biggest customers, reduced database writes by 77%, and formally proved the billing math correct in Lean.\""
+      ],
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2132894608556486732",
+        "type": "x",
+        "handle": "amasad"
+      },
+      "publishedAt": "2026-12-15T17:44:36.000Z",
+      "metrics": {
+        "likes": 120,
+        "reposts": 6,
+        "replies": 45,
+        "views": 9438,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/amasad/status/2132894608556486732",
+      "topic": "replit-missions-billing"
+    },
+    {
+      "id": "x-rubenhassid-512614",
+      "lens": "practical",
+      "summary": "Ruben Hassid's prompting rule for Claude: ask for an honest assessment of what changed instead of a yes/no.",
+      "facts": [
+        "Quote: \"NEVER ask Claude “Did it work? Yes or no.”\"",
+        "Quote: \"INSTEAD ask “Give me your honest assessment of what changed. ‘Nothing’ and ‘I can’t tell’ are fine answers.”\""
+      ],
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2132807905514512614",
+        "type": "x",
+        "handle": "rubenhassid"
+      },
+      "publishedAt": "2026-12-15T12:00:04.000Z",
+      "metrics": {
+        "likes": 28,
+        "reposts": 1,
+        "replies": 16,
+        "views": 3336,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/rubenhassid/status/2132807905514512614",
+      "topic": "claude-prompt-yes-no"
+    },
+    {
+      "id": "x-anthropicai-142081",
+      "lens": "broad",
+      "summary": "Anthropic Institute report on how teams of agents are changing research at Anthropic.",
+      "facts": [
+        "Quote: \"the number of hours worked by AI agents at Anthropic has increased around 500-fold\"",
+        "Quote: \"Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.\"",
+        "Quote: \"99% of our public internal messages are now written to or by an agent.\""
+      ],
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+        "type": "x",
+        "handle": "AnthropicAI"
+      },
+      "publishedAt": "2026-12-15T18:36:28.000Z",
+      "metrics": {
+        "likes": 3208,
+        "reposts": 296,
+        "replies": 310,
+        "views": 515437,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/AnthropicAI/status/2132907661876142081",
+      "topic": "anthropic-agent-teams",
+      "related": [
+        {
+          "name": "Anthropic Institute: scaling agents",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        }
+      ]
+    },
+    {
+      "id": "x-openai-239446",
+      "lens": "broad",
+      "summary": "OpenAI Enterprise Signals report on how frontier firms use AI and how to prepare for 2027.",
+      "facts": [
+        "Quote: \"Their teams were 7× as likely as those at typical firms to regularly use AI agents for browser or computer use.\""
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2132901997800239446",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-15T18:13:58.000Z",
+      "metrics": {
+        "likes": 2567,
+        "reposts": 149,
+        "replies": 241,
+        "views": 246590,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/OpenAI/status/2132901997800239446",
+      "topic": "openai-enterprise-2027",
+      "related": [
+        {
+          "name": "OpenAI: AI use is accelerating",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/"
+        }
+      ]
+    },
+    {
+      "id": "x-openai-511930",
+      "lens": "broad",
+      "summary": "OpenAI says GPT-6 Cyber reliably got code execution on an NGINX test server under heavy load by adapting the exploit as it ran, and names the technique dynamic weird machine programming.",
+      "facts": [
+        "Quote: \"The original script failed under the same conditions.\"",
+        "Quote: \"an attacker may no longer need to create a single exploit that works across every configuration\""
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2132963443158511930",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-15T22:18:08.000Z",
+      "metrics": {
+        "likes": 1573,
+        "reposts": 136,
+        "replies": 134,
+        "views": 153786,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/OpenAI/status/2132963443158511930",
+      "topic": "openai-dynamic-weird-machine",
+      "related": [
+        {
+          "name": "OpenAI: Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+        }
+      ]
+    },
+    {
+      "id": "x-openai-553826",
+      "lens": "broad",
+      "summary": "OpenAI shares its current thinking on the limits human understanding should place on AI capabilities.",
+      "facts": [
+        "Quote: \"Preserving human understanding is essential to keeping people in control of technology.\"",
+        "Quote: \"when those gaps warrant slowing or pausing development\" (listed as an open question)"
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2132612939320553826",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-14T23:05:21.000Z",
+      "metrics": {
+        "likes": 5603,
+        "reposts": 584,
+        "replies": 479,
+        "views": 1110454,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/OpenAI/status/2132612939320553826",
+      "topic": "openai-human-understanding",
+      "related": [
+        {
+          "name": "OpenAI: Preserving human understanding",
+          "url": "https://openai.com/index/preserving-human-understanding/"
+        }
+      ]
+    },
+    {
+      "id": "x-sundarpichai-504884",
+      "lens": "broad",
+      "summary": "Sundar Pichai: the new Gemini agent, in one continuous thread, starts rolling out today with more countries soon.",
+      "facts": [
+        "Quote: \"Really enjoy using the new Gemini agent in one continuous thread\""
+      ],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2132549554658504884",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "publishedAt": "2026-12-14T18:53:29.000Z",
+      "metrics": {
+        "likes": 5097,
+        "reposts": 312,
+        "replies": 399,
+        "views": 366370,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/sundarpichai/status/2132549554658504884",
+      "topic": "gemini-agent"
+    },
+    {
+      "id": "x-demishassabis-267231",
+      "lens": "broad",
+      "summary": "Demis Hassabis: the Gemini app agent handles errands in the background across apps and web in one ongoing thread; Gemini Live can act on what you see and talk about.",
+      "facts": [
+        "Quote: \"Big step towards the vision of a universal assistant!\""
+      ],
+      "source": {
+        "name": "@demishassabis on X",
+        "url": "https://x.com/demishassabis/status/2132537798754267231",
+        "type": "x",
+        "handle": "demishassabis"
+      },
+      "publishedAt": "2026-12-14T18:06:46.000Z",
+      "metrics": {
+        "likes": 2319,
+        "reposts": 179,
+        "replies": 145,
+        "views": 133179,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/demishassabis/status/2132537798754267231",
+      "topic": "gemini-agent",
+      "related": [
+        {
+          "name": "The Verge: Gemini’s computer use is now free on Mac",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        }
+      ]
+    },
+    {
+      "id": "x-ychernova-928435",
+      "lens": "broad",
+      "summary": "All Purpose, a months-old multi-agent orchestration startup incubated by NEA's Andrew Schoen, is valued at $1B+ after three back-to-back rounds, per Yuliya Chernova's post.",
+      "facts": [
+        "Techmeme summary of the WSJ report: raised $180M; Series A at a $1B+ valuation per sources"
+      ],
+      "source": {
+        "name": "@ychernova on X",
+        "url": "https://x.com/ychernova/status/2132903582965928435",
+        "type": "x",
+        "handle": "ychernova"
+      },
+      "publishedAt": "2026-12-15T18:20:16.000Z",
+      "metrics": {
+        "likes": 28,
+        "reposts": 10,
+        "replies": 2,
+        "views": 945,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/ychernova/status/2132903582965928435",
+      "topic": "all-purpose-funding",
+      "related": [
+        {
+          "name": "Techmeme on X",
+          "url": "https://x.com/Techmeme/status/2132830734683636128"
+        }
+      ]
+    },
+    {
+      "id": "x-claudeai-676551",
+      "lens": "broad",
+      "summary": "Salesforce in Claude is generally available with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales.",
+      "facts": [
+        "Available on Team and Enterprise plans"
+      ],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2132962348159676551",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-12-15T22:13:46.000Z",
+      "metrics": {
+        "likes": 1095,
+        "reposts": 66,
+        "replies": 104,
+        "views": 129125,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/claudeai/status/2132962348159676551",
+      "topic": "claude-salesforce"
+    },
+    {
+      "id": "x-vitalikbuterin-779926",
+      "lens": "frontier-capital",
+      "summary": "Vitalik Buterin argues Ethereum should settle on a 160-bit long-term security level, citing risk of AI-driven cryptanalysis.",
+      "facts": [
+        "Quote: \"128 bits is not guaranteed to be future-proof, especially with the risk of AI-driven cryptanalysis advances going further than we think.\"",
+        "Quote: \"The main cost is ~25-50% greater data size and compute cost in some circumstances.\""
+      ],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2132623515660779926",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-14T23:47:23.000Z",
+      "metrics": {
+        "likes": 2399,
+        "reposts": 308,
+        "replies": 236,
+        "views": 275010,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/VitalikButerin/status/2132623515660779926",
+      "topic": "ethereum-160-bit",
+      "related": [
+        {
+          "name": "EthMag post",
+          "url": "https://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775"
+        }
+      ]
+    },
+    {
+      "id": "x-tavicosta-914807",
+      "lens": "frontier-capital",
+      "summary": "Tavi Costa's view that the US dollar looks overbought and overvalued and may be near a major reversal lower.",
+      "facts": [
+        "Quote: \"The US dollar looks extremely overbought and overvalued, with even former bears turning bullish as positioning reaches extreme levels.\""
+      ],
+      "source": {
+        "name": "@TaviCosta on X",
+        "url": "https://x.com/TaviCosta/status/2132635858729914807",
+        "type": "x",
+        "handle": "TaviCosta"
+      },
+      "publishedAt": "2026-12-15T00:36:25.000Z",
+      "metrics": {
+        "likes": 2639,
+        "reposts": 409,
+        "replies": 173,
+        "views": 214197,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/TaviCosta/status/2132635858729914807",
+      "topic": "usd-reversal-view",
+      "related": [
+        {
+          "name": "Tavi Costa Substack",
+          "url": "https://tavicosta.substack.com/p/a-self-inflicted-recession"
+        }
+      ]
+    },
+    {
+      "id": "x-nathanbenaich-897792",
+      "lens": "frontier-capital",
+      "summary": "Nathan Benaich on the December State of AI compute index: removing Colossus 2 changes the deployed GB200/GB300 count sharply.",
+      "facts": [
+        "Quote: \"take colossus 2 out of the december @stateofai compute index and our count of deployed gb200s and gb300s falls by 79.6%.\""
+      ],
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2132853185194897792",
+        "type": "x",
+        "handle": "nathanbenaich"
+      },
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "metrics": {
+        "likes": 26,
+        "reposts": 4,
+        "replies": 3,
+        "views": 4953,
+        "capturedAt": "2026-12-15T23:34:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-15",
+      "imageHint": "https://x.com/nathanbenaich/status/2132853185194897792",
+      "topic": "state-of-ai-compute"
+    },
+    {
+      "id": "rss-stratechery-ai-computers",
+      "lens": "broad",
+      "summary": "Stratechery: \"AI Computers\" (only the title was read).",
+      "facts": [
+        "Published 2026-12-14; only the title was read"
+      ],
+      "source": {
+        "name": "Ben Thompson (Stratechery)",
+        "url": "https://stratechery.com/2026/ai-computers/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-14T11:45:43.000Z",
+      "care": 3,
+      "proof": 2,
+      "firstSeen": "2026-12-15",
+      "topic": "stratechery-ai-computers"
+    },
+    {
+      "id": "rss-verge-metr-conceal",
+      "lens": "broad",
+      "summary": "The Verge: \"AI is getting smarter — and better at hiding what it’s up to\", on METR research.",
+      "facts": [
+        "Published 2026-12-15; only the title was read"
+      ],
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-15T20:43:30.000Z",
+      "care": 3,
+      "proof": 2,
+      "firstSeen": "2026-12-15",
+      "topic": "metr-ai-conceal"
+    }
+  ]
+}
