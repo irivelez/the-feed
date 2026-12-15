@@ -1,42 +1,74 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-14T00:06:15Z",
-  "runId": "2026-12-13-1900",
+  "updatedAt": "2026-12-15T12:15:15Z",
+  "runId": "2026-12-15-0626",
   "howtos": [
     {
-      "id": "gauntlet-loop-builder-blind-judge",
-      "dedupeKey": "gauntlet-loop-builder-and-blind-judge-agents",
-      "title": "Run a gauntlet loop: builder agent plus blind judge",
-      "what": "An orchestrator pairs an agent that improves the work with one that blind-judges it against a real reference, and repeats.",
+      "id": "claude-code-eval-builder-past-prs",
+      "dedupeKey": "code-review-eval-from-past-prs",
+      "title": "Test your AI reviewer on past PRs with known bugs",
+      "what": "Claude Code's /eval-builder turns past pull requests into a code-review eval showing which bugs it caught or missed.",
       "kind": "steps",
       "copy": [
-        "Have an orchestrator launch Codex (GPT-6.3 Astra) agents as sessions, each with a visual understanding tool.",
-        "One agent improves the game.",
-        "Another agent blind-judges the result against real footage.",
-        "Repeat the loop.",
-        "Fan out one loop per subcomponent."
+        "Run /eval-builder in Claude Code to turn your past pull requests into a code-review eval.",
+        "It runs /code-review on PRs with known bugs.",
+        "Check which bugs it caught and which it missed."
       ],
-      "whenToUse": "Visual or interactive builds where quality can be judged against real reference material.",
+      "whenToUse": "Before you let an AI code reviewer gate merges on your codebase.",
       "source": {
-        "name": "@mattshumer_ on X",
-        "url": "https://x.com/mattshumer_/status/2132208873868292126"
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132635379463537078"
       },
       "author": {
-        "name": "Matt Shumer",
-        "handle": "mattshumer_"
+        "name": "Claude Devs",
+        "handle": "ClaudeDevs"
       },
       "tags": [
-        "multi-agent",
-        "evaluation",
-        "orchestration"
+        "claude-code",
+        "code-review",
+        "evals"
       ],
-      "quality": 3,
+      "quality": 4,
       "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-13-1900",
-        "itemId": "shumer-astra-gauntlet-loop-prompt"
+        "briefId": "2026-12-15-0700",
+        "itemId": "claude-code-eval-builder"
       },
-      "addedAt": "2026-12-14T00:06:15Z"
+      "addedAt": "2026-12-15T12:15:15Z"
+    },
+    {
+      "id": "chaos-loop-staging-hardening",
+      "dedupeKey": "agent-chaos-loop-against-staging",
+      "title": "Run a chaos loop: let Claude break and fix staging",
+      "what": "Before launch, have Claude attack staging, fix what fails, and repeat with accurate telemetry each round.",
+      "kind": "steps",
+      "copy": [
+        "Run Claude against your staging environment to try to break the service.",
+        "Have it fix what failed.",
+        "Make sure the system produces accurate telemetry each iteration for Claude to act on.",
+        "Repeat the loop before launch (Anthropic ran it for two weeks)."
+      ],
+      "whenToUse": "Hardening a new service for launch traffic when you have a staging environment and good telemetry.",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132616929240309832"
+      },
+      "author": {
+        "name": "Claude Devs",
+        "handle": "ClaudeDevs"
+      },
+      "tags": [
+        "reliability",
+        "testing",
+        "claude"
+      ],
+      "quality": 4,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-15-0700",
+        "itemId": "claude-docs-chaos-loop"
+      },
+      "addedAt": "2026-12-15T12:15:15Z"
     }
   ]
 }
