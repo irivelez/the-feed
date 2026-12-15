@@ -1,0 +1,587 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-15-1230",
+ "generatedAt": "2026-12-15T17:31:26.008Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-14T01:30:25.110Z",
+  "to": "2026-12-15T17:31:26.008Z"
+ },
+ "sourceNotes": [
+  "X: lanes read via batched from: queries (5 handles per call, relevancy sort, last 40h, 29 calls incl. 12 query-lane searches); high-volume authors crowd out quieter handles, so lane coverage is partial. authorBaseline omitted (not read, to save rate budget). bestReply not captured.",
+  "X query lane thin: top hit 283 likes; only Stanford CS146S post used.",
+  "RSS: Stratechery returned HTTP 403 (dead from this fetcher). Other feeds read OK; Benedict Evans, Mitchell Hashimoto, One Useful Thing, Dwarkesh, Gary Marcus had no items in the last 6 days or were commentary and were skipped. MIT TR 'dim software factories' labeled Sponsored, skipped.",
+  "Metaplanet Google News items are Bitcoin treasury/price news; one auditor-change headline noted but not used as a candidate (no firsthand view).",
+  "HN: 2 stories >=200 points in 72h, neither AI-product relevant (open-weight BitTorrent infohashes, M365 outage); none used. arXiv: 12 recent agent papers scanned, none with firsthand proof or traction; none used.",
+  "Candidate text for long posts read from truncated text field; quotes only where fully visible."
+ ],
+ "candidates": [
+  {
+   "id": "x-openai-823050",
+   "lens": "broad",
+   "summary": "OpenAI announced Skydive in ChatGPT, a voice/typing interface to operate your computer, rolling out in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK and other regions listed in the post.",
+   "facts": [
+    "Post text: \"You speak. Skydive does.\"",
+    "Rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK"
+   ],
+   "source": {
+    "name": "@OpenAI on X",
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "publishedAt": "2026-12-14T19:24:14.000Z",
+   "metrics": {
+    "likes": 112149,
+    "reposts": 10938,
+    "replies": 4843,
+    "views": 29407167,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 5,
+   "proof": 5,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/OpenAI/status/2132557293476823050",
+   "related": [
+    {
+     "name": "OpenAI: Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+     "name": "Sam Altman on Skydive",
+     "url": "https://x.com/sama/status/2132570430586376613"
+    }
+   ],
+   "topic": "openai-skydive"
+  },
+  {
+   "id": "x-mattshumer--434652",
+   "lens": "practical",
+   "summary": "Matt Shumer's hands-on notes on OpenAI Skydive after testing it: fast, but the underlying model makes mistakes.",
+   "facts": [
+    "Quote: \"holy shit, this thing's fast\"",
+    "Quote: \"the underlying model is a bit dumb, so it often makes silly mistakes, or takes the “slow” road\""
+   ],
+   "source": {
+    "name": "@mattshumer_ on X",
+    "url": "https://x.com/mattshumer_/status/2132554507712434652",
+    "type": "x",
+    "handle": "mattshumer_"
+   },
+   "publishedAt": "2026-12-14T19:13:10.000Z",
+   "metrics": {
+    "likes": 4429,
+    "reposts": 142,
+    "replies": 203,
+    "views": 424870,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/mattshumer_/status/2132554507712434652",
+   "topic": "openai-skydive"
+  },
+  {
+   "id": "x-claudeai-149429",
+   "lens": "practical",
+   "summary": "Claude can now build Home Screen widgets from a description; widgets can pull from a connected app and stay up to date. Beta on iOS and Android.",
+   "facts": [
+    "Examples named: notes for your next meeting, a pickleball scoreboard",
+    "Now in beta on iOS and Android"
+   ],
+   "source": {
+    "name": "@claudeai on X",
+    "url": "https://x.com/claudeai/status/2132534213522149429",
+    "type": "x",
+    "handle": "claudeai"
+   },
+   "publishedAt": "2026-12-14T17:52:31.000Z",
+   "metrics": {
+    "likes": 87721,
+    "reposts": 5409,
+    "replies": 1481,
+    "views": 12014591,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/claudeai/status/2132534213522149429",
+   "topic": "claude-widgets"
+  },
+  {
+   "id": "x-claudedevs-537078",
+   "lens": "practical",
+   "summary": "Claude Code adds /eval-builder: it turns your past pull requests into an eval that runs /code-review on PRs with known bugs and shows which bugs were caught or missed.",
+   "facts": [
+    "Command: /eval-builder",
+    "Runs /code-review on PRs with known bugs"
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-15T00:34:31.000Z",
+   "metrics": {
+    "likes": 8285,
+    "reposts": 440,
+    "replies": 233,
+    "views": 788737,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/ClaudeDevs/status/2132635379463537078",
+   "topic": "claude-code-evals"
+  },
+  {
+   "id": "x-claudedevs-846332",
+   "lens": "practical",
+   "summary": "Auto-compact in local Claude Code sessions now starts in the background; Claude writes the summary before context fills.",
+   "facts": [
+    "Can use slightly more of your plan",
+    "Can be turned off in /config"
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-14T16:29:00.000Z",
+   "metrics": {
+    "likes": 4781,
+    "reposts": 210,
+    "replies": 239,
+    "views": 319333,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/ClaudeDevs/status/2132513194094846332",
+   "topic": "claude-code-autocompact"
+  },
+  {
+   "id": "x-claudedevs-309832",
+   "lens": "practical",
+   "summary": "Anthropic's ClaudeDevs describe how Claude Docs went from a single-node proof of concept three weeks before launch to over 4.6M docs created in six days after launch, with Claude hammering staging for two weeks.",
+   "facts": [
+    "Over 4.6M docs created in six days after launch",
+    "Claude spent two weeks hammering staging and fixing what broke",
+    "Post links a write-up on how they built it and how to run your own"
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-14T23:21:12.000Z",
+   "metrics": {
+    "likes": 2433,
+    "reposts": 115,
+    "replies": 102,
+    "views": 251863,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/ClaudeDevs/status/2132616929240309832",
+   "topic": "claude-docs-build"
+  },
+  {
+   "id": "x-kunchenguid-081089",
+   "lens": "practical",
+   "summary": "Builder reports on being banned by Google while using Antigravity in a custom setup: says officially supported commands in \"agy acp\" such as the \"--agent\" argument can get you banned, contrary to how the terms update reads.",
+   "facts": [
+    "Quote: \"many officially supported commands in \\\"agy acp\\\" WILL get you banned\"",
+    "Author's own account was banned; post is an update with info he got"
+   ],
+   "source": {
+    "name": "@kunchenguid on X",
+    "url": "https://x.com/kunchenguid/status/2132557921666081089",
+    "type": "x",
+    "handle": "kunchenguid"
+   },
+   "publishedAt": "2026-12-14T19:26:44.000Z",
+   "metrics": {
+    "likes": 2912,
+    "reposts": 228,
+    "replies": 184,
+    "views": 151750,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/kunchenguid/status/2132557921666081089",
+   "topic": "antigravity-ban"
+  },
+  {
+   "id": "x-steipete-365909",
+   "lens": "practical",
+   "summary": "Peter Steinberger says GPT-6.3 Astra understanding audio and video natively makes many use cases better, faster and cheaper than transcription tricks.",
+   "facts": [
+    "Quote: \"Astra understands audio and video natively, instead of relying on tricks or transcription\""
+   ],
+   "source": {
+    "name": "@steipete on X",
+    "url": "https://x.com/steipete/status/2132570587646365909",
+    "type": "x",
+    "handle": "steipete"
+   },
+   "publishedAt": "2026-12-14T20:17:03.000Z",
+   "metrics": {
+    "likes": 2965,
+    "reposts": 108,
+    "replies": 151,
+    "views": 142949,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/steipete/status/2132570587646365909",
+   "related": [
+    {
+     "name": "Simon Willison: GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    }
+   ],
+   "topic": "gpt-astra-audio-video"
+  },
+  {
+   "id": "x-rauchg-851148",
+   "lens": "broad",
+   "summary": "Guillermo Rauch announced that the agent product is now supported on Vercel; he says a team of agents can build and operate an end-to-end online business.",
+   "facts": [
+    "Quote: \"A team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*.\""
+   ],
+   "source": {
+    "name": "@rauchg on X",
+    "url": "https://x.com/rauchg/status/2132615010811851148",
+    "type": "x",
+    "handle": "rauchg"
+   },
+   "publishedAt": "2026-12-14T23:13:35.000Z",
+   "metrics": {
+    "likes": 2116,
+    "reposts": 166,
+    "replies": 188,
+    "views": 442197,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/rauchg/status/2132615010811851148",
+   "topic": "vercel-agent-teams"
+  },
+  {
+   "id": "x-manca1-288860",
+   "lens": "practical",
+   "summary": "Post says Stanford now teaches the software factory as class CS146S, listing MCP, agent skills, spec-driven development, loop engineering and LLM gateways.",
+   "facts": [
+    "Topics listed: MCP, Agent skills, Spec-driven development, Loop engineering, LLM gateways"
+   ],
+   "source": {
+    "name": "@manca1 on X",
+    "url": "https://x.com/manca1/status/2132537877238288860",
+    "type": "x",
+    "handle": "manca1"
+   },
+   "publishedAt": "2026-12-14T18:07:05.000Z",
+   "metrics": {
+    "likes": 142,
+    "reposts": 14,
+    "replies": 4,
+    "views": 8182,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/manca1/status/2132537877238288860",
+   "topic": "software-factory-course"
+  },
+  {
+   "id": "x-deepseek-ai-864478",
+   "lens": "broad",
+   "summary": "DeepSeek released V4.1-Flash-1214 across Web, App and API with stronger agentic capabilities and faster task completion; API calls remain unchanged.",
+   "facts": [
+    "Quote: \"API calls remain unchanged.\""
+   ],
+   "source": {
+    "name": "@deepseek_ai on X",
+    "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+    "type": "x",
+    "handle": "deepseek_ai"
+   },
+   "publishedAt": "2026-12-14T12:28:35.000Z",
+   "metrics": {
+    "likes": 48156,
+    "reposts": 5200,
+    "replies": 2484,
+    "views": 5553744,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/deepseek_ai/status/2132452693746864478",
+   "topic": "deepseek-v41-flash"
+  },
+  {
+   "id": "x-sundarpichai-504884",
+   "lens": "broad",
+   "summary": "Google rolled out a new Gemini agent that runs errands in the background across apps and the web in one ongoing thread; Gemini Live can act on what you see and talk about.",
+   "facts": [
+    "Sundar Pichai: rolling out starting today, expanding to many countries soon",
+    "Demis Hassabis: \"The new @GeminiApp agent handles errands in the background across your apps & web in one ongoing thread\""
+   ],
+   "source": {
+    "name": "@sundarpichai on X",
+    "url": "https://x.com/sundarpichai/status/2132549554658504884",
+    "type": "x",
+    "handle": "sundarpichai"
+   },
+   "publishedAt": "2026-12-14T18:53:29.000Z",
+   "metrics": {
+    "likes": 4908,
+    "reposts": 304,
+    "replies": 385,
+    "views": 349183,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/sundarpichai/status/2132549554658504884",
+   "related": [
+    {
+     "name": "Demis Hassabis on the Gemini agent",
+     "url": "https://x.com/demishassabis/status/2132537798754267231"
+    }
+   ],
+   "topic": "gemini-agent"
+  },
+  {
+   "id": "x-aravsrinivas-716497",
+   "lens": "broad",
+   "summary": "Aravind Srinivas shared Perplexity's year-end numbers.",
+   "facts": [
+    "Revenue up 4.5X YoY",
+    "Burn down 47%",
+    "Gross margins up 19 pts",
+    "> 50% of revenue is now usage-based",
+    "Last round closed at $35B, with substantial backing from NVIDIA"
+   ],
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2132504862579716497",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-14T15:55:53.000Z",
+   "metrics": {
+    "likes": 4305,
+    "reposts": 201,
+    "replies": 259,
+    "views": 715097,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/AravSrinivas/status/2132504862579716497",
+   "topic": "perplexity-update"
+  },
+  {
+   "id": "x-davidsacks-705316",
+   "lens": "broad",
+   "summary": "David Sacks contrasts how Dario Amodei presented Recursive Self-Improvement on 60 Minutes (a civilizational risk justifying industry-wide regulation) with how Anthropic presented it on its IPO roadshow.",
+   "facts": [
+    "Sacks writes he agrees that full RSI would be worrisome",
+    "Post is Sacks's characterization; the roadshow claim is not independently verified here"
+   ],
+   "source": {
+    "name": "@DavidSacks on X",
+    "url": "https://x.com/DavidSacks/status/2132598054641705316",
+    "type": "x",
+    "handle": "DavidSacks"
+   },
+   "publishedAt": "2026-12-14T22:06:12.000Z",
+   "metrics": {
+    "likes": 10673,
+    "reposts": 1507,
+    "replies": 344,
+    "views": 386506,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/DavidSacks/status/2132598054641705316",
+   "topic": "rsi-regulation-debate"
+  },
+  {
+   "id": "x-davidsacks-639163",
+   "lens": "broad",
+   "summary": "David Sacks warns open models could be shut out through liability no developer can accept rather than a direct ban; post links the item he is reacting to.",
+   "facts": [
+    "Quote: \"This is how open models will be shut out of the market — not through a direct ban but through liability that no developer can accept.\""
+   ],
+   "source": {
+    "name": "@DavidSacks on X",
+    "url": "https://x.com/DavidSacks/status/2132860840206639163",
+    "type": "x",
+    "handle": "DavidSacks"
+   },
+   "publishedAt": "2026-12-15T15:30:25.000Z",
+   "metrics": {
+    "likes": 3012,
+    "reposts": 582,
+    "replies": 186,
+    "views": 89300,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/DavidSacks/status/2132860840206639163",
+   "topic": "open-model-liability"
+  },
+  {
+   "id": "x-openai-553826",
+   "lens": "broad",
+   "summary": "OpenAI published its current thinking on limits human understanding should place on AI capabilities, including steps to make models' reasoning understandable.",
+   "facts": [
+    "Quote: \"Preserving human understanding is essential to keeping people in control of technology.\""
+   ],
+   "source": {
+    "name": "@OpenAI on X",
+    "url": "https://x.com/OpenAI/status/2132612939320553826",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "publishedAt": "2026-12-14T23:05:21.000Z",
+   "metrics": {
+    "likes": 5260,
+    "reposts": 543,
+    "replies": 449,
+    "views": 981341,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/OpenAI/status/2132612939320553826",
+   "related": [
+    {
+     "name": "OpenAI: Preserving human understanding in the age of superintelligence",
+     "url": "https://openai.com/index/preserving-human-understanding"
+    }
+   ],
+   "topic": "preserving-human-understanding"
+  },
+  {
+   "id": "x-mengto-171482",
+   "lens": "design",
+   "summary": "Meng To shows a Diablo-inspired game mixing 2D sprites and 3D scenes that he says Astra 6.3 made.",
+   "facts": [
+    "Quote: \"I wanted to mix 2D sprites and 3D scenes in an old school Diablo-inspired game.\""
+   ],
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2132739210604171482",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-15T07:27:06.000Z",
+   "metrics": {
+    "likes": 1265,
+    "reposts": 75,
+    "replies": 104,
+    "views": 65413,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 2,
+   "proof": 3,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/MengTo/status/2132739210604171482",
+   "topic": "astra-game-3d"
+  },
+  {
+   "id": "x-tavicosta-914807",
+   "lens": "frontier-capital",
+   "summary": "Tavi Costa argues the US dollar looks extremely overbought and overvalued, with positioning at extremes, and that a major reversal is likely. A view, not a market tip.",
+   "facts": [
+    "Quote: \"We are likely on the verge of a major reversal\""
+   ],
+   "source": {
+    "name": "@TaviCosta on X",
+    "url": "https://x.com/TaviCosta/status/2132635858729914807",
+    "type": "x",
+    "handle": "TaviCosta"
+   },
+   "publishedAt": "2026-12-15T00:36:25.000Z",
+   "metrics": {
+    "likes": 2349,
+    "reposts": 340,
+    "replies": 157,
+    "views": 185449,
+    "capturedAt": "2026-12-15T17:31:26.008Z"
+   },
+   "care": 2,
+   "proof": 2,
+   "firstSeen": "2026-12-15",
+   "imageHint": "https://x.com/TaviCosta/status/2132635858729914807",
+   "topic": "usd-positioning"
+  },
+  {
+   "id": "rss-openai-enterprise-gap-1215",
+   "lens": "broad",
+   "summary": "OpenAI blog post titled \"AI use is accelerating. So is the gap between companies.\" (URL slug: enterprise-ai-in-2027). Only the title was read from the feed.",
+   "facts": [
+    "Published 2026-12-15 on the OpenAI blog"
+   ],
+   "source": {
+    "name": "OpenAI Blog",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-15T12:00:00.000Z",
+   "care": 4,
+   "proof": 2,
+   "firstSeen": "2026-12-15",
+   "topic": "enterprise-ai-gap"
+  },
+  {
+   "id": "rss-lenny-deepmind-1215",
+   "lens": "broad",
+   "summary": "Lenny's Newsletter: \"Google is cooking: Inside DeepMind's non-stop push to win the frontier\".",
+   "facts": [
+    "Published 2026-12-15; only the title was read"
+   ],
+   "source": {
+    "name": "Lenny Rachitsky",
+    "url": "https://www.lennysnewsletter.com/p/google-is-cooking",
+    "type": "rss"
+   },
+   "publishedAt": "2026-12-15T12:00:00.000Z",
+   "care": 3,
+   "proof": 2,
+   "firstSeen": "2026-12-15",
+   "topic": "google-deepmind-push"
+  }
+ ]
+}
