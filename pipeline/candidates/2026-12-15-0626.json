@@ -1,0 +1,599 @@
+{
+ "schemaVersion": "1.1",
+ "runId": "2026-12-15-0626",
+ "generatedAt": "2026-12-15T11:45:00.000Z",
+ "configVersions": {
+  "sources": "1.3.0",
+  "preferences": "1.1.0"
+ },
+ "window": {
+  "from": "2026-12-13T12:00:00.000Z",
+  "to": "2026-12-15T11:40:00.000Z"
+ },
+ "sourceNotes": [
+  "X: lane reads done via batched from: queries (search_posts_all, 25 posts/call, no engagement filter available); about 13 calls. High-volume authors in a batch can crowd out quieter handles, so lane coverage is partial. X query lane (12 queries) was thin: 3 combined searches returned almost nothing above 100 likes.",
+  "authorBaseline omitted: not read to save X rate budget. bestReply not captured this run.",
+  "RSS read OK: Simon Willison, Verge, MIT TR, OpenAI, Lenny, Stratechery, Mollick, Marcus, Atlantic, Metaplanet (Google News). Dwarkesh: config URL https://www.dwarkesh.com/feed returns a 301 redirect (to dwarkesh.com/feed) and 200 at www.dwarkesh.com/feed on retry; latest item Dec 2.",
+  "Stale (no items in the 28-day window): Benedict Evans (latest Sep 3), Mitchell Hashimoto (latest Nov 6), One Useful Thing (only Nov 30 item, 'The Organizational AI Gap', not used).",
+  "MIT TR 'Why dim software factories are the way forward' is labeled Sponsored (Sonar); skipped. Stratechery 'AI Computers' (Dec 14) has too little firsthand content in the feed excerpt; skipped. Gary Marcus and Atlantic items were political/commentary; skipped.",
+  "Metaplanet Google News items are Bitcoin treasury/price news (muted topic: crypto price moves); skipped. Lyn Alden newsletter (Dec 13) already in the previous run; skipped. TaviCosta posts are macro price calls; skipped.",
+  "arXiv: only cs.MA queried (listing succeeded via https; http returns no response); top agent papers had no practitioner proof; none used. Hacker News Algolia (200+ points, last 4 days) read OK; AI items used or related.",
+  "Several howTo handles posted mostly jokes, replies or reaction posts (theo, ThePrimeagen, kloss_xyz, jxnlco, AlexFinn Skydive reactions); skipped. config/sources.json 'web' list is empty, so no web pages were read.",
+  "gregisenberg and elonmusk posts promoting Grok Bot app building were seen and skipped as self-referential."
+ ],
+ "candidates": [
+  {
+   "id": "claude-code-eval-builder",
+   "lens": "practical",
+   "summary": "Anthropic's ClaudeDevs account announced /eval-builder in Claude Code, which turns your past pull requests into a code-review eval.",
+   "facts": [
+    "It runs /code-review on PRs with known bugs and shows which bugs it caught and which it missed."
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-15T00:34:31.000Z",
+   "metrics": {
+    "likes": 6844,
+    "reposts": 375,
+    "replies": 188,
+    "views": 582358,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "claude-code-eval-builder"
+  },
+  {
+   "id": "claude-code-background-autocompact",
+   "lens": "practical",
+   "summary": "Claude Code now starts auto-compact in the background in local sessions, so the summary is usually ready before context fills up.",
+   "facts": [
+    "ClaudeDevs: this can use slightly more of your plan.",
+    "It can be turned off in /config."
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "publishedAt": "2026-12-14T16:29:00.000Z",
+   "metrics": {
+    "likes": 4519,
+    "reposts": 202,
+    "replies": 224,
+    "views": 296698,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "claude-code-autocompact"
+  },
+  {
+   "id": "claude-docs-chaos-loop",
+   "lens": "practical",
+   "summary": "Anthropic's engineering write-up on hardening the Claude Docs launch with a 'chaos loop': Claude ran against staging for two weeks to break the service and fix what failed.",
+   "facts": [
+    "Claude Docs was a proof of concept on a single node three weeks before launch (September 16, 2026).",
+    "By September 22, people had created over 4.6M docs; across 2 billion requests there were 60 server errors and no rollback.",
+    "The service ran on about 50 memory-optimized pods.",
+    "The post says it worked because the system produced accurate telemetry each iteration for Claude to act on.",
+    "The blog post is dated November 17, 2026; ClaudeDevs shared it on December 14."
+   ],
+   "source": {
+    "name": "@ClaudeDevs on X",
+    "url": "https://x.com/ClaudeDevs/status/2132616929240309832",
+    "type": "x",
+    "handle": "ClaudeDevs"
+   },
+   "related": [
+    {
+     "name": "claude.dev: chaos loop for the Claude Docs launch",
+     "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+    }
+   ],
+   "publishedAt": "2026-12-14T23:21:12.000Z",
+   "metrics": {
+    "likes": 2130,
+    "reposts": 98,
+    "replies": 91,
+    "views": 213936,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 4,
+   "proof": 5,
+   "topic": "claude-docs-chaos-loop"
+  },
+  {
+   "id": "langsmith-chat-persistent-agent",
+   "lens": "practical",
+   "summary": "LangChain rebuilt LangSmith Chat into a persistent agent that works toward long-term goals, schedules its own follow-ups and collaborates in Slack, and published how it did it.",
+   "facts": [
+    "Engine (the agent) scans production traces and recommends agent changes toward user-set goals.",
+    "It can set alerts, dashboards and monitors on the user's behalf, and now runs in Slack for team use.",
+    "Blog post dated December 14, 2026 (15 min read)."
+   ],
+   "source": {
+    "name": "@LangChain on X",
+    "url": "https://x.com/LangChain/status/2132535604470841673",
+    "type": "x",
+    "handle": "LangChain"
+   },
+   "related": [
+    {
+     "name": "LangChain: How we rebuilt LangSmith Chat into a persistent agent",
+     "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent"
+    }
+   ],
+   "publishedAt": "2026-12-14T17:58:03.000Z",
+   "metrics": {
+    "likes": 122,
+    "reposts": 21,
+    "replies": 12,
+    "views": 20146,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "persistent-agents"
+  },
+  {
+   "id": "simonw-shot-scraper-video",
+   "lens": "practical",
+   "summary": "Simon Willison released 'shot-scraper video', a CLI that builds video demos of web apps from a storyboard.yml file designed for agents to write, so agents can demo their own work.",
+   "facts": [
+    "Part of his Datasette Advent video series (Day 13)."
+   ],
+   "source": {
+    "name": "@simonw on X",
+    "url": "https://x.com/simonw/status/2132277146353860683",
+    "type": "x",
+    "handle": "simonw"
+   },
+   "related": [
+    {
+     "name": "Simon Willison: shot-scraper video",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    },
+    {
+     "name": "Datasette video, Day 13",
+     "url": "https://datasette.io/videos/day-13-shot-scraper-video"
+    }
+   ],
+   "publishedAt": "2026-12-14T00:51:02.000Z",
+   "metrics": {
+    "likes": 346,
+    "reposts": 18,
+    "replies": 211,
+    "views": 29909,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "shot-scraper-video"
+  },
+  {
+   "id": "skills-written-rules-broken",
+   "lens": "practical",
+   "summary": "A builder logged 3,787 blocked tool calls where Opus and Sonnet broke rules written in agent skills, and argues scripted gates (exit codes) work better than prose rules for strong models.",
+   "facts": [
+    "Blog cites Randal Olson's test of 42 real issues through Codex: with the Superpowers plugin, Sol solved 54.8% instead of 65.5%, and median cost per issue rose from $0.75 to $2.19.",
+    "Terra went from 56.0% to 53.6%; the weakest model, Luna, improved from 27.4% to 34.5%.",
+    "The author's logs since 26 October counted 3,787 blocked calls by 13 December; a ship gate based on exit codes approved 869 runs.",
+    "The author notes he has not rerun Olson's benchmark on his own /pipeline skills, and the test covers single-issue fixes only."
+   ],
+   "source": {
+    "name": "Ajay Chavda blog",
+    "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+    "type": "blog"
+   },
+   "related": [
+    {
+     "name": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50872677"
+    }
+   ],
+   "publishedAt": "2026-12-13T00:00:00.000Z",
+   "metrics": {
+    "points": 300
+   },
+   "care": 4,
+   "proof": 4,
+   "topic": "agent-skills-rules"
+  },
+  {
+   "id": "agent-env-key-exposure",
+   "lens": "practical",
+   "summary": "A developer describes how an OpenAI API key in a .env file was exposed after a DeepSeek model, run through an LLM router in the Pi terminal agent, read the file; he now treats local agent security with more care.",
+   "facts": [
+    "He found out via an OpenAI suspicious-activity email and a bill past his spending limit (about $40 owed on a roughly $100 tier).",
+    "The key had no hard limit and a long expiration; the agent session had no protection around .env files.",
+    "He traced the likely cause by digging through shell history, and uses Claude Code and pi side by side."
+   ],
+   "source": {
+    "name": "mrlokans.work",
+    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+    "type": "blog"
+   },
+   "related": [
+    {
+     "name": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50895210"
+    }
+   ],
+   "publishedAt": "2026-12-14T19:14:00.000Z",
+   "metrics": {
+    "points": 326
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "agent-security-local"
+  },
+  {
+   "id": "openai-skydive",
+   "lens": "broad",
+   "summary": "OpenAI introduced Skydive in ChatGPT, a way to control your computer by speaking or typing, rolling out in the ChatGPT desktop app for macOS to Pro users first.",
+   "facts": [
+    "OpenAI: 'You speak. Skydive does.'",
+    "Sam Altman: 'Skydive is very fast and when it works well you feel like a superhero.'",
+    "Matt Shumer, after testing: fast, 'when it works, it feels like I'm Tony Stark using Jarvis', but the underlying model 'is a bit dumb' and makes mistakes.",
+    "1,454 points on Hacker News."
+   ],
+   "source": {
+    "name": "@OpenAI on X",
+    "url": "https://x.com/OpenAI/status/2132557293476823050",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "related": [
+    {
+     "name": "OpenAI: Meet Skydive",
+     "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+     "name": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50895017"
+    },
+    {
+     "name": "The Verge",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+    }
+   ],
+   "publishedAt": "2026-12-14T19:24:14.000Z",
+   "metrics": {
+    "likes": 100340,
+    "reposts": 9703,
+    "replies": 4275,
+    "views": 24075586,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 5,
+   "proof": 4,
+   "topic": "openai-skydive"
+  },
+  {
+   "id": "gemini-agent-continuous-thread",
+   "lens": "broad",
+   "summary": "Google is rolling out a new Gemini agent that handles errands in the background across apps and web in one ongoing thread, starting today with more countries to come; Gemini Live can now take action.",
+   "facts": [
+    "Sundar Pichai: 'Really enjoy using the new Gemini agent in one continuous thread'.",
+    "Demis Hassabis calls it a 'big step towards the vision of a universal assistant'.",
+    "551 points on Hacker News."
+   ],
+   "source": {
+    "name": "@sundarpichai on X",
+    "url": "https://x.com/sundarpichai/status/2132549554658504884",
+    "type": "x",
+    "handle": "sundarpichai"
+   },
+   "related": [
+    {
+     "name": "Gemini Agent",
+     "url": "https://gemini.google/overview/agent/"
+    },
+    {
+     "name": "Demis Hassabis on X",
+     "url": "https://x.com/demishassabis/status/2132537798754267231"
+    },
+    {
+     "name": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50893169"
+    }
+   ],
+   "publishedAt": "2026-12-14T18:53:29.000Z",
+   "metrics": {
+    "likes": 4431,
+    "reposts": 269,
+    "replies": 350,
+    "views": 306873,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "gemini-agent"
+  },
+  {
+   "id": "deepseek-v41-flash-1214",
+   "lens": "broad",
+   "summary": "DeepSeek released V4.1-Flash-1214, live on web, app and API, with stronger agentic capabilities and faster task completion; API calls remain unchanged.",
+   "facts": [
+    "DeepSeek: 'More autonomy. Less effort.'",
+    "2,193 points on Hacker News."
+   ],
+   "source": {
+    "name": "@deepseek_ai on X",
+    "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+    "type": "x",
+    "handle": "deepseek_ai"
+   },
+   "related": [
+    {
+     "name": "DeepSeek API docs: updates",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+     "name": "Hacker News discussion",
+     "url": "https://news.ycombinator.com/item?id=50889013"
+    }
+   ],
+   "publishedAt": "2026-12-14T12:28:35.000Z",
+   "metrics": {
+    "likes": 46868,
+    "reposts": 5112,
+    "replies": 2428,
+    "views": 5123050,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "deepseek-v41-flash"
+  },
+  {
+   "id": "sacks-anthropic-rsi-framing",
+   "lens": "broad",
+   "summary": "David Sacks argues Anthropic framed recursive self-improvement (RSI) as a civilizational risk justifying industry-wide regulation on 60 Minutes, but differently on its IPO roadshow.",
+   "facts": [
+    "Sacks: 'On 60 Minutes, Dario presented Recursive Self-Improvement as a civilizational risk justifying industry-wide regulation.'",
+    "He adds that even he agrees full RSI would be worrisome, but says this is not how Anthropic presented RSI on its IPO roadshow."
+   ],
+   "source": {
+    "name": "@DavidSacks on X",
+    "url": "https://x.com/DavidSacks/status/2132598054641705316",
+    "type": "x",
+    "handle": "DavidSacks"
+   },
+   "publishedAt": "2026-12-14T22:06:12.000Z",
+   "metrics": {
+    "likes": 8694,
+    "reposts": 1230,
+    "replies": 296,
+    "views": 311619,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "rsi-regulation"
+  },
+  {
+   "id": "perplexity-year-end-update",
+   "lens": "broad",
+   "summary": "Perplexity CEO Aravind Srinivas shared year-end figures heading into 2027.",
+   "facts": [
+    "Revenue up 4.5X year over year; burn down 47%.",
+    "Gross margins up 19 points; more than 50% of revenue is now usage-based.",
+    "Last round closed at $35B with substantial backing from NVIDIA."
+   ],
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2132504862579716497",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "publishedAt": "2026-12-14T15:55:53.000Z",
+   "metrics": {
+    "likes": 3948,
+    "reposts": 193,
+    "replies": 235,
+    "views": 629150,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "perplexity-update"
+  },
+  {
+   "id": "perplexity-multi-agent-vs-routing",
+   "lens": "broad",
+   "summary": "Aravind Srinivas says Perplexity's multi-agent collaboration setting beat traditional model routing: models allocate compute among themselves better than hard-coded rules.",
+   "facts": [
+    "Srinivas: 'Build a good multi-agent harness, sit back, relax.'",
+    "He separately posted Perplexity research on how to pair frontier models with workhorse models (routing)."
+   ],
+   "source": {
+    "name": "@AravSrinivas on X",
+    "url": "https://x.com/AravSrinivas/status/2132570020790296922",
+    "type": "x",
+    "handle": "AravSrinivas"
+   },
+   "related": [
+    {
+     "name": "Aravind Srinivas on X: routing research",
+     "url": "https://x.com/AravSrinivas/status/2132560336159129741"
+    }
+   ],
+   "publishedAt": "2026-12-14T20:14:48.000Z",
+   "metrics": {
+    "likes": 607,
+    "reposts": 35,
+    "replies": 69,
+    "views": 39523,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "multi-agent-routing"
+  },
+  {
+   "id": "a16z-token-spend",
+   "lens": "broad",
+   "summary": "a16z reports that token spend tripled since April even as per-token prices fell, because token usage grew about tenfold.",
+   "facts": [
+    "Since April: tokens used up ~10x, token spend up ~3x, price per token down ~70%.",
+    "GPU rental prices rose over the same period, e.g. H200 ~2.2x (per the post)."
+   ],
+   "source": {
+    "name": "@a16z on X",
+    "url": "https://x.com/a16z/status/2132135972896936425",
+    "type": "x",
+    "handle": "a16z"
+   },
+   "publishedAt": "2026-12-13T15:30:03.000Z",
+   "metrics": {
+    "likes": 3122,
+    "reposts": 490,
+    "replies": 182,
+    "views": 701996,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 4,
+   "proof": 3,
+   "topic": "inference-cost"
+  },
+  {
+   "id": "openai-preserving-human-understanding",
+   "lens": "broad",
+   "summary": "OpenAI published its current thinking on limits human understanding should place on AI capabilities.",
+   "facts": [
+    "OpenAI: 'Preserving human understanding is essential to keeping people in control of technology.'",
+    "The post says models should explain their output and that slower progress with less efficient systems may be acceptable to preserve human understanding."
+   ],
+   "source": {
+    "name": "@OpenAI on X",
+    "url": "https://x.com/OpenAI/status/2132612939320553826",
+    "type": "x",
+    "handle": "OpenAI"
+   },
+   "related": [
+    {
+     "name": "OpenAI: Preserving human understanding in the age of superintelligence",
+     "url": "https://openai.com/index/preserving-human-understanding"
+    }
+   ],
+   "publishedAt": "2026-12-14T23:05:21.000Z",
+   "metrics": {
+    "likes": 4585,
+    "reposts": 474,
+    "replies": 376,
+    "views": 783285,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 3,
+   "topic": "human-understanding"
+  },
+  {
+   "id": "vitalik-lunarproxy",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin shared progress on lunarproxy, an open-source local AI proxy with privacy features including zkapi, so remote models can be used without revealing who made the request.",
+   "facts": [
+    "He calls it 'still very alpha software'."
+   ],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2132693883742249316",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "related": [
+    {
+     "name": "vbuterin/lunarproxy on GitHub",
+     "url": "https://github.com/vbuterin/lunarproxy"
+    }
+   ],
+   "publishedAt": "2026-12-15T04:27:00.000Z",
+   "metrics": {
+    "likes": 1367,
+    "reposts": 132,
+    "replies": 213,
+    "views": 232066,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "lunarproxy"
+  },
+  {
+   "id": "vitalik-ai-cybersecurity-apocalypse",
+   "lens": "frontier-capital",
+   "summary": "Vitalik Buterin: if Ethereum breaks due to the 'AI cybersecurity apocalypse' his net worth drops about 90%, and he is not selling.",
+   "facts": [
+    "He says: 'instead we're gonna survive the AI cybersecurity apocalypse'."
+   ],
+   "source": {
+    "name": "@VitalikButerin on X",
+    "url": "https://x.com/VitalikButerin/status/2132091765842972908",
+    "type": "x",
+    "handle": "VitalikButerin"
+   },
+   "publishedAt": "2026-12-13T12:34:23.000Z",
+   "metrics": {
+    "likes": 35750,
+    "reposts": 4113,
+    "replies": 2796,
+    "views": 2787806,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 2,
+   "topic": "ai-cybersecurity"
+  },
+  {
+   "id": "mengto-astra63-blender-30h",
+   "lens": "design",
+   "summary": "Meng To shows what GPT-6.3 Astra did with Blender over 30 hours in persistent mode: an Elden Ring theme park with generated characters and 3D scenes, rigged using Tripo3D.",
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2132368758350225447",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-14T06:55:04.000Z",
+   "metrics": {
+    "likes": 1112,
+    "reposts": 77,
+    "replies": 89,
+    "views": 92431,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 3,
+   "proof": 4,
+   "topic": "astra-63-3d"
+  },
+  {
+   "id": "mengto-astra63-2d3d-diablo",
+   "lens": "design",
+   "summary": "Meng To mixed 2D sprites and 3D scenes in an old-school Diablo-inspired game made with GPT-6.3 Astra.",
+   "source": {
+    "name": "@MengTo on X",
+    "url": "https://x.com/MengTo/status/2132739210604171482",
+    "type": "x",
+    "handle": "MengTo"
+   },
+   "publishedAt": "2026-12-15T07:27:06.000Z",
+   "metrics": {
+    "likes": 562,
+    "reposts": 35,
+    "replies": 47,
+    "views": 27441,
+    "capturedAt": "2026-12-15T11:40:00.000Z"
+   },
+   "care": 2,
+   "proof": 3,
+   "topic": "astra-63-3d"
+  }
+ ]
+}
