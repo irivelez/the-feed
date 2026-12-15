@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-15-0700",
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T12:14:35Z",
+  "edition": "Morning",
+  "top3": [
+    {
+      "itemId": "claude-docs-chaos-loop",
+      "headline": "Claude spent two weeks breaking Anthropic's staging; launch needed no rollback",
+      "whyItMatters": "Agents can harden real systems when telemetry is accurate; that is worth funding."
+    },
+    {
+      "itemId": "claude-code-eval-builder",
+      "headline": "Claude Code can now test its reviewer against your past bugs",
+      "whyItMatters": "Measure AI code review on your own history before you let it gate releases."
+    },
+    {
+      "itemId": "langsmith-chat-persistent-agent",
+      "headline": "LangSmith Chat becomes a persistent agent that works toward set goals",
+      "whyItMatters": "Always-on agents now set their own alerts; decide what they may change without a human."
+    }
+  ],
+  "items": [
+    {
+      "id": "vitalik-lunarproxy",
+      "title": "Vitalik Buterin shares lunarproxy, a private proxy for remote AI models",
+      "takeaway": "Open-source local proxy using zkapi so remote model requests are not tied to the user. Still alpha.",
+      "soWhat": "Privacy tooling for using remote models anonymously is moving from theory to working code.",
+      "lens": "frontier-capital",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-15T04:27:00Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2132693883742249316"
+      },
+      "related": [
+        {
+          "name": "vbuterin/lunarproxy on GitHub",
+          "url": "https://github.com/vbuterin/lunarproxy"
+        }
+      ],
+      "image": {
+        "src": "/img/vitalik-lunarproxy.jpg",
+        "alt": "Image from @VitalikButerin on X"
+      },
+      "heat": {
+        "score": 20,
+        "level": "none",
+        "metric": "232k views"
+      }
+    },
+    {
+      "id": "claude-code-eval-builder",
+      "title": "Claude Code's /eval-builder turns past pull requests into review evals",
+      "takeaway": "Runs /code-review on PRs with known bugs and shows which it caught and missed.",
+      "soWhat": "Teams can measure what an AI reviewer catches on their own code before trusting it.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-15T00:34:31Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132635379463537078"
+      },
+      "image": {
+        "src": "/img/claude-code-eval-builder.jpg",
+        "alt": "Profile image of @ClaudeDevs"
+      },
+      "heat": {
+        "score": 30,
+        "level": "none",
+        "metric": "582k views"
+      }
+    },
+    {
+      "id": "claude-docs-chaos-loop",
+      "title": "Anthropic let Claude attack its own staging for two weeks before launch",
+      "takeaway": "Claude Docs logged 60 server errors across 2 billion requests at launch, with no rollback.",
+      "soWhat": "Agents can harden a launch when the system gives them accurate telemetry to act on.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 9,
+      "publishedAt": "2026-12-14T23:21:12Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132616929240309832"
+      },
+      "related": [
+        {
+          "name": "claude.dev: chaos loop for the Claude Docs launch",
+          "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
+        }
+      ],
+      "image": {
+        "src": "/img/claude-docs-chaos-loop.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 22,
+        "level": "none",
+        "metric": "214k views"
+      }
+    },
+    {
+      "id": "openai-preserving-human-understanding",
+      "title": "OpenAI argues AI should stay understandable, even at slower progress",
+      "takeaway": "OpenAI's post says models should explain their output to keep people in control.",
+      "soWhat": "Explainability is becoming a lab-stated limit on capability, a point buyers can hold vendors to.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-14T23:05:21Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2132612939320553826"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Preserving human understanding",
+          "url": "https://openai.com/index/preserving-human-understanding"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-preserving-human-understanding.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 28,
+        "level": "none",
+        "metric": "783k views"
+      }
+    },
+    {
+      "id": "perplexity-multi-agent-vs-routing",
+      "title": "Srinivas: Perplexity's multi-agent setting beat hard-coded model routing",
+      "takeaway": "Srinivas says models allocate compute among themselves better than fixed rules.",
+      "soWhat": "Letting models divide compute among themselves may beat hand-written routing rules.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 5,
+      "publishedAt": "2026-12-14T20:14:48Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2132570020790296922"
+      },
+      "related": [
+        {
+          "name": "Aravind Srinivas on X: routing research",
+          "url": "https://x.com/AravSrinivas/status/2132560336159129741"
+        }
+      ],
+      "image": {
+        "src": "/img/perplexity-multi-agent-vs-routing.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 14,
+        "level": "none",
+        "metric": "40k views"
+      }
+    },
+    {
+      "id": "agent-env-key-exposure",
+      "title": "A developer's API key was exposed after his coding agent read .env",
+      "takeaway": "The key had no hard limit and the agent session had no .env protection.",
+      "soWhat": "Keep secrets out of agent reach and put hard spend limits on every API key.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-14T19:14:00Z",
+      "source": {
+        "name": "mrlokans.work",
+        "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50895210"
+        }
+      ],
+      "image": {
+        "src": "/img/agent-env-key-exposure.jpg",
+        "alt": "Image from mrlokans.work"
+      }
+    },
+    {
+      "id": "langsmith-chat-persistent-agent",
+      "title": "LangChain rebuilds LangSmith Chat as a persistent, goal-driven agent",
+      "takeaway": "Scans traces, recommends changes toward user-set goals, sets alerts, and works in Slack.",
+      "soWhat": "Agents that watch production and schedule their own follow-ups are becoming a product pattern.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-14T17:58:03Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2132535604470841673"
+      },
+      "related": [
+        {
+          "name": "LangChain: rebuilding LangSmith Chat",
+          "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent"
+        }
+      ],
+      "image": {
+        "src": "/img/langsmith-chat-persistent-agent.jpg",
+        "alt": "Image from @LangChain on X"
+      },
+      "heat": {
+        "score": 4,
+        "level": "none",
+        "metric": "20k views"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@OpenAI",
+      "quote": "Preserving human understanding is essential to keeping people in control of technology.",
+      "url": "https://x.com/OpenAI/status/2132612939320553826"
+    },
+    {
+      "handle": "@AravSrinivas",
+      "quote": "Build a good multi-agent harness, sit back, relax.",
+      "url": "https://x.com/AravSrinivas/status/2132570020790296922"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/OpenAI/status/2132557293476823050",
+      "handle": "@OpenAI",
+      "text": "Skydive in ChatGPT: control your computer by speaking or typing. macOS desktop app, Pro users first.",
+      "metric": "100k likes",
+      "note": "A mainstream lab put computer-use agents on paid desktops."
+    },
+    {
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "handle": "@deepseek_ai",
+      "text": "DeepSeek V4.1-Flash-1214 is live on web, app and API with stronger agentic capabilities. More autonomy. Less effort.",
+      "metric": "46.9k likes",
+      "note": "An open model claims faster agent work with API calls unchanged."
+    },
+    {
+      "url": "https://x.com/VitalikButerin/status/2132091765842972908",
+      "handle": "@VitalikButerin",
+      "text": "If Ethereum breaks in the AI cybersecurity apocalypse my net worth drops ~90%; not selling, we're gonna survive it.",
+      "metric": "35.8k likes",
+      "note": "A top investor publicly bets on surviving AI-driven cyberattacks."
+    },
+    {
+      "url": "https://x.com/DavidSacks/status/2132598054641705316",
+      "handle": "@DavidSacks",
+      "text": "On 60 Minutes, Dario presented RSI as a civilizational risk justifying regulation; not so on the IPO roadshow.",
+      "metric": "8.7k likes",
+      "note": "A senior policy voice challenges how Anthropic argues for AI rules."
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+      "handle": "@ClaudeDevs",
+      "text": "/eval-builder in Claude Code turns your past pull requests into a code-review eval.",
+      "metric": "6.8k likes",
+      "note": "Builders want proof an AI reviewer catches their real bugs."
+    }
+  ]
+}
