@@ -1,187 +1,240 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-14-1300",
+  "id": "2026-12-14-1900",
   "date": "2026-12-14",
-  "publishedAt": "2026-12-14T18:10:41Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-15T00:11:43Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "skills-plugin-hurts-frontier-models",
-      "headline": "A skills plugin cut solve rates for stronger coding models",
-      "whyItMatters": "More rules can make good agents worse; measure add-ons on your own tasks."
+      "itemId": "openai-skydive-chatgpt-desktop",
+      "headline": "OpenAI's Skydive lets ChatGPT operate your Mac by voice or text",
+      "whyItMatters": "Computer-use agents are reaching paid desktops; decide now what they may touch at work."
     },
     {
-      "itemId": "deepseek-v41-flash-1214",
-      "headline": "DeepSeek releases V4.1-Flash, claiming stronger agentic work",
-      "whyItMatters": "Open models keep gaining on agent work; compare them before locking in vendor contracts."
+      "itemId": "gemini-agent-continuous-thread",
+      "headline": "Google rolls out a Gemini agent that runs errands in the background",
+      "whyItMatters": "Both big labs now ship agents that act across apps, not just answer questions."
     },
     {
-      "itemId": "claude-code-background-autocompact",
-      "headline": "Claude Code now prepares context summaries before the window fills",
-      "whyItMatters": "Fewer stalls in long agent sessions, for slightly more plan usage."
+      "itemId": "antigravity-cli-287gb-log",
+      "headline": "Antigravity CLI reportedly wrote 287 GB for a 25 MB log",
+      "whyItMatters": "Agent tools still fail in basic ways; cap their disk, spend and permissions."
     }
   ],
   "items": [
     {
-      "id": "claude-code-background-autocompact",
-      "title": "Claude Code now compacts context in the background",
-      "takeaway": "Local sessions only; uses slightly more of the plan; can be turned off in /config.",
-      "soWhat": "Long agent sessions stall less, at a small cost to plan usage.",
-      "lens": "practical",
+      "id": "sacks-anthropic-rsi-framing",
+      "title": "Sacks says Anthropic pitches self-improving AI risk two different ways",
+      "takeaway": "David Sacks contrasts Amodei's 60 Minutes framing with Anthropic's IPO roadshow.",
+      "soWhat": "The fight over frontier AI rules now turns on how labs describe self-improvement risk.",
+      "lens": "broad",
       "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-14T16:29:00Z",
+      "importance": 5,
+      "publishedAt": "2026-12-14T22:06:12Z",
       "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2132513194094846332"
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2132598054641705316"
       },
       "image": {
-        "src": "/img/claude-code-background-autocompact.jpg",
-        "alt": "Image from @ClaudeDevs on X"
+        "src": "/img/sacks-anthropic-rsi-framing.jpg",
+        "alt": "Profile image of @DavidSacks"
       },
       "heat": {
-        "score": 21,
+        "score": 25,
         "level": "none",
-        "metric": "84k views"
+        "metric": "87k views"
       }
     },
     {
-      "id": "perplexity-year-end-update",
-      "title": "Perplexity CEO: revenue up 4.5x, burn down 47% this year",
-      "takeaway": "Self-reported; over half of revenue is now usage-based; last round closed at $35B.",
-      "soWhat": "Usage-based pricing is now most of its revenue; expect AI bills to vary with use.",
-      "lens": "broad",
+      "id": "steipete-astra-native-audio-video",
+      "title": "Steinberger: native audio and video in Astra made use cases cheaper",
+      "takeaway": "GPT-6.3 Astra reads audio and video directly, no transcription workarounds.",
+      "soWhat": "Workflows built on transcripts and screenshots may be simpler and cheaper to rebuild now.",
+      "lens": "practical",
       "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-12-14T15:55:53Z",
+      "importance": 6,
+      "publishedAt": "2026-12-14T20:17:03Z",
       "source": {
-        "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2132504862579716497"
+        "name": "@steipete on X",
+        "url": "https://x.com/steipete/status/2132570587646365909"
       },
+      "related": [
+        {
+          "name": "Simon Willison: Astra is a beast",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        }
+      ],
       "image": {
-        "src": "/img/perplexity-year-end-update.jpg",
-        "alt": "Profile image of @AravSrinivas"
+        "src": "/img/steipete-astra-native-audio-video.jpg",
+        "alt": "Image from @steipete on X"
       },
       "heat": {
-        "score": 18,
+        "score": 30,
         "level": "none",
-        "metric": "77k views"
+        "metric": "76k views",
+        "voices": 2
       }
     },
     {
-      "id": "deepseek-v41-flash-1214",
-      "title": "DeepSeek ships V4.1-Flash, claiming stronger agent skills",
-      "takeaway": "Live on web, app and API with no API changes; parallel tool calls; admits a gap to top proprietary models.",
-      "soWhat": "Open models keep improving at agent tasks; compare them before your next vendor renewal.",
+      "id": "openai-skydive-chatgpt-desktop",
+      "title": "OpenAI launches Skydive, computer use inside the ChatGPT Mac app",
+      "takeaway": "Pro users on macOS, outside the EEA and UK; 873 points on Hacker News.",
+      "soWhat": "Agents that click through your software are now a consumer feature, so set workplace rules.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 9,
+      "publishedAt": "2026-12-14T19:24:14Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2132557293476823050"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+        },
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50895017"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-skydive-chatgpt-desktop.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 45,
+        "level": "warm",
+        "metric": "8.6M views"
+      }
+    },
+    {
+      "id": "gemini-agent-continuous-thread",
+      "title": "Google's new Gemini agent handles errands across apps in one thread",
+      "takeaway": "Rolling out today, more countries to come; Gemini Live can now take action.",
+      "soWhat": "Assistants that act in the background are becoming the default interface from major labs.",
       "lens": "broad",
       "momentum": "building",
       "importance": 8,
-      "publishedAt": "2026-12-14T12:28:35Z",
+      "publishedAt": "2026-12-14T18:53:29Z",
       "source": {
-        "name": "@deepseek_ai on X",
-        "url": "https://x.com/deepseek_ai/status/2132452693746864478"
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2132549554658504884"
       },
       "related": [
         {
-          "name": "DeepSeek API update notes",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+          "name": "Gemini Agent",
+          "url": "https://gemini.google/overview/agent/"
+        },
+        {
+          "name": "Demis Hassabis on X",
+          "url": "https://x.com/demishassabis/status/2132537798754267231"
         }
       ],
       "image": {
-        "src": "/img/deepseek-v41-flash-1214.jpg",
-        "alt": "Image from @deepseek_ai on X"
+        "src": "/img/gemini-agent-continuous-thread.jpg",
+        "alt": "Image from @sundarpichai on X"
       },
       "heat": {
-        "score": 43,
-        "level": "warm",
-        "metric": "2.6M views"
+        "score": 24,
+        "level": "none",
+        "metric": "143k views"
       }
     },
     {
-      "id": "mengto-astra-blender-30h",
-      "title": "Meng To: Astra ran Blender for 30 hours on one project",
-      "takeaway": "Persistent mode built an Elden Ring theme park: characters, 3D scenes, rigging via Tripo3D; 91-second demo.",
-      "soWhat": "Agents can now run long creative production jobs, not just quick design tasks.",
-      "lens": "design",
-      "momentum": "building",
+      "id": "claude-home-screen-widgets",
+      "title": "Claude now builds live Home Screen widgets from a description",
+      "takeaway": "Beta on iOS and Android; widgets can pull from a connected app.",
+      "soWhat": "Small personal tools now take a sentence to build, not a developer.",
+      "lens": "practical",
+      "momentum": "new",
       "importance": 5,
-      "publishedAt": "2026-12-14T06:55:04Z",
+      "publishedAt": "2026-12-14T17:52:31Z",
       "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2132368758350225447"
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2132534213522149429"
       },
       "image": {
-        "src": "/img/mengto-astra-blender-30h.jpg",
-        "alt": "Image from @MengTo on X"
+        "src": "/img/claude-home-screen-widgets.jpg",
+        "alt": "Image from @claudeai on X"
       },
       "heat": {
-        "score": 36,
-        "level": "none",
-        "metric": "56k views",
-        "voices": 3
+        "score": 44,
+        "level": "warm",
+        "metric": "5M views"
       }
     },
     {
-      "id": "skills-plugin-hurts-frontier-models",
-      "title": "A skills plugin made stronger coding models worse and costlier",
-      "takeaway": "Test of 42 real issues: Sol fell from 65.5% to 54.8% solved; median cost per issue rose from $0.75 to $2.19.",
-      "soWhat": "Test agent add-ons on your own tasks; keep only checks that verify the result.",
+      "id": "antigravity-cli-287gb-log",
+      "title": "Antigravity CLI reportedly wrote 287 GB in about 3.5 hours",
+      "takeaway": "GitHub issue: a 25 MB background task log ballooned; 467 points on Hacker News.",
+      "soWhat": "Put disk, spend and permission limits on agent tools before wide rollout.",
       "lens": "practical",
       "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-13T12:00:00Z",
+      "importance": 6,
+      "publishedAt": "2026-12-14T10:40:00Z",
       "source": {
-        "name": "Ajay Chavda's blog",
-        "url": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models"
+        "name": "GitHub issue",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
       },
       "related": [
         {
-          "name": "Hacker News thread",
-          "url": "https://news.ycombinator.com/item?id=50872677"
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50890747"
         }
       ],
       "image": {
-        "src": "/img/skills-plugin-hurts-frontier-models.jpg",
-        "alt": "Ajay Chavda's blog: A skills plugin made stronger coding models worse and costlier"
+        "src": "/img/antigravity-cli-287gb-log.jpg",
+        "alt": "Image from GitHub issue"
       }
     }
   ],
-  "voices": [],
+  "voices": [
+    {
+      "handle": "@sundarpichai",
+      "quote": "Really enjoy using the new Gemini agent in one continuous thread",
+      "url": "https://x.com/sundarpichai/status/2132549554658504884"
+    }
+  ],
   "hotOnX": [
+    {
+      "url": "https://x.com/OpenAI/status/2132557293476823050",
+      "handle": "@OpenAI",
+      "text": "Meet Skydive: ChatGPT uses your computer while you speak or type and watch it act. Mac app, Pro users.",
+      "metric": "52k likes",
+      "note": "A mainstream launch of an agent that controls your desktop."
+    },
+    {
+      "url": "https://x.com/claudeai/status/2132534213522149429",
+      "handle": "@claudeai",
+      "text": "Claude can now build Home Screen widgets from a description that stay up to date. Beta on iOS and Android.",
+      "metric": "50.7k likes",
+      "note": "Personal software built from one sentence caught a wide audience."
+    },
     {
       "url": "https://x.com/deepseek_ai/status/2132452693746864478",
       "handle": "@deepseek_ai",
-      "text": "DeepSeek-V4.1-Flash-1214 is live on web, app and API: stronger agentic capability, shorter task time via parallel tool calls.",
-      "metric": "35.8k likes",
-      "note": "An open model claims faster agent work; builders are testing whether it holds."
+      "text": "DeepSeek-V4.1-Flash-1214 is live on web, app and API: stronger agentic capability via parallel tool calls.",
+      "metric": "41.4k likes",
+      "note": "An open model claims faster agent work at the same API terms."
     },
     {
-      "url": "https://x.com/VitalikButerin/status/2132091765842972908",
-      "handle": "@VitalikButerin",
-      "text": "If Ethereum breaks due to an AI cybersecurity apocalypse, my net worth drops ~90%. Not selling.",
-      "metric": "34.1k likes",
-      "note": "A major builder bets his wealth on surviving AI-era attacks."
+      "url": "https://x.com/AravSrinivas/status/2132504862579716497",
+      "handle": "@AravSrinivas",
+      "text": "Perplexity year end: revenue up 4.5X YoY, burn down 47%, gross margins up 19 points.",
+      "metric": "2.8k likes",
+      "note": "Rare hard numbers from an AI app company on revenue and burn."
     },
     {
-      "url": "https://x.com/mattshumer_/status/2132208873868292126",
-      "handle": "@mattshumer_",
-      "text": "A 'gauntlet loop' prompt: Codex agents improve a game while another agent blind-judges it against reference footage.",
-      "metric": "2.3k likes",
-      "note": "A copyable pattern for running builder and judge agents on one project."
-    },
-    {
-      "url": "https://x.com/alexandr_wang/status/2132157242015400331",
-      "handle": "@alexandr_wang",
-      "text": "Muse Ember 1.1 fixes the early-stopping and cache-hit-rate issues developers reported.",
-      "metric": "2.1k likes",
-      "note": "Developers watch whether Meta's model is fixing reliability fast."
-    },
-    {
-      "url": "https://x.com/theo/status/2132359448148766784",
-      "handle": "@theo",
-      "text": "GPT-6.3 Astra beats Claude Fable 5.2 and is cheaper than Opus 5.5 for most real work, and Codex plans go further.",
-      "metric": "1.7k likes",
-      "note": "Builders are weighing which model and plan gives the most work per dollar."
+      "url": "https://x.com/DavidSacks/status/2132598054641705316",
+      "handle": "@DavidSacks",
+      "text": "Dario on 60 Minutes framed recursive self-improvement as a risk justifying regulation, unlike the IPO roadshow.",
+      "metric": "2.8k likes",
+      "note": "A senior policy voice challenges how Anthropic argues for AI rules."
     }
   ]
 }
