@@ -1,267 +1,230 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-15-0700",
+  "id": "2026-12-15-1300",
   "date": "2026-12-15",
-  "publishedAt": "2026-12-15T12:14:35Z",
-  "edition": "Morning",
+  "publishedAt": "2026-12-15T18:06:55Z",
+  "edition": "Midday",
   "top3": [
     {
-      "itemId": "claude-docs-chaos-loop",
-      "headline": "Claude spent two weeks breaking Anthropic's staging; launch needed no rollback",
-      "whyItMatters": "Agents can harden real systems when telemetry is accurate; that is worth funding."
+      "itemId": "antigravity-agy-acp-ban-warning",
+      "headline": "Supported Antigravity commands can still get accounts banned, a builder warns",
+      "whyItMatters": "Vendor enforcement can cut off agent workflows overnight; keep a fallback tool ready."
     },
     {
-      "itemId": "claude-code-eval-builder",
-      "headline": "Claude Code can now test its reviewer against your past bugs",
-      "whyItMatters": "Measure AI code review on your own history before you let it gate releases."
+      "itemId": "shumer-skydive-hands-on",
+      "headline": "Early Skydive test: fast computer control, with careless mistakes",
+      "whyItMatters": "Pilot computer-use agents on low-stakes tasks until their judgment matches their speed."
     },
     {
-      "itemId": "langsmith-chat-persistent-agent",
-      "headline": "LangSmith Chat becomes a persistent agent that works toward set goals",
-      "whyItMatters": "Always-on agents now set their own alerts; decide what they may change without a human."
+      "itemId": "sacks-open-model-liability",
+      "headline": "Sacks warns liability, not bans, could shut open models out",
+      "whyItMatters": "Open-model plans carry policy risk; track liability rules, not just benchmarks."
     }
   ],
   "items": [
     {
-      "id": "vitalik-lunarproxy",
-      "title": "Vitalik Buterin shares lunarproxy, a private proxy for remote AI models",
-      "takeaway": "Open-source local proxy using zkapi so remote model requests are not tied to the user. Still alpha.",
-      "soWhat": "Privacy tooling for using remote models anonymously is moving from theory to working code.",
+      "id": "sacks-open-model-liability",
+      "title": "Sacks: liability, not bans, could push open models off the market",
+      "takeaway": "Sacks says open models may be shut out through liability no developer can accept.",
+      "soWhat": "If you rely on open models, track liability rules as closely as model releases.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-15T15:30:00Z",
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2132860840206639163"
+      },
+      "image": {
+        "src": "/img/sacks-open-model-liability.jpg",
+        "alt": "Image from @DavidSacks on X"
+      },
+      "heat": {
+        "score": 26,
+        "level": "none",
+        "metric": "89k views"
+      }
+    },
+    {
+      "id": "mengto-astra-diablo-game",
+      "title": "Meng To mixes 2D sprites and 3D scenes in an Astra-made game",
+      "takeaway": "A Diablo-inspired game that Meng To says Astra 6.3 made.",
+      "soWhat": "Art styles that once needed separate pipelines now come from one coding model, he says.",
+      "lens": "design",
+      "momentum": "shift",
+      "importance": 4,
+      "publishedAt": "2026-12-15T07:27:00Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2132739210604171482"
+      },
+      "image": {
+        "src": "/img/mengto-astra-diablo-game.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 19,
+        "level": "none",
+        "metric": "65k views"
+      }
+    },
+    {
+      "id": "tavicosta-usd-reversal",
+      "title": "Tavi Costa: the dollar looks overbought and near a major reversal",
+      "takeaway": "Costa says positioning is at extremes. A view, not a market tip.",
+      "soWhat": "A contrarian macro view worth weighing for budgets and contracts priced in dollars.",
       "lens": "frontier-capital",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-15T04:27:00Z",
-      "source": {
-        "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2132693883742249316"
-      },
-      "related": [
-        {
-          "name": "vbuterin/lunarproxy on GitHub",
-          "url": "https://github.com/vbuterin/lunarproxy"
-        }
-      ],
-      "image": {
-        "src": "/img/vitalik-lunarproxy.jpg",
-        "alt": "Image from @VitalikButerin on X"
-      },
-      "heat": {
-        "score": 20,
-        "level": "none",
-        "metric": "232k views"
-      }
-    },
-    {
-      "id": "claude-code-eval-builder",
-      "title": "Claude Code's /eval-builder turns past pull requests into review evals",
-      "takeaway": "Runs /code-review on PRs with known bugs and shows which it caught and missed.",
-      "soWhat": "Teams can measure what an AI reviewer catches on their own code before trusting it.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-15T00:34:31Z",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2132635379463537078"
-      },
-      "image": {
-        "src": "/img/claude-code-eval-builder.jpg",
-        "alt": "Profile image of @ClaudeDevs"
-      },
-      "heat": {
-        "score": 30,
-        "level": "none",
-        "metric": "582k views"
-      }
-    },
-    {
-      "id": "claude-docs-chaos-loop",
-      "title": "Anthropic let Claude attack its own staging for two weeks before launch",
-      "takeaway": "Claude Docs logged 60 server errors across 2 billion requests at launch, with no rollback.",
-      "soWhat": "Agents can harden a launch when the system gives them accurate telemetry to act on.",
-      "lens": "practical",
       "momentum": "new",
-      "importance": 9,
-      "publishedAt": "2026-12-14T23:21:12Z",
+      "importance": 4,
+      "publishedAt": "2026-12-15T00:36:00Z",
       "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2132616929240309832"
+        "name": "@TaviCosta on X",
+        "url": "https://x.com/TaviCosta/status/2132635858729914807"
       },
-      "related": [
-        {
-          "name": "claude.dev: chaos loop for the Claude Docs launch",
-          "url": "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
-        }
-      ],
       "image": {
-        "src": "/img/claude-docs-chaos-loop.jpg",
-        "alt": "Image from @ClaudeDevs on X"
+        "src": "/img/tavicosta-usd-reversal.jpg",
+        "alt": "Image from @TaviCosta on X"
       },
       "heat": {
-        "score": 22,
+        "score": 24,
         "level": "none",
-        "metric": "214k views"
+        "metric": "185k views"
       }
     },
     {
-      "id": "openai-preserving-human-understanding",
-      "title": "OpenAI argues AI should stay understandable, even at slower progress",
-      "takeaway": "OpenAI's post says models should explain their output to keep people in control.",
-      "soWhat": "Explainability is becoming a lab-stated limit on capability, a point buyers can hold vendors to.",
+      "id": "vercel-agent-teams-rauchg",
+      "title": "Rauch says agent teams can now run online businesses on Vercel",
+      "takeaway": "Rauch announced the agent product is supported on Vercel.",
+      "soWhat": "A vendor claim, not proof; ask for live examples before planning agent-run operations.",
       "lens": "broad",
-      "momentum": "shift",
-      "importance": 6,
-      "publishedAt": "2026-12-14T23:05:21Z",
-      "source": {
-        "name": "@OpenAI on X",
-        "url": "https://x.com/OpenAI/status/2132612939320553826"
-      },
-      "related": [
-        {
-          "name": "OpenAI: Preserving human understanding",
-          "url": "https://openai.com/index/preserving-human-understanding"
-        }
-      ],
-      "image": {
-        "src": "/img/openai-preserving-human-understanding.jpg",
-        "alt": "Image from @OpenAI on X"
-      },
-      "heat": {
-        "score": 28,
-        "level": "none",
-        "metric": "783k views"
-      }
-    },
-    {
-      "id": "perplexity-multi-agent-vs-routing",
-      "title": "Srinivas: Perplexity's multi-agent setting beat hard-coded model routing",
-      "takeaway": "Srinivas says models allocate compute among themselves better than fixed rules.",
-      "soWhat": "Letting models divide compute among themselves may beat hand-written routing rules.",
-      "lens": "broad",
-      "momentum": "shift",
+      "momentum": "building",
       "importance": 5,
-      "publishedAt": "2026-12-14T20:14:48Z",
+      "publishedAt": "2026-12-14T23:13:00Z",
       "source": {
-        "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2132570020790296922"
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2132615010811851148"
       },
-      "related": [
-        {
-          "name": "Aravind Srinivas on X: routing research",
-          "url": "https://x.com/AravSrinivas/status/2132560336159129741"
-        }
-      ],
       "image": {
-        "src": "/img/perplexity-multi-agent-vs-routing.jpg",
-        "alt": "Image from @AravSrinivas on X"
+        "src": "/img/vercel-agent-teams-rauchg.jpg",
+        "alt": "Image from @rauchg on X"
       },
       "heat": {
-        "score": 14,
+        "score": 23,
         "level": "none",
-        "metric": "40k views"
+        "metric": "442k views"
       }
     },
     {
-      "id": "agent-env-key-exposure",
-      "title": "A developer's API key was exposed after his coding agent read .env",
-      "takeaway": "The key had no hard limit and the agent session had no .env protection.",
-      "soWhat": "Keep secrets out of agent reach and put hard spend limits on every API key.",
+      "id": "antigravity-agy-acp-ban-warning",
+      "title": "Banned builder says supported agy acp commands can trigger Antigravity bans",
+      "takeaway": "Says the --agent argument and other supported commands can get you banned.",
+      "soWhat": "Test how a vendor enforces its terms before building workflows on its agent subscription.",
       "lens": "practical",
       "momentum": "shift",
       "importance": 7,
-      "publishedAt": "2026-12-14T19:14:00Z",
+      "publishedAt": "2026-12-14T19:26:00Z",
       "source": {
-        "name": "mrlokans.work",
-        "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/"
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2132557921666081089"
       },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50895210"
-        }
-      ],
       "image": {
-        "src": "/img/agent-env-key-exposure.jpg",
-        "alt": "Image from mrlokans.work"
+        "src": "/img/antigravity-agy-acp-ban-warning.jpg",
+        "alt": "Image from @kunchenguid on X"
+      },
+      "heat": {
+        "score": 25,
+        "level": "none",
+        "metric": "152k views"
       }
     },
     {
-      "id": "langsmith-chat-persistent-agent",
-      "title": "LangChain rebuilds LangSmith Chat as a persistent, goal-driven agent",
-      "takeaway": "Scans traces, recommends changes toward user-set goals, sets alerts, and works in Slack.",
-      "soWhat": "Agents that watch production and schedule their own follow-ups are becoming a product pattern.",
+      "id": "shumer-skydive-hands-on",
+      "title": "Matt Shumer tests Skydive: very fast, but the model slips",
+      "takeaway": "Fast, but often makes silly mistakes or takes the slow road.",
+      "soWhat": "Speed came first; keep a person checking what computer-use agents do on real machines.",
       "lens": "practical",
-      "momentum": "shift",
+      "momentum": "building",
       "importance": 7,
-      "publishedAt": "2026-12-14T17:58:03Z",
+      "publishedAt": "2026-12-14T19:13:00Z",
       "source": {
-        "name": "@LangChain on X",
-        "url": "https://x.com/LangChain/status/2132535604470841673"
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2132554507712434652"
       },
       "related": [
         {
-          "name": "LangChain: rebuilding LangSmith Chat",
-          "url": "https://www.langchain.com/blog/how-we-rebuilt-langsmith-chat-into-a-persistent-agent"
+          "name": "OpenAI: Meet Skydive",
+          "url": "https://openai.com/index/meet-skydive"
         }
       ],
       "image": {
-        "src": "/img/langsmith-chat-persistent-agent.jpg",
-        "alt": "Image from @LangChain on X"
+        "src": "/img/shumer-skydive-hands-on.jpg",
+        "alt": "Image from @mattshumer_ on X"
       },
       "heat": {
-        "score": 4,
+        "score": 37,
         "level": "none",
-        "metric": "20k views"
+        "metric": "425k views",
+        "voices": 2
       }
     }
   ],
   "voices": [
     {
-      "handle": "@OpenAI",
-      "quote": "Preserving human understanding is essential to keeping people in control of technology.",
-      "url": "https://x.com/OpenAI/status/2132612939320553826"
+      "handle": "@DavidSacks",
+      "quote": "This is how open models will be shut out of the market — not through a direct ban but through liability that no developer can accept.",
+      "url": "https://x.com/DavidSacks/status/2132860840206639163"
     },
     {
-      "handle": "@AravSrinivas",
-      "quote": "Build a good multi-agent harness, sit back, relax.",
-      "url": "https://x.com/AravSrinivas/status/2132570020790296922"
+      "handle": "@mattshumer_",
+      "quote": "the underlying model is a bit dumb, so it often makes silly mistakes, or takes the “slow” road",
+      "url": "https://x.com/mattshumer_/status/2132554507712434652"
+    },
+    {
+      "handle": "@kunchenguid",
+      "quote": "many officially supported commands in \"agy acp\" WILL get you banned",
+      "url": "https://x.com/kunchenguid/status/2132557921666081089"
+    },
+    {
+      "handle": "@TaviCosta",
+      "quote": "We are likely on the verge of a major reversal",
+      "url": "https://x.com/TaviCosta/status/2132635858729914807"
     }
   ],
   "hotOnX": [
     {
       "url": "https://x.com/OpenAI/status/2132557293476823050",
       "handle": "@OpenAI",
-      "text": "Skydive in ChatGPT: control your computer by speaking or typing. macOS desktop app, Pro users first.",
-      "metric": "100k likes",
+      "text": "You speak. Skydive does. Computer control in the ChatGPT Mac app, rolling out to Pro users.",
+      "metric": "112k likes",
       "note": "A mainstream lab put computer-use agents on paid desktops."
+    },
+    {
+      "url": "https://x.com/claudeai/status/2132534213522149429",
+      "handle": "@claudeai",
+      "text": "Claude can now build Home Screen widgets from a description, kept up to date from connected apps. Beta on iOS and Android.",
+      "metric": "87.7k likes",
+      "note": "Agents are moving onto the phone home screen, not just chat windows."
     },
     {
       "url": "https://x.com/deepseek_ai/status/2132452693746864478",
       "handle": "@deepseek_ai",
-      "text": "DeepSeek V4.1-Flash-1214 is live on web, app and API with stronger agentic capabilities. More autonomy. Less effort.",
-      "metric": "46.9k likes",
-      "note": "An open model claims faster agent work with API calls unchanged."
-    },
-    {
-      "url": "https://x.com/VitalikButerin/status/2132091765842972908",
-      "handle": "@VitalikButerin",
-      "text": "If Ethereum breaks in the AI cybersecurity apocalypse my net worth drops ~90%; not selling, we're gonna survive it.",
-      "metric": "35.8k likes",
-      "note": "A top investor publicly bets on surviving AI-driven cyberattacks."
+      "text": "DeepSeek V4.1-Flash-1214 is live on web, app and API with stronger agentic capabilities; API calls unchanged.",
+      "metric": "48.2k likes",
+      "note": "An open model claims faster agent work with no integration changes."
     },
     {
       "url": "https://x.com/DavidSacks/status/2132598054641705316",
       "handle": "@DavidSacks",
-      "text": "On 60 Minutes, Dario presented RSI as a civilizational risk justifying regulation; not so on the IPO roadshow.",
-      "metric": "8.7k likes",
-      "note": "A senior policy voice challenges how Anthropic argues for AI rules."
+      "text": "Sacks contrasts Amodei's 60 Minutes framing of recursive self-improvement with Anthropic's IPO roadshow pitch.",
+      "metric": "10.7k likes",
+      "note": "Regulation debate is now about how labs describe risk to different audiences."
     },
     {
       "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
       "handle": "@ClaudeDevs",
-      "text": "/eval-builder in Claude Code turns your past pull requests into a code-review eval.",
-      "metric": "6.8k likes",
-      "note": "Builders want proof an AI reviewer catches their real bugs."
+      "text": "Claude Code's /eval-builder turns your past pull requests into an eval for /code-review.",
+      "metric": "8.3k likes",
+      "note": "Teams want proof an AI reviewer catches their real bugs."
     }
   ]
 }
