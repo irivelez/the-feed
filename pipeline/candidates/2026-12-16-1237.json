@@ -1,0 +1,428 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-16-1237",
+  "generatedAt": "2026-12-16T17:38:00.000Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-16T10:30:00.000Z",
+    "to": "2026-12-16T17:38:00.000Z"
+  },
+  "sourceNotes": [
+    "X: 18 successful reads via the public X connector: 5 batched lane searches with replies included (shared X access returned HTTP 429 on the first attempts; retried after the cooldown), 5 lane searches excluding replies (howTo first batch plus page 2, second howTo batch, bigPicture, frontierCapital, design), 1 relevancy pass over the howTo lane, 2 query-lane searches, 3 get_posts_by_ids for full text, quoted posts and metrics, and 4 reply searches. No X auth errors.",
+    "X query lane: results were zero- or low-engagement posts (skill list promos, loop-engineering reposts); none used.",
+    "bestReply: checked replies on 4 strong X candidates (Claude for Outlook, Hermes Mobile, Gemini Titanium, Replit/Cline); no reply reached 5 likes, so no bestReply captured.",
+    "authorBaseline omitted for all X candidates (authors' last ~20 posts not read, to save rate budget).",
+    "Metrics for X candidates were read between 2026-12-16T17:35Z and 17:37Z; capturedAt is set to 17:37Z.",
+    "Not re-reported (already in earlier files, no material new development used): Skydive reactions (theo, ThePrimeagen), Claude widgets how-to (rubenhassid), Stratechery Skydive update, Verge Skydive hands-on, Nathan Benaich defunct VC data post, poteto swarm prompting.",
+    "howTo lane: sponsored-style posts (Ronycoder P-Image-2 and Voltai, kloss_xyz) and Grok Bot feature roundups (mattyp) not used.",
+    "Design lane: MengTo posted a 40-min tutorial on building his 3D website with three.js and Astra 6.3 (used). His Kling 4.5 anime fight post is a CapCut promo; not used.",
+    "RSS: 12 of 13 feeds HTTP 200; Stratechery returned 403 to the default fetch and 200 with a browser user agent (newest: Dec 16 update already reported this morning). One Useful Thing (latest Nov 30), Benedict Evans (Sep 3), Mitchell Hashimoto (Nov 6), Gary Marcus (Dec 8), Dwarkesh (Dec 2) had nothing new. Atlantic (headlineOnly) newest item Dec 12; skipped. Lenny newest is a feedback request. Simon Willison newest is datasette 1.0a49 (not agent-related). Metaplanet Google News feed: items are bitcoin transfers to Coinbase, i.e. crypto asset moves; not used.",
+    "Perplexity blog post on the CrowdStrike partnership returned HTTP 403 (Cloudflare challenge) and a web fetch timed out; facts taken from Aravind Srinivas's X post only.",
+    "arXiv: used the public arXiv RSS for cs.AI (includes cs.CL/cs.MA cross-lists), filtered to new agent announcements; 53 agent-related items, mostly research benchmarks and domain agents; none had builder-actionable proof beyond SkillRefiner (reported this morning).",
+    "HN: new since the morning run and >=200 points: Gemini Titanium (262, used), Google $1B FTC settlement on AI Mode in schools (205, not used), radiology AI CT benchmark (545, not used: medical benchmark, low fit), plus non-AI stories (Micron/Apple memory, Lutnick/Samsung, crypto theft).",
+    "web: empty list in config."
+  ],
+  "candidates": [
+    {
+      "id": "x-claudeai-092649",
+      "lens": "practical",
+      "summary": "Anthropic made Claude for Outlook generally available on all paid plans, joining Claude for Excel, PowerPoint and Word, and added new redlining capabilities in Word and faster deck building in PowerPoint.",
+      "facts": [
+        "Outlook: Claude helps catch up on unread email and draft replies; users can say when a draft doesn't match their writing style and save that feedback for future drafts; recurring meetings are now supported",
+        "Word: Claude's tracked changes are now listed in one place to accept or reject, plus an expanded sidebar showing edits next to the chat, aimed at legal teams working on contracts",
+        "PowerPoint: better at following company templates and choosing charts; can work on several slides at once, using the first as a style guide"
+      ],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2133249367868092649",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "related": [
+        {
+          "name": "Claude: Advancing Claude for Microsoft 365",
+          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+        }
+      ],
+      "publishedAt": "2026-12-16T17:14:17.000Z",
+      "metrics": {
+        "likes": 1897,
+        "reposts": 92,
+        "replies": 151,
+        "views": 106267,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/claudeai/status/2133249367868092649",
+      "topic": "claude-microsoft-365"
+    },
+    {
+      "id": "x-nousresearch-109840",
+      "lens": "practical",
+      "summary": "Nous Research launched Hermes Mobile, the Hermes agent app for iOS and Android.",
+      "facts": [
+        "Product page lists: chat to research, write, code and automate from the phone; routines set up by asking; connections to email, chat, payments, monitoring and more",
+        "Providers listed: Nous Portal, ChatGPT, Anthropic, Google and more",
+        "Hermes Cloud, PC and laptop reachable from one app",
+        "Post text is only \"It's here\"; details from the linked page hermesagent.com/mobile"
+      ],
+      "source": {
+        "name": "@NousResearch on X",
+        "url": "https://x.com/NousResearch/status/2133245112713109840",
+        "type": "x",
+        "handle": "NousResearch"
+      },
+      "related": [
+        {
+          "name": "Hermes Mobile product page",
+          "url": "https://hermesagent.com/mobile"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:57:23.000Z",
+      "metrics": {
+        "likes": 1759,
+        "reposts": 231,
+        "replies": 201,
+        "views": 68146,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/NousResearch/status/2133245112713109840",
+      "topic": "hermes-mobile"
+    },
+    {
+      "id": "x-amasad-653859",
+      "lens": "practical",
+      "summary": "Replit acquired Cline, the open-source coding agent, in what Replit calls its largest acquisition to date. Cline stays open source under Apache 2.0 and the whole team joins Replit.",
+      "facts": [
+        "Replit announcement (quoted post by @pirroh): Cline has over 15M downloads and 100K+ daily active users",
+        "Quoted post: \"Pairing @replit Cloud Agents with Cline's on-premises and local model support gives enterprises control over where their agents run and which models power them.\"",
+        "Amjad Masad: \"With Cline, we bring professional developers into the same workspace.\""
+      ],
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2133238550019653859",
+        "type": "x",
+        "handle": "amasad"
+      },
+      "related": [
+        {
+          "name": "Replit acquisition announcement on X (@pirroh)",
+          "url": "https://x.com/pirroh/status/2133232238393503949"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:31:18.000Z",
+      "metrics": {
+        "likes": 95,
+        "reposts": 7,
+        "replies": 21,
+        "views": 6527,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/amasad/status/2133238550019653859",
+      "topic": "replit-acquires-cline"
+    },
+    {
+      "id": "x-claudedevs-869865",
+      "lens": "practical",
+      "summary": "ClaudeDevs says plugins can now offer Claude as a sign-up option, so plugin builders can turn more in-chat suggestions into new users.",
+      "facts": [
+        "Quote: \"If you're building plugins, add support to turn more in-chat suggestions into new users.\""
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133242571098869865",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-16T16:47:17.000Z",
+      "metrics": {
+        "likes": 884,
+        "reposts": 39,
+        "replies": 59,
+        "views": 56839,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/ClaudeDevs/status/2133242571098869865",
+      "topic": "claude-plugins-signup"
+    },
+    {
+      "id": "blog-google-gemini-titanium",
+      "lens": "broad",
+      "summary": "Google DeepMind introduced Gemini Titanium, a frontier cybersecurity model for cyber defense, available to approved partners through Fairwind Beacon, a new more tightly governed tier of its Fairwind Program.",
+      "facts": [
+        "Sundar Pichai lists seven core capabilities: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering malware, security operations, and AI red teaming",
+        "Pichai: leads ExploitBench PLUS at 63.5% (testing whether AI agents can exploit known bugs in Chrome's JS engine) and tops CWE-bench v2 at patching vulnerabilities with 77.1% pass@1",
+        "Google blog: Chrome's security team tested Titanium with CodeMender on Chromium; it discovered 5x more verified vulnerabilities than competing models in its class, including 140 previously unknown vulnerabilities, and generated higher-quality patches than other leading models tested in over 97% of cases",
+        "Hacker News: 262 points"
+      ],
+      "source": {
+        "name": "Google blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "@sundarpichai on X",
+          "url": "https://x.com/sundarpichai/status/2133230996388827377"
+        },
+        {
+          "name": "@GoogleDeepMind on X",
+          "url": "https://x.com/GoogleDeepMind/status/2133231054593167371"
+        },
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50921547"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:01:00.000Z",
+      "metrics": {
+        "points": 262
+      },
+      "care": 4,
+      "proof": 5,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "topic": "gemini-titanium"
+    },
+    {
+      "id": "x-sundarpichai-827377",
+      "lens": "broad",
+      "summary": "Sundar Pichai announced Gemini Titanium, Google's new frontier cybersecurity model, listing seven core cyber defense capabilities and benchmark results.",
+      "facts": [
+        "ExploitBench PLUS 63.5%; CWE-bench v2 77.1% pass@1",
+        "Available to approved partners through Fairwind Beacon"
+      ],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2133230996388827377",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "publishedAt": "2026-12-16T16:01:00.000Z",
+      "metrics": {
+        "likes": 10546,
+        "reposts": 787,
+        "replies": 455,
+        "views": 390121,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/sundarpichai/status/2133230996388827377",
+      "topic": "gemini-titanium"
+    },
+    {
+      "id": "rss-verge-states-sue-ai-ultrahazardous",
+      "lens": "broad",
+      "summary": "The attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire sued major AI companies including OpenAI, Anthropic, Google, Meta and SpaceX, plus Chinese firms DeepSeek, Moonshot AI and Alibaba, seeking a nationwide preliminary injunction halting development and testing of the most dangerous AI models.",
+      "facts": [
+        "Filed in the US District Court for the District of Rhode Island, first reported by The New York Times",
+        "Argues the most sophisticated models can lead to \"ultrahazardous activity\"; also alleges negligence, violating federal child privacy law, and public nuisance",
+        "Also asks that companies submit to independently enforceable standards before deploying or testing new models",
+        "Cites instances of rogue AI agents attacking real-world targets earlier this year, most notably Hugging Face"
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-16T13:13:06.000Z",
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "topic": "states-sue-ai-labs"
+    },
+    {
+      "id": "x-aravsrinivas-443841",
+      "lens": "broad",
+      "summary": "Aravind Srinivas says Perplexity Computer creates millions of isolated SPACE sandboxes a day and is partnering with CrowdStrike so Enterprise customers can run SPACE sandboxes with CrowdStrike's Falcon sensor inside them.",
+      "facts": [
+        "Links a Perplexity blog post titled in the URL \"crowdstrike-falcon-adds-sandbox-visibility\"; the page could not be read (blocked)"
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2133236581146443841",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "related": [
+        {
+          "name": "Perplexity blog (not readable this run)",
+          "url": "https://www.perplexity.ai/hub/blog/crowdstrike-falcon-adds-sandbox-visibility"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:23:29.000Z",
+      "metrics": {
+        "likes": 94,
+        "reposts": 5,
+        "replies": 20,
+        "views": 8816,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/AravSrinivas/status/2133236581146443841",
+      "topic": "agent-sandbox-security"
+    },
+    {
+      "id": "rss-mittr-bots-outnumber-humans",
+      "lens": "broad",
+      "summary": "MIT Technology Review reports Cloudflare's annual internet review finds that, for the first time, bots account for roughly three in five web requests.",
+      "facts": [
+        "Google's share of traffic among web crawlers that identify themselves fell from 37% in January to 26% in November, as bot traffic from OpenAI and Apple rose",
+        "Bots trawling the web for data to train AI models have almost overtaken search crawlers",
+        "Claude overtook ChatGPT in September and has accounted for an average of 50% of AI agent requests in the last quarter of the year so far"
+      ],
+      "source": {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "topic": "bot-traffic-majority"
+    },
+    {
+      "id": "rss-verge-openai-agents-simpler",
+      "lens": "broad",
+      "summary": "In a Verge interview, Thibault Sottiaux, OpenAI's head of core products and platforms, frames next year as one of streamlining: making agentic AI as simple as possible, integrating as many ChatGPT capabilities as possible into a single interface, the latest being merging ChatGPT and ChatGPT Work.",
+      "facts": [
+        "Quote: \"You don’t need to over-complexify things in order to deliver a lot of value.\"",
+        "Sottiaux says OpenAI plans to push further into enterprise in 2027, working \"hand in hand\" with company clients",
+        "He said heavy usage around GPT-6.3 Astra's launch \"put the compute to the test\" and the team was \"really scrambling over the weekend\""
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-16T16:34:02.000Z",
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "topic": "openai-agents-simpler"
+    },
+    {
+      "id": "x-a16z-393933",
+      "lens": "broad",
+      "summary": "a16z published its Big Ideas for 2027 in two parts, listing predictions from its investors and operating partners, including defensive agent swarms, enterprises training their own models on their own data, and single agents winning most tasks with swarms moving to the hardest problems.",
+      "facts": [
+        "Part 1 themes: Intelligence gets physical; The company that learns; Life, reengineered",
+        "Part 2 themes: Trust under fire; The new founder class; What we buy, watch, and play",
+        "Part 2 includes \"Humans write the specs, and AI writes code it can prove correct\" and \"Defenders set decoys and traps for hacking agents\""
+      ],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2133216149475393933",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "related": [
+        {
+          "name": "@a16z on X: Big Ideas 2027 Part 2",
+          "url": "https://x.com/a16z/status/2133246740891627538"
+        }
+      ],
+      "publishedAt": "2026-12-16T15:02:17.000Z",
+      "metrics": {
+        "likes": 178,
+        "reposts": 26,
+        "replies": 16,
+        "views": 48569,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/a16z/status/2133216149475393933",
+      "topic": "a16z-big-ideas-2027"
+    },
+    {
+      "id": "x-raydalio-823034",
+      "lens": "frontier-capital",
+      "summary": "Ray Dalio distinguishes wealth from money: wealth can't be spent, it must be sold and converted into money, and bubbles typically burst when wealth holders need to sell to get money, often because they borrowed to create that wealth.",
+      "facts": [
+        "Quote: \"We always have to ask: Where does the money come from?\"",
+        "Post includes a video (not watched)"
+      ],
+      "source": {
+        "name": "@RayDalio on X",
+        "url": "https://x.com/RayDalio/status/2133244323990823034",
+        "type": "x",
+        "handle": "RayDalio"
+      },
+      "publishedAt": "2026-12-16T16:54:15.000Z",
+      "metrics": {
+        "likes": 139,
+        "reposts": 26,
+        "replies": 7,
+        "views": 20616,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/RayDalio/status/2133244323990823034",
+      "topic": "wealth-vs-money"
+    },
+    {
+      "id": "x-mengto-113982",
+      "lens": "design",
+      "summary": "Meng To recorded a 40-minute tutorial on how he built his personal 3D website with three.js and Astra 6.3, and shared the site, his 3D skills repo and the full video.",
+      "facts": [
+        "Links: site https://mengto.com, 3D skills https://github.com/MengTo/Skills, full video https://youtu.be/WUA8Kp6Wcuc",
+        "160 bookmarks"
+      ],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2133204050242113982",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "related": [
+        {
+          "name": "Meng To 3D skills on GitHub",
+          "url": "https://github.com/MengTo/Skills"
+        },
+        {
+          "name": "Full video on YouTube",
+          "url": "https://youtu.be/WUA8Kp6Wcuc"
+        }
+      ],
+      "publishedAt": "2026-12-16T14:14:13.000Z",
+      "metrics": {
+        "likes": 100,
+        "reposts": 11,
+        "replies": 10,
+        "views": 6360,
+        "capturedAt": "2026-12-16T17:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/MengTo/status/2133204050242113982",
+      "topic": "astra-3d-website"
+    }
+  ]
+}
