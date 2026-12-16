@@ -1,7 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-15T12:15:15Z",
+  "updatedAt": "2026-12-16T00:09:46Z",
   "howtos": [
+    {
+      "id": "rubenhassid-honest-assessment-prompt",
+      "dedupeKey": "ask-honest-assessment-not-yes-no",
+      "title": "Ask for an honest assessment, not a yes or no",
+      "what": "Replace \"Did it work? Yes or no.\" with a prompt that lets Claude report no change or uncertainty.",
+      "kind": "prompt",
+      "copy": [
+        "Give me your honest assessment of what changed. ‘Nothing’ and ‘I can’t tell’ are fine answers."
+      ],
+      "whenToUse": "When you ask Claude to check whether a fix, edit or experiment actually worked.",
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2132807905514512614"
+      },
+      "author": {
+        "name": "Ruben Hassid",
+        "handle": "rubenhassid"
+      },
+      "tags": [
+        "prompting",
+        "claude",
+        "verification"
+      ],
+      "quality": 4,
+      "verbatim": true,
+      "briefItem": {
+        "briefId": "2026-12-15-1900",
+        "itemId": "rubenhassid-honest-assessment-prompt"
+      },
+      "addedAt": "2026-12-16T00:09:46Z"
+    },
     {
       "id": "claude-code-eval-builder-past-prs",
       "dedupeKey": "code-review-eval-from-past-prs",

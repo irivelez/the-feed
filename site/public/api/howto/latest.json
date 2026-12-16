@@ -1,74 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-15T12:15:15Z",
-  "runId": "2026-12-15-0626",
+  "updatedAt": "2026-12-16T00:09:46Z",
+  "runId": "2026-12-15-1900",
   "howtos": [
     {
-      "id": "claude-code-eval-builder-past-prs",
-      "dedupeKey": "code-review-eval-from-past-prs",
-      "title": "Test your AI reviewer on past PRs with known bugs",
-      "what": "Claude Code's /eval-builder turns past pull requests into a code-review eval showing which bugs it caught or missed.",
-      "kind": "steps",
+      "id": "rubenhassid-honest-assessment-prompt",
+      "dedupeKey": "ask-honest-assessment-not-yes-no",
+      "title": "Ask for an honest assessment, not a yes or no",
+      "what": "Replace \"Did it work? Yes or no.\" with a prompt that lets Claude report no change or uncertainty.",
+      "kind": "prompt",
       "copy": [
-        "Run /eval-builder in Claude Code to turn your past pull requests into a code-review eval.",
-        "It runs /code-review on PRs with known bugs.",
-        "Check which bugs it caught and which it missed."
+        "Give me your honest assessment of what changed. ‘Nothing’ and ‘I can’t tell’ are fine answers."
       ],
-      "whenToUse": "Before you let an AI code reviewer gate merges on your codebase.",
+      "whenToUse": "When you ask Claude to check whether a fix, edit or experiment actually worked.",
       "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2132635379463537078"
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2132807905514512614"
       },
       "author": {
-        "name": "Claude Devs",
-        "handle": "ClaudeDevs"
+        "name": "Ruben Hassid",
+        "handle": "rubenhassid"
       },
       "tags": [
-        "claude-code",
-        "code-review",
-        "evals"
+        "prompting",
+        "claude",
+        "verification"
       ],
       "quality": 4,
-      "verbatim": false,
+      "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-15-0700",
-        "itemId": "claude-code-eval-builder"
+        "briefId": "2026-12-15-1900",
+        "itemId": "rubenhassid-honest-assessment-prompt"
       },
-      "addedAt": "2026-12-15T12:15:15Z"
-    },
-    {
-      "id": "chaos-loop-staging-hardening",
-      "dedupeKey": "agent-chaos-loop-against-staging",
-      "title": "Run a chaos loop: let Claude break and fix staging",
-      "what": "Before launch, have Claude attack staging, fix what fails, and repeat with accurate telemetry each round.",
-      "kind": "steps",
-      "copy": [
-        "Run Claude against your staging environment to try to break the service.",
-        "Have it fix what failed.",
-        "Make sure the system produces accurate telemetry each iteration for Claude to act on.",
-        "Repeat the loop before launch (Anthropic ran it for two weeks)."
-      ],
-      "whenToUse": "Hardening a new service for launch traffic when you have a staging environment and good telemetry.",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2132616929240309832"
-      },
-      "author": {
-        "name": "Claude Devs",
-        "handle": "ClaudeDevs"
-      },
-      "tags": [
-        "reliability",
-        "testing",
-        "claude"
-      ],
-      "quality": 4,
-      "verbatim": false,
-      "briefItem": {
-        "briefId": "2026-12-15-0700",
-        "itemId": "claude-docs-chaos-loop"
-      },
-      "addedAt": "2026-12-15T12:15:15Z"
+      "addedAt": "2026-12-16T00:09:46Z"
     }
   ]
 }
