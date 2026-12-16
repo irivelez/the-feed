@@ -1,7 +1,101 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-16T00:09:46Z",
+  "updatedAt": "2026-12-16T12:06:18Z",
   "howtos": [
+    {
+      "id": "poteto-ignore-defaults-prototype-prompt",
+      "dedupeKey": "ignore-common-designs-rough-prototype-switcher",
+      "title": "Ignore the 10 common designs, prototype five far-out ones",
+      "what": "A prompt that makes agents build rough variations far from the defaults, behind one switcher, so you can mine the weird ones.",
+      "kind": "prompt",
+      "copy": [
+        "list the 10 most common ways people design [X] and ignore all of them. Build 5 rough throwaway prototypes as far from those defaults and from each other as possible, behind one switcher, so I can mine the weird ones and refine what works."
+      ],
+      "whenToUse": "When an agent keeps giving you generic UI layouts, architectures or character designs.",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2132991639727849748"
+      },
+      "author": {
+        "name": "poteto",
+        "handle": "poteto"
+      },
+      "tags": [
+        "prompting",
+        "design",
+        "prototyping"
+      ],
+      "quality": 5,
+      "verbatim": true,
+      "briefItem": {
+        "briefId": "2026-12-16-0700",
+        "itemId": "poteto-ignore-defaults-prototype-prompt"
+      },
+      "addedAt": "2026-12-16T12:06:18Z"
+    },
+    {
+      "id": "rubenhassid-skill-creator-steps",
+      "dedupeKey": "build-claude-skill-with-skill-creator",
+      "title": "Build your own Claude Skill with /skill-creator",
+      "what": "Steps to turn a repeated task into a Claude Skill, with a line telling it what to ignore.",
+      "kind": "steps",
+      "copy": [
+        "Open Claude and pick Fable 5.2 (High).",
+        "Type /skill-creator and name the task.",
+        "Answer its questions.",
+        "Review the SKILL.md.",
+        "Add \"Do NOT use for [what it should ignore].\"",
+        "Save the folder.",
+        "Upload it."
+      ],
+      "whenToUse": "When you paste the same long prompt into Claude again and again.",
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2133079686305755251"
+      },
+      "author": {
+        "name": "Ruben Hassid",
+        "handle": "rubenhassid"
+      },
+      "tags": [
+        "claude",
+        "skills"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "addedAt": "2026-12-16T12:06:18Z"
+    },
+    {
+      "id": "claude-broadcast-mode-beta",
+      "dedupeKey": "claude-desktop-broadcast-mode",
+      "title": "Turn on Broadcast mode before sharing your Claude screen",
+      "what": "Hides emails, IPs, billing, recent logins and API keys on screen in the Claude desktop app (beta; may not catch everything).",
+      "kind": "steps",
+      "copy": [
+        "In the Claude desktop app, open Settings.",
+        "Under Desktop app, turn on Broadcast mode."
+      ],
+      "whenToUse": "Before you demo, stream or screen-share work in the Claude desktop app.",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132911536733602047"
+      },
+      "author": {
+        "name": "Claude Devs",
+        "handle": "ClaudeDevs"
+      },
+      "tags": [
+        "claude",
+        "security"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-16-0700",
+        "itemId": "claude-broadcast-mode-beta"
+      },
+      "addedAt": "2026-12-16T12:06:18Z"
+    },
     {
       "id": "rubenhassid-honest-assessment-prompt",
       "dedupeKey": "ask-honest-assessment-not-yes-no",
