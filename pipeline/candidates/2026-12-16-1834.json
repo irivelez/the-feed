@@ -1,0 +1,469 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-16-1834",
+  "generatedAt": "2026-12-16T23:40:00.000Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-16T17:38:00.000Z",
+    "to": "2026-12-16T23:40:00.000Z"
+  },
+  "sourceNotes": [
+    "X: 14 successful reads via the public X connector (built-in public X reads): 2 howTo lane searches, 2 bigPicture lane searches (first page plus page 2), 1 frontierCapital+design lane search, 1 query-lane search, 2 get_posts_by_ids for full text, articles, quoted posts and metrics (the second to refresh metrics), and 4 reply searches. No X auth or rate-limit errors.",
+    "X query lane: results were mostly lead-magnet skill bundles, paid kits and loop-engineering reposts with low engagement; none used.",
+    "bestReply: checked replies on 4 strong X candidates (LangChain raven-1, Cognition/Zellic, ClaudeDevs OpenTelemetry GA, Gemini Live Duplex). Only one reply reached 5 likes (raven-1, 14 likes) but it contains only an image link, so no verbatim quote was available; no bestReply captured.",
+    "authorBaseline omitted for all X candidates (authors' last ~20 posts not read, to save rate budget).",
+    "Metrics for X candidates were refreshed with get_posts_by_ids at about 2026-12-16T23:37Z; capturedAt is set to 23:37Z.",
+    "Not re-reported (already in earlier files, no material new development): Claude for Outlook, Hermes Mobile, Replit/Cline, Claude plugins signup, Gemini Titanium, a16z Big Ideas 2027 clips, states suing AI labs, Verge OpenAI agents interview, Ray Dalio wealth vs money, Meng To 3D website tutorial.",
+    "howTo lane: sponsored-style posts (Ronycoder P-Image-2 and Voltai/Bitlevel), kloss_xyz prompt posts, mattyp Grok Bot feature roundup, jxnlco Skydive embroidery posts, claudeai Radical Health customer story and AlexFinn hype post not used. LangChain/sydneyrunkle persistent-agents white paper not used (persistent agents already reported Dec 15; low new proof).",
+    "bigPicture lane: sama quote-post of a Skydive critic and sama Astra mini flying car post not used (no new facts). a16z Replit 'self-driving company' feature not used (job-listing heavy, low proof). YC Top Companies list not used (not AI-specific).",
+    "frontierCapital lane: only new substantive post was Ray Dalio on fast talkers (used). Nathan Benaich posts were low-engagement portfolio/photo posts. Tavi Costa, Vitalik, Metaplanet, gerovich, Lyn Alden, naval, bhorowitz had no new posts in window.",
+    "Design lane: only MengTo configured; no new MengTo post since the midday run.",
+    "RSS: 12 of 13 feeds HTTP 200; Dwarkesh feed 301-redirects to http://dwarkesh.com/feed, read via https://dwarkesh.com/feed (nothing newer than Dec 2). Stratechery fetched with a browser user agent (newest: Dec 16 update already reported). New since midday: Verge 'You can talk to Muse on Meta's AI smart glasses now' (18:30Z, used) and Verge 'Google scraps plan to force schools to allow AI summaries to use search' (18:20Z, FTC settlement already on HN this morning and not used). Simon Willison newest posts are an xkcd link and a pelican sighting (not agent-related). OpenAI blog newest Dec 16 items are customer stories (Deutsche Telekom, Brex). One Useful Thing (Nov 30), Benedict Evans (Sep 3), Mitchell Hashimoto (Nov 6), Gary Marcus (Dec 8), Lenny (Dec 15 feedback request), Atlantic (Dec 12) had nothing new. MIT Tech Review newest are newsletter/sponsored items. Metaplanet Google News feed: items are bitcoin transfers to Coinbase Prime, i.e. crypto asset moves; not used.",
+    "arXiv: used the public arXiv RSS for cs.AI, cs.CL and cs.MA, filtered to new/cross agent announcements (126 unique agent-related items), mostly research benchmarks and domain agents; none had builder-actionable proof beyond SkillRefiner (reported this morning).",
+    "HN: AI stories >=200 points not in earlier files: Allstate AI attacks (386, used), Opensky open-source Skydive alternative (401, used), Requesty DeepSeek V4.1 Flash 1214 coding benchmark (202, not used: third-party benchmark of a release reported Dec 15), fast.ai 'AI undermines decades of research on effective problem solving' (328, not used: Dec 9 essay, low fit). Google FTC settlement (541) not used (noted this midday). Non-AI >=200 stories (Anna's Archive, Own Your Phone, Redis breach, iOS camera bug) skipped.",
+    "web: empty list in config."
+  ],
+  "candidates": [
+    {
+      "id": "x-langchain-928259",
+      "lens": "practical",
+      "summary": "LangChain released raven-1, a \"Trajectory Model\" for evaluating agents in production: it claims 90% of Opus 5.5's eval accuracy at about 450x lower cost, can analyze trajectories spanning millions of tokens, and points to the exact messages and tool calls behind its answers.",
+      "facts": [
+        "Blog: costs $0.00075 per request plus $0.0025 per million input tokens, with tokens beyond 200K billed at 20% of the standard rate; returns evidence spans that jump to the messages and tool calls supporting an evaluation result",
+        "Blog: available free at launch in LangSmith Online Evaluators and OpenRouter using the System One API",
+        "Blog sample: of 700 trajectories from 100 sampled threads across seven internal company agents, 22 pass 1M tokens; the longest reaches 6.6M",
+        "Follow-up post by LangChain: supports up to 5M input tokens",
+        "Harrison Chase: \"Our first model!\" and calls it a \"trajectory model\" optimized for evaluating agent trajectories",
+        "371 bookmarks"
+      ],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2133256911893983259",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "related": [
+        {
+          "name": "LangChain blog: raven-1",
+          "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+        },
+        {
+          "name": "@hwchase17 on X",
+          "url": "https://x.com/hwchase17/status/2133260418638622734"
+        },
+        {
+          "name": "@LangChain on X: follow-up on long trajectories",
+          "url": "https://x.com/LangChain/status/2133283321430122945"
+        }
+      ],
+      "publishedAt": "2026-12-16T17:44:16.000Z",
+      "metrics": {
+        "likes": 389,
+        "reposts": 43,
+        "replies": 52,
+        "views": 78201,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/LangChain/status/2133256911893983259",
+      "topic": "langchain-raven-1"
+    },
+    {
+      "id": "x-claudedevs-234890",
+      "lens": "practical",
+      "summary": "ClaudeDevs says OpenTelemetry tracing is now generally available on the Claude Platform, including Claude Platform on AWS and Claude Models on Google Cloud (Anthropic Managed), sending traces from the Messages API, Claude Managed Agents and Claude Code to existing monitoring tools.",
+      "facts": [
+        "Quotes ClaudeDevs' Oct 14 post announcing OpenTelemetry traces in public beta",
+        "Docs: traces can be used to debug failed or slow requests, track token spend and latency, and build evals from real traffic; spans use attributes from the GenAI semantic conventions",
+        "613 bookmarks"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133260745257234890",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "related": [
+        {
+          "name": "Claude Platform docs: OpenTelemetry",
+          "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry"
+        }
+      ],
+      "publishedAt": "2026-12-16T17:59:30.000Z",
+      "metrics": {
+        "likes": 1138,
+        "reposts": 51,
+        "replies": 81,
+        "views": 128406,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/ClaudeDevs/status/2133260745257234890",
+      "topic": "claude-opentelemetry-ga"
+    },
+    {
+      "id": "x-scottwu46-563067",
+      "lens": "practical",
+      "summary": "Cognition CEO Scott Wu announced that Cognition is acquiring Zellic, a security research firm, and V12, its autonomous security system, to secure companies' systems; the X Article says V12's capabilities will power Devin Security, including Devin Red Teaming.",
+      "facts": [
+        "Article: \"For the next 6-12 months, the most urgent threat every company will face is cybersecurity\"; describes preparing for \"a world where swarms of malicious agents are constantly attacking every single endpoint and system\"",
+        "Article: V12 grew out of Zellic's DARPA AI Cyber Challenge research",
+        "Article highlights: won the largest bug bounty ever paid to an AI agent, $2.5M for a critical bug found fully autonomously that put $100M+ of user funds at risk; made vulnerability disclosures to 100+ organizations in the last six months",
+        "171 bookmarks"
+      ],
+      "source": {
+        "name": "@ScottWu46 on X",
+        "url": "https://x.com/ScottWu46/status/2133269449092563067",
+        "type": "x",
+        "handle": "ScottWu46"
+      },
+      "publishedAt": "2026-12-16T18:34:05.000Z",
+      "metrics": {
+        "likes": 759,
+        "reposts": 32,
+        "replies": 31,
+        "views": 52484,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/ScottWu46/status/2133269449092563067",
+      "topic": "cognition-acquires-zellic-v12"
+    },
+    {
+      "id": "x-claudedevs-308178",
+      "lens": "practical",
+      "summary": "ClaudeDevs announced the Anthropic Rust SDK is now in public beta, giving access to the full Messages API and Claude Managed Agents from Rust; install with `cargo add anthropic`.",
+      "facts": [
+        "1,225 bookmarks",
+        "Related: a ClaudeDevs video conversation (20:12Z) says the engineers who migrated the Messages API from Python to Rust barely knew the language, and describes giving Claude a goal, the logs and telemetry to check its work"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133275978743087178",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "related": [
+        {
+          "name": "@ClaudeDevs on X: Messages API Python-to-Rust migration conversation",
+          "url": "https://x.com/ClaudeDevs/status/2133294172589232285"
+        }
+      ],
+      "publishedAt": "2026-12-16T19:00:02.000Z",
+      "metrics": {
+        "likes": 3299,
+        "reposts": 184,
+        "replies": 95,
+        "views": 203766,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/ClaudeDevs/status/2133275978743087178",
+      "topic": "anthropic-rust-sdk"
+    },
+    {
+      "id": "x-rauchg-152632",
+      "lens": "practical",
+      "summary": "Vercel released Agent Plugins 1.1, which adds portable hooks: executable handlers that run at defined points in an agent's work and can be packaged with skills and MCP server configurations across compatible agent clients.",
+      "facts": [
+        "Vercel changelog: launches with support in ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build (formerly Cursor), and Kiro",
+        "Hooks are registered in a hooks.json file; version 1.1 introduces portable tool profiles (e.g. file.modify) so handlers see a common view of operations across clients",
+        "Hooks can also supply context at session start or prompt submission, allow or deny a pending tool call, and request further work before the agent yields",
+        "Google DeepMind joined the Agent Plugins Technical Steering Committee; compatible clients grew from five to 14 since Vercel initiated Agent Plugins in August",
+        "Vercel post lists builders: AWS, GitHub, OpenAI, SpaceXAI and Google DeepMind",
+        "Rauch quote: \"We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility\""
+      ],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2133315860152631532",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "related": [
+        {
+          "name": "@vercel on X: Agent Plugins 1.1",
+          "url": "https://x.com/vercel/status/2133313310997033451"
+        },
+        {
+          "name": "Vercel changelog: Agent Plugins 1.1",
+          "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
+        }
+      ],
+      "publishedAt": "2026-12-16T21:38:30.000Z",
+      "metrics": {
+        "likes": 104,
+        "reposts": 4,
+        "replies": 26,
+        "views": 9680,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "topic": "agent-plugins-portable-hooks"
+    },
+    {
+      "id": "hn-opensky",
+      "lens": "practical",
+      "summary": "Hacker News (401 points): Opensky, a free open-source desktop agent for macOS, Windows and Linux that describes itself as an alternative to OpenAI Skydive; users tell it what to do by voice or text and it can open apps, point to buttons, click, scroll and type across windows.",
+      "facts": [
+        "README: can use ChatGPT through Codex, stream the screen with Gemini Live, or run offline with Ollama and Whisper",
+        "GitHub shows 2.8k stars and 398 forks; MIT license; current download listed as Opensky 0.8.0"
+      ],
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50920909",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Opensky on GitHub",
+          "url": "https://github.com/saadkamal/opensky"
+        }
+      ],
+      "publishedAt": "2026-12-16T15:19:06.000Z",
+      "metrics": {
+        "points": 401
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://github.com/saadkamal/opensky",
+      "topic": "opensky-desktop-agent"
+    },
+    {
+      "id": "x-sundarpichai-458987",
+      "lens": "broad",
+      "summary": "Sundar Pichai announced two new live models, Gemini Live Duplex 1 and Gemini Live 1, saying together they take #1 and #3 on the Artificial Analysis Speech-to-Speech Index.",
+      "facts": [
+        "Gemini Live Duplex 1 is a full-duplex model that can see, listen and talk at the same time",
+        "Gemini Live 1: better voice naturalness and higher multilingual task completion (88% on Tau-Bench 3.0 Voice); coming to Gemini Live in the Gemini app so it can handle tasks while you talk and finish them after you hang up",
+        "Google DeepMind: rolling out in Google AI Studio alongside Gemini Live 1",
+        "428 bookmarks"
+      ],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2133291624889458987",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "related": [
+        {
+          "name": "@GoogleDeepMind on X",
+          "url": "https://x.com/GoogleDeepMind/status/2133291643482599751"
+        },
+        {
+          "name": "@GoogleAI on X",
+          "url": "https://x.com/GoogleAI/status/2133292186582315093"
+        }
+      ],
+      "publishedAt": "2026-12-16T20:02:12.000Z",
+      "metrics": {
+        "likes": 1925,
+        "reposts": 150,
+        "replies": 146,
+        "views": 181826,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/sundarpichai/status/2133291624889458987",
+      "topic": "gemini-live-duplex"
+    },
+    {
+      "id": "x-aravsrinivas-352227",
+      "lens": "broad",
+      "summary": "Perplexity CEO Aravind Srinivas introduced Hydra 1 Flash, an open-weight research model trained at Perplexity using large-scale asynchronous multi-agent RL, which he says learns to research in parallel agent teams.",
+      "facts": [
+        "Ranks #1 among open-weight models on Vals AI's Legal Research Bench v2 with no legal training",
+        "Matches Claude Opus 5.5 on WANDR at under a fifth of the cost",
+        "Vals AI post quoted by Srinivas: #10 overall on Legal Research Bench v2; at $0.09 and 4.7 minutes per task, the cheapest and fastest model in the top 16 overall"
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2133260772281352227",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "related": [
+        {
+          "name": "Perplexity blog: Hydra",
+          "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
+        }
+      ],
+      "publishedAt": "2026-12-16T17:59:36.000Z",
+      "metrics": {
+        "likes": 211,
+        "reposts": 9,
+        "replies": 51,
+        "views": 14599,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/AravSrinivas/status/2133260772281352227",
+      "topic": "perplexity-hydra-1-flash"
+    },
+    {
+      "id": "x-aravsrinivas-014779",
+      "lens": "broad",
+      "summary": "Perplexity CEO Aravind Srinivas introduced Perplexity Guardian, a new family of cyber models, starting with Guardian 1 Decider, a detection model that can screen live logs and agent sessions.",
+      "facts": [
+        "Perplexity post: screens logs and agent sessions in 1 forward pass, scoring 0.923 AUPRC on SecDetect, Perplexity's security-detection benchmark, at $0.02 per million input tokens",
+        "Srinivas later posted that Guardian 1 Decider is available on OpenRouter"
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2133288306201014779",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "related": [
+        {
+          "name": "@perplexity_ai on X: Guardian 1 Decider",
+          "url": "https://x.com/perplexity_ai/status/2133285745096085539"
+        }
+      ],
+      "publishedAt": "2026-12-16T19:49:01.000Z",
+      "metrics": {
+        "likes": 103,
+        "reposts": 5,
+        "replies": 23,
+        "views": 10077,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/AravSrinivas/status/2133288306201014779",
+      "topic": "perplexity-guardian"
+    },
+    {
+      "id": "hn-allstate-ai-attacks",
+      "lens": "broad",
+      "summary": "Hacker News (386 points): Allstate says that over the last several weeks it has been attacked almost continuously by artificial intelligence tools designed to break into or disable technology systems, and that defending against them required rolling outages of operating systems, some supporting customer service.",
+      "facts": [
+        "Letter dated 12/15/2026 from CEO Tom Wilson: Allstate reversed late fees and reinstated expired policies so customers would not be financially harmed or unprotected; says it will advocate for appropriate regulation of artificial intelligence",
+        "FAQ: \"We expect increased cybersecurity threats for the foreseeable future and will aggressively protect against them.\""
+      ],
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50921788",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Allstate service update",
+          "url": "https://www.allstate.com/serviceupdate"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:22:03.000Z",
+      "metrics": {
+        "points": 386
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://www.allstate.com/serviceupdate",
+      "topic": "allstate-ai-cyberattacks"
+    },
+    {
+      "id": "x-alexandr-wang-524212",
+      "lens": "broad",
+      "summary": "Meta's Alexandr Wang announced Muse Video 2 and Muse Image 2, saying the model now generates, extends and edits video, with audio made alongside the picture.",
+      "facts": [
+        "Wang: \"taking video generation from single clips to whole stories\"",
+        "Follow-up post: starting to roll out today in Muse; also powering new features across Instagram, Edits and WhatsApp",
+        "349 bookmarks"
+      ],
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2133321672648524212",
+        "type": "x",
+        "handle": "alexandr_wang"
+      },
+      "related": [
+        {
+          "name": "@alexandr_wang on X: rollout post",
+          "url": "https://x.com/alexandr_wang/status/2133325072886898842"
+        }
+      ],
+      "publishedAt": "2026-12-16T22:01:36.000Z",
+      "metrics": {
+        "likes": 1405,
+        "reposts": 131,
+        "replies": 100,
+        "views": 80309,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/alexandr_wang/status/2133321672648524212",
+      "topic": "meta-muse-video-2"
+    },
+    {
+      "id": "rss-verge-muse-meta-glasses",
+      "lens": "broad",
+      "summary": "The Verge reports Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+      "facts": [
+        "Meta says users can set a sale reminder for something they see while shopping, ask for the next step on a travel itinerary, or add an event spotted on a flyer to the calendar",
+        "Conversations and tasks continue across devices, e.g. asking Muse to edit a document from the glasses and checking changes on the phone",
+        "Beta starts with a focused set of experiences; some music integrations, Live AI, autocapture and navigation are not supported yet; only one of Muse or Meta AI can be active at a time",
+        "Available on Meta Glasses, Ray-Ban Meta (Gen 3), Ray-Ban Meta (Gen 2), Ray-Ban Meta Audio, Oakley Meta HSTN and Oakley Meta Vanguard"
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-16T18:30:00.000Z",
+      "care": 2,
+      "proof": 3,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "topic": "meta-muse-glasses"
+    },
+    {
+      "id": "x-raydalio-117858",
+      "lens": "frontier-capital",
+      "summary": "Ray Dalio describes \"fast talkers\" as people who articulately and assertively say things faster than they can be assessed, as a way of pushing their agenda past other people's examination or objections, and says this is especially effective against people worried about appearing stupid.",
+      "facts": [
+        "Quote: \"Don't be one of those people. #principleoftheday\""
+      ],
+      "source": {
+        "name": "@RayDalio on X",
+        "url": "https://x.com/RayDalio/status/2133321270423117858",
+        "type": "x",
+        "handle": "RayDalio"
+      },
+      "publishedAt": "2026-12-16T22:00:00.000Z",
+      "metrics": {
+        "likes": 143,
+        "reposts": 16,
+        "replies": 15,
+        "views": 25371,
+        "capturedAt": "2026-12-16T23:37:00.000Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "firstSeen": "2026-12-16",
+      "imageHint": "https://x.com/RayDalio/status/2133321270423117858",
+      "topic": "fast-talkers"
+    }
+  ]
+}
