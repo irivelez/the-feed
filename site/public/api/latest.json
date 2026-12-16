@@ -1,230 +1,380 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-15-1300",
+  "id": "2026-12-15-1900",
   "date": "2026-12-15",
-  "publishedAt": "2026-12-15T18:06:55Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-16T00:09:18Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "antigravity-agy-acp-ban-warning",
-      "headline": "Supported Antigravity commands can still get accounts banned, a builder warns",
-      "whyItMatters": "Vendor enforcement can cut off agent workflows overnight; keep a fallback tool ready."
+      "itemId": "anthropic-agent-teams-research",
+      "headline": "Agent work hours at Anthropic rose about 500-fold, its institute reports",
+      "whyItMatters": "A frontier lab now runs research with large agent teams, an early view of how knowledge work reorganizes."
     },
     {
-      "itemId": "shumer-skydive-hands-on",
-      "headline": "Early Skydive test: fast computer control, with careless mistakes",
-      "whyItMatters": "Pilot computer-use agents on low-stakes tasks until their judgment matches their speed."
+      "itemId": "openai-gpt6-cyber-adaptive-exploit",
+      "headline": "OpenAI's GPT-6 Cyber adapted an exploit as it ran and got in",
+      "whyItMatters": "Custom configurations stop being a defense when attack tools adapt live; shorten your patch cycle."
     },
     {
-      "itemId": "sacks-open-model-liability",
-      "headline": "Sacks warns liability, not bans, could shut open models out",
-      "whyItMatters": "Open-model plans carry policy risk; track liability rules, not just benchmarks."
+      "itemId": "openai-enterprise-signals-2027",
+      "headline": "Frontier firms are 7x as likely to use computer-use agents, OpenAI says",
+      "whyItMatters": "The gap with leading firms is now agents that act, not chat; check where your teams stand."
     }
   ],
   "items": [
     {
-      "id": "sacks-open-model-liability",
-      "title": "Sacks: liability, not bans, could push open models off the market",
-      "takeaway": "Sacks says open models may be shut out through liability no developer can accept.",
-      "soWhat": "If you rely on open models, track liability rules as closely as model releases.",
+      "id": "openai-gpt6-cyber-adaptive-exploit",
+      "title": "GPT-6 Cyber adapted an exploit mid-run where the original script failed",
+      "takeaway": "OpenAI says GPT-6 Cyber got code execution on a loaded NGINX test server by adapting its exploit as it ran.",
+      "soWhat": "Attackers may not need one exploit for every setup; unusual configurations no longer protect you.",
       "lens": "broad",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-15T15:30:00Z",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-15T22:18:08Z",
       "source": {
-        "name": "@DavidSacks on X",
-        "url": "https://x.com/DavidSacks/status/2132860840206639163"
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2132963443158511930"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Dynamic Weird Machine Programming",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-gpt6-cyber-adaptive-exploit.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "154k views"
+      }
+    },
+    {
+      "id": "claude-salesforce-ga",
+      "title": "Salesforce in Claude is now generally available, with more Salesforce clouds",
+      "takeaway": "Adds skills for Marketing, Revenue Cloud and B2B Commerce alongside Sales, on Team and Enterprise plans.",
+      "soWhat": "Teams on Claude Team or Enterprise can now use Salesforce skills for sales, marketing and commerce work.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-15T22:13:46Z",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2132962348159676551"
       },
       "image": {
-        "src": "/img/sacks-open-model-liability.jpg",
-        "alt": "Image from @DavidSacks on X"
+        "src": "/img/claude-salesforce-ga.jpg",
+        "alt": "Image from @claudeai on X"
+      },
+      "heat": {
+        "score": 18,
+        "level": "none",
+        "metric": "129k views"
+      }
+    },
+    {
+      "id": "claude-code-voice-mode",
+      "title": "Claude Code adds voice: talk through the build, it answers aloud",
+      "takeaway": "Voice conversation in Claude Code passes what you say to your session; beta on desktop and web.",
+      "soWhat": "Builders can brief a coding session by talking; it is in beta on Pro, Max, Ultra and Team plans.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-15T21:31:14Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2132951643415367772"
+      },
+      "image": {
+        "src": "/img/claude-code-voice-mode.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "251k views"
+      }
+    },
+    {
+      "id": "anthropic-agent-teams-research",
+      "title": "Agent work hours at Anthropic rose about 500-fold, its institute reports",
+      "takeaway": "Median researcher works with up to 10 agents; 38% of agents work in teams of 100 or more.",
+      "soWhat": "Anthropic's median researcher works with up to 10 agents; your managers will need to supervise agent teams.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 10,
+      "publishedAt": "2026-12-15T18:36:28Z",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2132907661876142081"
+      },
+      "related": [
+        {
+          "name": "Anthropic Institute: scaling agents",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        }
+      ],
+      "image": {
+        "src": "/img/anthropic-agent-teams-research.jpg",
+        "alt": "Image from @AnthropicAI on X"
       },
       "heat": {
         "score": 26,
         "level": "none",
-        "metric": "89k views"
+        "metric": "515k views"
       }
     },
     {
-      "id": "mengto-astra-diablo-game",
-      "title": "Meng To mixes 2D sprites and 3D scenes in an Astra-made game",
-      "takeaway": "A Diablo-inspired game that Meng To says Astra 6.3 made.",
-      "soWhat": "Art styles that once needed separate pipelines now come from one coding model, he says.",
-      "lens": "design",
-      "momentum": "shift",
-      "importance": 4,
-      "publishedAt": "2026-12-15T07:27:00Z",
+      "id": "all-purpose-1b-valuation",
+      "title": "All Purpose, a months-old agent orchestrator, is valued over $1B",
+      "takeaway": "Raised $180M across three back-to-back rounds; Series A at a $1B+ valuation, per a WSJ report.",
+      "soWhat": "Capital is rushing into multi-agent orchestration; judge young vendors in this layer on proof, not valuation.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-15T18:20:16Z",
       "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2132739210604171482"
+        "name": "@ychernova on X",
+        "url": "https://x.com/ychernova/status/2132903582965928435"
       },
+      "related": [
+        {
+          "name": "Techmeme on X",
+          "url": "https://x.com/Techmeme/status/2132830734683636128"
+        }
+      ],
       "image": {
-        "src": "/img/mengto-astra-diablo-game.jpg",
-        "alt": "Image from @MengTo on X"
+        "src": "/img/all-purpose-1b-valuation.jpg",
+        "alt": "Image from @ychernova on X"
       },
       "heat": {
-        "score": 19,
+        "score": 0,
         "level": "none",
-        "metric": "65k views"
+        "metric": "945 views"
       }
     },
     {
-      "id": "tavicosta-usd-reversal",
-      "title": "Tavi Costa: the dollar looks overbought and near a major reversal",
-      "takeaway": "Costa says positioning is at extremes. A view, not a market tip.",
-      "soWhat": "A contrarian macro view worth weighing for budgets and contracts priced in dollars.",
-      "lens": "frontier-capital",
-      "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-15T00:36:00Z",
+      "id": "openai-enterprise-signals-2027",
+      "title": "OpenAI: frontier firms are 7x as likely to use computer-use agents",
+      "takeaway": "OpenAI's Enterprise Signals report compares frontier firms with typical ones and how to prepare for 2027.",
+      "soWhat": "Regular use of agents that operate browsers and computers is a gap you can measure against frontier firms.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-15T18:13:58Z",
       "source": {
-        "name": "@TaviCosta on X",
-        "url": "https://x.com/TaviCosta/status/2132635858729914807"
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2132901997800239446"
       },
+      "related": [
+        {
+          "name": "OpenAI: AI use is accelerating",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/"
+        }
+      ],
       "image": {
-        "src": "/img/tavicosta-usd-reversal.jpg",
-        "alt": "Image from @TaviCosta on X"
+        "src": "/img/openai-enterprise-signals-2027.jpg",
+        "alt": "Image from @OpenAI on X"
       },
       "heat": {
         "score": 24,
         "level": "none",
-        "metric": "185k views"
+        "metric": "247k views"
       }
     },
     {
-      "id": "vercel-agent-teams-rauchg",
-      "title": "Rauch says agent teams can now run online businesses on Vercel",
-      "takeaway": "Rauch announced the agent product is supported on Vercel.",
-      "soWhat": "A vendor claim, not proof; ask for live examples before planning agent-run operations.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-14T23:13:00Z",
-      "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2132615010811851148"
-      },
-      "image": {
-        "src": "/img/vercel-agent-teams-rauchg.jpg",
-        "alt": "Image from @rauchg on X"
-      },
-      "heat": {
-        "score": 23,
-        "level": "none",
-        "metric": "442k views"
-      }
-    },
-    {
-      "id": "antigravity-agy-acp-ban-warning",
-      "title": "Banned builder says supported agy acp commands can trigger Antigravity bans",
-      "takeaway": "Says the --agent argument and other supported commands can get you banned.",
-      "soWhat": "Test how a vendor enforces its terms before building workflows on its agent subscription.",
+      "id": "langchain-deep-agents-benchmark",
+      "title": "LangChain says Deep Agents often matches native coding harnesses for less",
+      "takeaway": "Benchmarked against Pi, Codex and Claude Code on four datasets, including Terminal Bench and APEX Agents.",
+      "soWhat": "An open harness can rival vendor tools at lower cost; test it before standardizing on one vendor.",
       "lens": "practical",
-      "momentum": "shift",
-      "importance": 7,
-      "publishedAt": "2026-12-14T19:26:00Z",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-15T18:00:42Z",
       "source": {
-        "name": "@kunchenguid on X",
-        "url": "https://x.com/kunchenguid/status/2132557921666081089"
-      },
-      "image": {
-        "src": "/img/antigravity-agy-acp-ban-warning.jpg",
-        "alt": "Image from @kunchenguid on X"
-      },
-      "heat": {
-        "score": 25,
-        "level": "none",
-        "metric": "152k views"
-      }
-    },
-    {
-      "id": "shumer-skydive-hands-on",
-      "title": "Matt Shumer tests Skydive: very fast, but the model slips",
-      "takeaway": "Fast, but often makes silly mistakes or takes the slow road.",
-      "soWhat": "Speed came first; keep a person checking what computer-use agents do on real machines.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-14T19:13:00Z",
-      "source": {
-        "name": "@mattshumer_ on X",
-        "url": "https://x.com/mattshumer_/status/2132554507712434652"
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2132898661306712098"
       },
       "related": [
         {
-          "name": "OpenAI: Meet Skydive",
-          "url": "https://openai.com/index/meet-skydive"
+          "name": "@hwchase17 on X",
+          "url": "https://x.com/hwchase17/status/2132899733375160542"
         }
       ],
       "image": {
-        "src": "/img/shumer-skydive-hands-on.jpg",
-        "alt": "Image from @mattshumer_ on X"
+        "src": "/img/langchain-deep-agents-benchmark.jpg",
+        "alt": "Image from @LangChain on X"
       },
       "heat": {
-        "score": 37,
+        "score": 10,
         "level": "none",
-        "metric": "425k views",
+        "metric": "21k views",
         "voices": 2
+      }
+    },
+    {
+      "id": "replit-missions-billing-9x",
+      "title": "Replit's Missions made its own billing 9x faster for top customers",
+      "takeaway": "Database writes fell 77% and the billing math was formally proved correct in Lean, Amjad Masad says.",
+      "soWhat": "Point agents at a costly internal system with a measurable goal, and require proof the result is correct.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-15T17:44:36Z",
+      "source": {
+        "name": "@amasad on X",
+        "url": "https://x.com/amasad/status/2132894608556486732"
+      },
+      "image": {
+        "src": "/img/replit-missions-billing-9x.jpg",
+        "alt": "Profile image of @amasad"
+      },
+      "heat": {
+        "score": 4,
+        "level": "none",
+        "metric": "9k views"
+      }
+    },
+    {
+      "id": "benaich-compute-index-colossus",
+      "title": "Removing Colossus 2 cuts the tracked GB200 and GB300 count by 79.6%",
+      "takeaway": "From the December State of AI compute index, per Nathan Benaich.",
+      "soWhat": "Top-tier AI compute sits in very few sites; factor that concentration into supplier and capacity plans.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-15T15:00:00Z",
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2132853185194897792"
+      },
+      "image": {
+        "src": "/img/benaich-compute-index-colossus.jpg",
+        "alt": "Image from @nathanbenaich on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "5k views"
+      }
+    },
+    {
+      "id": "rubenhassid-honest-assessment-prompt",
+      "title": "Ask Claude for an honest assessment, not a yes-or-no verdict",
+      "takeaway": "Ask what changed, and say 'Nothing' and 'I can't tell' are fine answers.",
+      "soWhat": "Letting the model say nothing changed or it can't tell gives you checks you can trust.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-15T12:00:04Z",
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2132807905514512614"
+      },
+      "image": {
+        "src": "/img/rubenhassid-honest-assessment-prompt.jpg",
+        "alt": "Image from @rubenhassid on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "3k views"
+      }
+    },
+    {
+      "id": "vitalik-160-bit-security",
+      "title": "Vitalik Buterin wants 160-bit security for Ethereum, citing AI cryptanalysis",
+      "takeaway": "He says 128 bits may not be future-proof; the cost is about 25-50% more data and compute in some cases.",
+      "soWhat": "If AI speeds up code-breaking, today's security margins may be thin; budget for larger keys and costs.",
+      "lens": "frontier-capital",
+      "momentum": "shift",
+      "importance": 6,
+      "publishedAt": "2026-12-14T23:47:23Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2132623515660779926"
+      },
+      "related": [
+        {
+          "name": "EthMag post",
+          "url": "https://ethereum-magicians.org/t/why-160-bits-should-be-ethereums-long-term-security-level/30775"
+        }
+      ],
+      "image": {
+        "src": "/img/vitalik-160-bit-security.jpg",
+        "alt": "Image from @VitalikButerin on X"
+      },
+      "heat": {
+        "score": 24,
+        "level": "none",
+        "metric": "275k views"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@DavidSacks",
-      "quote": "This is how open models will be shut out of the market — not through a direct ban but through liability that no developer can accept.",
-      "url": "https://x.com/DavidSacks/status/2132860840206639163"
+      "handle": "@AnthropicAI",
+      "quote": "Our median researcher works with up to 10 agents at once; 38% of agents work in teams of 100 or more.",
+      "url": "https://x.com/AnthropicAI/status/2132907661876142081"
     },
     {
-      "handle": "@mattshumer_",
-      "quote": "the underlying model is a bit dumb, so it often makes silly mistakes, or takes the “slow” road",
-      "url": "https://x.com/mattshumer_/status/2132554507712434652"
+      "handle": "@OpenAI",
+      "quote": "an attacker may no longer need to create a single exploit that works across every configuration",
+      "url": "https://x.com/OpenAI/status/2132963443158511930"
     },
     {
-      "handle": "@kunchenguid",
-      "quote": "many officially supported commands in \"agy acp\" WILL get you banned",
-      "url": "https://x.com/kunchenguid/status/2132557921666081089"
+      "handle": "@amasad",
+      "quote": "It made billing 9x faster for our biggest customers, reduced database writes by 77%, and formally proved the billing math correct in Lean.",
+      "url": "https://x.com/amasad/status/2132894608556486732"
     },
     {
-      "handle": "@TaviCosta",
-      "quote": "We are likely on the verge of a major reversal",
-      "url": "https://x.com/TaviCosta/status/2132635858729914807"
+      "handle": "@VitalikButerin",
+      "quote": "128 bits is not guaranteed to be future-proof, especially with the risk of AI-driven cryptanalysis advances going further than we think.",
+      "url": "https://x.com/VitalikButerin/status/2132623515660779926"
+    },
+    {
+      "handle": "@LangChain",
+      "quote": "compared to provider-native harnesses, Deep Agents often achieves a comparable score for lower cost",
+      "url": "https://x.com/LangChain/status/2132898661306712098"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/OpenAI/status/2132557293476823050",
-      "handle": "@OpenAI",
-      "text": "You speak. Skydive does. Computer control in the ChatGPT Mac app, rolling out to Pro users.",
-      "metric": "112k likes",
-      "note": "A mainstream lab put computer-use agents on paid desktops."
-    },
-    {
-      "url": "https://x.com/claudeai/status/2132534213522149429",
-      "handle": "@claudeai",
-      "text": "Claude can now build Home Screen widgets from a description, kept up to date from connected apps. Beta on iOS and Android.",
-      "metric": "87.7k likes",
-      "note": "Agents are moving onto the phone home screen, not just chat windows."
-    },
-    {
-      "url": "https://x.com/deepseek_ai/status/2132452693746864478",
-      "handle": "@deepseek_ai",
-      "text": "DeepSeek V4.1-Flash-1214 is live on web, app and API with stronger agentic capabilities; API calls unchanged.",
-      "metric": "48.2k likes",
-      "note": "An open model claims faster agent work with no integration changes."
-    },
-    {
-      "url": "https://x.com/DavidSacks/status/2132598054641705316",
-      "handle": "@DavidSacks",
-      "text": "Sacks contrasts Amodei's 60 Minutes framing of recursive self-improvement with Anthropic's IPO roadshow pitch.",
-      "metric": "10.7k likes",
-      "note": "Regulation debate is now about how labs describe risk to different audiences."
-    },
-    {
-      "url": "https://x.com/ClaudeDevs/status/2132635379463537078",
+      "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
       "handle": "@ClaudeDevs",
-      "text": "Claude Code's /eval-builder turns your past pull requests into an eval for /code-review.",
-      "metric": "8.3k likes",
-      "note": "Teams want proof an AI reviewer catches their real bugs."
+      "text": "Voice conversation in Claude Code: talk through what to build, Claude answers aloud and passes it to your session.",
+      "metric": "5.5k likes",
+      "note": "Talking to a coding agent changes who can direct a build."
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2132907661876142081",
+      "handle": "@AnthropicAI",
+      "text": "Hours worked by AI agents at Anthropic have increased around 500-fold; median researcher works with up to 10 agents.",
+      "metric": "3.2k likes",
+      "note": "A rare inside number on how a lab actually runs on agents."
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2132891939620225367",
+      "handle": "@ClaudeDevs",
+      "text": "Claude Code can help you build evals and hill climb on them; a guide covers both and five common problems.",
+      "metric": "2.9k likes",
+      "note": "Evals are the missing habit in most agent projects."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2132901997800239446",
+      "handle": "@OpenAI",
+      "text": "Enterprise Signals: frontier firms' teams were 7x as likely to regularly use AI agents for browser or computer use.",
+      "metric": "2.6k likes",
+      "note": "Leaders want a benchmark for how far behind they are."
+    },
+    {
+      "url": "https://x.com/VitalikButerin/status/2132623515660779926",
+      "handle": "@VitalikButerin",
+      "text": "Ethereum should settle on 160-bit long-term security; 128 bits may not be future-proof against AI-driven cryptanalysis.",
+      "metric": "2.4k likes",
+      "note": "A top builder is pricing AI risk into core security choices."
     }
   ]
 }
