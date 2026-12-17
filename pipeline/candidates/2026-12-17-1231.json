@@ -1,0 +1,343 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-17-1231",
+  "generatedAt": "2026-12-17T17:31:19.000Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-17T11:36:00.000Z",
+    "to": "2026-12-17T17:31:19.000Z"
+  },
+  "sourceNotes": [
+    "X: 14 successful reads via the built-in public X reads: 5 lane searches excluding replies and reposts since 2026-12-17T10:30Z (howTo x2, bigPicture x2, frontierCapital+design), 5 page-2 reads (all returned 0 posts), 1 frontierCapital pass including replies, 1 frontierCapital+design pass including replies, 2 query-lane searches, 2 get_posts_by_ids (details, then a metrics refresh), and 4 reply searches. Five earlier lane search attempts were rejected client-side for an unsupported post field and never reached X. No X auth or rate-limit errors.",
+    "X query lane: results were low-engagement skill lists, free-skill giveaways, engagement bait and promos; none used.",
+    "bestReply: checked replies on 4 X candidates (AnthropicAI Claude Conjectures, sundarpichai EmbeddingGemma, theo T3 Code, swyx Sergey Brin); the only reply with 5+ likes was @archived_videos on the swyx post (13 likes, 1,239 followers): \"Yeah and it seems like the results speak for themselves\", too thin to capture. No bestReply recorded.",
+    "authorBaseline omitted for all X candidates (authors' last ~20 posts not read, to save rate budget).",
+    "Metrics for X candidates were read with get_posts_by_ids at 2026-12-17T17:30:43.669Z.",
+    "Missed by earlier runs, now included: The Verge on who is liable for AI agent actions with users' money (published 2026-12-17T13:30Z per page metadata; listed in the feed at Dec 16 17:15 ET).",
+    "howTo lane: sponsored-style promos (kloss_xyz and Ronycoder on Landbase Landmark, Ronycoder on Gradium Infinite Radio and MiniMax M4 via Fireworks, Ronycoder on OpenRouter) not used. hwchase17 Raven-1 trace-mining video is a follow-up to the Dec 16 raven-1 launch, low engagement; not used. hwchase17 'Never sample again' quotes a LangSmith eval-sampling teaser with no details; not used. tibo_maker '11 things AI won't kill in 2027' is an opinion list; not used. ThePrimeagen closed 600+ omarchy issues (project maintenance, not AI); mattyp Starlink photo; startupideaspod question post; rubenhassid 2026 recap (newsletter promo); LangChain podcast promo: not used.",
+    "bigPicture lane: alexandr_wang Muse posts (Muse Video 2, Uber Eats in Muse, Muse on glasses) continue stories already reported Dec 16; not re-reported. AravSrinivas 'something cool in few hours' is a teaser; not used. a16z Stripe posts used. beffjezos founder-mode commentary on the Sergey Brin story recorded as related, not a separate candidate.",
+    "frontierCapital lane: nathanbenaich posted a State of AI compute-index data point (Anthropic TPU and Trainium plans up to 10 GW, AMD at most 2 GW); it is a statistic, not an original view, and had 7 likes; not used. naval reply 'Signed.' on the open-models letter, Lyn Alden replies, and other nathanbenaich replies had no usable view. Vitalik Buterin posts in range were already reported this morning. Metaplanet, gerovich, TaviCosta, RayDalio, bhorowitz: no posts in window.",
+    "Design lane: MengTo three.js Elden Ring theme park post used. MengTo PixVerse V7 promo (sponsored-style hashtag post) not used.",
+    "RSS: 12 of 13 feeds HTTP 200 via fetch; Stratechery returned 403 to the fetcher and was read with curl (newest is the Jassy interview, already reported this morning). Nothing new since the morning run in Simon Willison (newest Dec 16 Datasette Enrichments), MIT Tech Review (newest The Download Dec 17 13:10Z, a newsletter roundup), OpenAI blog (newest PerfectTed customer story), Lenny (Dec 15), Dwarkesh (Dec 2), Gary Marcus (Dec 8), Mitchell Hashimoto (Nov 6), Benedict Evans (Sep 3), One Useful Thing (Nov 30), Atlantic (Dec 16 headline). Verge AI newest: Signal's Meredith Whittaker podcast interview (Dec 17); not used (interview, low fit). Metaplanet Google News items are bitcoin transfer and sell-off stories (crypto asset moves); not used.",
+    "arXiv: public arXiv RSS for cs.AI, cs.CL and cs.MA; same Dec 17 announcement batch as the morning run, agent papers are mostly domain benchmarks. Nothing added beyond the two papers reported this morning.",
+    "HN: 4 stories >=200 points since 2026-12-17T06:00Z. AI-related: OpenCode v2.6.0 native Rust desktop (363 points, used); 'Opus5.5 safeguards trigger when asking about Huawei GPU and local models' (546 points, a single user's Ask HN anecdote, posted 09:18Z before the morning run; not used, weak proof). Others non-AI.",
+    "web: empty list in config."
+  ],
+  "candidates": [
+    {
+      "id": "hn-opencode-native-rust-desktop",
+      "lens": "practical",
+      "summary": "OpenCode released v2.6.0, replacing Electron with a native desktop and web app built in Rust on Rune; the changelog says up to 100x faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers.",
+      "facts": [
+        "Changelog: zero Chromium at launch, automatic v2.5.1 migration, and the same app in the browser",
+        "Subagents can now delegate to their own subagents by default; default nesting raised from 1 to 2",
+        "Auto-compaction now matches official providers: 1M-context Claude models auto-compact near 367k tokens (matching Anthropic's default instead of 850k), and direct OpenAI API keys cap GPT-6.1+ Sol and Terra at Codex's 500k window",
+        "Experimental GUI plugins in plain JavaScript with a plugin.toml manifest; automations workbench with live edits",
+        "Dedicated system prompt for GPT-6.3 Astra, plus a persistent variant with deadline reminders; TUI shows live cache-hit rates and subagent spend",
+        "Hacker News: 363 points and 42 comments at time of reading"
+      ],
+      "source": {
+        "name": "OpenCode changelog v2.6.0",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50936753"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:01:06.000Z",
+      "metrics": {
+        "points": 363
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://opencode.ai/changelog/v2.6.0",
+      "topic": "opencode-native-rust-desktop"
+    },
+    {
+      "id": "x-theo-t3code-openrouter-throughput",
+      "lens": "practical",
+      "summary": "theo says T3 Code is growing faster and \"overtook OpenRouter for raw token throughput two weeks ago\", quoting a post about Stripe co-founders saying OpenRouter is growing so fast they are unsure they can forecast its 2027 revenue within a factor of two.",
+      "facts": [
+        "theo's claim is his own and is not backed by published figures in the post",
+        "Quoted post (@MTSmkts, Dec 16): Stripe co-founders Patrick and John Collison estimate the average user now uses 12 AI models"
+      ],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2133558165719630118",
+        "type": "x",
+        "handle": "theo"
+      },
+      "related": [
+        {
+          "name": "@MTSmkts on X: Stripe co-founders on OpenRouter growth",
+          "url": "https://x.com/MTSmkts/status/2133278704201879744"
+        }
+      ],
+      "publishedAt": "2026-12-17T13:41:20.000Z",
+      "metrics": {
+        "likes": 1662,
+        "reposts": 25,
+        "replies": 126,
+        "views": 60246,
+        "capturedAt": "2026-12-17T17:30:43.669Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/theo/status/2133558165719630118",
+      "topic": "t3-code-token-throughput"
+    },
+    {
+      "id": "x-anthropicai-claude-conjectures",
+      "lens": "broad",
+      "summary": "Anthropic announced Claude Conjectures: an open catalog of the first several hundred of tens of thousands of candidate molecular biology discoveries produced with teams of Claude agents, plus up to $100 million in grant funding for scientists to test them.",
+      "facts": [
+        "Anthropic: over the past two months its molecular biology team worked with teams of Claude agents that analyzed publicly available genomics data, producing tens of thousands of candidate discoveries",
+        "Anthropic defines conjectures as statements supported by strong evidence but not confirmed by experiment, each refined by its human scientists",
+        "Examples listed: genetic codes read eight letters at a time rather than three; a previously overlooked gene active in the human brain; naturally occurring gene editors; a form of RNA splicing that might contribute to some postviral autoimmune diseases",
+        "Anthropic says it has preliminary evidence supporting four conjectures from its own lab tests, reported in a technical paper posted the same day",
+        "Anthropic ran teams of thousands of Claude agents, usually with only high-level guidance; one method, \"genome gazing\", gives Claude up to 64,000 letters of raw DNA and asks it to identify noteworthy patterns without specialist software",
+        "Anthropic is releasing a public version of its protein and DNA database, mgdb, as a connector for Claude"
+      ],
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+        "type": "x",
+        "handle": "AnthropicAI"
+      },
+      "related": [
+        {
+          "name": "Anthropic: Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "name": "Claude Conjectures catalog",
+          "url": "https://conjectures.claude.com/"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:21:04.000Z",
+      "metrics": {
+        "likes": 831,
+        "reposts": 115,
+        "replies": 107,
+        "views": 38274,
+        "capturedAt": "2026-12-17T17:30:43.669Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://www.anthropic.com/conjectures",
+      "topic": "anthropic-claude-conjectures"
+    },
+    {
+      "id": "x-sundarpichai-embeddinggemma-biomedicine",
+      "lens": "broad",
+      "summary": "Sundar Pichai announced EmbeddingGemma for Biomedicine, an open, lightweight, multimodal embedding model that unifies medical images, clinical text and single-cell data for private classification, search and retrieval for health agents.",
+      "facts": [
+        "Pichai: outperforms MedSigLIP on 26 of 27 medical imaging and clinical text benchmarks at nearly half the active size",
+        "Pichai: on-device versions start under 200 MB to run completely offline; 8,192-token context window",
+        "Google DeepMind: built on Gemma 4; sensitive data stays inside a secure network"
+      ],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2133608343839400353",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "related": [
+        {
+          "name": "@GoogleDeepMind on X: EmbeddingGemma for Biomedicine",
+          "url": "https://x.com/GoogleDeepMind/status/2133608262620561906"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:44.000Z",
+      "metrics": {
+        "likes": 1406,
+        "reposts": 107,
+        "replies": 99,
+        "views": 57753,
+        "capturedAt": "2026-12-17T17:30:43.669Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/sundarpichai/status/2133608343839400353",
+      "topic": "embeddinggemma-biomedicine"
+    },
+    {
+      "id": "x-swyx-sergey-brin-founder-mode",
+      "lens": "broad",
+      "summary": "swyx posted \"holy shit, sergey went insane founder mode on GDM\" with screenshots of a Financial Times article by Stephen Morris and Madhumita Murgia on Sergey Brin taking control of computing-resource decisions at Google AI.",
+      "facts": [
+        "FT excerpt in the screenshots: on a Saturday morning earlier this year, Brin convened a call with some of Google's top AI executives on computing resources; none of the three technical leads for Gemini, Jeffrey Dean, Noam Shazeer and Oriol Vinyals, was able to attend, according to multiple people familiar with the events",
+        "FT excerpt: the following week, staff working on Google's frontier AI model discovered that some of their most prized research projects had been gutted; Shazeer quit within days and joined OpenAI the following day; Dean followed in the summer along with Vinyals",
+        "FT excerpt: the shift moved power away from the pursuit of knowledge as embodied by Demis Hassabis; in August Hassabis stepped aside from his role at DeepMind",
+        "FT excerpt: Brin, who has no official position at Google, has grown in power and authority after eight years away from day-to-day operations",
+        "Benzinga summary of the FT report (Dec 17): Brin diverted computing power from Dean's chip project to training Gemini and researching how it could improve itself",
+        "beffjezos quote-posted swyx: \"Google is back in founder mode. This is why Gemini is back on top. Bullish.\""
+      ],
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2133601461502419140",
+        "type": "x",
+        "handle": "swyx"
+      },
+      "related": [
+        {
+          "name": "Benzinga: Sergey Brin Is Deciding Which AI Projects Live or Die at Google: FT",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64242513/sergey-brin-google-ai-projects"
+        },
+        {
+          "name": "@beffjezos on X: Google is back in founder mode",
+          "url": "https://x.com/beffjezos/status/2133611087975100848"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:33:23.000Z",
+      "metrics": {
+        "likes": 128,
+        "reposts": 2,
+        "replies": 22,
+        "views": 13049,
+        "capturedAt": "2026-12-17T17:30:43.669Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/swyx/status/2133601461502419140",
+      "topic": "google-sergey-brin-founder-mode"
+    },
+    {
+      "id": "x-openrouter-2026-universe-tokens",
+      "lens": "broad",
+      "summary": "OpenRouter's 2026 year-in-review says users sent 3.2 quadrillion tokens across 956 models and 128 providers, 27x last year's volume.",
+      "facts": [
+        "kloss_xyz, quoting OpenRouter: since late September, every single week on OpenRouter has moved more tokens than the entire 12 months before it, combined",
+        "kloss_xyz: by November, 4 out of every 5 of those tokens came from AI agents working on their own; a year ago it was only 1 in 5",
+        "OpenRouter launched a personalized \"universe\" page at openrouter.ai/universe"
+      ],
+      "source": {
+        "name": "@OpenRouter on X",
+        "url": "https://x.com/OpenRouter/status/2133594268275216750",
+        "type": "x",
+        "handle": "OpenRouter"
+      },
+      "related": [
+        {
+          "name": "OpenRouter 2026 Universe",
+          "url": "https://openrouter.ai/universe"
+        },
+        {
+          "name": "@kloss_xyz on X quoting OpenRouter",
+          "url": "https://x.com/kloss_xyz/status/2133597863305503075"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:04:48.000Z",
+      "metrics": {
+        "likes": 565,
+        "reposts": 55,
+        "replies": 93,
+        "views": 116760,
+        "capturedAt": "2026-12-17T17:30:43.669Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/OpenRouter/status/2133594268275216750",
+      "topic": "openrouter-2026-token-volume"
+    },
+    {
+      "id": "x-a16z-stripe-agents-apis",
+      "lens": "broad",
+      "summary": "a16z published a Profiles of the Future piece on Stripe, saying Stripe processes payments equal to more than 1.7% of global GDP and is now building APIs for intelligence, agents and programmable money.",
+      "facts": [
+        "a16z: APIs for intelligence include OpenRouter routing between hundreds of models, Metronome metering token usage, and Radar blocking free-trial abuse",
+        "a16z: Link lets AI agents pay with details more than 300 million people have saved, and daily agent spend via its wallet hit 115x its September 1st level by Cyber Monday",
+        "a16z: stablecoins and machine payments let an agent pay four cents for a single task",
+        "Separate a16z post: the number of new businesses launching on Stripe each week roughly doubled in a year; Patrick Collison says a 2x year-over-year increase has no historical precedent in Stripe's decade-plus time series, including the pandemic",
+        "Separate a16z post: the median business in the 2026 cohort is making 50% more revenue than the 2025 cohort, which was already making 70% more than 2024's; inside Stripe, Patrick and John call January 1st, 2026 \"day one of the singularity\""
+      ],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2133579447613960586",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "related": [
+        {
+          "name": "@a16z on X: new businesses launching on Stripe roughly doubled",
+          "url": "https://x.com/a16z/status/2133601370205003801"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:05:54.000Z",
+      "metrics": {
+        "likes": 137,
+        "reposts": 15,
+        "replies": 14,
+        "views": 15153,
+        "capturedAt": "2026-12-17T17:30:43.669Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/a16z/status/2133579447613960586",
+      "topic": "stripe-agent-payments"
+    },
+    {
+      "id": "rss-verge-ai-agent-liability",
+      "lens": "broad",
+      "summary": "The Verge reports that banks and retailers are adding terms that make customers responsible for actions taken by AI agents they authorize, while the law on who is liable when an agent goes wrong remains unsettled.",
+      "facts": [
+        "The Verge: Citibank, Bank of America and JPMorgan Chase have warned customers that if they give an AI agent access to their account, the bank will not take responsibility",
+        "PNC Bank is updating its terms effective December 19th to state that \"subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates and information it accesses or shares\"",
+        "Citibank says it will consider actions taken by an agent to be authorized by the human user, even in the case of data leaks",
+        "Reuters reported in November that Meta employees flagged issues with Muse internally, including booking non-refundable lodging and making up prices on items it purchased"
+      ],
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-17T13:30:00.000Z",
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "topic": "ai-agent-liability"
+    },
+    {
+      "id": "x-mengto-threejs-elden-ring-theme-park",
+      "lens": "design",
+      "summary": "Meng To says his Elden Ring theme park is rendered in the browser with three.js, not Blender, after 3 additional days with Astra 6.3 and 3 subagents.",
+      "facts": [
+        "Post includes a 64-second video",
+        "Follows his earlier GPT-6.3 Astra + Blender work on the same Elden Ring theme park (reported Dec 14-15)"
+      ],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2133606403705393402",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-17T16:53:01.000Z",
+      "metrics": {
+        "likes": 27,
+        "reposts": 1,
+        "replies": 7,
+        "views": 1462,
+        "capturedAt": "2026-12-17T17:30:43.669Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/MengTo/status/2133606403705393402",
+      "topic": "astra-3d-threejs"
+    }
+  ]
+}
