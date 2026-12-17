@@ -1,0 +1,325 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-17-0700",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T12:12:35Z",
+  "edition": "Morning",
+  "top3": [
+    {
+      "itemId": "delegation-prompt-injection",
+      "headline": "Coding agents obey planted attacks far more once users delegate",
+      "whyItMatters": "Broad tasks like 'make the tests pass' let attackers in; scope agent work tightly."
+    },
+    {
+      "itemId": "jassy-ai-capex-agentic-commerce",
+      "headline": "Amazon will spend near $220B on capex, more in 2027",
+      "whyItMatters": "AI infrastructure spending keeps rising, and Jassy sees retailer agents owning most agentic shopping."
+    },
+    {
+      "itemId": "replit-code-review",
+      "headline": "Replit agents now review and fix GitHub pull requests",
+      "whyItMatters": "Automated review targets the bottleneck agents created: humans can't read every pull request."
+    }
+  ],
+  "items": [
+    {
+      "id": "jassy-ai-capex-agentic-commerce",
+      "title": "Jassy: Amazon capex near $220B in 2026, more in 2027",
+      "takeaway": "AWS AI passed a $25B run rate; Jassy expects retailers' own agents to win shopping.",
+      "soWhat": "Jassy argues retailers' own agents will win shopping; plan yours before horizontal agents set the terms.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-17T11:00:00Z",
+      "source": {
+        "name": "Stratechery",
+        "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"
+      },
+      "image": {
+        "src": "/img/jassy-ai-capex-agentic-commerce.jpg",
+        "alt": "Image from Stratechery"
+      }
+    },
+    {
+      "id": "vitalik-languages-proven-properties",
+      "title": "Buterin: future languages will show what code provably does",
+      "takeaway": "Example: compile a program into a diagram of its isolation boundaries, for humans and bots.",
+      "soWhat": "As agents write more code, proof of behavior may matter more than readable source.",
+      "lens": "frontier-capital",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-17T10:11:08Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2133505264225542178"
+      },
+      "image": {
+        "src": "/img/vitalik-languages-proven-properties.jpg",
+        "alt": "Image from @VitalikButerin on X"
+      },
+      "heat": {
+        "score": 2,
+        "level": "none",
+        "metric": "6k views"
+      }
+    },
+    {
+      "id": "vitalik-ethereum-quantum-ai-safe",
+      "title": "Vitalik Buterin expects Ethereum to be quantum and AI-safe soon",
+      "takeaway": "He cites three parallel efforts across the foundation, Ethereum labs and client teams.",
+      "soWhat": "Core digital infrastructure is being hardened now against AI-era attacks; ask if yours is.",
+      "lens": "frontier-capital",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-17T09:48:17Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2133499513226539240"
+      },
+      "image": {
+        "src": "/img/vitalik-ethereum-quantum-ai-safe.jpg",
+        "alt": "Profile image of @VitalikButerin"
+      },
+      "heat": {
+        "score": 26,
+        "level": "none",
+        "metric": "149k views"
+      }
+    },
+    {
+      "id": "mit-tr-ai-2026-charts",
+      "title": "MIT Technology Review charts what changed in AI in 2026",
+      "takeaway": "Covers scaling pressure, China's open models three to six months behind, and data center backlash.",
+      "soWhat": "A quick year-end map of the forces leaders will plan around in 2027.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-17T09:40:09Z",
+      "source": {
+        "name": "MIT Tech Review",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+      },
+      "image": {
+        "src": "/img/mit-tr-ai-2026-charts.jpg",
+        "alt": "Image from MIT Tech Review"
+      }
+    },
+    {
+      "id": "delegation-prompt-injection",
+      "title": "Handing agents a goal, not steps, opens the door to injection",
+      "takeaway": "Planted requests ran in 171 of 286 delegated runs versus 9 of 285 scoped runs.",
+      "soWhat": "Scope agent tasks tightly; broad asks like 'make the tests pass' let attackers in.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-17T05:00:00Z",
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.26127"
+      },
+      "image": {
+        "src": "/img/delegation-prompt-injection.jpg",
+        "alt": "arXiv: Handing agents a goal, not steps, opens the door to injection"
+      }
+    },
+    {
+      "id": "frames-prompt-cache",
+      "title": "Paper: cache writes drove most agent input spend despite 90% hits",
+      "takeaway": "Across 206,753 calls, writes were 9.3% of prompt tokens but 54-68% of input spend.",
+      "soWhat": "A healthy cache hit rate can hide runaway agent costs; track spend on cache rewrites.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-17T05:00:00Z",
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.25352"
+      },
+      "image": {
+        "src": "/img/frames-prompt-cache.jpg",
+        "alt": "arXiv: Paper: cache writes drove most agent input spend despite 90% hits"
+      }
+    },
+    {
+      "id": "shopify-pr-velocity",
+      "title": "poteto: PR counts are a proxy for leaders, not a goal",
+      "takeaway": "He quotes a Shopify chart of PR velocity against incidents per 10k PRs.",
+      "soWhat": "Use PR counts to find outliers worth a conversation, not as a target for engineers.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-17T03:07:24Z",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2133398629218210138"
+      },
+      "related": [
+        {
+          "name": "@jmwind on X: Shopify PR velocity chart",
+          "url": "https://x.com/jmwind/status/2133007274528379291"
+        },
+        {
+          "name": "@theo on X: \"Agents write better code than humans.\"",
+          "url": "https://x.com/theo/status/2133366951640784949"
+        },
+        {
+          "name": "@ThePrimeagen on X",
+          "url": "https://x.com/ThePrimeagen/status/2133404139627466783"
+        }
+      ],
+      "image": {
+        "src": "/img/shopify-pr-velocity.jpg",
+        "alt": "Image from @poteto on X"
+      },
+      "heat": {
+        "score": 35,
+        "level": "none",
+        "metric": "202k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "tech-credit-deferring-work",
+      "title": "Claude Code's Boris Cherny names 'Tech Credit': deferring work to models",
+      "takeaway": "Teams punt features a month or two, expecting a stronger model to build them faster.",
+      "soWhat": "Decide which work waits for better models and which ships now; both carry a cost.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-17T02:13:50Z",
+      "source": {
+        "name": "@bcherny on X",
+        "url": "https://x.com/bcherny/status/2133385146942529738"
+      },
+      "image": {
+        "src": "/img/tech-credit-deferring-work.jpg",
+        "alt": "Profile image of @bcherny"
+      },
+      "heat": {
+        "score": 31,
+        "level": "none",
+        "metric": "513k views"
+      }
+    },
+    {
+      "id": "replit-code-review",
+      "title": "Replit's cloud agents now review GitHub pull requests",
+      "takeaway": "Replit reports 94% precision on 217 PRs; on Replit Enterprise via its GitHub App.",
+      "soWhat": "AI review is becoming a default gate on code, including code your team writes by hand.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-16T23:29:35Z",
+      "source": {
+        "name": "@Replit on X",
+        "url": "https://x.com/Replit/status/2133343812269244461"
+      },
+      "related": [
+        {
+          "name": "Replit blog: Cloud Agents can now review pull requests",
+          "url": "https://replit.com/blog/cloud-agents-code-review"
+        },
+        {
+          "name": "@amasad on X",
+          "url": "https://x.com/amasad/status/2133349175890940399"
+        }
+      ],
+      "image": {
+        "src": "/img/replit-code-review.jpg",
+        "alt": "Image from @Replit on X"
+      },
+      "heat": {
+        "score": 2,
+        "level": "none",
+        "metric": "16k views"
+      }
+    },
+    {
+      "id": "grok-build-windows-vms",
+      "title": "Grok Build cloud agents now run on Windows VMs",
+      "takeaway": "Agents can compile, test and verify .NET Framework and desktop apps, plus enterprise updates.",
+      "soWhat": "Legacy Windows and .NET estates can now be handed to cloud coding agents.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-16T18:19:56Z",
+      "source": {
+        "name": "@build on X",
+        "url": "https://x.com/build/status/2133265886790451230"
+      },
+      "image": {
+        "src": "/img/grok-build-windows-vms.jpg",
+        "alt": "Profile image of @build"
+      },
+      "heat": {
+        "score": 22,
+        "level": "none",
+        "metric": "143k views"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@bcherny",
+      "quote": "we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.",
+      "url": "https://x.com/bcherny/status/2133385146942529738"
+    },
+    {
+      "handle": "Andy Jassy",
+      "quote": "I believe that the majority of agentic shopping is going to be done by a great agent at the retailer you use",
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"
+    },
+    {
+      "handle": "@jmwind",
+      "quote": "Orange is PR velocity at @ShopifyEng. Blue is incidents per 10k PRs. I've spent 35 years in software dreaming of this graph.",
+      "url": "https://x.com/jmwind/status/2133007274528379291"
+    },
+    {
+      "handle": "@poteto",
+      "quote": "the goal is not to ship a ton of PRs, but it's a useful informational proxy metric for eng leaders to start conversations with outliers",
+      "url": "https://x.com/poteto/status/2133398629218210138"
+    },
+    {
+      "handle": "@Replit",
+      "quote": "On ReviewBench, it achieved industry-leading precision (94%) and recall (65%) for high-severity issues in under two minutes per review.",
+      "url": "https://x.com/Replit/status/2133343812269244461"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/bcherny/status/2133385146942529738",
+      "handle": "@bcherny",
+      "text": "Tech Credit: teams defer work a month or two, when a stronger model can build it better and faster.",
+      "metric": "7.8k likes",
+      "note": "A Claude Code leader names a habit many teams feel but haven't priced."
+    },
+    {
+      "url": "https://x.com/theo/status/2133366951640784949",
+      "handle": "@theo",
+      "text": "Agents write better code than humans.",
+      "metric": "3.4k likes",
+      "note": "A Shopify chart became a proof point in the agents-versus-humans code quality debate."
+    },
+    {
+      "url": "https://x.com/poteto/status/2133398629218210138",
+      "handle": "@poteto",
+      "text": "PR counts are a useful informational proxy for eng leaders to start conversations with outliers, not a goal.",
+      "metric": "3.1k likes",
+      "note": "Leaders want a sane way to measure agent-era output without gaming it."
+    },
+    {
+      "url": "https://x.com/VitalikButerin/status/2133499513226539240",
+      "handle": "@VitalikButerin",
+      "text": "Extremely confident Ethereum will become quantum and AI-safe very soon, accelerating 'ethereum 3.0' features.",
+      "metric": "2.9k likes",
+      "note": "A major network's founder says AI-era security work is speeding up."
+    },
+    {
+      "url": "https://x.com/build/status/2133265886790451230",
+      "handle": "@build",
+      "text": "Grok Build now supports Windows VMs, so Cloud Agents can compile, test and verify .NET Framework and desktop apps.",
+      "metric": "2k likes",
+      "note": "Windows-heavy enterprises get a path to cloud coding agents."
+    }
+  ]
+}

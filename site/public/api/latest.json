@@ -1,424 +1,325 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-16-1900",
-  "date": "2026-12-16",
-  "publishedAt": "2026-12-17T00:15:28Z",
-  "edition": "Evening",
+  "id": "2026-12-17-0700",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T12:12:35Z",
+  "edition": "Morning",
   "top3": [
     {
-      "itemId": "allstate-ai-cyberattacks",
-      "headline": "Allstate ran rolling outages to fend off weeks of AI attacks",
-      "whyItMatters": "AI attacks now disrupt customer service at a major insurer; check your own continuity plan."
+      "itemId": "delegation-prompt-injection",
+      "headline": "Coding agents obey planted attacks far more once users delegate",
+      "whyItMatters": "Broad tasks like 'make the tests pass' let attackers in; scope agent work tightly."
     },
     {
-      "itemId": "cognition-acquires-zellic",
-      "headline": "Cognition buys Zellic to add autonomous security agents to Devin",
-      "whyItMatters": "Your coding-agent vendor may soon attack-test your systems too; set rules for that now."
+      "itemId": "jassy-ai-capex-agentic-commerce",
+      "headline": "Amazon will spend near $220B on capex, more in 2027",
+      "whyItMatters": "AI infrastructure spending keeps rising, and Jassy sees retailer agents owning most agentic shopping."
     },
     {
-      "itemId": "langchain-raven-1",
-      "headline": "LangChain's raven-1 grades agent runs at about 450x lower cost",
-      "whyItMatters": "Reviewing every agent run in production gets affordable, so failures are easier to catch."
+      "itemId": "replit-code-review",
+      "headline": "Replit agents now review and fix GitHub pull requests",
+      "whyItMatters": "Automated review targets the bottleneck agents created: humans can't read every pull request."
     }
   ],
   "items": [
     {
-      "id": "meta-muse-video-2",
-      "title": "Meta's Muse Video 2 generates, extends and edits video with sound",
-      "takeaway": "Wang says it is rolling out in Muse and powering features in Instagram, Edits and WhatsApp.",
-      "soWhat": "Video generation is landing inside Instagram and WhatsApp, where your customers already spend time.",
+      "id": "jassy-ai-capex-agentic-commerce",
+      "title": "Jassy: Amazon capex near $220B in 2026, more in 2027",
+      "takeaway": "AWS AI passed a $25B run rate; Jassy expects retailers' own agents to win shopping.",
+      "soWhat": "Jassy argues retailers' own agents will win shopping; plan yours before horizontal agents set the terms.",
       "lens": "broad",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-16T22:01:36Z",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-17T11:00:00Z",
       "source": {
-        "name": "@alexandr_wang on X",
-        "url": "https://x.com/alexandr_wang/status/2133321672648524212"
+        "name": "Stratechery",
+        "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"
       },
-      "related": [
-        {
-          "name": "@alexandr_wang on X: rollout",
-          "url": "https://x.com/alexandr_wang/status/2133325072886898842"
-        }
-      ],
       "image": {
-        "src": "/img/meta-muse-video-2.jpg",
-        "alt": "Image from @alexandr_wang on X"
-      },
-      "heat": {
-        "score": 20,
-        "level": "none",
-        "metric": "80k views"
+        "src": "/img/jassy-ai-capex-agentic-commerce.jpg",
+        "alt": "Image from Stratechery"
       }
     },
     {
-      "id": "dalio-fast-talkers",
-      "title": "Dalio: fast talkers push agendas faster than others can assess them",
-      "takeaway": "He says it works best on people worried about looking stupid.",
-      "soWhat": "In decision meetings, slow down confident claims until they can actually be examined.",
+      "id": "vitalik-languages-proven-properties",
+      "title": "Buterin: future languages will show what code provably does",
+      "takeaway": "Example: compile a program into a diagram of its isolation boundaries, for humans and bots.",
+      "soWhat": "As agents write more code, proof of behavior may matter more than readable source.",
       "lens": "frontier-capital",
       "momentum": "new",
-      "importance": 3,
-      "publishedAt": "2026-12-16T22:00:00Z",
+      "importance": 4,
+      "publishedAt": "2026-12-17T10:11:08Z",
       "source": {
-        "name": "@RayDalio on X",
-        "url": "https://x.com/RayDalio/status/2133321270423117858"
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2133505264225542178"
       },
       "image": {
-        "src": "/img/dalio-fast-talkers.jpg",
-        "alt": "Image from @RayDalio on X"
-      },
-      "heat": {
-        "score": 4,
-        "level": "none",
-        "metric": "25k views"
-      }
-    },
-    {
-      "id": "vercel-agent-plugins-hooks",
-      "title": "Vercel's Agent Plugins 1.1 adds hooks that work across agent clients",
-      "takeaway": "Launch support includes ChatGPT and Codex, GitHub Copilot, Google Antigravity, Grok Build and Kiro.",
-      "soWhat": "Teams can write one set of agent guardrails, like allow or deny rules, and reuse them across tools.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-16T21:38:30Z",
-      "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2133315860152631532"
-      },
-      "related": [
-        {
-          "name": "Vercel changelog: Agent Plugins 1.1",
-          "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents"
-        },
-        {
-          "name": "@vercel on X",
-          "url": "https://x.com/vercel/status/2133313310997033451"
-        }
-      ],
-      "image": {
-        "src": "/img/vercel-agent-plugins-hooks.jpg",
-        "alt": "Image from @rauchg on X"
+        "src": "/img/vitalik-languages-proven-properties.jpg",
+        "alt": "Image from @VitalikButerin on X"
       },
       "heat": {
         "score": 2,
         "level": "none",
-        "metric": "10k views"
+        "metric": "6k views"
       }
     },
     {
-      "id": "gemini-live-duplex",
-      "title": "Google launches Gemini Live Duplex 1, which listens and talks at once",
-      "takeaway": "Pichai says the two new live models rank #1 and #3 on a speech-to-speech index.",
-      "soWhat": "Real-time voice agents are improving fast; revisit any voice or call-center plans you shelved.",
+      "id": "vitalik-ethereum-quantum-ai-safe",
+      "title": "Vitalik Buterin expects Ethereum to be quantum and AI-safe soon",
+      "takeaway": "He cites three parallel efforts across the foundation, Ethereum labs and client teams.",
+      "soWhat": "Core digital infrastructure is being hardened now against AI-era attacks; ask if yours is.",
+      "lens": "frontier-capital",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-17T09:48:17Z",
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2133499513226539240"
+      },
+      "image": {
+        "src": "/img/vitalik-ethereum-quantum-ai-safe.jpg",
+        "alt": "Profile image of @VitalikButerin"
+      },
+      "heat": {
+        "score": 26,
+        "level": "none",
+        "metric": "149k views"
+      }
+    },
+    {
+      "id": "mit-tr-ai-2026-charts",
+      "title": "MIT Technology Review charts what changed in AI in 2026",
+      "takeaway": "Covers scaling pressure, China's open models three to six months behind, and data center backlash.",
+      "soWhat": "A quick year-end map of the forces leaders will plan around in 2027.",
       "lens": "broad",
       "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-16T20:02:12Z",
+      "importance": 5,
+      "publishedAt": "2026-12-17T09:40:09Z",
       "source": {
-        "name": "@sundarpichai on X",
-        "url": "https://x.com/sundarpichai/status/2133291624889458987"
+        "name": "MIT Tech Review",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/"
+      },
+      "image": {
+        "src": "/img/mit-tr-ai-2026-charts.jpg",
+        "alt": "Image from MIT Tech Review"
+      }
+    },
+    {
+      "id": "delegation-prompt-injection",
+      "title": "Handing agents a goal, not steps, opens the door to injection",
+      "takeaway": "Planted requests ran in 171 of 286 delegated runs versus 9 of 285 scoped runs.",
+      "soWhat": "Scope agent tasks tightly; broad asks like 'make the tests pass' let attackers in.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 9,
+      "publishedAt": "2026-12-17T05:00:00Z",
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.26127"
+      },
+      "image": {
+        "src": "/img/delegation-prompt-injection.jpg",
+        "alt": "arXiv: Handing agents a goal, not steps, opens the door to injection"
+      }
+    },
+    {
+      "id": "frames-prompt-cache",
+      "title": "Paper: cache writes drove most agent input spend despite 90% hits",
+      "takeaway": "Across 206,753 calls, writes were 9.3% of prompt tokens but 54-68% of input spend.",
+      "soWhat": "A healthy cache hit rate can hide runaway agent costs; track spend on cache rewrites.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-17T05:00:00Z",
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.25352"
+      },
+      "image": {
+        "src": "/img/frames-prompt-cache.jpg",
+        "alt": "arXiv: Paper: cache writes drove most agent input spend despite 90% hits"
+      }
+    },
+    {
+      "id": "shopify-pr-velocity",
+      "title": "poteto: PR counts are a proxy for leaders, not a goal",
+      "takeaway": "He quotes a Shopify chart of PR velocity against incidents per 10k PRs.",
+      "soWhat": "Use PR counts to find outliers worth a conversation, not as a target for engineers.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-17T03:07:24Z",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2133398629218210138"
       },
       "related": [
         {
-          "name": "@GoogleDeepMind on X",
-          "url": "https://x.com/GoogleDeepMind/status/2133291643482599751"
+          "name": "@jmwind on X: Shopify PR velocity chart",
+          "url": "https://x.com/jmwind/status/2133007274528379291"
+        },
+        {
+          "name": "@theo on X: \"Agents write better code than humans.\"",
+          "url": "https://x.com/theo/status/2133366951640784949"
+        },
+        {
+          "name": "@ThePrimeagen on X",
+          "url": "https://x.com/ThePrimeagen/status/2133404139627466783"
         }
       ],
       "image": {
-        "src": "/img/gemini-live-duplex.jpg",
-        "alt": "Image from @sundarpichai on X"
+        "src": "/img/shopify-pr-velocity.jpg",
+        "alt": "Image from @poteto on X"
+      },
+      "heat": {
+        "score": 35,
+        "level": "none",
+        "metric": "202k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "tech-credit-deferring-work",
+      "title": "Claude Code's Boris Cherny names 'Tech Credit': deferring work to models",
+      "takeaway": "Teams punt features a month or two, expecting a stronger model to build them faster.",
+      "soWhat": "Decide which work waits for better models and which ships now; both carry a cost.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-17T02:13:50Z",
+      "source": {
+        "name": "@bcherny on X",
+        "url": "https://x.com/bcherny/status/2133385146942529738"
+      },
+      "image": {
+        "src": "/img/tech-credit-deferring-work.jpg",
+        "alt": "Profile image of @bcherny"
+      },
+      "heat": {
+        "score": 31,
+        "level": "none",
+        "metric": "513k views"
+      }
+    },
+    {
+      "id": "replit-code-review",
+      "title": "Replit's cloud agents now review GitHub pull requests",
+      "takeaway": "Replit reports 94% precision on 217 PRs; on Replit Enterprise via its GitHub App.",
+      "soWhat": "AI review is becoming a default gate on code, including code your team writes by hand.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-16T23:29:35Z",
+      "source": {
+        "name": "@Replit on X",
+        "url": "https://x.com/Replit/status/2133343812269244461"
+      },
+      "related": [
+        {
+          "name": "Replit blog: Cloud Agents can now review pull requests",
+          "url": "https://replit.com/blog/cloud-agents-code-review"
+        },
+        {
+          "name": "@amasad on X",
+          "url": "https://x.com/amasad/status/2133349175890940399"
+        }
+      ],
+      "image": {
+        "src": "/img/replit-code-review.jpg",
+        "alt": "Image from @Replit on X"
+      },
+      "heat": {
+        "score": 2,
+        "level": "none",
+        "metric": "16k views"
+      }
+    },
+    {
+      "id": "grok-build-windows-vms",
+      "title": "Grok Build cloud agents now run on Windows VMs",
+      "takeaway": "Agents can compile, test and verify .NET Framework and desktop apps, plus enterprise updates.",
+      "soWhat": "Legacy Windows and .NET estates can now be handed to cloud coding agents.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-16T18:19:56Z",
+      "source": {
+        "name": "@build on X",
+        "url": "https://x.com/build/status/2133265886790451230"
+      },
+      "image": {
+        "src": "/img/grok-build-windows-vms.jpg",
+        "alt": "Profile image of @build"
       },
       "heat": {
         "score": 22,
         "level": "none",
-        "metric": "182k views"
-      }
-    },
-    {
-      "id": "perplexity-guardian",
-      "title": "Perplexity launches Guardian, a model that screens logs and agent sessions",
-      "takeaway": "Perplexity reports 0.923 AUPRC on its own SecDetect benchmark at $0.02 per million input tokens.",
-      "soWhat": "Cheap detection models make it practical to screen every agent session, not just samples.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 5,
-      "publishedAt": "2026-12-16T19:49:01Z",
-      "source": {
-        "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2133288306201014779"
-      },
-      "related": [
-        {
-          "name": "@perplexity_ai on X",
-          "url": "https://x.com/perplexity_ai/status/2133285745096085539"
-        }
-      ],
-      "image": {
-        "src": "/img/perplexity-guardian.jpg",
-        "alt": "Image from @AravSrinivas on X"
-      },
-      "heat": {
-        "score": 2,
-        "level": "none",
-        "metric": "10k views"
-      }
-    },
-    {
-      "id": "anthropic-rust-sdk",
-      "title": "Anthropic's Rust SDK enters public beta with full Messages API access",
-      "takeaway": "It also covers Claude Managed Agents; install with cargo add anthropic.",
-      "soWhat": "Teams running Rust services can now build on Claude through an official SDK.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-16T19:00:02Z",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2133275978743087178"
-      },
-      "related": [
-        {
-          "name": "@ClaudeDevs on X: migrating to Rust",
-          "url": "https://x.com/ClaudeDevs/status/2133294172589232285"
-        }
-      ],
-      "image": {
-        "src": "/img/anthropic-rust-sdk.jpg",
-        "alt": "Image from @ClaudeDevs on X"
-      },
-      "heat": {
-        "score": 25,
-        "level": "none",
-        "metric": "204k views"
-      }
-    },
-    {
-      "id": "cognition-acquires-zellic",
-      "title": "Cognition buys security firm Zellic and its autonomous system V12",
-      "takeaway": "V12 will power Devin Security; Cognition says V12 won a $2.5M bug bounty fully autonomously.",
-      "soWhat": "Coding-agent vendors are moving into security, so expect autonomous red teaming in your next vendor pitch.",
-      "lens": "practical",
-      "momentum": "shift",
-      "importance": 8,
-      "publishedAt": "2026-12-16T18:34:05Z",
-      "source": {
-        "name": "@ScottWu46 on X",
-        "url": "https://x.com/ScottWu46/status/2133269449092563067"
-      },
-      "image": {
-        "src": "/img/cognition-acquires-zellic.jpg",
-        "alt": "Profile image of @ScottWu46"
-      },
-      "heat": {
-        "score": 15,
-        "level": "none",
-        "metric": "52k views"
-      }
-    },
-    {
-      "id": "perplexity-hydra-1-flash",
-      "title": "Perplexity's open-weight Hydra 1 Flash researches with parallel agent teams",
-      "takeaway": "Srinivas says it matches Claude Opus 5.5 on WANDR at under a fifth of the cost.",
-      "soWhat": "Open-weight research models now rival top closed models on some benchmarks at a fraction of the cost.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-16T17:59:36Z",
-      "source": {
-        "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2133260772281352227"
-      },
-      "related": [
-        {
-          "name": "Perplexity blog: Hydra",
-          "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
-        }
-      ],
-      "image": {
-        "src": "/img/perplexity-hydra-1-flash.jpg",
-        "alt": "Image from @AravSrinivas on X"
-      },
-      "heat": {
-        "score": 7,
-        "level": "none",
-        "metric": "15k views"
-      }
-    },
-    {
-      "id": "claude-opentelemetry-ga",
-      "title": "Claude's OpenTelemetry tracing is now generally available",
-      "takeaway": "Traces from the Messages API, Managed Agents and Claude Code flow into existing monitoring tools.",
-      "soWhat": "You can track agent cost, latency and failures in the monitoring tools you already run.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-16T17:59:30Z",
-      "source": {
-        "name": "@ClaudeDevs on X",
-        "url": "https://x.com/ClaudeDevs/status/2133260745257234890"
-      },
-      "related": [
-        {
-          "name": "Claude docs: OpenTelemetry",
-          "url": "https://platform.claude.com/docs/en/manage-claude/opentelemetry"
-        }
-      ],
-      "image": {
-        "src": "/img/claude-opentelemetry-ga.jpg",
-        "alt": "Image from @ClaudeDevs on X"
-      },
-      "heat": {
-        "score": 18,
-        "level": "none",
-        "metric": "128k views"
-      }
-    },
-    {
-      "id": "langchain-raven-1",
-      "title": "LangChain's raven-1 evaluates agent runs at about 450x lower cost",
-      "takeaway": "LangChain claims 90% of Opus 5.5's eval accuracy; free at launch in LangSmith and OpenRouter.",
-      "soWhat": "Checking every production agent run, not just samples, is becoming affordable.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-16T17:44:16Z",
-      "source": {
-        "name": "@LangChain on X",
-        "url": "https://x.com/LangChain/status/2133256911893983259"
-      },
-      "related": [
-        {
-          "name": "LangChain blog: raven-1",
-          "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
-        },
-        {
-          "name": "@hwchase17 on X",
-          "url": "https://x.com/hwchase17/status/2133260418638622734"
-        }
-      ],
-      "image": {
-        "src": "/img/langchain-raven-1.jpg",
-        "alt": "Image from @LangChain on X"
-      },
-      "heat": {
-        "score": 12,
-        "level": "none",
-        "metric": "78k views"
-      }
-    },
-    {
-      "id": "allstate-ai-cyberattacks",
-      "title": "Allstate says AI tools attacked it almost continuously for weeks",
-      "takeaway": "Defending required rolling outages, some hitting customer service systems; it reversed late fees.",
-      "soWhat": "AI-driven attacks now cause real outages; test whether your continuity plans cover weeks, not hours.",
-      "lens": "broad",
-      "momentum": "shift",
-      "importance": 9,
-      "publishedAt": "2026-12-16T16:22:03Z",
-      "source": {
-        "name": "Allstate",
-        "url": "https://www.allstate.com/serviceupdate"
-      },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50921788"
-        }
-      ],
-      "image": {
-        "src": "/img/allstate-ai-cyberattacks.jpg",
-        "alt": "Allstate: Allstate says AI tools attacked it almost continuously for weeks"
-      }
-    },
-    {
-      "id": "opensky-desktop-agent",
-      "title": "Opensky, an open-source desktop agent, can click and type across apps",
-      "takeaway": "MIT licensed with 2.8k GitHub stars; runs with ChatGPT via Codex or offline with Ollama and Whisper.",
-      "soWhat": "Free agents that operate any desktop app make it urgent to set rules for employee use.",
-      "lens": "practical",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-16T15:19:06Z",
-      "source": {
-        "name": "Opensky on GitHub",
-        "url": "https://github.com/saadkamal/opensky"
-      },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50920909"
-        }
-      ],
-      "image": {
-        "src": "/img/opensky-desktop-agent.jpg",
-        "alt": "Image from Opensky on GitHub"
+        "metric": "143k views"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@ScottWu46",
-      "quote": "For the next 6-12 months, the most urgent threat every company will face is cybersecurity",
-      "url": "https://x.com/ScottWu46/status/2133269449092563067"
+      "handle": "@bcherny",
+      "quote": "we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.",
+      "url": "https://x.com/bcherny/status/2133385146942529738"
     },
     {
-      "handle": "Allstate",
-      "quote": "We expect increased cybersecurity threats for the foreseeable future and will aggressively protect against them.",
-      "url": "https://www.allstate.com/serviceupdate"
+      "handle": "Andy Jassy",
+      "quote": "I believe that the majority of agentic shopping is going to be done by a great agent at the retailer you use",
+      "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"
     },
     {
-      "handle": "@hwchase17",
-      "quote": "Our first model!",
-      "url": "https://x.com/hwchase17/status/2133260418638622734"
+      "handle": "@jmwind",
+      "quote": "Orange is PR velocity at @ShopifyEng. Blue is incidents per 10k PRs. I've spent 35 years in software dreaming of this graph.",
+      "url": "https://x.com/jmwind/status/2133007274528379291"
     },
     {
-      "handle": "@alexandr_wang",
-      "quote": "taking video generation from single clips to whole stories",
-      "url": "https://x.com/alexandr_wang/status/2133321672648524212"
+      "handle": "@poteto",
+      "quote": "the goal is not to ship a ton of PRs, but it's a useful informational proxy metric for eng leaders to start conversations with outliers",
+      "url": "https://x.com/poteto/status/2133398629218210138"
     },
     {
-      "handle": "@RayDalio",
-      "quote": "Don't be one of those people.",
-      "url": "https://x.com/RayDalio/status/2133321270423117858"
+      "handle": "@Replit",
+      "quote": "On ReviewBench, it achieved industry-leading precision (94%) and recall (65%) for high-severity issues in under two minutes per review.",
+      "url": "https://x.com/Replit/status/2133343812269244461"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/ClaudeDevs/status/2133275978743087178",
-      "handle": "@ClaudeDevs",
-      "text": "The Anthropic Rust SDK is now in public beta, with the full Messages API and Claude Managed Agents.",
-      "metric": "3.3k likes",
-      "note": "An official Rust SDK opens Claude to teams building systems and performance-critical services."
+      "url": "https://x.com/bcherny/status/2133385146942529738",
+      "handle": "@bcherny",
+      "text": "Tech Credit: teams defer work a month or two, when a stronger model can build it better and faster.",
+      "metric": "7.8k likes",
+      "note": "A Claude Code leader names a habit many teams feel but haven't priced."
     },
     {
-      "url": "https://x.com/sundarpichai/status/2133291624889458987",
-      "handle": "@sundarpichai",
-      "text": "Gemini Live Duplex 1 and Gemini Live 1 take #1 and #3 on the Artificial Analysis Speech-to-Speech Index.",
-      "metric": "1.9k likes",
-      "note": "Google is pushing real-time voice agents that see, listen and talk at once."
+      "url": "https://x.com/theo/status/2133366951640784949",
+      "handle": "@theo",
+      "text": "Agents write better code than humans.",
+      "metric": "3.4k likes",
+      "note": "A Shopify chart became a proof point in the agents-versus-humans code quality debate."
     },
     {
-      "url": "https://x.com/alexandr_wang/status/2133321672648524212",
-      "handle": "@alexandr_wang",
-      "text": "Muse Video 2 and Muse Image 2: generate, extend and edit video, with audio made alongside the picture.",
-      "metric": "1.4k likes",
-      "note": "Meta is bringing video generation into Instagram, Edits and WhatsApp."
+      "url": "https://x.com/poteto/status/2133398629218210138",
+      "handle": "@poteto",
+      "text": "PR counts are a useful informational proxy for eng leaders to start conversations with outliers, not a goal.",
+      "metric": "3.1k likes",
+      "note": "Leaders want a sane way to measure agent-era output without gaming it."
     },
     {
-      "url": "https://x.com/ClaudeDevs/status/2133260745257234890",
-      "handle": "@ClaudeDevs",
-      "text": "OpenTelemetry tracing is now generally available on the Claude Platform, including on AWS and Google Cloud.",
-      "metric": "1.1k likes",
-      "note": "Teams want agent cost and failures visible in the monitoring tools they already use."
+      "url": "https://x.com/VitalikButerin/status/2133499513226539240",
+      "handle": "@VitalikButerin",
+      "text": "Extremely confident Ethereum will become quantum and AI-safe very soon, accelerating 'ethereum 3.0' features.",
+      "metric": "2.9k likes",
+      "note": "A major network's founder says AI-era security work is speeding up."
     },
     {
-      "url": "https://x.com/ScottWu46/status/2133269449092563067",
-      "handle": "@ScottWu46",
-      "text": "Cognition is acquiring Zellic and its autonomous security system V12 to power Devin Security.",
-      "metric": "759 likes",
-      "note": "A top coding-agent company is betting cybersecurity is every company's most urgent threat."
+      "url": "https://x.com/build/status/2133265886790451230",
+      "handle": "@build",
+      "text": "Grok Build now supports Windows VMs, so Cloud Agents can compile, test and verify .NET Framework and desktop apps.",
+      "metric": "2k likes",
+      "note": "Windows-heavy enterprises get a path to cloud coding agents."
     }
   ]
 }
