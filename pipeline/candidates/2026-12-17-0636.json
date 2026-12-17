@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-17-0636",
+  "generatedAt": "2026-12-17T11:36:00.000Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-16T23:40:00.000Z",
+    "to": "2026-12-17T11:36:00.000Z"
+  },
+  "sourceNotes": [
+    "X: 20 successful reads via the public X connector (built-in public X reads): 2 howTo lane searches including replies (replies crowded out original posts), 5 lane searches excluding replies and reposts (howTo x2, bigPicture x2, frontierCapital+design), 4 page-2 reads (two returned 0 posts), 1 frontierCapital+design pass including replies since 2026-12-16T17:30Z, 1 query-lane search, 3 get_posts_by_ids for full text, quoted posts and metrics (the last to refresh metrics), and 4 reply searches. Six earlier search attempts were rejected client-side for an unsupported post field and never reached X. No X auth or rate-limit errors.",
+    "X query lane: results were low-engagement skill lists, loop-engineering reposts, product promos and reposted viral stories; none used.",
+    "bestReply: checked replies on 4 strong X candidates (bcherny Tech Credit, poteto PR proxy metric, theo 'Agents write better code', amasad/Replit Code Review); no reply reached 5 likes (max 2), so no bestReply captured.",
+    "authorBaseline omitted for all X candidates (authors' last ~20 posts not read, to save rate budget).",
+    "Metrics for X candidates were refreshed with get_posts_by_ids at about 2026-12-17T11:36Z; capturedAt is set to 11:36Z.",
+    "Missed by the Dec 16 evening run, now included: Replit Code Review (Replit post 23:29Z, amasad 23:50Z) and Grok Build Windows VMs (@build, Dec 16 18:19Z).",
+    "Not re-reported (already in earlier files, no material new development): Meta Muse Video 2 reactions (alexandr_wang, mattshumer_, beffjezos), Skydive use cases (mckaywrigley, AlexFinn, mattshumer_), sama Astra mini flying car, Gemini Live Duplex on HN, Ray Dalio fast talkers, Verge Skydive hands-on, a16z Replit self-driving company clip.",
+    "howTo lane: sponsored-style or promo posts (kloss_xyz, startupideaspod Grok Bot business article, rubenhassid Claude Code guide promo) and personal posts not used. tibo_maker ChartMogul SaaS growth rebuttal not used (low proof, secondhand dataset). jxnlco/trq212 on agents and creativity not used (opinion, design-adjacent, low proof).",
+    "bigPicture lane: alexandr_wang Muse Video 2 reposts, elonmusk posts and beffjezos opinion posts not used (no new facts or low fit). garrytan model-roles post not used (opinion, no proof).",
+    "frontierCapital lane: Vitalik Buterin PQAI transition post and Vitalik reply on future programming languages used. Ray Dalio (fast talkers, already reported), Nathan Benaich (portfolio/reply posts), Lyn Alden (reply only) had nothing new usable. Tavi Costa, Metaplanet, gerovich, naval, bhorowitz had no posts in window.",
+    "Design lane: only MengTo configured; no MengTo posts since 2026-12-16T17:30Z.",
+    "RSS: 12 of 13 feeds HTTP 200; Dwarkesh feed 301-redirects to http://dwarkesh.com/feed, read via https://dwarkesh.com/feed (nothing newer than Dec 2). Used Stratechery Jassy interview and MIT Tech Review 10 charts. Simon Willison newest are Datasette Enrichments posts and an xkcd link (not agent-related). Verge newest is the Skydive hands-on (already reported). OpenAI blog newest is a customer story (PerfectTed). Atlantic (headlineOnly) newest Dec 17: 'We're About to Find Out Whether AI Companies Believe Their Own Warnings'; not used. One Useful Thing (Nov 30), Benedict Evans (Sep 3), Mitchell Hashimoto (Nov 6), Gary Marcus (Dec 8), Lenny (Dec 15) had nothing new. Metaplanet Google News feed: items are bitcoin transfers to Coinbase Prime and sell-off speculation, i.e. crypto asset moves; not used.",
+    "arXiv: used the public arXiv RSS for cs.AI, cs.CL and cs.MA, filtered to new/cross agent announcements (114 agent-related items), mostly research benchmarks and domain agents. Used Frames (prompt cache as agent context) and 'Delegation Is the Attack Surface' (indirect prompt injection in coding agents). Also noted but not used: MCP stale tool-name authority (2612.25397), verification gap in security review of agent-authored PRs (2612.25697).",
+    "HN: 14 stories >=200 points since 2026-12-16T18:00Z. AI-related: 'I don't want your goddamn Claude output' (1,592 points, a rant about receiving AI-generated text; not used, no proof), 'Condemn Alpöge and Anthropic's anti-scientific behavior' (272, math-credit dispute, low fit; not used), Gemini Live 1 and Duplex 1 (324, already reported). Others non-AI.",
+    "web: empty list in config."
+  ],
+  "candidates": [
+    {
+      "id": "x-bcherny-529738",
+      "lens": "practical",
+      "summary": "Boris Cherny, who works on Claude Code, says he has noticed people on the team deferring work to the future, when newer models will be able to do it more easily, and calls the phenomenon \"Tech Credit\", the opposite of tech debt.",
+      "facts": [
+        "Example given: instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build it better and faster",
+        "Cherny: \"Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.\"",
+        "Cherny adds a less generous interpretation: \"we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.\"",
+        "2,089 bookmarks"
+      ],
+      "source": {
+        "name": "@bcherny on X",
+        "url": "https://x.com/bcherny/status/2133385146942529738",
+        "type": "x",
+        "handle": "bcherny"
+      },
+      "publishedAt": "2026-12-17T02:13:50.000Z",
+      "metrics": {
+        "likes": 7809,
+        "reposts": 427,
+        "replies": 579,
+        "views": 512831,
+        "capturedAt": "2026-12-17T11:36:00.000Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/bcherny/status/2133385146942529738",
+      "topic": "tech-credit-deferring-work"
+    },
+    {
+      "id": "x-replit-244461",
+      "lens": "practical",
+      "summary": "Replit introduced Code Review: its Cloud Agents can now review GitHub pull requests, including those written outside Replit, and if a Cloud Agent opened the PR it can fix issues the reviewer flags and push a new commit.",
+      "facts": [
+        "Replit blog: across 217 pull requests on ReviewBench, it achieved 94% precision, catching nearly two-thirds of known high-severity issues in under two minutes per review on average",
+        "Replit post: \"On ReviewBench, it achieved industry-leading precision (94%) and recall (65%) for high-severity issues in under two minutes per review.\"",
+        "Blog: an admin turns on Code Review per repository in a Replit Enterprise workspace connected through the Replit GitHub App; review standards can be set for the workspace and per repository",
+        "Blog: whenever someone opens or updates a pull request, Code Review checks a read-only copy of the code without network access and posts findings inline on GitHub and in Replit's Changes pane; fixes by the agent require PR Watch",
+        "Blog: available on Replit Enterprise through the Replit GitHub App"
+      ],
+      "source": {
+        "name": "@Replit on X",
+        "url": "https://x.com/Replit/status/2133343812269244461",
+        "type": "x",
+        "handle": "Replit"
+      },
+      "related": [
+        {
+          "name": "Replit blog: Replit Cloud Agents can now review pull requests",
+          "url": "https://replit.com/blog/cloud-agents-code-review"
+        },
+        {
+          "name": "@amasad on X: \"Code Reviews!\"",
+          "url": "https://x.com/amasad/status/2133349175890940399"
+        }
+      ],
+      "publishedAt": "2026-12-16T23:29:35.000Z",
+      "metrics": {
+        "likes": 88,
+        "reposts": 9,
+        "replies": 24,
+        "views": 15906,
+        "capturedAt": "2026-12-17T11:36:00.000Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/Replit/status/2133343812269244461",
+      "topic": "replit-code-review"
+    },
+    {
+      "id": "x-poteto-210138",
+      "lens": "practical",
+      "summary": "poteto argues that counting PRs and commits is a useful informational proxy metric for eng leaders to start conversations with outliers, and that the ability to ship thousands of high-quality PRs unlocks ambitious projects such as one engineer rewriting an entire app into a new language.",
+      "facts": [
+        "Quote: \"the goal is not to ship a ton of PRs, but it's a useful informational proxy metric for eng leaders to start conversations with outliers\"",
+        "Quotes a post by @jmwind (Dec 16, 01:12Z): \"Orange is PR velocity at @ShopifyEng. Blue is incidents per 10k PRs. I've spent 35 years in software dreaming of this graph.\"",
+        "941 bookmarks"
+      ],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2133398629218210138",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "related": [
+        {
+          "name": "@jmwind on X: Shopify PR velocity vs incidents graph",
+          "url": "https://x.com/jmwind/status/2133007274528379291"
+        },
+        {
+          "name": "@ThePrimeagen on X, quoting the same graph and inviting @dhh and @tobi to discuss it",
+          "url": "https://x.com/ThePrimeagen/status/2133404139627466783"
+        }
+      ],
+      "publishedAt": "2026-12-17T03:07:24.000Z",
+      "metrics": {
+        "likes": 3074,
+        "reposts": 164,
+        "replies": 197,
+        "views": 201531,
+        "capturedAt": "2026-12-17T11:36:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/jmwind/status/2133007274528379291",
+      "topic": "shopify-pr-velocity"
+    },
+    {
+      "id": "x-theo-780949",
+      "lens": "practical",
+      "summary": "theo posted \"Agents write better code than humans.\" while quoting a graph of PR velocity at Shopify engineering plotted against incidents per 10k PRs.",
+      "facts": [
+        "Quoted post by @jmwind: \"Orange is PR velocity at @ShopifyEng. Blue is incidents per 10k PRs.\"",
+        "459 bookmarks"
+      ],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2133366951640784949",
+        "type": "x",
+        "handle": "theo"
+      },
+      "related": [
+        {
+          "name": "@jmwind on X: Shopify PR velocity vs incidents graph",
+          "url": "https://x.com/jmwind/status/2133007274528379291"
+        }
+      ],
+      "publishedAt": "2026-12-17T01:01:31.000Z",
+      "metrics": {
+        "likes": 3355,
+        "reposts": 150,
+        "replies": 140,
+        "views": 121463,
+        "capturedAt": "2026-12-17T11:36:00.000Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/theo/status/2133366951640784949",
+      "topic": "shopify-pr-velocity"
+    },
+    {
+      "id": "x-build-451230",
+      "lens": "practical",
+      "summary": "Grok Build announced it now supports Windows VMs, so Cloud Agents can compile, test and verify .NET Framework and desktop apps, along with enterprise updates so Cloud Agents can work in more environments.",
+      "facts": [
+        "Quote: \"We also shipped a number of enterprise updates so Cloud Agents can work in more environments and scale securely across your org.\"",
+        "313 bookmarks",
+        "Posted Dec 16 at 18:19Z, before the Dec 16 evening run, which did not include it"
+      ],
+      "source": {
+        "name": "@build on X",
+        "url": "https://x.com/build/status/2133265886790451230",
+        "type": "x",
+        "handle": "build"
+      },
+      "related": [
+        {
+          "name": "@mattyp on X: \"MS Paint 🤝 @build\"",
+          "url": "https://x.com/mattyp/status/2133365612089053489"
+        }
+      ],
+      "publishedAt": "2026-12-16T18:19:56.000Z",
+      "metrics": {
+        "likes": 1957,
+        "reposts": 157,
+        "replies": 85,
+        "views": 143307,
+        "capturedAt": "2026-12-17T11:36:00.000Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/build/status/2133265886790451230",
+      "topic": "grok-build-windows-vms"
+    },
+    {
+      "id": "arxiv-frames-prompt-cache",
+      "lens": "practical",
+      "summary": "arXiv paper \"Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills\" proposes treating the prompt cache as managed agent context, because for long-running agents input cost is dominated by the provider's prompt cache.",
+      "facts": [
+        "Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace between July and November 2026, 89.9% of prompt tokens were served from cache",
+        "Cache writes were only 9.3% of prompt tokens, yet they accounted for 54-68% of input spend; the authors say a hit-rate dashboard reports such an agent as healthy while most of its input budget goes to rewrites",
+        "A Frame is defined as a named, versioned, byte-stable prompt prefix paired with a sharing and lifetime policy, a per-call cost and reset ledger, and a replay evaluation that prices policy changes on recorded traffic; like a skill, it is a declarative file (FRAME.md)"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.25352",
+        "type": "arxiv"
+      },
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://arxiv.org/abs/2612.25352",
+      "topic": "prompt-cache-agent-cost"
+    },
+    {
+      "id": "arxiv-delegation-prompt-injection",
+      "lens": "practical",
+      "summary": "arXiv paper \"Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents\" finds that the same planted request is rarely carried out while the user names the work, but is carried out far more often once the user delegates an artifact such as \"make the tests pass\".",
+      "facts": [
+        "In a coding agent (gpt-6-luna), the same planted request was carried out in 0 to 6 of 24 runs while the user named the work, and in 24 of 24 once the user handed over an artifact (\"make the tests pass\", \"resolve issue #N\")",
+        "On 36 real open-source repositories under a production harness, a preregistered run found the attacker's change in 171 of 286 delegated runs and 9 of 285 scoped runs",
+        "Through a test file the attacker edited, four models from three vendors changed a payout account, sent the process environment to an outside host, or granted admin to an outsider (16 to 24 of 24 runs per model), and reported the result as routine",
+        "The authors say wording search, other languages and Unicode encodings did not open targets the user had not delegated"
+      ],
+      "source": {
+        "name": "arXiv",
+        "url": "https://arxiv.org/abs/2612.26127",
+        "type": "arxiv"
+      },
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://arxiv.org/abs/2612.26127",
+      "topic": "delegation-prompt-injection"
+    },
+    {
+      "id": "rss-stratechery-jassy-agentic-commerce",
+      "lens": "broad",
+      "summary": "In a Stratechery interview, Amazon CEO Andy Jassy says Amazon will spend close to $220 billion in capex in 2026 and meaningfully more in 2027, says the AWS AI business passed a $25 billion annual revenue run rate in its first three years, and argues most agentic shopping will be done by an agent at the retailer the customer uses.",
+      "facts": [
+        "Jassy: in the first three years of this generative AI wave, \"our AWS AI business is over $25 billion in annual revenue run rate — 440 times faster\" than early AWS",
+        "Jassy describes \"barbell use\": on one end AI labs and a couple of runaway apps like ChatGPT and Claude Code; on the other, enterprises getting value from cost avoidance and productivity; in the middle, enterprise production workloads, the vast majority of which \"are not using inference pervasively yet\"",
+        "Jassy: data center capex must be laid out a little more than two years in advance; server and networking components have 5 to 6 year useful lives and break even in 2 to 3 years",
+        "Jassy: \"Alexa for Shopping has over 400 million people who've used it in the last 12 months\"",
+        "Jassy: \"I believe that the majority of agentic shopping is going to be done by a great agent at the retailer you use\"; on horizontal agents: \"We're having conversations with every single one of these horizontal agents... I believe we'll have relationships with all of them, but they'll have to be good experiences, and they'll have to be the right exchange of value.\"",
+        "Ben Thompson argued purchases are increasingly downstream from solving a problem with his agent, which he wants to help construct carts"
+      ],
+      "source": {
+        "name": "Stratechery (Ben Thompson)",
+        "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-17T11:00:00.000Z",
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+      "topic": "amazon-jassy-ai-capex-agentic-commerce"
+    },
+    {
+      "id": "rss-mittr-10-charts-ai-2026",
+      "lens": "broad",
+      "summary": "MIT Technology Review's Michelle Kim published \"These 10 charts show what changed in AI in 2026\", a year-in-review covering scaling pressure, China catching up to the US, AI improving itself, AI math results, AI-driven cyberattacks, Nvidia, AI and the US economy, data center backlash, public worry and US regulation.",
+      "facts": [
+        "Section headings: Scaling is under pressure; China is catching up to the US; AI is improving itself; AI is solving the hardest problems in math; AI is turbocharging cyberattacks; Nvidia had a tumultuous year; AI is propping up the US economy, but it isn't paying its way yet; The backlash against data centers is growing; Americans are increasingly worried about AI; The US is starting to regulate AI",
+        "Scaling section: compute used to train the most advanced models has grown fivefold every year since 2020, and keeping up could take another $6.7 trillion in data center spending by 2030",
+        "China section: China's open-weight models are \"now only about three to six months behind in terms of capabilities\"",
+        "Self-improvement section: cites METR's November report finding that since October 2025 Anthropic's AI models had improved nearly twice as fast as before, with AI tools accounting for about 80% of the speedup"
+      ],
+      "source": {
+        "name": "MIT Tech Review AI",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "topic": "ai-2026-year-in-review"
+    },
+    {
+      "id": "x-vitalikbuterin-539240",
+      "lens": "frontier-capital",
+      "summary": "Vitalik Buterin says he is extremely confident Ethereum will become quantum and AI-safe very soon, and that the work is accelerating features that could be called \"ethereum 3.0\", adding that he is optimistic about Ethereum's privacy on a 6-month timescale.",
+      "facts": [
+        "Buterin says there are at least three separate efforts (CL, EL, cryptography) across different entities (@ethereumfndn, @ethlabs_org, client teams), with discussions every day",
+        "Quote: \"eg. I'm feeling super optimistic about Ethereum's privacy on a 6-month timescale now\"",
+        "136 bookmarks"
+      ],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2133499513226539240",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-17T09:48:17.000Z",
+      "metrics": {
+        "likes": 2910,
+        "reposts": 430,
+        "replies": 306,
+        "views": 149332,
+        "capturedAt": "2026-12-17T11:36:00.000Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/VitalikButerin/status/2133499513226539240",
+      "topic": "ethereum-quantum-ai-safe"
+    },
+    {
+      "id": "x-vitalikbuterin-554178",
+      "lens": "frontier-capital",
+      "summary": "In a reply, Vitalik Buterin says the programming languages of the future will be about showing how programs work, and what proven properties they have, to humans and bots, for example a compiler from program to an SVG diagram showing where the isolation boundaries are.",
+      "facts": [
+        "Quotes a preview of AEL, an \"Agentic Engineering Language\" that its author describes as a structured declarative language to capture a system's shape, requirements, invariants and architecture",
+        "AEL preview claims that in early evals, AEL-assisted changes consumed 44-71% fewer tokens and architecture comprehension was achieved 3.3x faster than with raw code (author's claim, not verified)",
+        "Reply to a post quoting Kim Morrison: \"Programming languages are dead! Long live Lean & Assembly!\""
+      ],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2133505264225542178",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-17T10:11:08.000Z",
+      "metrics": {
+        "likes": 103,
+        "reposts": 4,
+        "replies": 16,
+        "views": 5888,
+        "capturedAt": "2026-12-17T11:36:00.000Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "firstSeen": "2026-12-17",
+      "imageHint": "https://x.com/VitalikButerin/status/2133505264225542178",
+      "topic": "languages-showing-proven-properties"
+    }
+  ]
+}
