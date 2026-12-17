@@ -1,0 +1,534 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-17-1834",
+  "generatedAt": "2026-12-17T23:34:15.820Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-17T17:31:19.000Z",
+    "to": "2026-12-17T23:34:15.820Z"
+  },
+  "sourceNotes": [
+    "X: reads via the built-in public X reads: 5 lane searches excluding replies and reposts since 2026-12-17T16:30Z (howTo x2, bigPicture x2, frontierCapital+design including replies), 5 page-2 reads, 4 query-lane searches, 1 thread read (Muse voice), 2 get_posts_by_ids (details, then metrics refresh), 6 reply searches. Ten earlier search attempts were rejected client-side for unsupported post fields (referenced_tweets, author_id) and never reached X. No X auth or rate-limit errors.",
+    "X query lane (Claude Skills, Claude Code workflow, multi-agent orchestration, loop engineering): low-engagement skill lists, giveaways and engagement bait; none used.",
+    "bestReply: checked replies on 6 X candidates (ClaudeDevs best practices, ClaudeDevs desktop replies, claudeai quick write, AravSrinivas Perplexity for Engineering, claudeai ZDR, mattshumer_ instructions); no reply reached 5 likes. No bestReply recorded.",
+    "authorBaseline omitted for all X candidates (authors' last ~20 posts not read, to save rate budget).",
+    "Metrics for X candidates were read with get_posts_by_ids at 2026-12-17T23:34:15.820Z.",
+    "howTo lane: sponsored-style promos (Ronycoder on ElevenLabs MCP, Salesforce migration, Voyager Cloud, MOA, Landbase Landmark; kloss_xyz on Voyager Cloud render farm and Landbase) not used. LangChain/hwchase17 raven-1 webinar promos are follow-ups to the Dec 16 launch; not used. AlexFinn M5 Ultra local-model purchase is personal commentary; ThePrimeagen git merge conflict opinion; gregisenberg grok bot business video; NousResearch Hermes posts and Kling 4.5 availability; theo T3 Code posts: not used.",
+    "bigPicture lane: a16z Stripe profile posts and patrickc Stripe post continue the Stripe story reported at midday; not re-reported. beffjezos Sergey Brin posts continue the founder-mode story reported at midday; beffjezos Zuck post is a joke about a baby announcement. eastdakota 'Pay attention' quotes a cryptography-breakthrough speculation without detail. alexandr_wang Muse Video 2 posts continue Dec 16 stories. garrytan Neon and RSI posts are short opinions. systematicls calling theo disingenuous is personal drama; not used.",
+    "frontierCapital lane: TaviCosta gold higher-low post is a commodity price view; RayDalio repeated a principle-of-the-day; nathanbenaich posts are short quote reactions ('the age of (scientific) abundance'); LynAldenContact only replies and a retweet. No original view cleared the bar. Metaplanet, gerovich, VitalikButerin, naval, bhorowitz: no posts in window.",
+    "Design lane: MengTo only replies in window. YC's Astra Games is included under broad, the lens its bigPicture lane maps to.",
+    "RSS: 12 of 13 feeds read (Stratechery via fetch); Dwarkesh Patel feed closed the connection. Nothing new of fit since the midday run: Simon Willison (UK mountains in the Grand Canyon vibe-coding demo; Datasette Paper), Verge AI (Signal's Meredith Whittaker podcast interview), MIT Tech Review (longevity feature), OpenAI blog (global post-election report), Atlantic headline ('Could There Be Just Six Months Before the AI Takeover Begins?'). Lenny, Stratechery, Benedict Evans, One Useful Thing, Gary Marcus, Mitchell Hashimoto: nothing new. Metaplanet Google News items are bitcoin transfer stories (crypto asset moves); not used.",
+    "Perplexity harness blog (perplexity.ai/hub/blog/intelligence-architecture) returned 403 to the fetcher; facts taken from the X posts.",
+    "arXiv: public RSS for cs.AI, cs.CL and cs.MA; same Dec 17 batch as earlier runs. No new agent paper added.",
+    "HN: Mistral 5 Nano and Flash (802 points, 18:33Z) used. 'Google suspended our whole GCP project on a suspected Gemini terms violation' (382 points, 16:45Z) is a single two-person company's account, posted before the midday run; not used."
+  ],
+  "candidates": [
+    {
+      "id": "x-claudedevs-rethinking-best-practices",
+      "lens": "practical",
+      "topic": "claude-code-long-session-setup",
+      "summary": "ClaudeDevs published \"Rethinking Claude Code best practices\" (by Lydia Hallie, dated Dec 16, 2026), a playbook arguing that as models improve and sessions run much longer, best practices have shifted from the prompt to the setup of the repo and environment.",
+      "facts": [
+        "Four parts: steering, approving, checking, orchestrating",
+        "Steering: remove outdated CLAUDE.md instructions such as all-caps IMPORTANT/MUST; the /doctor prompt-audit command checks CLAUDE.md and skills for instructions the current model no longer needs",
+        "Approving: auto mode, the default permission mode since August, runs a separate classifier on most non-read actions; autoMode settings let teams declare what they trust",
+        "Checking: add pass/fail checks (tests, build, screenshots), write acceptance tests before code changes, run checks in hooks, run the same CI on every PR",
+        "Orchestrating: one main session acts as orchestrator; in Claude Code Projects (beta) the coordinator starts a thread per task"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "related": [
+        {
+          "name": "claude.dev blog: Rethinking Claude Code best practices",
+          "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+        }
+      ],
+      "publishedAt": "2026-12-17T21:36:11.000Z",
+      "metrics": {
+        "likes": 4191,
+        "reposts": 209,
+        "replies": 139,
+        "views": 280505,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "imageHint": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-claudedevs-desktop-reply-while-working",
+      "lens": "practical",
+      "topic": "claude-code-desktop-mid-task-replies",
+      "summary": "ClaudeDevs announced that Claude Code on desktop can now answer your messages while it is still working: you can ask how it is going or add a request, and Claude replies quickly without interrupting the task. Rolling out now; users are told to update the app.",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-17T20:13:17.000Z",
+      "metrics": {
+        "likes": 7572,
+        "reposts": 223,
+        "replies": 314,
+        "views": 277627,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-claudedevs-artifacts-ephemeral-living",
+      "lens": "practical",
+      "topic": "claude-code-team-artifacts",
+      "summary": "ClaudeDevs shared a write-up of how the Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs and run a review queue that updates itself, including how they decide which artifacts to keep.",
+      "facts": [
+        "The article (Kevin Martin, Dec 16, 2026) splits artifacts into ephemeral ones (meeting brief, review brief, mockup) and living ones (project tracker, standing dashboard, reference page)",
+        "Suggested test: ask how long the artifact will stay relevant; a living artifact needs an owner and upkeep, often delegated to Claude through a routine",
+        "Before discarding an ephemeral artifact, save the prompt or layout"
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "related": [
+        {
+          "name": "Claude: How the Claude Code team uses Artifacts",
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+        }
+      ],
+      "publishedAt": "2026-12-17T19:07:00.000Z",
+      "metrics": {
+        "likes": 1904,
+        "reposts": 93,
+        "replies": 67,
+        "views": 238169,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-claudeai-quick-write-voice",
+      "lens": "practical",
+      "topic": "claude-quick-write-dictation",
+      "summary": "Anthropic launched quick write: users can talk rather than type in almost any app on the computer, holding a shortcut and speaking, or asking Claude to draft a reply. It is turned on in the Claude desktop app and is in beta on Free, Pro, Max and Ultra.",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2133624240683589660",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "publishedAt": "2026-12-17T18:03:54.000Z",
+      "metrics": {
+        "likes": 15768,
+        "reposts": 770,
+        "replies": 814,
+        "views": 1991601,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://x.com/claudeai/status/2133624240683589660",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-mattshumer-agent-communication-instructions",
+      "lens": "practical",
+      "topic": "agent-communication-instructions",
+      "summary": "mattshumer_ shared an instruction block to put in a personal agent's instructions so it models the recipient's perspective before communicating and has a fresh agent with no prior context review and compress each draft.",
+      "facts": [
+        "Verbatim start of the shared instructions: \"Whenever communicating with another person or agent, model their perspective. What do they already know? What do they need to know? What should they not know? What will they infer?\"",
+        "It tells the agent to treat private context, motives, constraints and internal deliberations as private by default",
+        "Review loop: \"Repeat the loop/iterate until a fresh agent (each round!) understands every detail, implication, and intended action without clarification.\""
+      ],
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2133636050513789311",
+        "type": "x",
+        "handle": "mattshumer_"
+      },
+      "publishedAt": "2026-12-17T18:50:50.000Z",
+      "metrics": {
+        "likes": 707,
+        "reposts": 13,
+        "replies": 58,
+        "views": 63584,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/mattshumer_/status/2133636050513789311",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-kunchenguid-weekly-decision-review-prompt",
+      "lens": "practical",
+      "topic": "weekly-decision-review-prompt",
+      "summary": "kunchenguid shared a prompt he runs as a weekly automation that reviews the past 7 days of decisions and proposes deterministic rules or standing directions so the same choices are not repeated.",
+      "facts": [
+        "Verbatim prompt: \"analyze choices i've made in the past 7 days, identify consistent patterns/principles that emerge, and propose deterministic rules or standing directions so i don't need to repeat the same choices moving forward. optimize for precision so every skip would be of high confidence\"",
+        "He says it runs straightforwardly in @getinfinitary, where every decision is a card with full records, and should be doable in other harnesses"
+      ],
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2133636717689339941",
+        "type": "x",
+        "handle": "kunchenguid"
+      },
+      "publishedAt": "2026-12-17T18:53:29.000Z",
+      "metrics": {
+        "likes": 316,
+        "reposts": 14,
+        "replies": 21,
+        "views": 11505,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/kunchenguid/status/2133636717689339941",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-aravsrinivas-perplexity-for-engineering",
+      "lens": "practical",
+      "topic": "perplexity-for-engineering",
+      "summary": "Perplexity CEO Aravind Srinivas announced Perplexity for Engineering, saying Perplexity is now a coding agent; its bar to ship was waiting until its engineers moved organically from their existing tools, and in the first week of December 80% of Perplexity's PRs were created with Perplexity.",
+      "facts": [
+        "He says the main blocker for serious developers was the mismatch between a cloud sandbox and local dev environments with credentials; Perplexity now runs across machines",
+        "The harness was rewritten in Code Mode so every task is just code, and the whole company works in one harness",
+        "Over the past 6 months merged PRs grew 3.7x (2.6x from people outside engineering); in the last 3 months incidents fell 11% and the revert rate dropped more than 55%",
+        "A follow-up post says Perplexity rewrote its harness from scratch for Code Mode and shares a research blog on why it beats other harnesses with the same model"
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2133618590335094924",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "related": [
+        {
+          "name": "@perplexity_ai: Introducing Perplexity for Engineering",
+          "url": "https://x.com/perplexity_ai/status/2133618005741645871"
+        },
+        {
+          "name": "@AravSrinivas on the harness rewrite",
+          "url": "https://x.com/AravSrinivas/status/2133620236817457204"
+        },
+        {
+          "name": "Perplexity blog: Intelligence architecture",
+          "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:41:27.000Z",
+      "metrics": {
+        "likes": 659,
+        "reposts": 43,
+        "replies": 95,
+        "views": 61935,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://x.com/AravSrinivas/status/2133618590335094924",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-rauchg-deepseek-subagent-delegation",
+      "lens": "practical",
+      "topic": "deepseek-subagent-delegation",
+      "summary": "rauchg said DeepSeek has found a complement to large frontier models by being the best model to delegate tasks to, and suggested adding a hint to an AGENTS.md file to use deepseek/deepseek-v4.1-flash-1214 for subagents unless the delegated task is very complex.",
+      "facts": [
+        "Quoted @vercel_dev post: DeepSeek V4.1 Flash 1214 is the most popular open-weight launch of the quarter, used by 3.3% of teams in 48h"
+      ],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2133652411235614906",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "related": [
+        {
+          "name": "@vercel_dev on DeepSeek V4.1 Flash 1214 adoption",
+          "url": "https://x.com/vercel_dev/status/2133649882032304327"
+        }
+      ],
+      "publishedAt": "2026-12-17T19:55:50.000Z",
+      "metrics": {
+        "likes": 222,
+        "reposts": 8,
+        "replies": 34,
+        "views": 17386,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/rauchg/status/2133652411235614906",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "hn-mistral-5-nano-flash",
+      "lens": "broad",
+      "topic": "mistral-5-nano-flash",
+      "summary": "Mistral released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models built with NVIDIA and the Nemotron Coalition, available under the Mistral Ecosystem Open-Weight 5 license (a modified MIT license).",
+      "facts": [
+        "Nano: 95B parameters (7B active), which Mistral says can run on a single NVIDIA Hopper GPU",
+        "Flash: 422B parameters (24B active); Mistral reports a score of 40.4 on the AA Intelligence Index",
+        "Mistral says its models went from solving 6% of a set of hard real-world agentic tasks (Devstral 2) to 60% (Mistral Large 4 in October) to 77% (Mistral 5 Flash)",
+        "Weights on Hugging Face; also on OpenRouter and the Mistral platform",
+        "Hacker News: 802 points at time of reading"
+      ],
+      "source": {
+        "name": "Mistral: Mistral 5. Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50940325"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:33:57.000Z",
+      "metrics": {
+        "points": 802
+      },
+      "care": 4,
+      "proof": 5,
+      "imageHint": "https://mistral.ai/news/mistral-5/",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-claudeai-zdr-enterprise-frontier-safeguards",
+      "lens": "broad",
+      "topic": "zero-data-retention-enterprise",
+      "summary": "Anthropic said companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards, available in public beta.",
+      "facts": [
+        "Anthropic: EFS was developed with over 100 customers, including a quarter of the Fortune 100; previously EFS ZDR only covered a company's internal use of Claude",
+        "Eligible customers can use models such as Claude Fable 5.2 with ZDR plus automated safety monitoring that looks for misuse patterns across many requests",
+        "Automated safety monitoring analyzes data stored entirely on infrastructure controlled by the customer or the company building on Claude, without Anthropic storing customer data"
+      ],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2133640163351777650",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "related": [
+        {
+          "name": "Claude: Offer zero data retention with Enterprise Frontier Safeguards",
+          "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+        }
+      ],
+      "publishedAt": "2026-12-17T19:07:10.000Z",
+      "metrics": {
+        "likes": 2362,
+        "reposts": 132,
+        "replies": 158,
+        "views": 206223,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "imageHint": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-rauchg-vercel-audited-zdr",
+      "lens": "broad",
+      "topic": "zero-data-retention-enterprise",
+      "summary": "Vercel CEO Guillermo Rauch announced Audited ZDR on AI Gateway, a tier that routes requests only to providers with independent audits of their zero data retention practices, and listed six ZDR requirements.",
+      "facts": [
+        "Vercel changelog: two modes, Standard (audited providers plus select cloud providers and frontier model developers with ZDR offerings) and Strict (only providers with a published independent audit)",
+        "Baseten and Modal are the first providers to complete the audit, both repeating it every quarter",
+        "Between audits Vercel runs canary ZDR audits using decoy credentials and URLs"
+      ],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2133645637933756659",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "related": [
+        {
+          "name": "Vercel changelog: Audited ZDR is now live on AI Gateway",
+          "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway"
+        }
+      ],
+      "publishedAt": "2026-12-17T19:28:55.000Z",
+      "metrics": {
+        "likes": 298,
+        "reposts": 14,
+        "replies": 26,
+        "views": 20920,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 5,
+      "imageHint": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-alexandr-wang-muse-realtime-voice-api",
+      "lens": "broad",
+      "topic": "muse-realtime-voice-api",
+      "summary": "Alexandr Wang announced that Muse realtime voice, the conversational speech model powering voice in Muse, is coming to the API; it delegates to reasoning and agentic text backends.",
+      "facts": [
+        "Thread: when a request needs tools or deeper reasoning, the model delegates to a Muse model or the developer's own agent while keeping the conversation going; results come in between turns",
+        "It waits through brief pauses, and if cut off it picks up from what the user actually heard",
+        "Wang says the model already powers millions of conversations in Muse"
+      ],
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2133624759003001014",
+        "type": "x",
+        "handle": "alexandr_wang"
+      },
+      "publishedAt": "2026-12-17T18:05:58.000Z",
+      "metrics": {
+        "likes": 1477,
+        "reposts": 114,
+        "replies": 78,
+        "views": 128989,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://x.com/alexandr_wang/status/2133624759003001014",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-openai-public-benefit-impact-report",
+      "lens": "broad",
+      "topic": "openai-public-benefit-impact-report",
+      "summary": "OpenAI said it is publishing its first Public Benefit Impact Report on progress toward its mission, describing progress against four objectives, and will release the report annually.",
+      "facts": [
+        "Objectives listed: advance the AI frontier for humanity; broadly distribute AI's benefits; protect people and preserve human control; grow responsibly"
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2133672576673026071",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-17T21:15:58.000Z",
+      "metrics": {
+        "likes": 2045,
+        "reposts": 177,
+        "replies": 262,
+        "views": 180679,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 2,
+      "proof": 4,
+      "imageHint": "https://x.com/OpenAI/status/2133672576673026071",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-rauchg-vercel-shopify-pr-graph",
+      "lens": "broad",
+      "topic": "shopify-pr-velocity",
+      "summary": "rauchg said what Vercel is experiencing matches the Shopify graph almost exactly: Vercel is shipping more PRs and landing more changelogs than ever while incidents are dramatically down.",
+      "facts": [
+        "He notes Vercel's PR graph has the same shape as its changelog rate, which he calls a proxy for PRs that landed a product improvement worth communicating",
+        "Follows the Shopify PR-velocity posts reported in the morning run"
+      ],
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2133635805621129381",
+        "type": "x",
+        "handle": "rauchg"
+      },
+      "publishedAt": "2026-12-17T18:49:51.000Z",
+      "metrics": {
+        "likes": 857,
+        "reposts": 42,
+        "replies": 87,
+        "views": 60880,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/rauchg/status/2133635805621129381",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-darioamodei-claude-conjectures",
+      "lens": "broad",
+      "topic": "anthropic-claude-conjectures",
+      "summary": "Dario Amodei wrote about Claude Conjectures: Anthropic's life sciences team worked with Claude agents to dig through DNA and other data and uncovered tens of thousands of new ideas for scientists, some shared as conjectures, with up to $100 million in grants and Claude credits for scientists to explore them.",
+      "facts": [
+        "Amodei: all of these ideas still need confirmation, usually by lab experiment",
+        "He calls the project itself an experiment and says Anthropic is open to feedback on how to work with the scientific community"
+      ],
+      "source": {
+        "name": "@DarioAmodei on X",
+        "url": "https://x.com/DarioAmodei/status/2133656852638634030",
+        "type": "x",
+        "handle": "DarioAmodei"
+      },
+      "related": [
+        {
+          "name": "Anthropic: Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures"
+        }
+      ],
+      "publishedAt": "2026-12-17T20:13:29.000Z",
+      "metrics": {
+        "likes": 7075,
+        "reposts": 659,
+        "replies": 455,
+        "views": 381874,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://www.anthropic.com/conjectures",
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "x-ycombinator-astra-games",
+      "lens": "broad",
+      "topic": "astra-3d-threejs",
+      "summary": "Y Combinator launched Astra Games, a collection of 3D games, worlds and videos people made with recent AI models such as Astra 6.3, where visitors can explore, find prompts to remix, or add their own.",
+      "source": {
+        "name": "@ycombinator on X",
+        "url": "https://x.com/ycombinator/status/2133665646533914833",
+        "type": "x",
+        "handle": "ycombinator"
+      },
+      "related": [
+        {
+          "name": "Astra Games",
+          "url": "https://astra-games.ycombinator.com"
+        }
+      ],
+      "publishedAt": "2026-12-17T20:48:26.000Z",
+      "metrics": {
+        "likes": 360,
+        "reposts": 23,
+        "replies": 44,
+        "views": 53081,
+        "capturedAt": "2026-12-17T23:34:15.820Z"
+      },
+      "care": 2,
+      "proof": 4,
+      "imageHint": "https://astra-games.ycombinator.com",
+      "firstSeen": "2026-12-17"
+    }
+  ]
+}
