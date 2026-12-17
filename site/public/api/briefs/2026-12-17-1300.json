@@ -1,0 +1,307 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-17-1300",
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T18:05:31Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "claude-conjectures",
+      "headline": "Anthropic's Claude agents produced tens of thousands of biology conjectures",
+      "whyItMatters": "AI now generates research leads faster than labs can test them; validation is the new constraint."
+    },
+    {
+      "itemId": "banks-agent-liability",
+      "headline": "Major banks shift AI agent liability onto customers",
+      "whyItMatters": "Agent mistakes with money will land on users and companies, not banks, under new terms."
+    },
+    {
+      "itemId": "brin-google-ai-compute",
+      "headline": "FT: Sergey Brin took control of Google's AI compute choices",
+      "whyItMatters": "Who allocates compute now decides strategy; Google's leadership shake-up shows the stakes."
+    }
+  ],
+  "items": [
+    {
+      "id": "claude-conjectures",
+      "title": "Anthropic opens a catalog of Claude-made biology conjectures",
+      "takeaway": "Agent teams produced tens of thousands of candidate findings; up to $100M funds lab tests.",
+      "soWhat": "Agent swarms now generate research hypotheses at scale; the bottleneck moves to lab validation.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 9,
+      "publishedAt": "2026-12-17T17:21:04Z",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+      },
+      "related": [
+        {
+          "name": "Anthropic: Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "name": "Conjectures catalog",
+          "url": "https://conjectures.claude.com/"
+        }
+      ],
+      "image": {
+        "src": "/img/claude-conjectures.jpg",
+        "alt": "Image from @AnthropicAI on X"
+      },
+      "heat": {
+        "score": 17,
+        "level": "none",
+        "metric": "38k views"
+      }
+    },
+    {
+      "id": "embeddinggemma-biomedicine",
+      "title": "Google opens EmbeddingGemma for private medical search on device",
+      "takeaway": "Beats MedSigLIP on 26 of 27 benchmarks at about half the active size; offline versions under 200 MB.",
+      "soWhat": "Health teams can run retrieval for agents without sending patient data outside their network.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-17T17:00:44Z",
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2133608343839400353"
+      },
+      "related": [
+        {
+          "name": "@GoogleDeepMind on X",
+          "url": "https://x.com/GoogleDeepMind/status/2133608262620561906"
+        }
+      ],
+      "image": {
+        "src": "/img/embeddinggemma-biomedicine.jpg",
+        "alt": "Image from @sundarpichai on X"
+      },
+      "heat": {
+        "score": 20,
+        "level": "none",
+        "metric": "58k views"
+      }
+    },
+    {
+      "id": "mengto-threejs-elden-ring",
+      "title": "Meng To moves his Elden Ring park from Blender to three.js",
+      "takeaway": "Three more days with Astra 6.3 and 3 subagents put the scene in the browser.",
+      "soWhat": "Agent-built 3D is moving from offline renders to interactive web experiences.",
+      "lens": "design",
+      "momentum": "shift",
+      "importance": 4,
+      "publishedAt": "2026-12-17T16:53:01Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2133606403705393402"
+      },
+      "image": {
+        "src": "/img/mengto-threejs-elden-ring.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "1k views"
+      }
+    },
+    {
+      "id": "brin-google-ai-compute",
+      "title": "FT: Sergey Brin took control of Google's AI compute decisions",
+      "takeaway": "Per the FT, prized research projects were gutted and Shazeer, Dean and Vinyals later left.",
+      "soWhat": "Compute allocation is now a top-level power decision; who controls it shapes the roadmap.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-17T16:33:23Z",
+      "source": {
+        "name": "@swyx on X",
+        "url": "https://x.com/swyx/status/2133601461502419140"
+      },
+      "related": [
+        {
+          "name": "Benzinga on the FT report",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64242513/sergey-brin-google-ai-projects"
+        },
+        {
+          "name": "@beffjezos on X",
+          "url": "https://x.com/beffjezos/status/2133611087975100848"
+        }
+      ],
+      "image": {
+        "src": "/img/brin-google-ai-compute.jpg",
+        "alt": "Image from @swyx on X"
+      },
+      "heat": {
+        "score": 3,
+        "level": "none",
+        "metric": "13k views"
+      }
+    },
+    {
+      "id": "openrouter-2026-tokens",
+      "title": "OpenRouter: 3.2 quadrillion tokens in 2026, 27x last year",
+      "takeaway": "Across 956 models and 128 providers; agents drove most of the volume by November.",
+      "soWhat": "Agent workloads, not chat, now drive model demand; budget inference for autonomous runs.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-17T16:04:48Z",
+      "source": {
+        "name": "@OpenRouter on X",
+        "url": "https://x.com/OpenRouter/status/2133594268275216750"
+      },
+      "related": [
+        {
+          "name": "OpenRouter Universe",
+          "url": "https://openrouter.ai/universe"
+        },
+        {
+          "name": "@kloss_xyz on X",
+          "url": "https://x.com/kloss_xyz/status/2133597863305503075"
+        }
+      ],
+      "image": {
+        "src": "/img/openrouter-2026-tokens.jpg",
+        "alt": "Image from @OpenRouter on X"
+      },
+      "heat": {
+        "score": 14,
+        "level": "none",
+        "metric": "117k views"
+      }
+    },
+    {
+      "id": "stripe-agent-payments",
+      "title": "a16z: agent spend through Stripe's Link wallet hit 115x since September",
+      "takeaway": "Stripe is building APIs for models, agents and machine payments as weekly launches doubled.",
+      "soWhat": "Agent payments are becoming real infrastructure; check whether your checkout accepts agent buyers.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-17T15:05:54Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2133579447613960586"
+      },
+      "related": [
+        {
+          "name": "@a16z on X: Stripe new businesses",
+          "url": "https://x.com/a16z/status/2133601370205003801"
+        }
+      ],
+      "image": {
+        "src": "/img/stripe-agent-payments.jpg",
+        "alt": "Image from @a16z on X"
+      },
+      "heat": {
+        "score": 4,
+        "level": "none",
+        "metric": "15k views"
+      }
+    },
+    {
+      "id": "opencode-native-rust",
+      "title": "OpenCode drops Electron for a native Rust app, claims 100x speed",
+      "takeaway": "v2.6.0 also lets subagents spawn their own subagents and adds JavaScript GUI plugins.",
+      "soWhat": "Coding agent tools now compete on harness speed and control, not only on the model.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-17T15:01:06Z",
+      "source": {
+        "name": "OpenCode changelog",
+        "url": "https://opencode.ai/changelog/v2.6.0"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50936753"
+        }
+      ],
+      "image": {
+        "src": "/img/opencode-native-rust.jpg",
+        "alt": "Image from OpenCode changelog"
+      }
+    },
+    {
+      "id": "banks-agent-liability",
+      "title": "Banks say customers own what their AI agents do",
+      "takeaway": "PNC terms from Dec 19 make users responsible for agent transactions; Citi treats agent acts as authorized.",
+      "soWhat": "Before letting agents touch money or accounts, assume your company carries the loss.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-17T13:30:00Z",
+      "source": {
+        "name": "The Verge",
+        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+      },
+      "image": {
+        "src": "/img/banks-agent-liability.jpg",
+        "alt": "Image from The Verge"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "PNC Bank terms",
+      "quote": "subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates and information it accesses or shares",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+    },
+    {
+      "handle": "@beffjezos",
+      "quote": "Google is back in founder mode. This is why Gemini is back on top. Bullish.",
+      "url": "https://x.com/beffjezos/status/2133611087975100848"
+    },
+    {
+      "handle": "Patrick and John Collison, via @a16z",
+      "quote": "day one of the singularity",
+      "url": "https://x.com/a16z/status/2133601370205003801"
+    },
+    {
+      "handle": "@theo",
+      "quote": "overtook OpenRouter for raw token throughput two weeks ago",
+      "url": "https://x.com/theo/status/2133558165719630118"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/theo/status/2133558165719630118",
+      "handle": "@theo",
+      "text": "T3 Code overtook OpenRouter for raw token throughput two weeks ago, theo says.",
+      "metric": "1.7k likes",
+      "note": "Coding agent tools claim usage on par with model routers; the figure is unverified."
+    },
+    {
+      "url": "https://x.com/sundarpichai/status/2133608343839400353",
+      "handle": "@sundarpichai",
+      "text": "EmbeddingGemma for Biomedicine: open multimodal medical embeddings, with on-device versions under 200 MB.",
+      "metric": "1.4k likes",
+      "note": "An open, offline medical model fits privacy rules that keep cloud AI out of health."
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+      "handle": "@AnthropicAI",
+      "text": "Claude Conjectures: an open catalog of agent-made biology discoveries, plus up to $100M to test them.",
+      "metric": "831 likes",
+      "note": "A frontier lab is putting grant money behind AI-generated science."
+    },
+    {
+      "url": "https://x.com/OpenRouter/status/2133594268275216750",
+      "handle": "@OpenRouter",
+      "text": "Users sent 3.2 quadrillion tokens across 956 models in 2026, 27x last year.",
+      "metric": "565 likes",
+      "note": "A rare public measure of how fast agent demand is growing."
+    },
+    {
+      "url": "https://x.com/a16z/status/2133579447613960586",
+      "handle": "@a16z",
+      "text": "Stripe processes payments equal to over 1.7% of global GDP and is building APIs for agents.",
+      "metric": "137 likes",
+      "note": "Investors see payment rails as the next layer of agent infrastructure."
+    }
+  ]
+}
