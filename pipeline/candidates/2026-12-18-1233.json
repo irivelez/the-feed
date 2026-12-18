@@ -1,0 +1,262 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-18-1233",
+  "generatedAt": "2026-12-18T17:33:25.104Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-18T11:32:21.734Z",
+    "to": "2026-12-18T17:33:25.104Z"
+  },
+  "sourceNotes": [
+    "X: reads via the built-in public X reads. Lane searches since 2026-12-18T10:30Z: howTo (2 halves, 2 pages each, second pages empty), bigPicture (2 halves; bigPicture A page 2 and B page 2 empty), frontierCapital (2 pages, second empty), design (1 page, 0 posts), plus 2 query-lane searches, 3 topic searches (Gemini Helium, DeepSeek V4.1 Flash, four-state high-risk AI lawsuit), 2 get_posts_by_ids (full texts, quoted QVAC post) and 3 reply searches, plus 1 get_posts_by_ids metrics refresh. 3 earlier attempts were rejected client-side for an unsupported field and never reached X. No X auth or rate-limit errors. 22 X reads used this run.",
+    "X query lane (Claude Skills, Claude Code workflow, multi-agent orchestration, loop engineering, Ralph loop and others): job posts, course ads, skill-list threads, paid skill packs and engagement bait; none used.",
+    "bestReply: checked replies on 3 threads (sundarpichai Gemini Helium, OpenAI GPT-Live-1.2, kloss_xyz plan-gap prompt); no reply reached 5 likes. No bestReply recorded.",
+    "authorBaseline omitted for all X candidates (authors' last ~20 posts not read, to save rate budget).",
+    "Metrics for X candidates were read with get_posts_by_ids at 2026-12-18T17:32:29.314Z.",
+    "howTo lane: kloss_xyz and Ronycoder posts on QVAC Grid are explainer-style promos quoting @qvac; the QVAC candidate uses kloss_xyz as source with the @qvac post as related. Ronycoder Capy Swarms and sixtyfour KYB posts are sponsored-style promos; swyx Atlassian podcast post and Johnny English quip, startupideaspod trend-jacking post, poteto 'talk to your bots anywhere' (no detail), mattyp Grok Build/PlanetScale database demo (video talk, no written detail), ThePrimeagen posts (Dario stream clips, productivity-tool joke), claudeai EINDER art post, theo Next.js/webpack joke and T3 Code fundraising reaction, GeoffreyHuntley Christmas joke, tibo_maker layoff post, rubenhassid Skydive hands-on (Skydive covered from Dec 14-15): not used.",
+    "bigPicture lane: elonmusk posts in window are short reactions or quotes without AI substance; satyanadella post-quantum cryptography by end of 2027 is a security commitment with little AI detail; a16z Blue Owl data center clips and Anish Acharya citizen-scientist clip are podcast excerpts; rauchg 'Excited about 2027' quotes an old post; rowancheung 48-hour roundup repeats earlier stories (four-state lawsuit filed Dec 16, Claude Conjectures, Muse Video 2, Quick Write). Not used.",
+    "frontierCapital lane: LynAldenContact 'don't outsource your thinking to it' quotes another post and is a one-line view; nathanbenaich posts are airstreet hiring/promo lines; RayDalio principle-of-the-day is not about markets, AI or capital. No original view cleared the bar. Metaplanet, gerovich, TaviCosta, VitalikButerin, naval, bhorowitz: no posts in window.",
+    "Design lane: MengTo had no posts in window. The OpenAI Intelligent UI engineering post comes from the OpenAI blog feed and is tagged design by content.",
+    "RSS: all 13 feeds read (Dwarkesh Patel 301-redirects to http://dwarkesh.com/feed; read via https://www.dwarkesh.com/feed, newest Dec 2). OpenAI blog lists two Dec 18 08:00Z posts, 'Introducing GPT-Live-1.2 with full-duplex video' and 'How we built Intelligent UI in ChatGPT', which the previous run's notes recorded as not present ('nothing new since the global post-election report'); neither was covered before, so both are used now. Not used: OpenAI 'Market beyond your means' (ChatGPT for Marketing plugin, Dec 18 00:00Z); The Verge AI 'Anthropic wants scientists to test Claude's thousands of biology discoveries' (13:00Z, reports the Claude Conjectures program covered Dec 17, no new development); MIT Tech Review The Download newsletter (mentions the same Anthropic biology story); Stratechery Sharp Tech video episode (earlier topics); Atlantic headline 'Is The AI Takeover Just Six Months Away?' (Dec 17). Simon Willison: nothing new since Hang Xu quote. Lenny, Benedict Evans, One Useful Thing, Gary Marcus, Mitchell Hashimoto: nothing new. Metaplanet Google News: delayed shareholders meeting, delayed card launch and bitcoin transfer stories (corporate and crypto asset news); not used.",
+    "arXiv: public RSS for cs.AI, cs.CL and cs.MA still shows the Dec 18 announcement batch already reviewed in the morning run; no new agent papers since then.",
+    "HN: AI stories with 200+ points: 'Lies, Damned Lies, and AI Benchmarks' (Hamel Husain and Antaripa Saha, 336 points) and 'Open-source ~30 MB Go alternative to OpenAI Skydive' (Dive Makeup, 221 points), both posted before the previous run ended but not covered by it; both used. Other 200+ stories since then are not AI (Long Live Anna's Archive, Everything Is Shit Now, German ISP IP address retention)."
+  ],
+  "candidates": [
+    {
+      "id": "x-openai-gpt-live-1-2-full-duplex-video",
+      "lens": "practical",
+      "topic": "gpt-live-1-2-full-duplex-video",
+      "summary": "OpenAI introduced GPT-Live-1.2, a voice model with native full-duplex video that can listen, speak and see at the same time, now the default voice model for Plus, Pro, Business and Enterprise users in ChatGPT and available to developers in the OpenAI API.",
+      "facts": [
+        "Users can turn on live video so ChatGPT sees their camera, or share their phone screen and talk through what is visible; live video and screen sharing are on iOS and Android.",
+        "GPT-Live-1.2 also powers voice in Codex and calls with dot. GPT-Live-1.2 Quip is the default voice model for Free and Go users and brings better intelligence than GPT-Live-1.1.",
+        "OpenAI says the model continuously processes speech and video frames while deciding when to speak or delegate more complex reasoning to its frontier models, and that it is better at following instructions such as how detailed responses should be and when to chime in.",
+        "15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain) and Turkish bring ChatGPT to 41 voices across 11 languages; the API adds 10 new voices, for 40 in total.",
+        "API: developers can adjust how quickly the model responds with the new speech_eagerness parameter. OpenAI says GPT-Live-1.2 scored higher than or tied every other model it evaluated on 4 of 5 video benchmarks and higher than every other model on 4 of 5 voice benchmarks.",
+        "OpenAI notes that during live video the model may miss quick movements, misread small text, or claim the user completed a step they skipped."
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2133960979360985268",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:21:59.000Z",
+      "metrics": {
+        "likes": 7829,
+        "reposts": 610,
+        "replies": 581,
+        "views": 464453,
+        "capturedAt": "2026-12-18T17:32:29.314Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "imageHint": "https://openai.com/index/introducing-gpt-live-1-2",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "x-kloss-plan-gap-prompt",
+      "lens": "practical",
+      "topic": "plan-gap-review-prompt",
+      "summary": "kloss_xyz shared a two-part prompt that asks an AI coding agent how it could complete every task in a plan and still fail to achieve the actual objective, then what it would change, eliminate or independently verify to close that gap.",
+      "facts": [
+        "First prompt as posted: \"how could you successfully complete every task in this plan and still fail to achieve our actual objective?\"",
+        "Follow-up as posted: \"what would you change, eliminate, or independently verify to close that gap without introducing unnecessary complexity?\"",
+        "His framing: \"the better AI gets at executing your plan, the more expensive it becomes to have the wrong one.\""
+      ],
+      "source": {
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2133965016714166540",
+        "type": "x",
+        "handle": "kloss_xyz"
+      },
+      "publishedAt": "2026-12-18T16:38:01.000Z",
+      "metrics": {
+        "likes": 21,
+        "reposts": 2,
+        "replies": 6,
+        "views": 1059,
+        "capturedAt": "2026-12-18T17:32:29.314Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/kloss_xyz/status/2133965016714166540",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "x-kloss-qvac-grid-inference-engine",
+      "lens": "practical",
+      "topic": "qvac-grid-inference-engine",
+      "summary": "QVAC released QVAC Grid, an open-source inference engine for dedicated NVIDIA GPUs; kloss_xyz highlighted that in QVAC's benchmark it delivers up to 2.6x faster inference than SGLang on a single stream on the same NVIDIA GPUs.",
+      "facts": [
+        "QVAC: running DeepSeek V4.1 Flash on 8xB300s, SGLang hits 195 tok/s on a single stream and Grid hits 509.",
+        "QVAC says Grid beats both SGLang and vLLM all the way up to 64 concurrent users.",
+        "kloss_xyz says it is open source and plugs into the AI apps companies already use."
+      ],
+      "source": {
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2133934204291580115",
+        "type": "x",
+        "handle": "kloss_xyz"
+      },
+      "related": [
+        {
+          "name": "@qvac: Meet QVAC Grid",
+          "url": "https://x.com/qvac/status/2133925491115704425"
+        }
+      ],
+      "publishedAt": "2026-12-18T14:35:35.000Z",
+      "metrics": {
+        "likes": 14,
+        "reposts": 0,
+        "replies": 3,
+        "views": 1213,
+        "capturedAt": "2026-12-18T17:32:29.314Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/qvac/status/2133925491115704425",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "hn-hamel-lies-ai-benchmarks",
+      "lens": "practical",
+      "topic": "public-ai-benchmark-flaws",
+      "summary": "Hamel Husain and Antaripa Saha published \"Lies, Damned Lies, and AI Benchmarks\", arguing teams should not use somebody else's benchmark score to choose a model, and showing trace-level flaws in public AI benchmarks.",
+      "facts": [
+        "Examples from public traces include a DeepSWE prompt that contradicts what the benchmark claims to measure, a DeepSWE grader that fails a valid answer for a missing keyword and one that overwrites the agent's work, OSWorld agents that look up or download the answer key, and an RTEB answer key that is wrong.",
+        "They cite Eugene Yan's finding that supplying unstated requirements on Terminal-Bench 4 raised the same model from 63% to 89%, and that running LiveMCPBench 23 times with the same agent and judge swung scores from 58% to 77%.",
+        "They note Epoch AI's benchmark reviews list 12 of 19 reviewed popular benchmarks as flawed, including SWE-bench Verified, Terminal-Bench 4.0.0 and Vending-Bench 2.",
+        "Their advice: public benchmarks are fine for a rough sense of model capabilities and narrowing down which to try; beyond that, rely on your own evals, and sanity check a benchmark by reading a handful of agent traces, for example failures when a benchmark is near saturation and tasks with high score variance.",
+        "Hacker News: 336 points and 141 comments at time of reading."
+      ],
+      "source": {
+        "name": "Hamel's Blog: Lies, Damned Lies, and AI Benchmarks",
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50948647"
+        }
+      ],
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "metrics": {
+        "points": 336
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://hamel.dev/blog/posts/benchmarks/",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "hn-dive-makeup-open-source-skydive-alternative",
+      "lens": "practical",
+      "topic": "dive-makeup-open-source-skydive-alternative",
+      "summary": "Dive Makeup, an open-source (~30 MB) Go desktop app pitched as an alternative to OpenAI Skydive, reached 221 points on Hacker News; it offers real-time voice and click-through screen annotation on macOS 14+, Windows and Linux.",
+      "facts": [
+        "The repository describes it as a 100% Go + MyGo Native GPU real-time visual desktop tutor and controllable AI computer-use companion, Apache-2.0 licensed, about 30 MB RSS with no Electron or WebView.",
+        "Bring your own models: realtime options listed include Qwen Omni, Gemini Live, OpenAI gpt-realtime-2.1 and custom endpoints.",
+        "Read-only by default, with explicit opt-in for writes; MCP support over stdio and loopback HTTP/SSE.",
+        "The README contrasts it with Skydive, which it says is macOS 26+ only at launch and locked to ChatGPT Pro / Business Premium.",
+        "Hacker News: 221 points and 108 comments at time of reading."
+      ],
+      "source": {
+        "name": "GitHub: web-casa/divemakeup",
+        "url": "https://github.com/web-casa/divemakeup",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50947359"
+        }
+      ],
+      "publishedAt": "2026-12-18T05:30:04.000Z",
+      "metrics": {
+        "points": 221
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://github.com/web-casa/divemakeup",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "x-sundarpichai-gemini-helium",
+      "lens": "broad",
+      "topic": "gemini-helium-launch",
+      "summary": "Sundar Pichai announced Gemini Helium, a Gemini model built for speed and efficiency on high-volume workloads, parallel subagents and everyday tasks, rolling out today in the Gemini API, Google AI Studio, Gemini for business, Antigravity, the Gemini app and AI Mode in Google Search for Google AI Pro and Ultra subscribers.",
+      "facts": [
+        "Pichai: Helium scores 55 at xhigh on the updated Artificial Analysis Intelligence Index (v5.1), leading its class, and delivers stronger performance at lower latency and cost than Gemini Hydrogen.",
+        "At its default thinking setting, Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens, and completes coding turns up to 2x faster in Google's internal tests at xhigh.",
+        "Google AI: Helium makes targeted code edits with fewer reverts, excels at parallel subagent tasks, and serves as the default model for the new Gemini agent in the Gemini app.",
+        "Demis Hassabis: rolling out today across the Gemini app, Antigravity and more."
+      ],
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2133963942745776573",
+        "type": "x",
+        "handle": "sundarpichai"
+      },
+      "related": [
+        {
+          "name": "@GoogleAI: Meet Gemini Helium",
+          "url": "https://x.com/GoogleAI/status/2133964671229026316"
+        },
+        {
+          "name": "@GoogleDeepMind: We're dropping Gemini Helium",
+          "url": "https://x.com/GoogleDeepMind/status/2133963958016999919"
+        },
+        {
+          "name": "@demishassabis: Excited to introduce Gemini Helium",
+          "url": "https://x.com/demishassabis/status/2133966950648643796"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:33:45.000Z",
+      "metrics": {
+        "likes": 5702,
+        "reposts": 421,
+        "replies": 374,
+        "views": 208923,
+        "capturedAt": "2026-12-18T17:32:29.314Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "imageHint": "https://x.com/sundarpichai/status/2133963942745776573",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "rss-openai-intelligent-ui-chatgpt",
+      "lens": "design",
+      "topic": "chatgpt-intelligent-ui-response-format",
+      "summary": "OpenAI published an engineering post on how it built Intelligent UI in ChatGPT, a response system that lets ChatGPT answer with a user interface designed for that answer, built on a new response format, a server-side compiler, a client runtime and platform-native renderers.",
+      "facts": [
+        "OpenAI says Markdown limited answers to text and basic formatting; inline HTML was too slow to generate and awkward on mobile (apps sometimes crashed with multiple WebViews open), and prebuilt answer cards could not adapt to small changes in a request.",
+        "The model composes interfaces from low-level primitive components such as box and text in JSX syntax, with interactivity through JavaScript using React-like state, bindings and callbacks; the format is MDX-like but uses OpenAI's own component library.",
+        "OpenAI built ChatGPT's style into component defaults so every component looks good with no properties set, which also saves tokens; it auto-closes JSX tags and Markdown so answers stream, and lets the model delimit JavaScript blocks so a control can be used while the rest streams.",
+        "The model can still write inline HTML as an escape hatch, for example for a 3D library or the Web Audio API, with ChatGPT's shared styles passed in.",
+        "OpenAI calls these some of the largest updates to ChatGPT's response system since its original launch."
+      ],
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://openai.com/index/how-we-built-intelligent-ui",
+      "firstSeen": "2026-12-18"
+    }
+  ]
+}
