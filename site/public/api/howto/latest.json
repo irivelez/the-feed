@@ -1,139 +1,84 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-18T00:18:00Z",
-  "runId": "2026-12-17-1900",
+  "updatedAt": "2026-12-18T12:08:38Z",
+  "runId": "2026-12-18-0700",
   "howtos": [
     {
-      "id": "weekly-decision-log-to-standing-rules",
-      "dedupeKey": "weekly-decision-log-to-standing-rules",
-      "title": "Turn weekly decision logs into standing rules",
-      "what": "A weekly automation prompt that mines 7 days of choices for repeatable, high-confidence standing rules.",
-      "kind": "prompt",
-      "copy": [
-        "analyze choices i've made in the past 7 days, identify consistent patterns/principles that emerge, and propose deterministic rules or standing directions so i don't need to repeat the same choices moving forward. optimize for precision so every skip would be of high confidence"
-      ],
-      "whenToUse": "Run once a week over an agent harness or inbox that logs your past approvals and decisions.",
-      "source": {
-        "name": "@kunchenguid on X",
-        "url": "https://x.com/kunchenguid/status/2133636717689339941"
-      },
-      "author": {
-        "name": "kunchenguid",
-        "handle": "@kunchenguid"
-      },
-      "tags": [
-        "agents",
-        "automation",
-        "prompts"
-      ],
-      "quality": 5,
-      "verbatim": true,
-      "briefItem": {
-        "briefId": "2026-12-17-1900",
-        "itemId": "weekly-decision-review-prompt"
-      },
-      "addedAt": "2026-12-18T00:18:00Z"
-    },
-    {
-      "id": "claude-code-long-session-repo-setup",
-      "dedupeKey": "claude-code-long-session-repo-setup",
-      "title": "Configure repos for long Claude Code runs",
-      "what": "Four-step repo setup from the Claude Code team: audit rules, set auto-mode trust, add test hooks, and orchestrate threads.",
+      "id": "expert-domain-prompt-rewrite",
+      "dedupeKey": "expert-domain-prompt-rewrite",
+      "title": "Have the model rewrite your prompt as a top domain expert",
+      "what": "A meta-prompt that tells Claude to discard your method, write the world's best expert's prompt, and execute it.",
       "kind": "steps",
       "copy": [
-        "Run /doctor prompt-audit to strip outdated CLAUDE.md and skill rules (like all-caps MUST/IMPORTANT) the current model no longer needs.",
-        "Use auto mode (default classifier on non-read actions) and declare what your team trusts in autoMode settings.",
-        "Write acceptance tests before code changes, add pass/fail checks (tests, build, screenshots) in hooks, and run the same CI on every PR.",
-        "Run one main session as orchestrator, or use Claude Code Projects (beta) so the coordinator opens a thread per task."
+        "Before the model touches anything, instruct it to take your end goal, throw out how you said to get it, and write a few-line prompt the best person in the world at that task would give Claude.",
+        "Require it to name that expert explicitly.",
+        "Have the rewritten prompt open with what wins (the best tool available or building from scratch), name the runners-up and why they lose (including your approach), and list the key asks that change everything.",
+        "Tell the model to execute that expert prompt instead of a nicer version of yours, stopping to ask if the best route needs money or an account from you.",
+        "Add an escape hatch: skip the rewrite and just execute when the request is a question, a chore, a one-line fix, or when you say it has to be your way."
       ],
-      "whenToUse": "When moving a team from short interactive coding prompts to long autonomous Claude Code sessions.",
-      "source": {
-        "name": "Rethinking Claude Code best practices",
-        "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
-      },
-      "author": {
-        "name": "Lydia Hallie (ClaudeDevs)",
-        "handle": "@ClaudeDevs"
-      },
-      "tags": [
-        "claude-code",
-        "workflows",
-        "testing"
-      ],
-      "quality": 5,
-      "verbatim": false,
-      "briefItem": {
-        "briefId": "2026-12-17-1900",
-        "itemId": "claude-code-best-practices"
-      },
-      "addedAt": "2026-12-18T00:18:00Z"
-    },
-    {
-      "id": "recipient-perspective-fresh-agent-draft-review",
-      "dedupeKey": "recipient-perspective-fresh-agent-draft-review",
-      "title": "Review agent drafts with a fresh agent",
-      "what": "An instruction pattern that models the recipient's view, protects private context, and tests drafts on a context-free agent.",
-      "kind": "steps",
-      "copy": [
-        "Before the agent messages a person or another agent, require it to model their perspective: what they already know, need to know, should not know, and will infer.",
-        "Instruct the agent to treat private context, motives, constraints, and internal deliberations as private by default.",
-        "Have a fresh agent with no prior context review and compress the draft.",
-        "Repeat the review loop with a fresh agent each round until it understands every detail, implication, and intended action without clarification."
-      ],
-      "whenToUse": "Add to a personal or team agent's instructions when it drafts external messages or cross-agent handoffs.",
+      "whenToUse": "Before starting an ambitious or unfamiliar project where a domain expert would choose a better tool or approach.",
       "source": {
         "name": "@mattshumer_ on X",
-        "url": "https://x.com/mattshumer_/status/2133636050513789311"
+        "url": "https://x.com/mattshumer_/status/2133753494179864591"
       },
       "author": {
         "name": "Matt Shumer",
         "handle": "@mattshumer_"
       },
       "tags": [
-        "agents",
         "prompts",
-        "communication"
-      ],
-      "quality": 4,
-      "verbatim": false,
-      "briefItem": {
-        "briefId": "2026-12-17-1900",
-        "itemId": "agent-communication-instructions"
-      },
-      "addedAt": "2026-12-18T00:18:00Z"
-    },
-    {
-      "id": "split-ephemeral-and-living-artifacts",
-      "dedupeKey": "split-ephemeral-and-living-artifacts",
-      "title": "Separate ephemeral from living AI artifacts",
-      "what": "The Claude Code team's rule for deciding which generated artifacts to maintain with routines and which to discard.",
-      "kind": "steps",
-      "copy": [
-        "Ask how long the artifact will stay relevant to classify it as ephemeral (meeting brief, review brief, mockup) or living (project tracker, standing dashboard, reference page).",
-        "For every living artifact, assign an owner and set up ongoing upkeep, delegating updates to Claude through a routine.",
-        "Before discarding an ephemeral artifact, save its prompt or layout so you can regenerate it cleanly later."
-      ],
-      "whenToUse": "When your team generates lots of AI dashboards, trackers, and briefs and needs to stop stale docs from piling up.",
-      "source": {
-        "name": "How the Claude Code team uses Artifacts",
-        "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
-      },
-      "author": {
-        "name": "Kevin Martin (ClaudeDevs)",
-        "handle": "@ClaudeDevs"
-      },
-      "tags": [
-        "claude-code",
-        "artifacts",
+        "claude",
         "workflows"
       ],
       "quality": 4,
       "verbatim": false,
       "briefItem": {
-        "briefId": "2026-12-17-1900",
-        "itemId": "claude-code-team-artifacts"
+        "briefId": "2026-12-18-0700",
+        "itemId": "matt-shumer-expert-rewrite-prompt"
       },
-      "addedAt": "2026-12-18T00:18:00Z"
+      "addedAt": "2026-12-18T12:08:38Z"
+    },
+    {
+      "id": "vercel-workflow-quickjs-snapshots",
+      "dedupeKey": "vercel-workflow-quickjs-snapshots",
+      "title": "Enable QuickJS snapshots for unlimited Vercel Workflow events",
+      "what": "Switch long-running agent workflows from node:vm replay to QuickJS snapshotting so resumes stay fast past 25,000 events.",
+      "kind": "steps",
+      "copy": [
+        "Upgrade the workflow package to 5.2.3 or later for environment-wide QuickJS, or 5.9.0 or later for per-run selection.",
+        "Enable QuickJS for all new runs by setting the environment variable WORKFLOW_VM=quickjs.",
+        "Or enable it selectively per run by passing runtime: 'quickjs' inside start().",
+        "Keep in mind that runs already in progress retain their original runtime, and a few node:vm globals are unavailable in QuickJS.",
+        "Reserve QuickJS for long-running agents and chat sessions that process one message at a time; short runs can be faster on node:vm."
+      ],
+      "whenToUse": "When building durable, long-running AI agents or chat loops on Vercel Workflows that risk hitting the 25,000-event limit.",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2133712718234583402"
+      },
+      "author": {
+        "name": "Guillermo Rauch",
+        "handle": "@rauchg"
+      },
+      "alsoFrom": [
+        {
+          "name": "Vercel Workflow SDK changelog",
+          "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
+        }
+      ],
+      "tags": [
+        "vercel",
+        "agents",
+        "workflows",
+        "infrastructure"
+      ],
+      "quality": 4,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-18-0700",
+        "itemId": "vercel-workflow-quickjs-unlimited"
+      },
+      "addedAt": "2026-12-18T12:08:38Z"
     }
   ]
 }
