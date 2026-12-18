@@ -1,307 +1,428 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-17-1300",
+  "id": "2026-12-17-1900",
   "date": "2026-12-17",
-  "publishedAt": "2026-12-17T18:05:31Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-18T00:15:00Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "claude-conjectures",
-      "headline": "Anthropic's Claude agents produced tens of thousands of biology conjectures",
-      "whyItMatters": "AI now generates research leads faster than labs can test them; validation is the new constraint."
+      "itemId": "claude-code-best-practices",
+      "headline": "Claude Code playbook shifts focus from prompts to repo setup",
+      "whyItMatters": "Better tests, hooks, and trimmed instructions now beat prompt tuning as agent sessions run longer."
     },
     {
-      "itemId": "banks-agent-liability",
-      "headline": "Major banks shift AI agent liability onto customers",
-      "whyItMatters": "Agent mistakes with money will land on users and companies, not banks, under new terms."
+      "itemId": "mistral-5-nano-flash",
+      "headline": "Mistral previews open-weight Mistral 5 Nano and Flash models",
+      "whyItMatters": "Open models built with NVIDIA now hit 77% on hard agentic tasks, giving enterprises real self-host options."
     },
     {
-      "itemId": "brin-google-ai-compute",
-      "headline": "FT: Sergey Brin took control of Google's AI compute choices",
-      "whyItMatters": "Who allocates compute now decides strategy; Google's leadership shake-up shows the stakes."
+      "itemId": "claude-platform-zdr-efs",
+      "headline": "Anthropic opens zero data retention for apps built on Claude",
+      "whyItMatters": "Software vendors can now pass zero-retention compliance to regulated buyers without dropping safety checks."
     }
   ],
   "items": [
     {
-      "id": "claude-conjectures",
-      "title": "Anthropic opens a catalog of Claude-made biology conjectures",
-      "takeaway": "Agent teams produced tens of thousands of candidate findings; up to $100M funds lab tests.",
-      "soWhat": "Agent swarms now generate research hypotheses at scale; the bottleneck moves to lab validation.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 9,
-      "publishedAt": "2026-12-17T17:21:04Z",
-      "source": {
-        "name": "@AnthropicAI on X",
-        "url": "https://x.com/AnthropicAI/status/2133613460378243115"
-      },
-      "related": [
-        {
-          "name": "Anthropic: Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures"
-        },
-        {
-          "name": "Conjectures catalog",
-          "url": "https://conjectures.claude.com/"
-        }
-      ],
-      "image": {
-        "src": "/img/claude-conjectures.jpg",
-        "alt": "Image from @AnthropicAI on X"
-      },
-      "heat": {
-        "score": 17,
-        "level": "none",
-        "metric": "38k views"
-      }
-    },
-    {
-      "id": "embeddinggemma-biomedicine",
-      "title": "Google opens EmbeddingGemma for private medical search on device",
-      "takeaway": "Beats MedSigLIP on 26 of 27 benchmarks at about half the active size; offline versions under 200 MB.",
-      "soWhat": "Health teams can run retrieval for agents without sending patient data outside their network.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-17T17:00:44Z",
-      "source": {
-        "name": "@sundarpichai on X",
-        "url": "https://x.com/sundarpichai/status/2133608343839400353"
-      },
-      "related": [
-        {
-          "name": "@GoogleDeepMind on X",
-          "url": "https://x.com/GoogleDeepMind/status/2133608262620561906"
-        }
-      ],
-      "image": {
-        "src": "/img/embeddinggemma-biomedicine.jpg",
-        "alt": "Image from @sundarpichai on X"
-      },
-      "heat": {
-        "score": 20,
-        "level": "none",
-        "metric": "58k views"
-      }
-    },
-    {
-      "id": "mengto-threejs-elden-ring",
-      "title": "Meng To moves his Elden Ring park from Blender to three.js",
-      "takeaway": "Three more days with Astra 6.3 and 3 subagents put the scene in the browser.",
-      "soWhat": "Agent-built 3D is moving from offline renders to interactive web experiences.",
-      "lens": "design",
+      "id": "claude-code-best-practices",
+      "title": "Claude Code playbook shifts focus from prompts to repo setup",
+      "takeaway": "Lydia Hallie's guide covers four pillars: auditing CLAUDE.md with /doctor, auto-mode permissions, acceptance tests in hooks, and multi-thread orchestration.",
+      "soWhat": "Invest engineering time in pass/fail tests and clean repo rules rather than rewriting long system prompts.",
+      "lens": "practical",
       "momentum": "shift",
-      "importance": 4,
-      "publishedAt": "2026-12-17T16:53:01Z",
+      "importance": 10,
+      "publishedAt": "2026-12-17T21:36:11Z",
       "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2133606403705393402"
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133677663692947473"
       },
+      "related": [
+        {
+          "name": "Rethinking Claude Code best practices",
+          "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+        }
+      ],
       "image": {
-        "src": "/img/mengto-threejs-elden-ring.jpg",
-        "alt": "Image from @MengTo on X"
+        "src": "/img/claude-code-best-practices.jpg",
+        "alt": "Image from @ClaudeDevs on X"
       },
       "heat": {
-        "score": 0,
+        "score": 27,
         "level": "none",
-        "metric": "1k views"
+        "metric": "281k views"
       }
     },
     {
-      "id": "brin-google-ai-compute",
-      "title": "FT: Sergey Brin took control of Google's AI compute decisions",
-      "takeaway": "Per the FT, prized research projects were gutted and Shazeer, Dean and Vinyals later left.",
-      "soWhat": "Compute allocation is now a top-level power decision; who controls it shapes the roadmap.",
+      "id": "claude-code-desktop-mid-task",
+      "title": "Claude Code desktop now replies to you mid-task",
+      "takeaway": "Users can ask for status or add requests while Claude Code is running without interrupting the active job.",
+      "soWhat": "Async mid-run replies remove the stop-and-restart tax on long coding sessions.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-17T20:13:17Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133656801111679125"
+      },
+      "image": {
+        "src": "/img/claude-code-desktop-mid-task.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 31,
+        "level": "none",
+        "metric": "278k views"
+      }
+    },
+    {
+      "id": "deepseek-subagent-delegation",
+      "title": "Vercel CEO suggests DeepSeek V4.1 Flash for routine subagents",
+      "takeaway": "Guillermo Rauch recommends hinting in AGENTS.md to route routine delegated subtasks to DeepSeek V4.1 Flash, now used by 3.3% of teams in 48 hours.",
+      "soWhat": "Pairing frontier orchestrators with cheap open-weight subagents cuts spend on routine coding work.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-17T19:55:50Z",
+      "source": {
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2133652411235614906"
+      },
+      "related": [
+        {
+          "name": "@vercel_dev on DeepSeek V4.1 Flash",
+          "url": "https://x.com/vercel_dev/status/2133649882032304327"
+        }
+      ],
+      "image": {
+        "src": "/img/deepseek-subagent-delegation.jpg",
+        "alt": "Image from @rauchg on X"
+      },
+      "heat": {
+        "score": 7,
+        "level": "none",
+        "metric": "17k views"
+      }
+    },
+    {
+      "id": "vercel-audited-zdr",
+      "title": "Vercel launches Audited ZDR on AI Gateway with quarterly checks",
+      "takeaway": "AI Gateway's Strict mode routes only to independently audited zero-retention providers, starting with Baseten and Modal, plus decoy canary tests.",
+      "soWhat": "Third-party audits and canary probes turn zero-retention claims from vendor promises into verifiable routing rules.",
       "lens": "broad",
       "momentum": "new",
       "importance": 8,
-      "publishedAt": "2026-12-17T16:33:23Z",
+      "publishedAt": "2026-12-17T19:28:55Z",
       "source": {
-        "name": "@swyx on X",
-        "url": "https://x.com/swyx/status/2133601461502419140"
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2133645637933756659"
       },
       "related": [
         {
-          "name": "Benzinga on the FT report",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64242513/sergey-brin-google-ai-projects"
-        },
-        {
-          "name": "@beffjezos on X",
-          "url": "https://x.com/beffjezos/status/2133611087975100848"
+          "name": "Vercel Audited ZDR changelog",
+          "url": "https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gateway"
         }
       ],
       "image": {
-        "src": "/img/brin-google-ai-compute.jpg",
-        "alt": "Image from @swyx on X"
+        "src": "/img/vercel-audited-zdr.jpg",
+        "alt": "Image from @rauchg on X"
       },
       "heat": {
-        "score": 3,
+        "score": 19,
         "level": "none",
-        "metric": "13k views"
+        "metric": "21k views",
+        "voices": 2
       }
     },
     {
-      "id": "openrouter-2026-tokens",
-      "title": "OpenRouter: 3.2 quadrillion tokens in 2026, 27x last year",
-      "takeaway": "Across 956 models and 128 providers; agents drove most of the volume by November.",
-      "soWhat": "Agent workloads, not chat, now drive model demand; budget inference for autonomous runs.",
+      "id": "claude-platform-zdr-efs",
+      "title": "Anthropic opens zero data retention for apps built on Claude",
+      "takeaway": "Companies building on Claude Platform can now offer eligible customers ZDR with Enterprise Frontier Safeguards, running misuse checks on customer-controlled storage.",
+      "soWhat": "B2B builders on Claude can clear enterprise data-retention reviews without losing frontier model access.",
       "lens": "broad",
       "momentum": "shift",
-      "importance": 7,
-      "publishedAt": "2026-12-17T16:04:48Z",
+      "importance": 9,
+      "publishedAt": "2026-12-17T19:07:10Z",
       "source": {
-        "name": "@OpenRouter on X",
-        "url": "https://x.com/OpenRouter/status/2133594268275216750"
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2133640163351777650"
       },
       "related": [
         {
-          "name": "OpenRouter Universe",
-          "url": "https://openrouter.ai/universe"
-        },
-        {
-          "name": "@kloss_xyz on X",
-          "url": "https://x.com/kloss_xyz/status/2133597863305503075"
+          "name": "Anthropic EFS ZDR guide",
+          "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
         }
       ],
       "image": {
-        "src": "/img/openrouter-2026-tokens.jpg",
-        "alt": "Image from @OpenRouter on X"
+        "src": "/img/claude-platform-zdr-efs.jpg",
+        "alt": "Profile image of @claudeai"
+      },
+      "heat": {
+        "score": 33,
+        "level": "none",
+        "metric": "206k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "claude-code-team-artifacts",
+      "title": "How the Claude Code team splits ephemeral and living artifacts",
+      "takeaway": "Anthropic's Kevin Martin separates disposable briefs and mockups from owned trackers and dashboards kept current by Claude routines.",
+      "soWhat": "Assign an owner and routine upkeep to living docs, and save only the prompt before discarding one-off artifacts.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-17T19:07:00Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2133640119160598638"
+      },
+      "related": [
+        {
+          "name": "How the Claude Code team uses Artifacts",
+          "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts"
+        }
+      ],
+      "image": {
+        "src": "/img/claude-code-team-artifacts.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "238k views"
+      }
+    },
+    {
+      "id": "weekly-decision-review-prompt",
+      "title": "Weekly prompt turns past seven days of choices into standing rules",
+      "takeaway": "Builder kunchenguid runs a weekly automation that reviews seven days of logged decisions and proposes high-confidence deterministic rules.",
+      "soWhat": "Auditing repeated approvals each week lets teams codify standing rules instead of re-deciding the same edge cases.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-17T18:53:29Z",
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2133636717689339941"
+      },
+      "image": {
+        "src": "/img/weekly-decision-review-prompt.jpg",
+        "alt": "Profile image of @kunchenguid"
+      },
+      "heat": {
+        "score": 9,
+        "level": "none",
+        "metric": "12k views"
+      }
+    },
+    {
+      "id": "agent-communication-instructions",
+      "title": "Two-step agent rule: model the recipient, then test with fresh eyes",
+      "takeaway": "Matt Shumer's instruction block tells agents to keep internal motives private and iterate drafts until a fresh, context-free agent understands every detail.",
+      "soWhat": "A context-free reviewer pass catches leaks and ambiguity before an agent messages a customer or teammate.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-17T18:50:50Z",
+      "source": {
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2133636050513789311"
+      },
+      "image": {
+        "src": "/img/agent-communication-instructions.jpg",
+        "alt": "Profile image of @mattshumer_"
       },
       "heat": {
         "score": 14,
         "level": "none",
-        "metric": "117k views"
+        "metric": "64k views"
       }
     },
     {
-      "id": "stripe-agent-payments",
-      "title": "a16z: agent spend through Stripe's Link wallet hit 115x since September",
-      "takeaway": "Stripe is building APIs for models, agents and machine payments as weekly launches doubled.",
-      "soWhat": "Agent payments are becoming real infrastructure; check whether your checkout accepts agent buyers.",
+      "id": "vercel-shopify-pr-velocity",
+      "title": "Vercel says its PR curve mirrors Shopify while incidents drop",
+      "takeaway": "Guillermo Rauch reports Vercel's PR volume and changelog rate rose in lockstep while production incidents fell sharply.",
+      "soWhat": "Pair pull-request volume with shipped changelogs and incident rates to verify AI speed is real output.",
       "lens": "broad",
       "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-17T15:05:54Z",
+      "importance": 7,
+      "publishedAt": "2026-12-17T18:49:51Z",
       "source": {
-        "name": "@a16z on X",
-        "url": "https://x.com/a16z/status/2133579447613960586"
+        "name": "@rauchg on X",
+        "url": "https://x.com/rauchg/status/2133635805621129381"
       },
-      "related": [
-        {
-          "name": "@a16z on X: Stripe new businesses",
-          "url": "https://x.com/a16z/status/2133601370205003801"
-        }
-      ],
       "image": {
-        "src": "/img/stripe-agent-payments.jpg",
-        "alt": "Image from @a16z on X"
+        "src": "/img/vercel-shopify-pr-velocity.jpg",
+        "alt": "Image from @rauchg on X"
       },
       "heat": {
-        "score": 4,
+        "score": 16,
         "level": "none",
-        "metric": "15k views"
+        "metric": "61k views"
       }
     },
     {
-      "id": "opencode-native-rust",
-      "title": "OpenCode drops Electron for a native Rust app, claims 100x speed",
-      "takeaway": "v2.6.0 also lets subagents spawn their own subagents and adds JavaScript GUI plugins.",
-      "soWhat": "Coding agent tools now compete on harness speed and control, not only on the model.",
-      "lens": "practical",
+      "id": "mistral-5-nano-flash",
+      "title": "Mistral previews open-weight Mistral 5 Nano and Flash models",
+      "takeaway": "Built with NVIDIA and the Nemotron Coalition under a modified MIT license, Nano (7B active) fits one Hopper GPU and Flash (24B active) hits 77% on hard agentic tasks.",
+      "soWhat": "Open-weight agentic models are closing the gap with closed labs while staying deployable on your own GPUs.",
+      "lens": "broad",
       "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-17T15:01:06Z",
+      "importance": 9,
+      "publishedAt": "2026-12-17T18:33:57Z",
       "source": {
-        "name": "OpenCode changelog",
-        "url": "https://opencode.ai/changelog/v2.6.0"
+        "name": "Mistral blog",
+        "url": "https://mistral.ai/news/mistral-5/"
       },
       "related": [
         {
           "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50936753"
+          "url": "https://news.ycombinator.com/item?id=50940325"
         }
       ],
       "image": {
-        "src": "/img/opencode-native-rust.jpg",
-        "alt": "Image from OpenCode changelog"
+        "src": "/img/mistral-5-nano-flash.jpg",
+        "alt": "Image from Mistral blog"
       }
     },
     {
-      "id": "banks-agent-liability",
-      "title": "Banks say customers own what their AI agents do",
-      "takeaway": "PNC terms from Dec 19 make users responsible for agent transactions; Citi treats agent acts as authorized.",
-      "soWhat": "Before letting agents touch money or accounts, assume your company carries the loss.",
+      "id": "muse-realtime-voice-api",
+      "title": "Meta's Muse realtime voice model is coming to the API",
+      "takeaway": "Alexandr Wang says Muse realtime voice handles interruptions and delegates tool use or deep reasoning to Muse or a developer's own agent between turns.",
+      "soWhat": "Separating fast speech turn-taking from deeper backend agents makes voice interfaces practical for complex workflows.",
       "lens": "broad",
       "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-17T13:30:00Z",
+      "importance": 7,
+      "publishedAt": "2026-12-17T18:05:58Z",
       "source": {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2133624759003001014"
       },
       "image": {
-        "src": "/img/banks-agent-liability.jpg",
-        "alt": "Image from The Verge"
+        "src": "/img/muse-realtime-voice-api.jpg",
+        "alt": "Image from @alexandr_wang on X"
+      },
+      "heat": {
+        "score": 20,
+        "level": "none",
+        "metric": "129k views"
+      }
+    },
+    {
+      "id": "claude-quick-write-dictation",
+      "title": "Anthropic adds system-wide voice dictation in Claude desktop",
+      "takeaway": "Quick write lets Free, Pro, Max, and Ultra users hold a shortcut to dictate or draft replies inside almost any desktop app.",
+      "soWhat": "System-wide dictation lowers friction for daily AI drafting across email, docs, and chat without switching apps.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-17T18:03:54Z",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2133624240683589660"
+      },
+      "image": {
+        "src": "/img/claude-quick-write-dictation.jpg",
+        "alt": "Image from @claudeai on X"
+      },
+      "heat": {
+        "score": 36,
+        "level": "none",
+        "metric": "2M views"
+      }
+    },
+    {
+      "id": "perplexity-for-engineering",
+      "title": "Perplexity launches coding agent after hitting 80% of internal PRs",
+      "takeaway": "Perplexity rewrote its harness in Code Mode to run across local and cloud machines; merged PRs grew 3.7x in six months as revert rates fell over 55%.",
+      "soWhat": "Bridging cloud sandboxes with local credentials is the unlock that moves engineering teams onto one coding harness.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-17T17:41:27Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2133618590335094924"
+      },
+      "related": [
+        {
+          "name": "Perplexity intelligence architecture",
+          "url": "https://www.perplexity.ai/hub/blog/intelligence-architecture"
+        }
+      ],
+      "image": {
+        "src": "/img/perplexity-for-engineering.jpg",
+        "alt": "Image from @AravSrinivas on X"
+      },
+      "heat": {
+        "score": 15,
+        "level": "none",
+        "metric": "62k views"
       }
     }
   ],
   "voices": [
     {
-      "handle": "PNC Bank terms",
-      "quote": "subject to applicable law, you're responsible for the activity of any agent you authorize, including transactions it initiates and information it accesses or shares",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+      "handle": "@mattshumer_",
+      "quote": "Whenever communicating with another person or agent, model their perspective. What do they already know? What do they need to know? What should they not know?",
+      "url": "https://x.com/mattshumer_/status/2133636050513789311"
     },
     {
-      "handle": "@beffjezos",
-      "quote": "Google is back in founder mode. This is why Gemini is back on top. Bullish.",
-      "url": "https://x.com/beffjezos/status/2133611087975100848"
+      "handle": "@kunchenguid",
+      "quote": "Analyze choices I've made in the past 7 days, identify consistent patterns, and propose deterministic rules so I don't need to repeat the same choices.",
+      "url": "https://x.com/kunchenguid/status/2133636717689339941"
     },
     {
-      "handle": "Patrick and John Collison, via @a16z",
-      "quote": "day one of the singularity",
-      "url": "https://x.com/a16z/status/2133601370205003801"
+      "handle": "@AravSrinivas",
+      "quote": "In the first week of December 80% of Perplexity's PRs were created with Perplexity; over 6 months merged PRs grew 3.7x and the revert rate dropped over 55%.",
+      "url": "https://x.com/AravSrinivas/status/2133618590335094924"
     },
     {
-      "handle": "@theo",
-      "quote": "overtook OpenRouter for raw token throughput two weeks ago",
-      "url": "https://x.com/theo/status/2133558165719630118"
+      "handle": "@rauchg",
+      "quote": "Vercel's PR graph has the same shape as its changelog rate, shipping more PRs and changelogs than ever while incidents are dramatically down.",
+      "url": "https://x.com/rauchg/status/2133635805621129381"
+    },
+    {
+      "handle": "@DarioAmodei",
+      "quote": "All of these conjectures still need confirmation, usually by lab experiment. The project itself is an experiment.",
+      "url": "https://x.com/DarioAmodei/status/2133656852638634030"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/theo/status/2133558165719630118",
-      "handle": "@theo",
-      "text": "T3 Code overtook OpenRouter for raw token throughput two weeks ago, theo says.",
-      "metric": "1.7k likes",
-      "note": "Coding agent tools claim usage on par with model routers; the figure is unverified."
+      "url": "https://x.com/claudeai/status/2133624240683589660",
+      "handle": "@claudeai",
+      "text": "Anthropic launched quick write in Claude desktop: hold a shortcut to dictate or draft replies in almost any app.",
+      "metric": "15.8k likes",
+      "note": "System-wide voice dictation across all Claude plans hits a daily workflow bottleneck."
     },
     {
-      "url": "https://x.com/sundarpichai/status/2133608343839400353",
-      "handle": "@sundarpichai",
-      "text": "EmbeddingGemma for Biomedicine: open multimodal medical embeddings, with on-device versions under 200 MB.",
-      "metric": "1.4k likes",
-      "note": "An open, offline medical model fits privacy rules that keep cloud AI out of health."
+      "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "handle": "@ClaudeDevs",
+      "text": "Claude Code on desktop can now answer your messages while still working, without interrupting the active task.",
+      "metric": "7.6k likes",
+      "note": "Builders have long wanted to steer running coding sessions without killing momentum."
     },
     {
-      "url": "https://x.com/AnthropicAI/status/2133613460378243115",
-      "handle": "@AnthropicAI",
-      "text": "Claude Conjectures: an open catalog of agent-made biology discoveries, plus up to $100M to test them.",
-      "metric": "831 likes",
-      "note": "A frontier lab is putting grant money behind AI-generated science."
+      "url": "https://x.com/DarioAmodei/status/2133656852638634030",
+      "handle": "@DarioAmodei",
+      "text": "Claude Conjectures: Anthropic and Claude agents uncovered tens of thousands of biology ideas, backed by up to $100M in grants and credits.",
+      "metric": "7.1k likes",
+      "note": "High-profile test of whether AI agents can generate real scientific hypotheses."
     },
     {
-      "url": "https://x.com/OpenRouter/status/2133594268275216750",
-      "handle": "@OpenRouter",
-      "text": "Users sent 3.2 quadrillion tokens across 956 models in 2026, 27x last year.",
-      "metric": "565 likes",
-      "note": "A rare public measure of how fast agent demand is growing."
+      "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "handle": "@ClaudeDevs",
+      "text": "Rethinking Claude Code best practices: as sessions run longer, setup of the repo and checks matters more than prompts.",
+      "metric": "4.2k likes",
+      "note": "Official playbook from the Claude Code team resets how teams configure coding agents."
     },
     {
-      "url": "https://x.com/a16z/status/2133579447613960586",
-      "handle": "@a16z",
-      "text": "Stripe processes payments equal to over 1.7% of global GDP and is building APIs for agents.",
-      "metric": "137 likes",
-      "note": "Investors see payment rails as the next layer of agent infrastructure."
+      "url": "https://x.com/claudeai/status/2133640163351777650",
+      "handle": "@claudeai",
+      "text": "Companies building on Claude Platform can now offer eligible customers zero data retention with Enterprise Frontier Safeguards.",
+      "metric": "2.4k likes",
+      "note": "Unlocks zero-retention compliance for B2B products built on top of Claude."
     }
   ]
 }
