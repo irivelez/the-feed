@@ -1,0 +1,253 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-18-1300",
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-18T18:15:00Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "gemini-helium-launch",
+      "headline": "Google ships Gemini Helium for fast, high-volume subagent work",
+      "whyItMatters": "Matching prior intelligence with over 40% fewer output tokens cuts latency and bill size for parallel agent workflows."
+    },
+    {
+      "itemId": "gpt-live-1-2-full-duplex-video",
+      "headline": "OpenAI launches GPT-Live-1.2 with native full-duplex voice and video",
+      "whyItMatters": "Real-time camera and screen sharing in ChatGPT and the API turn voice agents into live visual assistants."
+    },
+    {
+      "itemId": "hamel-lies-ai-benchmarks",
+      "headline": "Trace audits expose widespread flaws in popular AI benchmarks",
+      "whyItMatters": "Public leaderboards mislead buyers; only internal evals and raw trace checks predict production performance."
+    }
+  ],
+  "items": [
+    {
+      "id": "kloss-plan-gap-review-prompt",
+      "title": "Two-step prompt stress-tests AI agent plans before execution",
+      "takeaway": "A two-part prompt asks coding agents how they could finish every task and still miss the goal, then close that gap.",
+      "soWhat": "As agents execute plans more reliably, catching a flawed plan upfront saves more rework than tweaking code later.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-18T16:38:01Z",
+      "source": {
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2133965016714166540"
+      },
+      "image": {
+        "src": "/img/kloss-plan-gap-review-prompt.jpg",
+        "alt": "Profile image of @kloss_xyz"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "1k views"
+      }
+    },
+    {
+      "id": "gemini-helium-launch",
+      "title": "Google launches Gemini Helium for high-volume parallel subagents",
+      "takeaway": "Gemini Helium rolls out across the API, AI Studio, and Gemini apps, using over 40% fewer output tokens than Hydrogen.",
+      "soWhat": "Lower token counts and 2x faster coding turns make multi-agent orchestration cheaper without dropping model quality.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 9,
+      "publishedAt": "2026-12-18T16:33:45Z",
+      "source": {
+        "name": "@sundarpichai on X",
+        "url": "https://x.com/sundarpichai/status/2133963942745776573"
+      },
+      "related": [
+        {
+          "name": "@GoogleAI: Meet Gemini Helium",
+          "url": "https://x.com/GoogleAI/status/2133964671229026316"
+        },
+        {
+          "name": "@GoogleDeepMind on X",
+          "url": "https://x.com/GoogleDeepMind/status/2133963958016999919"
+        }
+      ],
+      "image": {
+        "src": "/img/gemini-helium-launch.jpg",
+        "alt": "Image from @sundarpichai on X"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "209k views"
+      }
+    },
+    {
+      "id": "gpt-live-1-2-full-duplex-video",
+      "title": "OpenAI releases GPT-Live-1.2 with native full-duplex video",
+      "takeaway": "GPT-Live-1.2 listens, speaks, and sees camera or screen feeds at once in ChatGPT, Codex, and the OpenAI API.",
+      "soWhat": "Native full-duplex audio and video unlock hands-free support and field workflows, though fast motion still trips it up.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 9,
+      "publishedAt": "2026-12-18T16:21:59Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2133960979360985268"
+      },
+      "related": [
+        {
+          "name": "OpenAI: GPT-Live-1.2",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ],
+      "image": {
+        "src": "/img/gpt-live-1-2-full-duplex-video.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 32,
+        "level": "none",
+        "metric": "464k views"
+      }
+    },
+    {
+      "id": "qvac-grid-inference-engine",
+      "title": "QVAC releases Grid, an open-source inference engine for NVIDIA GPUs",
+      "takeaway": "QVAC reports Grid reaches 509 tok/s on 8xB300s running DeepSeek V4.1 Flash, beating SGLang and vLLM up to 64 users.",
+      "soWhat": "Faster open-source serving cuts hardware bills for self-hosted teams, though independent benchmarks are still needed.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-18T14:35:35Z",
+      "source": {
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2133934204291580115"
+      },
+      "related": [
+        {
+          "name": "@qvac: Meet QVAC Grid",
+          "url": "https://x.com/qvac/status/2133925491115704425"
+        }
+      ],
+      "image": {
+        "src": "/img/qvac-grid-inference-engine.jpg",
+        "alt": "Image from @kloss_xyz on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "1k views"
+      }
+    },
+    {
+      "id": "hamel-lies-ai-benchmarks",
+      "title": "Trace audit shows why public AI benchmarks mislead model buyers",
+      "takeaway": "Hamel Husain and Antaripa Saha document broken graders, leaked answer keys, and wide run variance across top benchmarks.",
+      "soWhat": "Use public scores only to shortlist models, then inspect raw agent traces and run domain-specific evals before buying.",
+      "lens": "practical",
+      "momentum": "shift",
+      "importance": 8,
+      "publishedAt": "2026-12-18T08:44:07Z",
+      "source": {
+        "name": "Hamel's Blog",
+        "url": "https://hamel.dev/blog/posts/benchmarks/"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50948647"
+        }
+      ],
+      "image": {
+        "src": "/img/hamel-lies-ai-benchmarks.jpg",
+        "alt": "Image from Hamel's Blog"
+      }
+    },
+    {
+      "id": "openai-intelligent-ui-chatgpt",
+      "title": "OpenAI details how Intelligent UI generates live native interfaces",
+      "takeaway": "ChatGPT now streams JSX-like primitive components with React-style state compiled into native UIs instead of WebViews.",
+      "soWhat": "Streaming native UI components replaces rigid cards and fragile HTML, setting a new baseline for AI product interfaces.",
+      "lens": "design",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui"
+      },
+      "image": {
+        "src": "/img/openai-intelligent-ui-chatgpt.jpg",
+        "alt": "Image from OpenAI Blog"
+      }
+    },
+    {
+      "id": "dive-makeup-open-source-skydive",
+      "title": "Open-source Go app offers a 30 MB alternative to OpenAI Skydive",
+      "takeaway": "Dive Makeup brings real-time voice and click-through screen annotation to macOS, Windows, and Linux with BYO models.",
+      "soWhat": "Lightweight, cross-platform open tools remove OS and plan lock-in for teams testing visual computer-use companions.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-18T05:30:04Z",
+      "source": {
+        "name": "GitHub: divemakeup",
+        "url": "https://github.com/web-casa/divemakeup"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50947359"
+        }
+      ],
+      "image": {
+        "src": "/img/dive-makeup-open-source-skydive.jpg",
+        "alt": "Image from GitHub: divemakeup"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@kloss_xyz",
+      "quote": "The better AI gets at executing your plan, the more expensive it becomes to have the wrong one.",
+      "url": "https://x.com/kloss_xyz/status/2133965016714166540"
+    },
+    {
+      "handle": "@sundarpichai",
+      "quote": "Gemini Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens and finishing coding turns up to 2x faster.",
+      "url": "https://x.com/sundarpichai/status/2133963942745776573"
+    },
+    {
+      "handle": "@OpenAI",
+      "quote": "GPT-Live-1.2 listens, speaks, and sees live camera or screen feeds at the same time in ChatGPT and the OpenAI API.",
+      "url": "https://x.com/OpenAI/status/2133960979360985268"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/OpenAI/status/2133960979360985268",
+      "handle": "@OpenAI",
+      "text": "Introducing GPT-Live-1.2 with native full-duplex video, now default in ChatGPT and available in the API.",
+      "metric": "7.8k likes",
+      "note": "First default ChatGPT voice model with simultaneous live video and phone screen sharing."
+    },
+    {
+      "url": "https://x.com/sundarpichai/status/2133963942745776573",
+      "handle": "@sundarpichai",
+      "text": "Announcing Gemini Helium: built for speed, high-volume workloads, and parallel subagents with 40% fewer output tokens.",
+      "metric": "5.7k likes",
+      "note": "Faster, cheaper subagent model rolling out immediately across Gemini API, Studio, and apps."
+    },
+    {
+      "url": "https://x.com/kloss_xyz/status/2133965016714166540",
+      "handle": "@kloss_xyz",
+      "text": "Ask your agent how it could finish every task in your plan and still fail the actual objective.",
+      "metric": "21 likes",
+      "note": "Simple two-part audit prompt for catching hidden plan flaws before coding agents execute."
+    },
+    {
+      "url": "https://x.com/kloss_xyz/status/2133934204291580115",
+      "handle": "@kloss_xyz",
+      "text": "QVAC released QVAC Grid, an open-source NVIDIA GPU inference engine claiming up to 2.6x speed over SGLang.",
+      "metric": "14 likes",
+      "note": "Claims major single-stream throughput gains on 8xB300 hardware for DeepSeek V4.1 Flash."
+    }
+  ]
+}
