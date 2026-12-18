@@ -1,84 +1,39 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-18T12:08:38Z",
-  "runId": "2026-12-18-0700",
+  "updatedAt": "2026-12-18T18:16:00Z",
+  "runId": "2026-12-18-1300",
   "howtos": [
     {
-      "id": "expert-domain-prompt-rewrite",
-      "dedupeKey": "expert-domain-prompt-rewrite",
-      "title": "Have the model rewrite your prompt as a top domain expert",
-      "what": "A meta-prompt that tells Claude to discard your method, write the world's best expert's prompt, and execute it.",
+      "id": "plan-gap-review-prompt",
+      "dedupeKey": "plan-gap-review-prompt",
+      "title": "Audit an AI agent plan for hidden goal gaps",
+      "what": "A two-part prompt that surfaces how an agent could finish every task yet miss your actual objective, then closes that gap.",
       "kind": "steps",
       "copy": [
-        "Before the model touches anything, instruct it to take your end goal, throw out how you said to get it, and write a few-line prompt the best person in the world at that task would give Claude.",
-        "Require it to name that expert explicitly.",
-        "Have the rewritten prompt open with what wins (the best tool available or building from scratch), name the runners-up and why they lose (including your approach), and list the key asks that change everything.",
-        "Tell the model to execute that expert prompt instead of a nicer version of yours, stopping to ask if the best route needs money or an account from you.",
-        "Add an escape hatch: skip the rewrite and just execute when the request is a question, a chore, a one-line fix, or when you say it has to be your way."
+        "how could you successfully complete every task in this plan and still fail to achieve our actual objective?",
+        "what would you change, eliminate, or independently verify to close that gap without introducing unnecessary complexity?"
       ],
-      "whenToUse": "Before starting an ambitious or unfamiliar project where a domain expert would choose a better tool or approach.",
+      "whenToUse": "Right before letting a coding agent execute a multi-step plan, when the real risk is building the wrong thing well.",
       "source": {
-        "name": "@mattshumer_ on X",
-        "url": "https://x.com/mattshumer_/status/2133753494179864591"
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2133965016714166540"
       },
       "author": {
-        "name": "Matt Shumer",
-        "handle": "@mattshumer_"
+        "name": "kloss_xyz",
+        "handle": "@kloss_xyz"
       },
       "tags": [
         "prompts",
-        "claude",
-        "workflows"
-      ],
-      "quality": 4,
-      "verbatim": false,
-      "briefItem": {
-        "briefId": "2026-12-18-0700",
-        "itemId": "matt-shumer-expert-rewrite-prompt"
-      },
-      "addedAt": "2026-12-18T12:08:38Z"
-    },
-    {
-      "id": "vercel-workflow-quickjs-snapshots",
-      "dedupeKey": "vercel-workflow-quickjs-snapshots",
-      "title": "Enable QuickJS snapshots for unlimited Vercel Workflow events",
-      "what": "Switch long-running agent workflows from node:vm replay to QuickJS snapshotting so resumes stay fast past 25,000 events.",
-      "kind": "steps",
-      "copy": [
-        "Upgrade the workflow package to 5.2.3 or later for environment-wide QuickJS, or 5.9.0 or later for per-run selection.",
-        "Enable QuickJS for all new runs by setting the environment variable WORKFLOW_VM=quickjs.",
-        "Or enable it selectively per run by passing runtime: 'quickjs' inside start().",
-        "Keep in mind that runs already in progress retain their original runtime, and a few node:vm globals are unavailable in QuickJS.",
-        "Reserve QuickJS for long-running agents and chat sessions that process one message at a time; short runs can be faster on node:vm."
-      ],
-      "whenToUse": "When building durable, long-running AI agents or chat loops on Vercel Workflows that risk hitting the 25,000-event limit.",
-      "source": {
-        "name": "@rauchg on X",
-        "url": "https://x.com/rauchg/status/2133712718234583402"
-      },
-      "author": {
-        "name": "Guillermo Rauch",
-        "handle": "@rauchg"
-      },
-      "alsoFrom": [
-        {
-          "name": "Vercel Workflow SDK changelog",
-          "url": "https://vercel.com/changelog/workflow-sdk-now-supports-unlimited-events-per-run"
-        }
-      ],
-      "tags": [
-        "vercel",
         "agents",
-        "workflows",
-        "infrastructure"
+        "planning"
       ],
       "quality": 4,
-      "verbatim": false,
+      "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-18-0700",
-        "itemId": "vercel-workflow-quickjs-unlimited"
+        "briefId": "2026-12-18-1300",
+        "itemId": "kloss-plan-gap-review-prompt"
       },
-      "addedAt": "2026-12-18T12:08:38Z"
+      "addedAt": "2026-12-18T18:16:00Z"
     }
   ]
 }

@@ -1,7 +1,39 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-18T12:08:38Z",
+  "updatedAt": "2026-12-18T18:16:00Z",
   "howtos": [
+    {
+      "id": "plan-gap-review-prompt",
+      "dedupeKey": "plan-gap-review-prompt",
+      "title": "Audit an AI agent plan for hidden goal gaps",
+      "what": "A two-part prompt that surfaces how an agent could finish every task yet miss your actual objective, then closes that gap.",
+      "kind": "steps",
+      "copy": [
+        "how could you successfully complete every task in this plan and still fail to achieve our actual objective?",
+        "what would you change, eliminate, or independently verify to close that gap without introducing unnecessary complexity?"
+      ],
+      "whenToUse": "Right before letting a coding agent execute a multi-step plan, when the real risk is building the wrong thing well.",
+      "source": {
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2133965016714166540"
+      },
+      "author": {
+        "name": "kloss_xyz",
+        "handle": "@kloss_xyz"
+      },
+      "tags": [
+        "prompts",
+        "agents",
+        "planning"
+      ],
+      "quality": 4,
+      "verbatim": true,
+      "briefItem": {
+        "briefId": "2026-12-18-1300",
+        "itemId": "kloss-plan-gap-review-prompt"
+      },
+      "addedAt": "2026-12-18T18:16:00Z"
+    },
     {
       "id": "expert-domain-prompt-rewrite",
       "dedupeKey": "expert-domain-prompt-rewrite",
