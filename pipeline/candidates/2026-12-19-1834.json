@@ -1,0 +1,327 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-19-1834",
+  "generatedAt": "2026-12-19T23:34:26.755Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-19T16:30:00.000Z",
+    "to": "2026-12-19T23:34:26.755Z"
+  },
+  "sourceNotes": [
+    "X: public X reads. Lane searches since 2026-12-19T16:30Z (about 1 hour overlap before the previous run's 17:36Z): howTo (3 chunks), bigPicture (3 chunks), frontierCapital (1), design (1), all with 1 page of up to 25 and further pages followed; 12 query-lane searches; 1 get_users_by_usernames, 6 get_users_posts for baselines, 1 get_posts_by_ids refresh. About 37 reads; no auth or rate-limit errors.",
+    "authorBaseline: median of the last 20 non-reply, non-repost posts, omitted when the two middle values differ (kunchenguid, AravSrinivas, EMostaque, DavidSacks, elonmusk); patrickc has 19 posts returned, median 895. Reposts omitted from the metrics refresh because get_posts_by_ids did not return a repost count.",
+    "howTo lane: LangChain/hwchase17 persistent-agent patterns already used last run (hwchase17's 5-patterns post, 80 likes, same story; not repeated). jxnlco, kloss_xyz, swyx, poteto ('excited for 2027'), AlexFinn paid-households take, ThePrimeagen (Anthropic opinion, game dev, art), dillonrolnick Hermes: commentary or no detail; not used. theo, mattpocockuk, simonw (on X), others: no posts in window.",
+    "bigPicture lane: sama 'Skydive for Windows' (2,689 likes) already covered by the Verge item last run; not repeated. a16z 'ChatGPT has more paying households than Gemini, Claude, and Grok combined' (19:31Z) is the same consumer-adoption story as last run; not repeated. rauchg: Vercel $10 Pro + Token Pass holiday bundle (pricing promo) and 'Vercel Wrapped' design remark; not used. beffjezos, nikitabier, elonmusk Starship/Neuralink/Tesla posts: commentary, off-topic or demo-only; not used.",
+    "frontierCapital lane: RayDalio (decision-making generalities) and LynAldenContact (Caterpillar trade remark, AI podcast pictures complaint); not used. design lane: MengTo had no posts in window. Other lane handles: no posts in window.",
+    "X query lane: Claude Skills, loop engineering, multi-agent orchestration and others returned mainly giveaways (FutureGirlAi '116 claude skills' lead magnet), hype reposts (sharfovii, unverified) and a generic take (donnfelker, 'Software Factory hype will die off'); none used. Several queries had no result with 40+ likes.",
+    "RSS: 12 of 13 feeds read. Stratechery returned HTTP 403 (feed blocked or paywalled); likely noisy for automated reads, a human may check. Verge, MIT Tech Review, Lenny ('Community Wisdom' roundup), Atlantic ('The Profound Unlikability of Tech Leaders', Dec 18, headline only), Benedict Evans, One Useful Thing, Dwarkesh, Gary Marcus, Mitchell Hashimoto: nothing new worth using. Metaplanet Google News: crypto asset news (Bitcoin moves to Coinbase Prime); not used. OpenAI blog items GPT-Live-1.2 and Intelligent UI used.",
+    "arXiv: API query for cs.MA and cs.AI agent papers returned nothing newer than Dec 17 (weekend, no announcements); none used.",
+    "HN (200+ points, last 36h): Gemini Helium, Opus 5.5 biology refusals and GPT-Live-1.2 used. Anthropic safeguards, MITNC, Rattle, Muse Glimmer, NPR were covered in earlier runs. Not AI or off-topic: Anna's Archive, Wix, GTA VI, CockroachDB, Redis breach, 1Password breach and others."
+  ],
+  "candidates": [
+    {
+      "id": "x-kunchenguid-cheaper-model-cost-delusion",
+      "lens": "practical",
+      "topic": "inference-cost",
+      "summary": "kunchenguid argues that choosing a cheaper model to save cost is often a false saving when the choice is made by feel, and that it fits mainly automations with predictable input and output patterns backed by an eval.",
+      "facts": [
+        "Post text: \"\\\"save cost by using a cheaper model\\\" is often a delusion, especially when the model choice is by vibes\".",
+        "Argument in the post: a cheaper model may match a better one 9 times out of 10, but the one failed case can cost more than the 9 saved (hard-to-read proposals, shipped bugs, slow codebase degradation).",
+        "The post says a cheaper model makes sense for automations with predictable input/output patterns, where you can build an eval."
+      ],
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2134422483721933279",
+        "type": "x",
+        "handle": "kunchenguid"
+      },
+      "publishedAt": "2026-12-19T22:55:50.000Z",
+      "metrics": {
+        "likes": 15,
+        "replies": 3,
+        "views": 1308,
+        "capturedAt": "2026-12-19T23:33:49.245Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/kunchenguid/status/2134422483721933279",
+      "related": [
+        {
+          "name": "Gemini Helium announcement (cheaper, fewer-token model)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ]
+    },
+    {
+      "id": "blog-google-gemini-helium",
+      "lens": "practical",
+      "topic": "gemini-helium",
+      "summary": "Google introduced Gemini Helium on Dec 18, a model for high-volume workloads and parallel subagents, available in the Gemini API and Google AI Studio.",
+      "facts": [
+        "Google says Helium matches Gemini Hydrogen's top intelligence score at its default thinking setting while using over 40% fewer output tokens.",
+        "In Google's internal live coding tests, Helium lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.",
+        "Available in the Gemini API, Google AI Studio, the Gemini app and Google Search.",
+        "Hacker News thread had 807 points at the time of reading."
+      ],
+      "source": {
+        "name": "Google blog: Introducing Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "Hacker News: Gemini Helium",
+          "url": "https://news.ycombinator.com/item?id=50953587"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:33:12.000Z",
+      "metrics": {
+        "points": 807,
+        "capturedAt": "2026-12-19T23:34:26.755Z"
+      },
+      "care": 4,
+      "proof": 5
+    },
+    {
+      "id": "hn-opus-5-5-bio-safeguard-refusals",
+      "lens": "practical",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "A Hacker News post from a biomedical postdoc says Opus 5.5 refuses to work on their machine-learning-for-biology code, returning a message that safeguards flagged the session with 'Details: [bio]'.",
+      "facts": [
+        "Post text: \"Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session\".",
+        "The author says the code analyzes steady-state data from healthy donors and that Fable 5.2 continues to work for now.",
+        "The author says it worked well for about two months under a discounted Claude For Science plan before quality dropped a couple of days ago.",
+        "One reply says Anthropic's models deny anything bio related; another says Gemini is the only place to do anything biology-adjacent. These are replies, not verified.",
+        "Thread had 919 points at the time of reading. No transcript shared in the thread."
+      ],
+      "source": {
+        "name": "Hacker News: Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+        "url": "https://news.ycombinator.com/item?id=50968353",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "publishedAt": "2026-12-19T18:29:30.000Z",
+      "metrics": {
+        "points": 919,
+        "capturedAt": "2026-12-19T23:34:26.755Z"
+      },
+      "care": 4,
+      "proof": 3
+    },
+    {
+      "id": "x-arav-perplexity-import-claude-code-codex",
+      "lens": "practical",
+      "topic": "perplexity-agent-import",
+      "summary": "AravSrinivas says the Perplexity Mac app can import Claude Code and Codex sessions and continue them, and that you can switch to other models such as Helium and Neon.",
+      "facts": [
+        "Post text: \"You can import your CC and Codex into Perplexity Mac app and continue seamlessly. Also can switch to models (eg Helium, Neon) and everything still works.\""
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2134352605853954397",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-12-19T18:18:03.000Z",
+      "metrics": {
+        "likes": 176,
+        "replies": 42,
+        "views": 33886,
+        "capturedAt": "2026-12-19T23:33:49.245Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/AravSrinivas/status/2134352605853954397"
+    },
+    {
+      "id": "x-emostaque-swarm-audit-claude-logs-prompt",
+      "lens": "practical",
+      "topic": "agent-log-audit-prompt",
+      "summary": "EMostaque shared a prompt that asks a swarm of agents to read his Claude logs and report where the agent was inefficient, blocked his building or ignored instructions, and to suggest fixes; he says it works for Codex too.",
+      "facts": [
+        "Post text: \"Hey Neon , /swarm and check my Claude logs  Find out where it has been instructive, inefficient or blocked my AI building, ignored my instructions or done odd stuff  Suggest how these can be fixed and 10x improved to help me\".",
+        "Post adds: \"Works for codex too but Claude is suprising\".",
+        "The post's bookmark count was 166 at the time of reading."
+      ],
+      "source": {
+        "name": "@EMostaque on X",
+        "url": "https://x.com/EMostaque/status/2134353525240991745",
+        "type": "x",
+        "handle": "EMostaque"
+      },
+      "publishedAt": "2026-12-19T18:21:00.000Z",
+      "metrics": {
+        "likes": 293,
+        "replies": 17,
+        "views": 13755,
+        "capturedAt": "2026-12-19T23:33:49.245Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/EMostaque/status/2134353525240991745"
+    },
+    {
+      "id": "blog-openai-gpt-live-1-2",
+      "lens": "broad",
+      "topic": "openai-gpt-live-1-2",
+      "summary": "OpenAI released GPT-Live-1.2 on Dec 18, a voice model with native full-duplex video, now the default voice model for ChatGPT Plus, Pro, Business and Enterprise.",
+      "facts": [
+        "OpenAI says it can listen, speak and see at the same time, with live video and screen sharing on iOS and Android.",
+        "OpenAI says it also powers voice in Codex and calls with your dot.",
+        "GPT-Live-1.2 Quip is the default voice model for Free and Go users.",
+        "OpenAI says it is launching 15 new voices.",
+        "Hacker News thread had 470 points at the time of reading."
+      ],
+      "source": {
+        "name": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "Hacker News: GPT-Live-1.2",
+          "url": "https://news.ycombinator.com/item?id=50953208"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:04:39.000Z",
+      "metrics": {
+        "points": 470,
+        "capturedAt": "2026-12-19T23:34:26.755Z"
+      },
+      "care": 3,
+      "proof": 5
+    },
+    {
+      "id": "x-patrickc-stripe-atlas-120k-businesses",
+      "lens": "broad",
+      "topic": "stripe-atlas-incorporations",
+      "summary": "patrickc says Stripe Atlas launched ten years ago, has been used to start more than 120,000 businesses, and now accounts for about 31% of new Delaware incorporations as of November.",
+      "facts": [
+        "Post text: \"Stripe Atlas launched ten years ago. It's so far been used to start more than 120,000 businesses, and now incorporates almost one in three new Delaware corporations. (~31% as of November.) 2026 has been by far the biggest year for new incorporations.\"",
+        "Numbers are Stripe's own, stated in the post; no linked dataset was read."
+      ],
+      "source": {
+        "name": "@patrickc on X",
+        "url": "https://x.com/patrickc/status/2134345148951916692",
+        "type": "x",
+        "handle": "patrickc"
+      },
+      "publishedAt": "2026-12-19T17:48:32.000Z",
+      "metrics": {
+        "likes": 293,
+        "replies": 54,
+        "views": 27637,
+        "capturedAt": "2026-12-19T23:33:49.245Z",
+        "authorBaseline": 895
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/patrickc/status/2134345148951916692"
+    },
+    {
+      "id": "x-davidsacks-anthropic-racing-safety-frame",
+      "lens": "broad",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "DavidSacks argues that Anthropic defines competition as a safety problem so that anti-competitive moves become safety measures by definition.",
+      "facts": [
+        "Post text: \"The greatest trick Anthropic pulled was defining competition (\\\"racing\\\") as a core safety problem. Once that frame is locked in, every anti-competitive move becomes a safety measure by definition. Their monopoly is necessary for your protection.\"",
+        "Opinion post; it is part of the day's debate over Anthropic's expanded AI-research safeguards."
+      ],
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2134348402674766170",
+        "type": "x",
+        "handle": "DavidSacks"
+      },
+      "publishedAt": "2026-12-19T18:01:00.000Z",
+      "metrics": {
+        "likes": 8150,
+        "replies": 293,
+        "views": 194599,
+        "capturedAt": "2026-12-19T23:33:49.245Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/DavidSacks/status/2134348402674766170",
+      "related": [
+        {
+          "name": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "id": "x-elonmusk-grok-usage-limits-policy",
+      "lens": "broad",
+      "topic": "grok-usage-limits",
+      "summary": "elonmusk stated the principle behind Grok usage limits: revenue must at least break even, or the user must allow Grok to train on the data.",
+      "facts": [
+        "Post text: \"Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data.\"",
+        "Post continues: \"Both losing money AND not being able to train to make Grok better is obviously unsustainable.\"",
+        "No specific limit values were given in the post."
+      ],
+      "source": {
+        "name": "@elonmusk on X",
+        "url": "https://x.com/elonmusk/status/2134430783687499789",
+        "type": "x",
+        "handle": "elonmusk"
+      },
+      "publishedAt": "2026-12-19T23:28:49.000Z",
+      "metrics": {
+        "likes": 935,
+        "replies": 305,
+        "views": 263426,
+        "capturedAt": "2026-12-19T23:33:49.245Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/elonmusk/status/2134430783687499789"
+    },
+    {
+      "id": "rss-simonwillison-ceglowski-code-text-divide",
+      "lens": "broad",
+      "topic": "ai-code-text-divide",
+      "summary": "Simon Willison quoted Maciej Ceglowski's notes from an AI summit: participants who used AI coding assistants were persuaded AI is transformative, while many in the humanities and social sciences dismissed it.",
+      "facts": [
+        "Quote: \"Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\"",
+        "Quote: \"It was hard to argue across this code/text divide without sounding condescending or like a cult member.\"",
+        "Source of the quote: Maciej Ceglowski, 'Notes From Atop the AI Summit'."
+      ],
+      "source": {
+        "name": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-19T21:53:24.000Z",
+      "care": 2,
+      "proof": 3
+    },
+    {
+      "id": "blog-openai-intelligent-ui-chatgpt",
+      "lens": "design",
+      "topic": "openai-intelligent-ui",
+      "summary": "OpenAI published how it built Intelligent UI in ChatGPT, a response system where the model builds a user interface for each answer instead of only text.",
+      "facts": [
+        "OpenAI says the system uses a new, more expressive response format that determines what the user sees and how they interact with it.",
+        "Supporting it required a new server-side compiler, a client runtime and platform-native renderers in ChatGPT's response stack.",
+        "Written by Andrew Chen and Ethan Kay, Members of Technical Staff, dated Dec 18, 2026."
+      ],
+      "source": {
+        "name": "OpenAI: How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "type": "blog"
+      },
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "care": 3,
+      "proof": 4
+    }
+  ]
+}
