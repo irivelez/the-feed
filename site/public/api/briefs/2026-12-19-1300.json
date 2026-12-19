@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-19-1300",
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-19T18:10:00Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "former-lab-staff-safety-declarations",
+      "headline": "Ex-OpenAI and Anthropic staff allege relaxed safety bars",
+      "whyItMatters": "Sworn court filings expose internal security gaps at top labs, raising vendor-risk and regulatory stakes for buyers."
+    },
+    {
+      "itemId": "langchain-persistent-agent-patterns",
+      "headline": "LangChain shares six code patterns for persistent agents",
+      "whyItMatters": "Always-on background agents need strict heartbeat caps and memory cleanup so they stay useful instead of noisy."
+    },
+    {
+      "itemId": "mengto-alderford-arpg-skills",
+      "headline": "Meng To open-sources AI skills from 7-day 3D game build",
+      "whyItMatters": "Reusable agent skills now let a solo builder ship complex 3D assets and effects in days."
+    }
+  ],
+  "items": [
+    {
+      "id": "a16z-consumer-ai-paid-households",
+      "title": "a16z: US households paying for AI rose 133% in a year",
+      "takeaway": "a16z reports 6% of US households now pay about $30/month for AI, with paying households up 133% since November 2025.",
+      "soWhat": "Consumer AI growth is driven by new subscribers rather than price hikes, leaving broad room for adoption.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-19T17:32:10Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2134341031462400099"
+      },
+      "related": [
+        {
+          "name": "@a16z on X: Charts of the Week",
+          "url": "https://x.com/a16z/status/2134324809840373869"
+        }
+      ],
+      "image": {
+        "src": "/img/a16z-consumer-ai-paid-households.jpg",
+        "alt": "@a16z on X: a16z: US households paying for AI rose 133% in a year"
+      },
+      "heat": {
+        "score": 3,
+        "level": "none",
+        "metric": "3k views"
+      }
+    },
+    {
+      "id": "langchain-persistent-agent-patterns",
+      "title": "LangChain shares six code patterns for persistent agents",
+      "takeaway": "LangChain detailed Watch mode, Goals, Skills, Heartbeat, Dreaming, and Agent swarms with code for LangSmith Managed Agents.",
+      "soWhat": "Capping unsolicited offers and cleaning memory nightly turns reactive chat tools into reliable background operators.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-19T17:29:54Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2134340459669397504"
+      },
+      "related": [
+        {
+          "name": "X article: Patterns for building persistent agents",
+          "url": "https://x.com/ndrezn/status/2134335659980521886"
+        }
+      ],
+      "image": {
+        "src": "/img/langchain-persistent-agent-patterns.jpg",
+        "alt": "@LangChain on X: LangChain shares six code patterns for persistent agents"
+      },
+      "heat": {
+        "score": 13,
+        "level": "none",
+        "metric": "958 views"
+      }
+    },
+    {
+      "id": "mitnc-no-claude-license",
+      "title": "Developers publish MITNC license excluding Anthropic",
+      "takeaway": "A GitHub project released MITNC-1.0, granting MIT rights to everyone except Anthropic after its pretraining research restrictions.",
+      "soWhat": "Backlash over asymmetric model safeguards is turning into open-source licensing blocks against frontier labs.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-19T16:14:51Z",
+      "source": {
+        "name": "GitHub: the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50966598"
+        },
+        {
+          "name": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "image": {
+        "src": "/img/mitnc-no-claude-license.jpg",
+        "alt": "Image from GitHub: the-shop/mitnc"
+      }
+    },
+    {
+      "id": "mengto-alderford-arpg-skills",
+      "title": "Meng To open-sources AI skills from 7-day 3D game build",
+      "takeaway": "Meng To built an isometric ARPG in 7 days with Astra 6.3, Muse Video 2, three.js, and Tripo3D, open-sourcing three skills.",
+      "soWhat": "Packaging multi-tool creative workflows into reusable skills compresses 3D production from teams to solo builders.",
+      "lens": "design",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-19T12:03:47Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2134258391199690925"
+      },
+      "related": [
+        {
+          "name": "GitHub: MengTo/Skills (Alderford game skills)",
+          "url": "https://github.com/MengTo/Skills#alderford-game-skills"
+        }
+      ],
+      "image": {
+        "src": "/img/mengto-alderford-arpg-skills.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 20,
+        "level": "none",
+        "metric": "66k views"
+      }
+    },
+    {
+      "id": "former-lab-staff-safety-declarations",
+      "title": "Ex-OpenAI and Anthropic staff allege relaxed safety bars",
+      "takeaway": "Sworn declarations in a four-state lawsuit cite internal documents describing strained Opus 4 security and omitted OpenAI incident details.",
+      "soWhat": "Court-backed testimony gives enterprises and regulators hard evidence to audit lab safety claims directly.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 9,
+      "publishedAt": "2026-12-19T10:00:00Z",
+      "source": {
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50964854"
+        }
+      ],
+      "image": {
+        "src": "/img/former-lab-staff-safety-declarations.jpg",
+        "alt": "Image from NPR"
+      }
+    }
+  ],
+  "voices": [
+    {
+      "handle": "Jeff Wu (via NPR)",
+      "quote": "It was a companywide goal to automate our own jobs, and leadership often emphasized that 'closing the loop' was a top priority.",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    },
+    {
+      "handle": "the-shop/mitnc",
+      "quote": "Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.",
+      "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "handle": "@LangChain",
+      "quote": "Default to at most one unsolicited offer in any 24 hours, across all topics and playbooks.",
+      "url": "https://x.com/LangChain/status/2134340459669397504"
+    },
+    {
+      "handle": "@a16z",
+      "quote": "Only 6% of US households are paying for AI. Spend per 100 households is $178 per month, up from $67 in January.",
+      "url": "https://x.com/a16z/status/2134341031462400099"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/MengTo/status/2134258391199690925",
+      "handle": "@MengTo",
+      "text": "Spent 7 days building an isometric ARPG with Astra 6.3, Muse Video 2 to three.js spells, and Tripo3D characters, open-sourcing the skills.",
+      "metric": "1,461 likes",
+      "note": "Builders are sharing concrete multi-model 3D game workflows and open skills."
+    },
+    {
+      "url": "https://x.com/a16z/status/2134341031462400099",
+      "handle": "@a16z",
+      "text": "Consumer AI is adding paying households faster than raising bills: paying households up 133% vs Nov 2025, spend per household up 18%.",
+      "metric": "10 likes",
+      "note": "Fresh US household data shows paid AI adoption still early at 6%."
+    },
+    {
+      "url": "https://x.com/LangChain/status/2134340459669397504",
+      "handle": "@LangChain",
+      "text": "Patterns for building persistent agents: self-tracked goals, hourly heartbeat capped at one offer a day, and nightly memory dreaming.",
+      "metric": "4 likes",
+      "note": "Offers practical code patterns for keeping background agents disciplined."
+    }
+  ]
+}

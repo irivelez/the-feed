@@ -1,186 +1,210 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-19-0700",
+  "id": "2026-12-19-1300",
   "date": "2026-12-19",
-  "edition": "Morning",
-  "publishedAt": "2026-12-19T12:15:00Z",
+  "publishedAt": "2026-12-19T18:10:00Z",
+  "edition": "Midday",
   "top3": [
     {
-      "itemId": "anthropic-safeguards-ai-research",
-      "headline": "Anthropic to block LLM pretraining research in next Opus model",
-      "whyItMatters": "Frontier labs are starting to restrict public models while keeping uncapped versions internal."
+      "itemId": "former-lab-staff-safety-declarations",
+      "headline": "Ex-OpenAI and Anthropic staff allege relaxed safety bars",
+      "whyItMatters": "Sworn court filings expose internal security gaps at top labs, raising vendor-risk and regulatory stakes for buyers."
     },
     {
-      "itemId": "openai-skydive-windows",
-      "headline": "OpenAI brings Skydive voice control to Windows and Plus plans",
-      "whyItMatters": "Computer-use agents are moving from $100 Pro tiers to mainstream enterprise Windows desktops."
+      "itemId": "langchain-persistent-agent-patterns",
+      "headline": "LangChain shares six code patterns for persistent agents",
+      "whyItMatters": "Always-on background agents need strict heartbeat caps and memory cleanup so they stay useful instead of noisy."
     },
     {
-      "itemId": "rattle-verified-parser-bugs",
-      "headline": "Developer finds three syntax bugs in Anthropic's verified Rattle parser",
-      "whyItMatters": "Formal verification proves code matches its spec, not that the spec matches human intent."
+      "itemId": "mengto-alderford-arpg-skills",
+      "headline": "Meng To open-sources AI skills from 7-day 3D game build",
+      "whyItMatters": "Reusable agent skills now let a solo builder ship complex 3D assets and effects in days."
     }
   ],
   "items": [
     {
-      "id": "theo-t3-code-0117",
-      "title": "T3 Code 0.1.17 lands 2,500 changes and 500 speedups in six days",
-      "takeaway": "Theo shipped T3 Code 0.1.17 with voice notes, /fork, repo-pinned GitHub accounts, and MCP token refresh.",
-      "soWhat": "Open-source agent harnesses are iterating at a pace that pressures commercial coding tools.",
+      "id": "a16z-consumer-ai-paid-households",
+      "title": "a16z: US households paying for AI rose 133% in a year",
+      "takeaway": "a16z reports 6% of US households now pay about $30/month for AI, with paying households up 133% since November 2025.",
+      "soWhat": "Consumer AI growth is driven by new subscribers rather than price hikes, leaving broad room for adoption.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-19T17:32:10Z",
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2134341031462400099"
+      },
+      "related": [
+        {
+          "name": "@a16z on X: Charts of the Week",
+          "url": "https://x.com/a16z/status/2134324809840373869"
+        }
+      ],
+      "image": {
+        "src": "/img/a16z-consumer-ai-paid-households.jpg",
+        "alt": "@a16z on X: a16z: US households paying for AI rose 133% in a year"
+      },
+      "heat": {
+        "score": 3,
+        "level": "none",
+        "metric": "3k views"
+      }
+    },
+    {
+      "id": "langchain-persistent-agent-patterns",
+      "title": "LangChain shares six code patterns for persistent agents",
+      "takeaway": "LangChain detailed Watch mode, Goals, Skills, Heartbeat, Dreaming, and Agent swarms with code for LangSmith Managed Agents.",
+      "soWhat": "Capping unsolicited offers and cleaning memory nightly turns reactive chat tools into reliable background operators.",
       "lens": "practical",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-19T17:29:54Z",
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2134340459669397504"
+      },
+      "related": [
+        {
+          "name": "X article: Patterns for building persistent agents",
+          "url": "https://x.com/ndrezn/status/2134335659980521886"
+        }
+      ],
+      "image": {
+        "src": "/img/langchain-persistent-agent-patterns.jpg",
+        "alt": "@LangChain on X: LangChain shares six code patterns for persistent agents"
+      },
+      "heat": {
+        "score": 13,
+        "level": "none",
+        "metric": "958 views"
+      }
+    },
+    {
+      "id": "mitnc-no-claude-license",
+      "title": "Developers publish MITNC license excluding Anthropic",
+      "takeaway": "A GitHub project released MITNC-1.0, granting MIT rights to everyone except Anthropic after its pretraining research restrictions.",
+      "soWhat": "Backlash over asymmetric model safeguards is turning into open-source licensing blocks against frontier labs.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-19T16:14:51Z",
+      "source": {
+        "name": "GitHub: the-shop/mitnc",
+        "url": "https://github.com/the-shop/mitnc"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50966598"
+        },
+        {
+          "name": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "image": {
+        "src": "/img/mitnc-no-claude-license.jpg",
+        "alt": "Image from GitHub: the-shop/mitnc"
+      }
+    },
+    {
+      "id": "mengto-alderford-arpg-skills",
+      "title": "Meng To open-sources AI skills from 7-day 3D game build",
+      "takeaway": "Meng To built an isometric ARPG in 7 days with Astra 6.3, Muse Video 2, three.js, and Tripo3D, open-sourcing three skills.",
+      "soWhat": "Packaging multi-tool creative workflows into reusable skills compresses 3D production from teams to solo builders.",
+      "lens": "design",
       "momentum": "shift",
-      "importance": 4,
-      "publishedAt": "2026-12-19T03:43:36.000Z",
+      "importance": 7,
+      "publishedAt": "2026-12-19T12:03:47Z",
       "source": {
-        "name": "@theo on X",
-        "url": "https://x.com/theo/status/2134132514877030684"
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2134258391199690925"
       },
+      "related": [
+        {
+          "name": "GitHub: MengTo/Skills (Alderford game skills)",
+          "url": "https://github.com/MengTo/Skills#alderford-game-skills"
+        }
+      ],
       "image": {
-        "src": "/img/theo-t3-code-0117.jpg",
-        "alt": "@theo on X: T3 Code 0.1.17 lands 2,500 changes and 500 speedups in six days"
+        "src": "/img/mengto-alderford-arpg-skills.jpg",
+        "alt": "Image from @MengTo on X"
       },
       "heat": {
-        "score": 21,
+        "score": 20,
         "level": "none",
-        "metric": "76k views"
+        "metric": "66k views"
       }
     },
     {
-      "id": "vitalik-unadopted-protocol-work",
-      "title": "Vitalik Buterin: unadopted protocol work buys critical optionality",
-      "takeaway": "Vitalik argues shelved Ethereum proposals like Verkle trees and Orbit preserve readiness for future shifts.",
-      "soWhat": "Killed R&D projects are not sunk costs when they create strategic options teams can revive fast.",
-      "lens": "frontier-capital",
-      "momentum": "new",
-      "importance": 3,
-      "publishedAt": "2026-12-19T03:16:09.000Z",
-      "source": {
-        "name": "@VitalikButerin on X",
-        "url": "https://x.com/VitalikButerin/status/2134125605926904042"
-      },
-      "image": {
-        "src": "/img/vitalik-unadopted-protocol-work.jpg",
-        "alt": "@VitalikButerin on X: Vitalik Buterin: unadopted protocol work buys critical optionality"
-      },
-      "heat": {
-        "score": 23,
-        "level": "none",
-        "metric": "157k views"
-      }
-    },
-    {
-      "id": "anthropic-safeguards-ai-research",
-      "title": "Anthropic to block LLM pretraining research in next Opus model",
-      "takeaway": "Anthropic will visibly block LLM pretraining work in public models and delay its next pretraining run by six weeks.",
-      "soWhat": "Frontier labs are starting to restrict public models while keeping uncapped versions internal.",
+      "id": "former-lab-staff-safety-declarations",
+      "title": "Ex-OpenAI and Anthropic staff allege relaxed safety bars",
+      "takeaway": "Sworn declarations in a four-state lawsuit cite internal documents describing strained Opus 4 security and omitted OpenAI incident details.",
+      "soWhat": "Court-backed testimony gives enterprises and regulators hard evidence to audit lab safety claims directly.",
       "lens": "broad",
-      "momentum": "new",
-      "importance": 5,
-      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "momentum": "building",
+      "importance": 9,
+      "publishedAt": "2026-12-19T10:00:00Z",
       "source": {
-        "name": "Anthropic",
-        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        "name": "NPR",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
       },
       "related": [
         {
           "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50960304"
-        },
-        {
-          "name": "@Sam_McCandlish on X",
-          "url": "https://x.com/Sam_McCandlish/status/2134118897267728668"
+          "url": "https://news.ycombinator.com/item?id=50964854"
         }
       ],
       "image": {
-        "src": "/img/anthropic-safeguards-ai-research.jpg",
-        "alt": "Image from Anthropic"
-      }
-    },
-    {
-      "id": "rattle-verified-parser-bugs",
-      "title": "Developer finds three syntax bugs in Anthropic's verified Rattle parser",
-      "takeaway": "Modestas Valauskas found three syntax edge-case bugs in Anthropic's formally verified Rattle language parser.",
-      "soWhat": "Formal verification proves code matches its spec, not that the spec matches human intent.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 4,
-      "publishedAt": "2026-12-18T23:17:24.000Z",
-      "source": {
-        "name": "modulovalue blog",
-        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
-      },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50958822"
-        },
-        {
-          "name": "GitHub: anthropics/rattle",
-          "url": "https://github.com/anthropics/rattle"
-        }
-      ],
-      "image": {
-        "src": "/img/rattle-verified-parser-bugs.jpg",
-        "alt": "Image from modulovalue blog"
-      }
-    },
-    {
-      "id": "openai-skydive-windows",
-      "title": "OpenAI brings Skydive voice control to Windows and Plus plans",
-      "takeaway": "ChatGPT's Skydive desktop voice control is now on Windows, with one free hour weekly for Plus and Business Standard until Jan 2.",
-      "soWhat": "Computer-use agents are moving from $100 Pro tiers to mainstream enterprise Windows desktops.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 4,
-      "publishedAt": "2026-12-18T23:04:08.000Z",
-      "source": {
-        "name": "The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-      },
-      "image": {
-        "src": "/img/openai-skydive-windows.jpg",
-        "alt": "Image from The Verge"
+        "src": "/img/former-lab-staff-safety-declarations.jpg",
+        "alt": "Image from NPR"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@Sam_McCandlish",
-      "quote": "I don't take this decision lightly, and I know it won't be popular.",
-      "url": "https://x.com/Sam_McCandlish/status/2134118897267728668"
+      "handle": "Jeff Wu (via NPR)",
+      "quote": "It was a companywide goal to automate our own jobs, and leadership often emphasized that 'closing the loop' was a top priority.",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
     },
     {
-      "handle": "@VitalikButerin",
-      "quote": "Orbit was invented two years ago, dead a year ago, now it's back. That could happen to any of these.",
-      "url": "https://x.com/VitalikButerin/status/2134125605926904042"
+      "handle": "the-shop/mitnc",
+      "quote": "Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.",
+      "url": "https://github.com/the-shop/mitnc"
     },
     {
-      "handle": "modulovalue",
-      "quote": "Formal verification proves that a parser does what its specification says. It can't prove that the specification says what its authors meant.",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+      "handle": "@LangChain",
+      "quote": "Default to at most one unsolicited offer in any 24 hours, across all topics and playbooks.",
+      "url": "https://x.com/LangChain/status/2134340459669397504"
+    },
+    {
+      "handle": "@a16z",
+      "quote": "Only 6% of US households are paying for AI. Spend per 100 households is $178 per month, up from $67 in January.",
+      "url": "https://x.com/a16z/status/2134341031462400099"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
-      "handle": "@Sam_McCandlish",
-      "text": "Starting with our next Opus model, we'll block research on LLM pretraining. Our own research models don't have these limits.",
-      "metric": "2,993 likes",
-      "note": "Sparks intense debate over labs restricting public models while keeping internal ones uncapped."
+      "url": "https://x.com/MengTo/status/2134258391199690925",
+      "handle": "@MengTo",
+      "text": "Spent 7 days building an isometric ARPG with Astra 6.3, Muse Video 2 to three.js spells, and Tripo3D characters, open-sourcing the skills.",
+      "metric": "1,461 likes",
+      "note": "Builders are sharing concrete multi-model 3D game workflows and open skills."
     },
     {
-      "url": "https://x.com/VitalikButerin/status/2134125605926904042",
-      "handle": "@VitalikButerin",
-      "text": "People who worked on major protocol improvements that weren't accepted deserve appreciation—that work buys optionality and readiness.",
-      "metric": "2,123 likes",
-      "note": "Resonates with builders defending long-horizon R&D that does not ship immediately."
+      "url": "https://x.com/a16z/status/2134341031462400099",
+      "handle": "@a16z",
+      "text": "Consumer AI is adding paying households faster than raising bills: paying households up 133% vs Nov 2025, spend per household up 18%.",
+      "metric": "10 likes",
+      "note": "Fresh US household data shows paid AI adoption still early at 6%."
     },
     {
-      "url": "https://x.com/theo/status/2134132514877030684",
-      "handle": "@theo",
-      "text": "T3 Code 0.1.17 is out: over 2,500 changes in 6 days from 240 contributors, 500+ performance wins, voice notes, and /fork.",
-      "metric": "1,882 likes",
-      "note": "Highlights rapid open-source velocity in AI coding agent harnesses."
+      "url": "https://x.com/LangChain/status/2134340459669397504",
+      "handle": "@LangChain",
+      "text": "Patterns for building persistent agents: self-tracked goals, hourly heartbeat capped at one offer a day, and nightly memory dreaming.",
+      "metric": "4 likes",
+      "note": "Offers practical code patterns for keeping background agents disciplined."
     }
   ]
 }
