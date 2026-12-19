@@ -1,39 +1,39 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-18T18:16:00Z",
-  "runId": "2026-12-18-1300",
+  "updatedAt": "2026-12-19T00:16:00Z",
+  "runId": "2026-12-18-1900",
   "howtos": [
     {
-      "id": "plan-gap-review-prompt",
-      "dedupeKey": "plan-gap-review-prompt",
-      "title": "Audit an AI agent plan for hidden goal gaps",
-      "what": "A two-part prompt that surfaces how an agent could finish every task yet miss your actual objective, then closes that gap.",
-      "kind": "steps",
+      "id": "swarm-progress-per-token-prompt",
+      "dedupeKey": "swarm-progress-per-token-prompt",
+      "title": "Audit an agent swarm's progress per token",
+      "what": "A one-line prompt for a swarm's lead agent to spot declining efficiency, name the root cause, and propose a fix.",
+      "kind": "prompt",
       "copy": [
-        "how could you successfully complete every task in this plan and still fail to achieve our actual objective?",
-        "what would you change, eliminate, or independently verify to close that gap without introducing unnecessary complexity?"
+        "Is progress per token burned increasing or decreasing over time? If decreasing, what is the root cause, and how do we fix it?"
       ],
-      "whenToUse": "Right before letting a coding agent execute a multi-step plan, when the real risk is building the wrong thing well.",
+      "whenToUse": "Midway through a long multi-agent swarm run when token spend rises faster than completed work.",
       "source": {
-        "name": "@kloss_xyz on X",
-        "url": "https://x.com/kloss_xyz/status/2133965016714166540"
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2134051138802487372"
       },
       "author": {
-        "name": "kloss_xyz",
-        "handle": "@kloss_xyz"
+        "name": "Matt Shumer",
+        "handle": "@mattshumer_"
       },
       "tags": [
         "prompts",
         "agents",
-        "planning"
+        "swarms",
+        "cost"
       ],
-      "quality": 4,
+      "quality": 3,
       "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-18-1300",
-        "itemId": "kloss-plan-gap-review-prompt"
+        "briefId": "2026-12-18-1900",
+        "itemId": "mattshumer-swarm-progress-per-token"
       },
-      "addedAt": "2026-12-18T18:16:00Z"
+      "addedAt": "2026-12-19T00:16:00Z"
     }
   ]
 }
