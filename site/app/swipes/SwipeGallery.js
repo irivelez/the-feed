@@ -12,29 +12,26 @@ const FORMAT_FILTERS = [
 ];
 
 const VIEW_MODES = [
-  { id: "all", label: "All", icon: null },
-  { id: "outliers", label: "Outliers", icon: "🚀" },
-  { id: "high_saves", label: "High Saves", icon: "💎" },
-  { id: "top", label: "Top Performers", icon: "🏆" },
+  { id: "outliers", label: "Outliers" },
+  { id: "high_saves", label: "High saves" },
+  { id: "top", label: "Top performers" },
 ];
 
-const AVATAR_PALETTES = [
-  ["#4f46e5", "#7c3aed"],
-  ["#0f766e", "#14b8a6"],
-  ["#0369a1", "#38bdf8"],
-  ["#b45309", "#f59e0b"],
-  ["#be123c", "#f43f5e"],
-  ["#1d4ed8", "#60a5fa"],
-  ["#374151", "#6b7280"],
-];
-
-function hashStr(s) {
-  let h = 0;
-  for (let i = 0; i < (s || "").length; i++) {
-    h = (h * 31 + s.charCodeAt(i)) | 0;
-  }
-  return Math.abs(h);
+function platformName(p) {
+  return p === "linkedin" ? "LinkedIn" : "X";
 }
+
+function handleLabel(item) {
+  const h = item.handle || "";
+  if (!h) return platformName(item.platform);
+  return item.platform === "x" ? (h.startsWith("@") ? h : "@" + h) : h;
+}
+
+const CloseIcon = () => (
+  <svg viewBox="0 0 16 16" width="16" height="16" fill="none" aria-hidden="true">
+    <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+  </svg>
+);
 
 function initials(name) {
   const parts = (name || "?").trim().split(/\s+/);
@@ -76,8 +73,9 @@ function getOutlierBadge(item) {
     const isStrong = m.outlier_multiplier >= 1.5;
     return {
       text: m.outlier_multiplier.toFixed(2).replace(/0$/, "").replace(/\.$/, "") + "×",
+      hint: m.creator_median_reactions ? "vs " + fmtNum(m.creator_median_reactions) + " median" : null,
       title: "Verified " + m.outlier_multiplier + "× vs creator's recent median (" + m.creator_median_reactions + " reactions)",
-      tone: isStrong ? "mint" : "neutral",
+      strong: isStrong,
     };
   }
   if (item.platform === "x") {
@@ -85,15 +83,17 @@ function getOutlierBadge(item) {
     if (typeof btl === "number" && btl >= 0.8) {
       return {
         text: btl.toFixed(2) + "× saves",
+        hint: fmtNum(m.views) + " views",
         title: fmtNum(m.bookmarks) + " bookmarks vs " + fmtNum(m.likes) + " likes (" + fmtNum(m.views) + " views)",
-        tone: "violet",
+        strong: true,
       };
     }
     if (typeof m.views === "number") {
       return {
         text: fmtNum(m.views) + " views",
+        hint: typeof saveRatioOf(m) === "number" && saveRatioOf(m) >= 0.3 ? Math.round(saveRatioOf(m) * 100) + "% save/like" : null,
         title: "Verified " + m.views.toLocaleString() + " impressions on X",
-        tone: m.views >= 1000000 ? "mint" : "blue",
+        strong: m.views >= 1000000,
       };
     }
   }
@@ -124,6 +124,10 @@ async function copyText(text) {
   ta.select();
   document.execCommand("copy");
   document.body.removeChild(ta);
+}
+
+function saveRatioOf(m) {
+  return m.bookmarks_to_likes_ratio ?? m.bookmarks_to_likes;
 }
 
 function scoreTopPerformer(item) {
@@ -293,7 +297,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                 </>
               )}
             </div>
-            <h1>Proven visual posts that stop the scroll.</h1>
+            <h1>Proven visual posts that stop the scroll</h1>
             <p className="sw-sub">
               Hand-screened high-craft infographics, charts, diagrams, and annotated UI
               breakdowns — X outliers ≥ 400K views ({xCount}) &amp; LinkedIn creator winners ({liCount}).
@@ -302,7 +306,6 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
           </div>
           <div className="sw-hero-actions">
             <a href="/api/swipes/index.json" className="sw-json-pill" target="_blank" rel="noreferrer">
-              <span className="sw-json-dot" />
               JSON API
             </a>
             <button
@@ -311,7 +314,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
               onClick={toggleTheme}
               aria-label={"Switch to " + (theme === "light" ? "dark" : "light") + " mode"}
             >
-              {theme === "light" ? "🌙 Dark gallery" : "☀️ Light masonry"}
+              {theme === "light" ? "Dark mode" : "Light mode"}
             </button>
           </div>
         </section>
@@ -339,7 +342,6 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                 className={"sw-pill sw-pill-smart" + (viewMode === v.id ? " active" : "")}
                 onClick={() => setViewMode(viewMode === v.id ? "all" : v.id)}
               >
-                <span className="sw-pill-ico">{v.icon}</span>
                 <span>{v.label}</span>
               </button>
             ))}
@@ -365,13 +367,13 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
 
             <div className="sw-search-wrap">
               <svg className="sw-search-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="1.8" />
-                <path d="M13.5 13.5L17 17" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+                <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="1.5" />
+                <path d="M13.5 13.5L17 17" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
               </svg>
               <input
                 type="search"
                 className="sw-search"
-                placeholder="Search hooks, creators, tags…"
+                placeholder="Search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
                 aria-label="Search swipes"
@@ -420,12 +422,10 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
           <div className="sw-masonry">
             {filtered.map((item) => {
               const badge = getOutlierBadge(item);
-              const pal = AVATAR_PALETTES[hashStr(item.creator_name) % AVATAR_PALETTES.length];
               const slideIdx = cardSlides[item.id] || 0;
               const img = item.images[slideIdx] || item.images[0];
               const multi = item.images.length > 1;
               const m = item.metrics || {};
-              const saveRatio = m.bookmarks_to_likes_ratio ?? m.bookmarks_to_likes;
 
               return (
                 <article
@@ -434,24 +434,16 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                   onClick={() => openModal(item)}
                 >
                   <div className="sw-card-head">
-                    <div
-                      className="sw-avatar"
-                      style={{ background: "linear-gradient(135deg, " + pal[0] + ", " + pal[1] + ")" }}
-                      aria-hidden="true"
-                    >
+                    <div className="sw-avatar" aria-hidden="true">
                       {initials(item.creator_name)}
                     </div>
                     <div className="sw-author">
                       <div className="sw-author-top">
                         <span className="sw-creator">{item.creator_name}</span>
-                        <span
-                          className={"sw-plat-badge sw-plat-" + item.platform}
-                          title={item.platform === "linkedin" ? "LinkedIn" : "X"}
-                        >
-                          {item.platform === "linkedin" ? "in" : "𝕏"}
-                        </span>
+                        <span className="sw-plat">{platformName(item.platform)}</span>
                       </div>
                       <div className="sw-meta-row">
+                        <span className="sw-handle">{handleLabel(item)}</span>
                         <span className="sw-date">{fmtDate(item.published_at)}</span>
                         <span className="sw-format-chip">{formatLabel(item.format_type)}</span>
                       </div>
@@ -460,17 +452,10 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
 
                   {badge && (
                     <div className="sw-badge-row">
-                      <span className={"sw-outlier-pill sw-tone-" + badge.tone} title={badge.title}>
+                      <span className={"sw-outlier" + (badge.strong ? " strong" : "")} title={badge.title}>
                         {badge.text}
                       </span>
-                      {item.platform === "linkedin" && m.creator_median_reactions && (
-                        <span className="sw-median-hint">vs {fmtNum(m.creator_median_reactions)} median</span>
-                      )}
-                      {item.platform === "x" && saveRatio >= 0.3 && (
-                        <span className="sw-median-hint">
-                          {Math.round(saveRatio * 100)}% save/like
-                        </span>
-                      )}
+                      {badge.hint && <span className="sw-median-hint">{badge.hint}</span>}
                     </div>
                   )}
 
@@ -530,8 +515,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                     {item.platform === "linkedin" ? (
                       <>
                         <div className="sw-metrics-left">
-                          <span className="sw-react-icons" aria-hidden="true">👍❤️</span>
-                          <strong>{fmtNum(m.reactions)}</strong>
+                          <span><strong>{fmtNum(m.reactions)}</strong> reactions</span>
                         </div>
                         <div className="sw-metrics-right">
                           <span>{fmtNum(m.comments)} comments</span>
@@ -541,11 +525,11 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                     ) : (
                       <>
                         <div className="sw-metrics-left">
-                          <span>👁 {fmtNum(m.views)}</span>
-                          <span>♥ {fmtNum(m.likes)}</span>
+                          <span><strong>{fmtNum(m.views)}</strong> views</span>
+                          <span>{fmtNum(m.likes)} likes</span>
                         </div>
                         <div className="sw-metrics-right">
-                          <span>🔖 {fmtNum(m.bookmarks)} saves</span>
+                          <span>{fmtNum(m.bookmarks)} saves</span>
                         </div>
                       </>
                     )}
@@ -557,7 +541,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                       className={"sw-btn-secondary" + (copiedId === item.id ? " copied" : "")}
                       onClick={(e) => copyHook(e, item)}
                     >
-                      {copiedId === item.id ? "✓ Copied" : "Copy hook"}
+                      {copiedId === item.id ? "Copied" : "Copy hook"}
                     </button>
                     <button
                       type="button"
@@ -592,7 +576,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
               onClick={closeModal}
               aria-label="Close modal"
             >
-              ✕
+              <CloseIcon />
             </button>
 
             <div className="sw-modal-grid">
@@ -608,7 +592,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                     src={activeItem.images[modalSlide]?.public_url}
                     alt={activeItem.images[modalSlide]?.alt || activeItem.hook}
                   />
-                  <span className="sw-zoom-hint">⤢ Full size</span>
+                  <span className="sw-zoom-hint">Full size</span>
                 </button>
                 {activeItem.images.length > 1 && (
                   <div className="sw-modal-pager">
@@ -637,27 +621,16 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
 
               <div className="sw-modal-body">
                 <div className="sw-card-head">
-                  <div
-                    className="sw-avatar"
-                    style={{
-                      background:
-                        "linear-gradient(135deg, " +
-                        AVATAR_PALETTES[hashStr(activeItem.creator_name) % AVATAR_PALETTES.length][0] +
-                        ", " +
-                        AVATAR_PALETTES[hashStr(activeItem.creator_name) % AVATAR_PALETTES.length][1] +
-                        ")",
-                    }}
-                  >
+                  <div className="sw-avatar" aria-hidden="true">
                     {initials(activeItem.creator_name)}
                   </div>
                   <div className="sw-author">
                     <div className="sw-author-top">
                       <span className="sw-creator">{activeItem.creator_name}</span>
-                      <span className={"sw-plat-badge sw-plat-" + activeItem.platform}>
-                        {activeItem.platform === "linkedin" ? "in" : "𝕏"}
-                      </span>
+                      <span className="sw-plat">{platformName(activeItem.platform)}</span>
                     </div>
                     <div className="sw-meta-row">
+                      <span className="sw-handle">{handleLabel(activeItem)}</span>
                       <span className="sw-date">{fmtDate(activeItem.published_at)}</span>
                       <span className="sw-format-chip">{formatLabel(activeItem.format_type)}</span>
                     </div>
@@ -668,7 +641,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                   const b = getOutlierBadge(activeItem);
                   return b ? (
                     <div className="sw-badge-row" style={{ marginTop: 12 }}>
-                      <span className={"sw-outlier-pill sw-tone-" + b.tone} title={b.title}>
+                      <span className={"sw-outlier" + (b.strong ? " strong" : "")} title={b.title}>
                         {b.text}
                       </span>
                       <span className="sw-median-hint">{b.title}</span>
@@ -687,7 +660,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                           className="sw-mini-copy"
                           onClick={(e) => copyHook(e, { id: activeItem.id, hook: op.hook })}
                         >
-                          {copiedId === activeItem.id ? "✓ Copied" : "Copy hook"}
+                          {copiedId === activeItem.id ? "Copied" : "Copy hook"}
                         </button>
                       </div>
                       <p className="sw-hook-full">
@@ -712,7 +685,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                       className={"sw-mini-copy" + (copiedFullId === activeItem.id ? " copied" : "")}
                       onClick={(e) => copyFull(e, activeItem)}
                     >
-                      {copiedFullId === activeItem.id ? "✓ Copied full post" : "Copy full post"}
+                      {copiedFullId === activeItem.id ? "Copied" : "Copy full post"}
                     </button>
                   </div>
                   <div className="sw-verbatim">{activeItem.full_text}</div>
@@ -795,7 +768,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                     className={"sw-btn-secondary" + (copiedFullId === activeItem.id ? " copied" : "")}
                     onClick={(e) => copyFull(e, activeItem)}
                   >
-                    {copiedFullId === activeItem.id ? "✓ Copied" : "Copy full post"}
+                    {copiedFullId === activeItem.id ? "Copied" : "Copy full post"}
                   </button>
                   <a
                     href={activeItem.post_url}
@@ -803,7 +776,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                     rel="noreferrer"
                     className="sw-btn-primary"
                   >
-                    Open original post ↗
+                    Open original post
                   </a>
                   <button type="button" className="sw-btn-secondary" onClick={closeModal}>
                     Close
@@ -829,7 +802,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
             onClick={() => setZoomed(false)}
             aria-label="Close full-size image"
           >
-            ✕
+            <CloseIcon />
           </button>
           <img
             className="sw-zoom-img"
@@ -865,7 +838,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
             rel="noreferrer"
             onClick={(e) => e.stopPropagation()}
           >
-            Open original file ↗
+            Open original file
           </a>
         </div>
       )}
