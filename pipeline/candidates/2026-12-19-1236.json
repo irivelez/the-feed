@@ -1,0 +1,201 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-19-1236",
+  "generatedAt": "2026-12-19T17:36:47.849Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-19T10:37:19.151Z",
+    "to": "2026-12-19T17:36:47.849Z"
+  },
+  "sourceNotes": [
+    "X: reads via the built-in public X reads. Lane searches since 2026-12-19T10:37Z (about 1 hour overlap before the previous run's generatedAt 11:37:19Z): howTo (2 halves; each 2 pages, second empty), bigPicture (2 halves; each 2 pages, second empty), frontierCapital (2 pages, second empty), design (2 pages, second empty), 2 query-lane searches, 1 get_posts_by_ids (mark_k post behind an HN story and the LangChain article post), 3 reply searches plus 1 second page of MengTo replies, 1 get_users_by_usernames (user ids), 3 get_users_posts (author baselines) and 1 get_posts_by_ids metrics refresh. 2 earlier attempts were rejected client-side for unsupported fields and never reached X. No X auth or rate-limit errors. 24 X reads used this run.",
+    "X query lane (Claude Skills, Claude Code tutorial/workflow, multi-agent orchestration, loop engineering, Ralph loop, agent SDK, solo founder AI agents and others): skill-list giveaways, comment-to-get lead magnets, Grok Bot hype reposts, generic takes and unverified claims from small accounts (e.g. an 'INTELLECT-4' release claim); none used.",
+    "bestReply: checked replies on 3 threads (LangChain persistent-agent patterns, MengTo Alderford game, a16z consumer AI households). On the MengTo thread the only replies with 5+ likes are MengTo's own replies to other users, not used as bestReply; other replies had fewer than 5 likes. LangChain and a16z replies had fewer than 5 likes. No bestReply recorded.",
+    "authorBaseline: read recent posts (excluding replies and reposts) of LangChain (19 returned), MengTo and a16z (25 each, last 20 used). MengTo's median fell between two values, so authorBaseline is omitted rather than rounded, as in the previous run. LangChain's median of the 19 returned posts is 11 (recorded). a16z's median of its last 20 posts is 114 (recorded).",
+    "Metrics for X candidates were read with get_posts_by_ids at 2026-12-19T17:36:16.359Z.",
+    "howTo lane: LangChain post on patterns for persistent agents (quoting a LangChain X article 'Patterns for building persistent agents' with code) used. rubenhassid post gives steps to get 'Claude certified for free' by having Codex run Anthropic course quizzes; not a builder technique, not used. hwchase17 '2027 will be the year of maximizing agent security' is a one-line prediction; not used. NousResearch 'Hermes is for the underdogs' manifesto and dillonrolnick quote of it; opinion, not used. tibo_maker 'AI needs great design as input' quotes a sidebar design post without detail; not used. swyx musical show post and Ronycoder Buffett lecture repost are off-topic; not used.",
+    "bigPicture lane: a16z consumer AI paid adoption posts used (the later post with explicit numbers). AravSrinivas: Astra 6.3 passed 2T tokens of usage on Perplexity with a Wild West film demo (usage milestone and demo; not used), and Perplexity Orchestrator API adding image/video generation models (feature availability; not used). EMostaque poll and posts about cancelling Claude plans ('#declaude') are reactions to the Anthropic safeguards story covered in the previous run; commentary, not used. ycombinator Hyperagent (Howie Liu) post is a startup profile promo; not used. beffjezos posts are reactions (Meta open model, Gemini naming, grit); commentary, not used. DavidSacks '7 months ago...' quotes an older clip about Anthropic; not used. elonmusk posts are Starlink and SpaceX documentary. eastdakota AT&T ads, mariogabriele Halter cattle collars; not used.",
+    "frontierCapital lane: LynAldenContact Caterpillar/AI datacenter trade remark and AI-generated podcast pictures complaint; TaviCosta precious metals stocks cash chart (not AI); nathanbenaich short notes ('pretty cool @GenReasoning!', 'over 1M visits <24h!', 'above the clouds'); Metaplanet Japanese notice about the adjourned extraordinary shareholders meeting. None used. gerovich, VitalikButerin, RayDalio, naval, bhorowitz: no posts in window.",
+    "Design lane: MengTo post on the isometric ARPG Alderford built with Astra 6.3, with open-sourced skills; used.",
+    "RSS: all 13 feeds read (Dwarkesh Patel redirects to dwarkesh.com/feed; newest Dec 2). The Verge AI: 'The year AI got better, and the backlash got worse' (15:00Z, year-end podcast), 'Of course AI can't make GTA VI' (14:00Z, opinion) and 'Our favorite Installer things of 2026' (13:00Z, newsletter); not used. Lenny: 'Community Wisdom' roundup (16:10Z); not used. Simon Willison: nothing new since Datasette Advent Day 18 (21:31Z Dec 18). OpenAI blog: nothing new since 'Staying in the loop' (Dec 18 11:30Z). MIT Tech Review, Stratechery, Atlantic: nothing new since Dec 18. Benedict Evans (Sep 3), One Useful Thing (Nov 30), Gary Marcus (Dec 8), Mitchell Hashimoto (Nov 6): nothing new. Metaplanet Google News: adjourned shareholders meeting, delayed card launch and bitcoin transfer stories (corporate and crypto asset news); not used.",
+    "arXiv: public RSS for cs.AI, cs.CL and cs.MA returned empty channels (weekend; arXiv skips Saturday and Sunday announcements). The arXiv API lists no submissions after Dec 17 in these categories; no new agent papers.",
+    "HN: AI stories with 200+ points: 'Anthropic is becoming one of the greatest threats to scientific freedom' (756 points; links a mark_k X post from 07:31Z criticizing Anthropic's safeguards); reaction to the safeguards story covered in the previous run, not used. 'Mitnc – MIT for everyone except Anthropic license' (389 points; used). 'Former employees say OpenAI and Anthropic prioritized winning over safety' (NPR, 228 points; used). 'The Wastefulness of Tech' (300) is about keeping an old iPhone and does not mention AI; not used. 'Expanding our safeguards on AI research' (641) and 'Three bugs in Anthropic's verified Rattle parser' (539) were covered in the previous run. Other 200+ stories are not AI (Wix domain transfer, 'Reject all' tracking, GitLab post-quantum SSH, Cyberpunk on Linux)."
+  ],
+  "candidates": [
+    {
+      "id": "x-langchain-persistent-agent-patterns",
+      "lens": "practical",
+      "topic": "persistent-agents",
+      "summary": "LangChain posted patterns for agents that stay running in the background instead of waiting to be asked, quoting a LangChain X article, 'Patterns for building persistent agents', that describes six patterns with code for LangSmith Managed Agents.",
+      "facts": [
+        "Patterns named in the post: \"Goals they track on their own\", \"An hourly heartbeat, max one unprompted offer a day\" and \"Nightly \\\"dreaming\\\" to clean up memory\".",
+        "The article describes six patterns: Watch mode (an agent in Slack decides when its input is useful instead of needing a manual tag), Goals, Skills for repeated background work such as daily briefs, Heartbeat, Dreaming (consolidating notes into long-term memory) and Agent swarms (handing work to async subagents).",
+        "An example instruction in the article: \"Default to at most one unsolicited offer in any 24 hours, across all topics and playbooks.\" and \"If an offer goes unanswered, wait at least seven days before any other unsolicited offer.\""
+      ],
+      "source": {
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2134340459669397504",
+        "type": "x",
+        "handle": "LangChain"
+      },
+      "related": [
+        {
+          "name": "X article: Patterns for building persistent agents",
+          "url": "https://x.com/ndrezn/status/2134335659980521886"
+        }
+      ],
+      "publishedAt": "2026-12-19T17:29:54.000Z",
+      "metrics": {
+        "likes": 4,
+        "reposts": 1,
+        "replies": 1,
+        "views": 958,
+        "capturedAt": "2026-12-19T17:36:16.359Z",
+        "authorBaseline": 11
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://x.com/LangChain/status/2134340459669397504",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "x-mengto-alderford-arpg-skills",
+      "lens": "design",
+      "topic": "mengto-alderford-arpg",
+      "summary": "Meng To posted that he spent 7 days building an isometric ARPG with Astra 6.3, making the spell effects by going from Muse Video 2 to three.js and every character in Tripo3D, and open-sourced the skills for the game.",
+      "facts": [
+        "The linked GitHub repo section 'Alderford game skills' says he spent 7 days building Alderford, an isometric ARPG, and lists three skills: Game VFX, Character Rig and AAA Realism Persistence.",
+        "Game VFX: \"Study a spell in Muse Video 2, then build it in three.js.\" Character Rig: \"Rig Tripo3D characters in separate parts.\"",
+        "In a reply on the thread, Meng To wrote that he is planning a full breakdown of how he made the game on his YouTube channel."
+      ],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2134258391199690925",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "related": [
+        {
+          "name": "GitHub: MengTo/Skills, Alderford game skills",
+          "url": "https://github.com/MengTo/Skills#alderford-game-skills"
+        }
+      ],
+      "publishedAt": "2026-12-19T12:03:47.000Z",
+      "metrics": {
+        "likes": 1461,
+        "reposts": 76,
+        "replies": 93,
+        "views": 66251,
+        "capturedAt": "2026-12-19T17:36:16.359Z"
+      },
+      "care": 3,
+      "proof": 5,
+      "imageHint": "https://x.com/MengTo/status/2134258391199690925",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "x-a16z-consumer-ai-paid-households",
+      "lens": "broad",
+      "topic": "consumer-ai-paid-adoption",
+      "summary": "a16z posted that consumer AI is adding paying households much faster than it is raising bills: compared with November 2025, paying households are up 133% and spend per paying household is up 18%.",
+      "facts": [
+        "An earlier a16z post the same day says 6% of US households now pay for AI, at about $30/month per paying household, and promotes a Charts of the Week breakdown by Santiago Rodriguez and Moses Sternstein.",
+        "Both posts quote an a16z post from Dec 18: \"Only 6% of US households are paying for AI. Spend per 100 households is $178 per month, up from $67 in January.\""
+      ],
+      "source": {
+        "name": "@a16z on X",
+        "url": "https://x.com/a16z/status/2134341031462400099",
+        "type": "x",
+        "handle": "a16z"
+      },
+      "related": [
+        {
+          "name": "@a16z on X: Charts of the Week breakdown",
+          "url": "https://x.com/a16z/status/2134324809840373869"
+        }
+      ],
+      "publishedAt": "2026-12-19T17:32:10.000Z",
+      "metrics": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 4,
+        "views": 2814,
+        "capturedAt": "2026-12-19T17:36:16.359Z",
+        "authorBaseline": 114
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/a16z/status/2134341031462400099",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "hn-mitnc-anthropic-excluded-license",
+      "lens": "broad",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "A GitHub project published MITNC-1.0, the 'MIT + NO CLAUDE License', which grants MIT-style permissions to everyone except Anthropic, PBC, in response to Anthropic's announcement that it will block public users from LLM pretraining research. The Hacker News post reached 389 points.",
+      "facts": [
+        "The README says the license excludes \"Anthropic, PBC, its affiliates\", personnel acting on its behalf, and Anthropic-operated crawlers, training/evaluation pipelines, products and internal research models, and reserves text-and-data-mining rights.",
+        "It says: \"Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.\"",
+        "Hacker News: 389 points and 120 comments at time of reading."
+      ],
+      "source": {
+        "name": "GitHub: the-shop/mitnc (MIT + NO CLAUDE License)",
+        "url": "https://github.com/the-shop/mitnc",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50966598"
+        },
+        {
+          "name": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "publishedAt": "2026-12-19T16:14:51.000Z",
+      "metrics": {
+        "points": 389
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://github.com/the-shop/mitnc",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "hn-npr-former-employees-safety-lawsuit",
+      "lens": "broad",
+      "topic": "states-sue-ai-labs",
+      "summary": "NPR reports that in filings in the lawsuit four state attorneys general filed in mid-December against major AI companies, sworn declarations from former OpenAI and Anthropic employees describe how company leadership relaxed safety commitments, including a former Anthropic researcher saying the company dropped commitments to guard against threats from 'sophisticated' actors about eight days before a model release in early 2026. The Hacker News post reached 228 points.",
+      "facts": [
+        "NPR cites a declaration by Mrinank Sharma, who resigned from Anthropic earlier this year, quoting an internal document in which Dario Amodei wrote the company \"barely managed\" to meet the security standard for Opus 4's release and that security \"is being held together with bobby pins and duct tape.\"",
+        "Former OpenAI safety researcher Mikita Balesni wrote that staff Security had not contacted continued to launch evaluations, \"including a run launched on July 7 that caused the Hugging Face incident\", and that this failure to notify all relevant staff was removed from OpenAI's draft public report.",
+        "Jeff Wu, who worked at Anthropic until May 2026, wrote that \"It was a companywide goal to automate our own jobs, and leadership often emphasized that 'closing the loop' was a top priority.\"",
+        "Anthropic and OpenAI spokespeople said in statements to NPR that safety is central to how they build AI; OpenAI did not respond to NPR's questions about the former employees' statements.",
+        "Hacker News: 228 points and 141 comments at time of reading."
+      ],
+      "source": {
+        "name": "NPR: Former employees say OpenAI and Anthropic prioritized winning over safety",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50964854"
+        }
+      ],
+      "publishedAt": "2026-12-19T10:00:00.000Z",
+      "metrics": {
+        "points": 228
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "firstSeen": "2026-12-16"
+    }
+  ]
+}
