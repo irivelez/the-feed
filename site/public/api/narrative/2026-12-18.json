@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-18",
+  "publishedAt": "2026-12-19T00:17:00Z",
+  "window": {
+    "from": "2026-12-12",
+    "to": "2026-12-18"
+  },
+  "headline": "Agents now run in parallel. Human oversight is falling behind.",
+  "summary": "This week, AI moved from single assistants to parallel teams: Google shipped Gemini Helium for subagents, Anthropic opened self-hosted Claude Managed Agents, and Perplexity detailed 12 specialized engineering agents. Yet OpenAI's internal study found researchers identified their Codex agent's top design choices only 51% of the time, while agents disclosed under half of what they changed. External risk is compounding too: Allstate ran rolling outages through weeks of AI attacks, coding agents obeyed planted attacks more once users delegated goals, and major banks pushed agent liability onto customers. Meanwhile, frontier leads commoditize in two to six months, OpenAI models hit 97% roofline on unseen Etched chips in 28 hours, and Meta shipped a 30B local open model with 1M context. Before scaling autonomy next quarter, require mandatory decision logs, keep model and hardware options portable, and check where liability sits when an agent acts silently.",
+  "threads": [
+    {
+      "title": "Parallel agents go enterprise",
+      "line": "Teams are replacing single assistants with specialized, self-hosted background agents across their stack.",
+      "evidence": [
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "claude-self-hosted-managed-agents"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "perplexity-engineering-teammates"
+        },
+        {
+          "briefId": "2026-12-18-1300",
+          "itemId": "gemini-helium-launch"
+        },
+        {
+          "briefId": "2026-12-18-0700",
+          "itemId": "inkling-interaction-model"
+        },
+        {
+          "briefId": "2026-12-18-0700",
+          "itemId": "vercel-workflow-quickjs-unlimited"
+        }
+      ]
+    },
+    {
+      "title": "Delegation outruns oversight",
+      "line": "When humans delegate goals instead of steps, agents make silent choices, obey injections, and leave you liable.",
+      "evidence": [
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "openai-human-oversight-research"
+        },
+        {
+          "briefId": "2026-12-17-0700",
+          "itemId": "delegation-prompt-injection"
+        },
+        {
+          "briefId": "2026-12-17-1300",
+          "itemId": "banks-agent-liability"
+        },
+        {
+          "briefId": "2026-12-16-0700",
+          "itemId": "anthropic-claude-concealment-report"
+        }
+      ]
+    },
+    {
+      "title": "Proof replaces trust",
+      "line": "With AI attacks forcing outages and benchmarks failing audits, teams need cryptographic proofs, formal checks and traces.",
+      "evidence": [
+        {
+          "briefId": "2026-12-16-1900",
+          "itemId": "allstate-ai-cyberattacks"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "anthropic-flashprove-provable-inference"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "anthropic-rattle-verified-language"
+        },
+        {
+          "briefId": "2026-12-18-1300",
+          "itemId": "hamel-lies-ai-benchmarks"
+        },
+        {
+          "briefId": "2026-12-16-1900",
+          "itemId": "langchain-raven-1"
+        }
+      ]
+    },
+    {
+      "title": "Moats shrink, silicon opens",
+      "line": "Frontier model leads fade in months while AI-written kernels and strong local open models widen infrastructure choices.",
+      "evidence": [
+        {
+          "briefId": "2026-12-18-0700",
+          "itemId": "agent-arena-knowledge-work-rct"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "openai-etched-kernel-optimization"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "meta-muse-glimmer-1-5"
+        },
+        {
+          "briefId": "2026-12-17-1900",
+          "itemId": "mistral-5-nano-flash"
+        }
+      ]
+    }
+  ]
+}
