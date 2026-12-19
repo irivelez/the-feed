@@ -3,7 +3,7 @@ export default function Nav({ here, meta }) {
   return (
     <header className="nav">
       <a href="/" className="brand">Signal Brief</a>
-      <nav>{link("/", "Brief", "brief")}{link("/howto/", "How-to", "howto")}{link("/archive/", "Archive", "archive")}</nav>
+      <nav>{link("/", "Brief", "brief")}{link("/howto/", "How-to", "howto")}{link("/swipes/", "Swipes", "swipes")}{link("/archive/", "Archive", "archive")}</nav>
       {meta && <p className="meta">{meta}</p>}
     </header>
   );
