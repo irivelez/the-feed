@@ -1,0 +1,217 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-19-0633",
+  "generatedAt": "2026-12-19T11:37:19.151Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-18T22:37:34.087Z",
+    "to": "2026-12-19T11:37:19.151Z"
+  },
+  "sourceNotes": [
+    "X: reads via the built-in public X reads. Lane searches since 2026-12-18T22:30Z (about 1 hour overlap before the previous run's generatedAt 23:37:34Z): howTo (2 halves; A 3 pages, B 4 pages, last page empty), bigPicture (2 halves; A 3 pages, B 5 pages, last page empty), frontierCapital (2 pages, second empty), design (2 pages, second empty), plus 1 Anthropic-accounts search since 16:30Z (2 pages, second empty), 2 query-lane searches, 1 get_posts_by_ids (full texts and quoted posts), 3 reply searches, 2 get_users_posts (author baselines) and 1 get_posts_by_ids metrics refresh. 1 earlier attempt was rejected client-side for unsupported fields and never reached X. No X auth or rate-limit errors. 31 X reads used this run.",
+    "X query lane (Claude Skills, Claude Code tutorial/workflow, multi-agent orchestration, loop engineering, Ralph loop, agent SDK, solo founder AI agents and others): skill-list giveaways, comment-to-get-link lead magnets, generic workflow lists, tool contest posts and engagement bait; none used. Second query group returned 0 posts.",
+    "bestReply: checked replies on 3 threads (theo T3 Code 0.1.17, VitalikButerin protocol work, Sam_McCandlish Anthropic safeguards); the only reply with 5 likes was a 4-word reaction on the Vitalik thread, others had fewer than 5 likes. No bestReply recorded.",
+    "authorBaseline: read the last 20 posts (excluding replies and reposts) of theo and VitalikButerin; both medians fell between two values (not whole numbers), so authorBaseline is omitted rather than rounded. Omitted for the Sam_McCandlish post (Anthropic co-founder, not a lane account; baseline not read).",
+    "Metrics for X candidates were read with get_posts_by_ids at 2026-12-19T11:36:48.039Z.",
+    "Overlap check: The Verge AI items 'FTC and DOJ say that reverse acquihires need to go through antitrust review' (22:37Z) and 'ChatGPT's Skydive voice control is now on Windows' (23:04Z) were published before the previous run's generatedAt 23:37:34Z, and that run's notes say Verge had nothing new; no candidate file covers either. Skydive on Windows (plus temporary access for Plus and Business Standard plans) is a new development of the Skydive story and is included now. The FTC/DOJ reverse-acquihire statement is general antitrust policy about tech deals, not specific to AI; not used. HN 'Three bugs in Anthropic's verified Rattle parser' was posted 23:17Z, before the previous run generated, and is a new development on the Rattle story covered in that run; included. HN 'Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)' (19:57Z, 316 points) was not covered before; a community performance demo of a model already covered Dec 17, not used.",
+    "howTo lane: theo 'So I made a new skill...' links only a 22-minute video and gives no written detail; not used. gregisenberg 'grok bot is getting scary good at marketing' lists 3 steps but links a 44-minute video about a Grok Bot marketing setup; promo-style, not used. kloss_xyz Grok Bot inbox post is a personal setup note without steps; not used. theo T3 Code 0.1.17 release used. LangChain State of Agent Engineering podcast promo, simonw Datasette plugin posts, rubenhassid layoff post, tibo_maker design repost, kunchenguid voice-call opinion, AlexFinn Meta open model commentary, amasad/ThePrimeagen/theo reactions to the Anthropic safeguards post, mattshumer_ newsletter ad posts; not used. Other howTo posts are replies, jokes or commentary.",
+    "bigPicture lane: Anthropic's safeguards post was published by co-founder Sam McCandlish (not a lane account) at 02:49Z and was widely quoted by lane accounts (amasad, theo, ThePrimeagen, beffjezos); used via the Anthropic page and HN. beffjezos posted many reactions attacking Anthropic over the safeguards; commentary, not used. AravSrinivas posts: Gemini Helium/Neon/Carbon availability on Perplexity APIs (availability follow-up to the Gemini Helium launch covered Dec 18), Perplexity Computer on Slack customer claim, and an Elad Gil link; not used. AravSrinivas engineering Teammates post (22:42Z) was covered in the previous run. alexandr_wang posts are Muse Video 2 reactions (earlier story). elonmusk posts are Starlink, Tesla, Neuralink, creator monetization and short reactions. rauchg posts are a $5 Vercel plan and fx release. mariogabriele post is about Halter cattle collars. Not used.",
+    "frontierCapital lane: VitalikButerin posted an appreciation of researchers whose protocol improvements were not adopted; used. Metaplanet posted a Japanese notice about the adjourned extraordinary shareholders meeting (corporate notice); nathanbenaich posted short notes on GenReasoning visits; not used. gerovich, LynAldenContact, TaviCosta, RayDalio, naval, bhorowitz: no posts in window.",
+    "Design lane: MengTo posted a sponsored-style Seedance 2.6 in CapCut video (hashtags #CapCutDidThat); promo, not used. Other MengTo posts in window are replies.",
+    "RSS: all 13 feeds read (Dwarkesh Patel redirects to dwarkesh.com/feed; newest Dec 2). The Verge AI: Skydive on Windows (used, see overlap check) and FTC/DOJ reverse acquihires (not used, see overlap check). Simon Willison: nothing new since Datasette Advent Day 18 (21:31Z Dec 18). OpenAI blog: nothing new since 'Staying in the loop' (Dec 18 11:30Z). MIT Tech Review, Stratechery, Atlantic: nothing new since the previous run. Lenny (Dec 15), Benedict Evans (Sep 3), One Useful Thing (Nov 30), Gary Marcus (Dec 8), Mitchell Hashimoto (Nov 6): nothing new. Metaplanet Google News: adjourned shareholders meeting, delayed card launch and bitcoin transfer stories (corporate and crypto asset news); not used.",
+    "arXiv: public RSS for cs.AI, cs.CL and cs.MA returned empty channels (weekend; arXiv skips Saturday and Sunday announcements). The arXiv API lists no submissions after Dec 17 in these categories; no new agent papers.",
+    "HN: AI stories with 200+ points: 'Expanding our safeguards on AI research' (Anthropic, 543 points, 571 comments; used). 'Three bugs in Anthropic's verified Rattle parser' (484 points, 118 comments; used). 'Ask HN: How can one help improve open models?' (272) is a discussion thread with no source; not used. 'Muse Glimmer 1.5' (576) was covered in the previous run. Other 200+ stories are not AI ('Reject all' tracking study, Cyberpunk/GTA VI on Linux, Immich v4.0, Redis GitHub breach, CockroachDB license, Bongo Cat, Luigi Mangione sentencing)."
+  ],
+  "candidates": [
+    {
+      "id": "hn-anthropic-safeguards-ai-research",
+      "lens": "broad",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "Anthropic co-founder and Responsible Scaling Officer Sam McCandlish announced that Anthropic is expanding safeguards on the use of Claude for AI research: starting with its next Opus model, it will block research on LLM pretraining, and since Claude Fable 5.2 it has made training changes to slow how quickly its publicly released models improve at LLM research; both aim to keep these models from advancing substantially beyond Claude Opus 5.5 in this area. The Hacker News post reached 543 points.",
+      "facts": [
+        "Blocks: starting with the next Opus model, Anthropic will block work on LLM pretraining data, tokenizers, model architectures, optimizers and scaling, at all model sizes; most reinforcement learning and kernel work won't be blocked on the next Opus model, but Anthropic expects to add more blocks to future models, possibly including RL work.",
+        "Blocks will be visible; blocked work falls back to an earlier Claude model automatically in Anthropic's apps, and API developers can opt in to that fallback. Blocks apply to all users by default.",
+        "Anthropic says coding and machine-learning work on models other than LLMs (financial models, recommendation systems, fraud prevention) aren't targeted, but blocks may flag some work it didn't mean to block.",
+        "Training changes are part of the model itself and limit how much each new model improves at developing pretraining methods, AI architectures and kernels; Anthropic says Fable 5.2 was at least as honest as a version trained without the changes in an internal evaluation, and within noise of it on hallucination, general coding and traditional machine-learning work.",
+        "Anthropic's own internal research models do not have these limits; McCandlish writes that when its models help Anthropic find a compute multiplier, it can guard it, test what it builds and slow down, which it can't do when a released model helps someone else.",
+        "Anthropic says it delayed its next major pretraining run by at least six weeks, is testing a 14-day waiting period before using new frontier models on capabilities research, and gives external evaluators employee-like access; it supports laws applying to every frontier developer, with waiting periods of perhaps 60-90 days.",
+        "The post acknowledges the June safeguard that weakened Claude's responses without telling users, calling triggering it invisibly \"the wrong choice\".",
+        "McCandlish on X: \"I don't take this decision lightly, and I know it won't be popular.\"",
+        "Hacker News: 543 points and 571 comments at time of reading."
+      ],
+      "source": {
+        "name": "Anthropic: Expanding our safeguards on AI research",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50960304"
+        },
+        {
+          "name": "@Sam_McCandlish on X",
+          "url": "https://x.com/Sam_McCandlish/status/2134118897267728668"
+        }
+      ],
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "metrics": {
+        "points": 543
+      },
+      "care": 5,
+      "proof": 5,
+      "imageHint": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "x-anthropic-safeguards-mccandlish",
+      "lens": "broad",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "Anthropic co-founder Sam McCandlish posted on X that Anthropic is expanding safeguards on the use of Claude for AI research, blocking research on LLM pretraining starting with the next Opus model, and said Anthropic is delaying its next major pretraining run by at least six weeks and testing a two-week waiting period before using its next frontier models on capabilities work.",
+      "facts": [
+        "\"Starting with our next Opus model, we'll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps.\"",
+        "\"Our own research models don't have these limits.\"",
+        "He links the Anthropic post 'Expanding our safeguards on AI research'."
+      ],
+      "source": {
+        "name": "@Sam_McCandlish on X",
+        "url": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+        "type": "x",
+        "handle": "Sam_McCandlish"
+      },
+      "related": [
+        {
+          "name": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ],
+      "publishedAt": "2026-12-19T02:49:29.000Z",
+      "metrics": {
+        "likes": 2993,
+        "reposts": 488,
+        "replies": 2523,
+        "views": 1992675,
+        "capturedAt": "2026-12-19T11:36:48.039Z"
+      },
+      "care": 4,
+      "proof": 5,
+      "imageHint": "https://x.com/Sam_McCandlish/status/2134118897267728668",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "hn-rattle-verified-parser-bugs",
+      "lens": "practical",
+      "topic": "anthropic-rattle-language",
+      "summary": "Modestas Valauskas reported finding three bugs in the syntax of Rattle, Anthropic's new Rust-like language whose parser is formally verified; the Hacker News post reached 484 points. He argues the parser matches its specification, but the specification says something slightly different from what its authors probably meant.",
+      "facts": [
+        "Example: Rattle rejects a match arm with the hint #[allow(unreachable_patterns)] before the char literal 'a', but accepts the same hint before the number 1.",
+        "Other cases described: a supertrait named spec breaks a trait declaration, and a target clause after an impl Copy return type following bounds is falsely rejected.",
+        "He writes: \"Formal verification proves that a parser does what its specification says. It can't prove that the specification says what its authors meant.\"",
+        "Hacker News: 484 points and 118 comments at time of reading."
+      ],
+      "source": {
+        "name": "modulovalue: Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News discussion",
+          "url": "https://news.ycombinator.com/item?id=50958822"
+        },
+        {
+          "name": "GitHub: anthropics/rattle",
+          "url": "https://github.com/anthropics/rattle"
+        }
+      ],
+      "publishedAt": "2026-12-18T23:17:24.000Z",
+      "metrics": {
+        "points": 484
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "x-theo-t3-code-0-1-17",
+      "lens": "practical",
+      "topic": "t3-code",
+      "summary": "Theo announced T3 Code 0.1.17, with over 2,500 changes in the last 6 days from 240 contributors, including over 500 performance wins he says he landed working with Neon and Astra.",
+      "facts": [
+        "Listed additions include \"Voice notes\", send audio straight to the model instead of transcribing; pinning different GitHub accounts to specific repos; a /fork command; a new \"Needs you\" thread status; expanding local skills into prompt text with \":\"; background refresh of MCP sign-ins before they expire; and scheduled tasks that can steer into a running turn.",
+        "Also listed: \"Claude in Chrome is on by default (sorry about that one...)\", a Broadcast mode, and Escape in the composer stopping a running turn."
+      ],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2134132514877030684",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-19T03:43:36.000Z",
+      "metrics": {
+        "likes": 1882,
+        "reposts": 48,
+        "replies": 145,
+        "views": 75686,
+        "capturedAt": "2026-12-19T11:36:48.039Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://x.com/theo/status/2134132514877030684",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "rss-verge-skydive-windows",
+      "lens": "broad",
+      "topic": "openai-skydive",
+      "summary": "The Verge reports that OpenAI's Skydive voice control for computers, launched on macOS earlier this week, is now available on the ChatGPT desktop app for Windows, and that until January 2nd ChatGPT Plus ($20 per month) and Business Standard subscribers can try Skydive for free for one hour per week.",
+      "facts": [
+        "Skydive initially launched for Pro plans (which start at $100 per month) and Business Premium users.",
+        "The Verge notes users must give permission to record audio and what is on screen, and that OpenAI claims it doesn't save images or audio of the screen."
+      ],
+      "source": {
+        "name": "The Verge: ChatGPT's Skydive voice control is now on Windows",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "care": 3,
+      "proof": 4,
+      "imageHint": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "x-vitalikbuterin-unadopted-protocol-work",
+      "lens": "frontier-capital",
+      "topic": "ethereum-unadopted-protocol-work",
+      "summary": "Vitalik Buterin wrote that people who worked on major protocol improvements that ended up not accepted deserve appreciation, because that work is crucial as it buys optionality and readiness, and that such ideas can often be revived at any moment.",
+      "facts": [
+        "He lists risks for anyone working on a major EIP: researchers like it but client devs or others don't; a much better way to do the same thing is discovered; or it ends up incompatible with other choices.",
+        "His \"very very incomplete list\" includes EOF, eWASM, EVM-MAX, EVM SIMD/vectorization, Verkle trees, full state expiry and consensus ideas.",
+        "\"Orbit was invented two years ago, dead a year ago, now it's back. That could happen to any of these.\""
+      ],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2134125605926904042",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-19T03:16:09.000Z",
+      "metrics": {
+        "likes": 2123,
+        "reposts": 200,
+        "replies": 213,
+        "views": 156893,
+        "capturedAt": "2026-12-19T11:36:48.039Z"
+      },
+      "care": 2,
+      "proof": 3,
+      "imageHint": "https://x.com/VitalikButerin/status/2134125605926904042",
+      "firstSeen": "2026-12-19"
+    }
+  ]
+}
