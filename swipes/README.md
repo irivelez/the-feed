@@ -34,14 +34,9 @@ The human gallery at `/swipes/` stays clean. For downstream content agents (Show
 | `cta_position` | `closing`, `hook` (CTA sits inside the opening line), or `null`. |
 | `visual_role` | How the image pairs with the copy (e.g. `proof_chart`, `benchmark_table`, `saveable_cheatsheet`, `step_by_step_workflow`, `before_after_grid`, `annotated_teardown`, `annotated_proof_screenshot`, `architecture_diagram`, `data_infographic`, `logo_mosaic_infographic`, `product_ui_screenshot`). |
 | `visual_description` | One-line factual description of the visual asset. |
-| `format` | Visual format (same vocabulary as `format_type`). |
-| `has_visual`, `image_count` | Whether a visual is attached and how many assets. |
-| `word_count` | Whitespace-separated tokens in `full_text`. |
-| `line_count` | Lines in `full_text` split on newlines, blank lines included. |
-| `char_count` | Unicode code points in `full_text`. |
 | `success_signal` | Verified proof it won: X → `views`, `likes`, `bookmarks`, `bookmarks_to_likes`; LinkedIn → `reactions`, `comments`, `creator_median_reactions`, `outlier_multiplier` (views are `null`; LinkedIn does not expose them). Mirrors the legacy "viral: … Nx median" notes. |
 
-`pipeline/scripts/sync-swipes.mjs` validates every item before syncing: `anatomy` present, slugs snake_case, `hook`/`second_line` equal the exact lines of `full_text`, `cta` verbatim or `null`, counts recomputed, `full_text` not ending in an ellipsis or cut at the 280-char X limit, and `swipes/items/<id>.json` in sync with the index.
+`pipeline/scripts/sync-swipes.mjs` validates every item before syncing: `anatomy` present, slugs snake_case, `hook`/`second_line` equal the exact lines of `full_text`, `cta` verbatim or `null`, `full_text` not ending in an ellipsis or cut at the 280-char X limit, and `swipes/items/<id>.json` in sync with the index.
 
 Legacy top-level `hook` is kept unchanged for backwards compatibility; on a few older records it joins the first two lines. Agents should use `anatomy.hook` and `anatomy.second_line`.
 

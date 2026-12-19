@@ -78,9 +78,7 @@ const ANATOMY_STRING_FIELDS = [
   "hook_pattern",
   "body_structure",
   "visual_role",
-  "format",
 ];
-const ANATOMY_COUNT_FIELDS = ["word_count", "line_count", "char_count"];
 const SNAKE = /^[a-z0-9]+(_[a-z0-9]+)*$/;
 
 function nonemptyLines(text) {
@@ -126,14 +124,6 @@ for (const item of index.items) {
   if (a.hook !== lines[0]) fail(`Item ${item.id} anatomy.hook is not the exact first line of full_text`);
   const expectedSecond = lines.length > 1 ? lines[1] : null;
   if (a.second_line !== expectedSecond) fail(`Item ${item.id} anatomy.second_line is not the exact second non-empty line`);
-  const expected = {
-    word_count: text.split(/\s+/).filter(Boolean).length,
-    line_count: text.split("\n").length,
-    char_count: [...text].length,
-  };
-  for (const f of ANATOMY_COUNT_FIELDS) {
-    if (a[f] !== expected[f]) fail(`Item ${item.id} anatomy.${f}=${a[f]} but computed ${expected[f]}`);
-  }
   // Per-item record must stay in sync with the index
   const itemFile = path.join(swipesDir, "items", `${item.id}.json`);
   if (fs.existsSync(itemFile)) {
