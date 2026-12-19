@@ -1,39 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-19T00:16:00Z",
-  "runId": "2026-12-18-1900",
+  "updatedAt": "2026-12-19T18:11:00Z",
+  "runId": "2026-12-19-1236",
   "howtos": [
     {
-      "id": "swarm-progress-per-token-prompt",
-      "dedupeKey": "swarm-progress-per-token-prompt",
-      "title": "Audit an agent swarm's progress per token",
-      "what": "A one-line prompt for a swarm's lead agent to spot declining efficiency, name the root cause, and propose a fix.",
+      "id": "2026-12-19-persistent-agent-unsolicited-offer-cap",
+      "dedupeKey": "persistent-agent-unsolicited-offer-cap",
+      "title": "Cap unsolicited offers from persistent agents",
+      "what": "Prevents background agents from spamming users by limiting unprompted check-ins and setting a cooldown.",
       "kind": "prompt",
       "copy": [
-        "Is progress per token burned increasing or decreasing over time? If decreasing, what is the root cause, and how do we fix it?"
+        "Default to at most one unsolicited offer in any 24 hours, across all topics and playbooks. If an offer goes unanswered, wait at least seven days before any other unsolicited offer."
       ],
-      "whenToUse": "Midway through a long multi-agent swarm run when token spend rises faster than completed work.",
+      "whenToUse": "Add to the system prompt of any persistent agent running on an hourly heartbeat or watch mode.",
       "source": {
-        "name": "@mattshumer_ on X",
-        "url": "https://x.com/mattshumer_/status/2134051138802487372"
+        "name": "@LangChain on X",
+        "url": "https://x.com/LangChain/status/2134340459669397504"
       },
       "author": {
-        "name": "Matt Shumer",
-        "handle": "@mattshumer_"
+        "name": "LangChain",
+        "handle": "LangChain"
       },
       "tags": [
-        "prompts",
         "agents",
-        "swarms",
-        "cost"
+        "prompts",
+        "heartbeat"
       ],
-      "quality": 3,
+      "quality": 4,
       "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-18-1900",
-        "itemId": "mattshumer-swarm-progress-per-token"
+        "briefId": "2026-12-19-1300",
+        "itemId": "langchain-persistent-agent-patterns"
       },
-      "addedAt": "2026-12-19T00:16:00Z"
+      "addedAt": "2026-12-19T18:11:00Z"
     }
   ]
 }
