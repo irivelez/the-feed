@@ -100,6 +100,32 @@ function getOutlierBadge(item) {
   return null;
 }
 
+// Exact opening lines of the verbatim post (agent anatomy when present, else derived).
+function openingLines(item) {
+  const lines = (item.full_text || "").split("\n").filter((l) => l.trim()).map((l) => l.replace(/\s+$/, ""));
+  const a = item.anatomy || {};
+  return {
+    hook: a.hook || lines[0] || item.hook || "",
+    second: a.second_line !== undefined ? a.second_line : lines.length > 1 ? lines[1] : null,
+  };
+}
+
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return;
+  } catch {}
+  const ta = document.createElement("textarea");
+  ta.value = text;
+  ta.setAttribute("readonly", "");
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  document.execCommand("copy");
+  document.body.removeChild(ta);
+}
+
 function scoreTopPerformer(item) {
   const m = item.metrics || {};
   if (item.platform === "x") return (m.views || 0) / 1000;
@@ -130,6 +156,8 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
   const [copiedId, setCopiedId] = useState(null);
   const [activeItem, setActiveItem] = useState(null);
   const [modalSlide, setModalSlide] = useState(0);
+  const [copiedFullId, setCopiedFullId] = useState(null);
+  const [zoomed, setZoomed] = useState(false);
   const [cardSlides, setCardSlides] = useState({});
 
   useEffect(() => {
@@ -150,6 +178,7 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
   const openModal = useCallback((item) => {
     setActiveItem(item);
     setModalSlide(0);
+    setZoomed(false);
   }, []);
 
   const closeModal = useCallback(() => {
@@ -159,7 +188,12 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
   useEffect(() => {
     if (!activeItem) return;
     const onKey = (e) => {
-      if (e.key === "Escape") closeModal();
+      if (e.key === "Escape") {
+        setZoomed((z) => {
+          if (!z) closeModal();
+          return false;
+        });
+      }
       if (e.key === "ArrowRight" && activeItem.images.length > 1) {
         setModalSlide((s) => (s + 1) % activeItem.images.length);
       }
@@ -178,9 +212,18 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
   const copyHook = async (e, item) => {
     if (e) e.stopPropagation();
     try {
-      await navigator.clipboard.writeText(item.hook || "");
+      await copyText(item.hook || "");
       setCopiedId(item.id);
       setTimeout(() => setCopiedId((cur) => (cur === item.id ? null : cur)), 1600);
+    } catch {}
+  };
+
+  const copyFull = async (e, item) => {
+    if (e) e.stopPropagation();
+    try {
+      await copyText(item.full_text || "");
+      setCopiedFullId(item.id);
+      setTimeout(() => setCopiedFullId((cur) => (cur === item.id ? null : cur)), 1600);
     } catch {}
   };
 
@@ -554,10 +597,19 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
 
             <div className="sw-modal-grid">
               <div className="sw-modal-media">
-                <img
-                  src={activeItem.images[modalSlide]?.public_url}
-                  alt={activeItem.images[modalSlide]?.alt || activeItem.hook}
-                />
+                <button
+                  type="button"
+                  className="sw-zoom-trigger"
+                  onClick={() => setZoomed(true)}
+                  aria-label="View image full size"
+                  title="Click to view full size"
+                >
+                  <img
+                    src={activeItem.images[modalSlide]?.public_url}
+                    alt={activeItem.images[modalSlide]?.alt || activeItem.hook}
+                  />
+                  <span className="sw-zoom-hint">⤢ Full size</span>
+                </button>
                 {activeItem.images.length > 1 && (
                   <div className="sw-modal-pager">
                     <button
@@ -624,18 +676,46 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                   ) : null;
                 })()}
 
-                <div className="sw-modal-section sw-hook-box">
+                {(() => {
+                  const op = openingLines(activeItem);
+                  return (
+                    <div className="sw-modal-section sw-hook-box">
+                      <div className="sw-sec-head">
+                        <span className="sw-sec-label">Opening lines</span>
+                        <button
+                          type="button"
+                          className="sw-mini-copy"
+                          onClick={(e) => copyHook(e, { id: activeItem.id, hook: op.hook })}
+                        >
+                          {copiedId === activeItem.id ? "✓ Copied" : "Copy hook"}
+                        </button>
+                      </div>
+                      <p className="sw-hook-full">
+                        <span className="sw-line-tag">Hook</span>
+                        <span>{op.hook}</span>
+                      </p>
+                      {op.second && (
+                        <p className="sw-second-full">
+                          <span className="sw-line-tag">Second line</span>
+                          <span>{op.second}</span>
+                        </p>
+                      )}
+                    </div>
+                  );
+                })()}
+
+                <div className="sw-modal-section sw-post-section">
                   <div className="sw-sec-head">
-                    <span className="sw-sec-label">Opening Hook</span>
+                    <span className="sw-sec-label">Full post</span>
                     <button
                       type="button"
-                      className="sw-mini-copy"
-                      onClick={(e) => copyHook(e, activeItem)}
+                      className={"sw-mini-copy" + (copiedFullId === activeItem.id ? " copied" : "")}
+                      onClick={(e) => copyFull(e, activeItem)}
                     >
-                      {copiedId === activeItem.id ? "✓ Copied" : "Copy hook"}
+                      {copiedFullId === activeItem.id ? "✓ Copied full post" : "Copy full post"}
                     </button>
                   </div>
-                  <p className="sw-hook-full">{activeItem.hook}</p>
+                  <div className="sw-verbatim">{activeItem.full_text}</div>
                 </div>
 
                 <div className="sw-modal-section sw-why-box">
@@ -699,11 +779,6 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                   )}
                 </div>
 
-                <div className="sw-modal-section">
-                  <span className="sw-sec-label">Full post verbatim</span>
-                  <pre className="sw-verbatim">{activeItem.full_text}</pre>
-                </div>
-
                 {activeItem.tags?.length > 0 && (
                   <div className="sw-tags">
                     {activeItem.tags.map((t) => (
@@ -715,6 +790,13 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
                 )}
 
                 <div className="sw-modal-foot">
+                  <button
+                    type="button"
+                    className={"sw-btn-secondary" + (copiedFullId === activeItem.id ? " copied" : "")}
+                    onClick={(e) => copyFull(e, activeItem)}
+                  >
+                    {copiedFullId === activeItem.id ? "✓ Copied" : "Copy full post"}
+                  </button>
                   <a
                     href={activeItem.post_url}
                     target="_blank"
@@ -730,6 +812,61 @@ export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
               </div>
             </div>
           </div>
+        </div>
+      )}
+
+      {activeItem && zoomed && (
+        <div
+          className="sw-zoom-backdrop"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Full-size image"
+          onClick={() => setZoomed(false)}
+        >
+          <button
+            type="button"
+            className="sw-zoom-close"
+            onClick={() => setZoomed(false)}
+            aria-label="Close full-size image"
+          >
+            ✕
+          </button>
+          <img
+            className="sw-zoom-img"
+            src={activeItem.images[modalSlide]?.public_url}
+            alt={activeItem.images[modalSlide]?.alt || activeItem.hook}
+            onClick={(e) => e.stopPropagation()}
+          />
+          {activeItem.images.length > 1 && (
+            <div className="sw-zoom-pager" onClick={(e) => e.stopPropagation()}>
+              <button
+                type="button"
+                onClick={() =>
+                  setModalSlide((s) => (s - 1 + activeItem.images.length) % activeItem.images.length)
+                }
+              >
+                ← Prev
+              </button>
+              <span>
+                {modalSlide + 1} / {activeItem.images.length}
+              </span>
+              <button
+                type="button"
+                onClick={() => setModalSlide((s) => (s + 1) % activeItem.images.length)}
+              >
+                Next →
+              </button>
+            </div>
+          )}
+          <a
+            className="sw-zoom-open"
+            href={activeItem.images[modalSlide]?.public_url}
+            target="_blank"
+            rel="noreferrer"
+            onClick={(e) => e.stopPropagation()}
+          >
+            Open original file ↗
+          </a>
         </div>
       )}
     </div>

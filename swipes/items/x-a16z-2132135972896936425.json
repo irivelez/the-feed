@@ -8,7 +8,7 @@
   "post_url": "https://x.com/a16z/status/2132135972896936425",
   "format_type": "chart",
   "hook": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled",
-  "full_text": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled\n\nSince April:\n- Tokens used up ~10x\n- Token spend up ~3x\n- Price per token down ~70%\n\nMeanwhile, most of the GPUs that serve those tokens got more expensive to rent:\n- H200 ~2.2x\n- https://t.co/6380Kbghsj https://t.co/NMDWuhXMLd",
+  "full_text": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled\n\nSince April:\n- Tokens used up ~10x\n- Token spend up ~3x\n- Price per token down ~70%\n\nMeanwhile, most of the GPUs that serve those tokens got more expensive to rent:\n- H200 ~2.2x\n- B200 ~2.1x\n- H100 +68%\n- RTX PRO 6000 +47%\n- A100 -16%\n\nThat's Jevons paradox in action, cheaper tokens are driving even more demand\n\nCharts of the Week: https://t.co/v0hKiKTSSk",
   "metrics": {
     "views": 749439,
     "likes": 3135,
@@ -41,5 +41,30 @@
     "dual-panel",
     "editorial-chart"
   ],
-  "why_it_works": "Pairs Log scale and Linear scale vertically to prove Jevons paradox visually: price per token drops to 29% while total token volume explodes to 1,040% and spend hits 303%."
+  "why_it_works": "Pairs Log scale and Linear scale vertically to prove Jevons paradox visually: price per token drops to 29% while total token volume explodes to 1,040% and spend hits 303%.",
+  "anatomy": {
+    "hook": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled",
+    "second_line": "Since April:",
+    "hook_pattern": "contrarian_data_claim",
+    "body_structure": "bullet_breakdown",
+    "cta": null,
+    "cta_position": null,
+    "visual_role": "proof_chart",
+    "visual_description": "Stacked log and linear scale charts showing token volume up 1,040% and token spend up 303% despite price per token falling to 29%",
+    "format": "chart",
+    "has_visual": true,
+    "image_count": 1,
+    "word_count": 84,
+    "line_count": 17,
+    "char_count": 456,
+    "success_signal": {
+      "basis": "x_views_400k_minimum",
+      "views": 749439,
+      "likes": 3135,
+      "bookmarks": 1033,
+      "reposts": 489,
+      "replies": 186,
+      "bookmarks_to_likes": 0.33
+    }
+  }
 }

@@ -8,7 +8,7 @@
   "post_url": "https://x.com/OpenAI/status/2132963443158511930",
   "format_type": "diagram",
   "hook": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.",
-  "full_text": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model https://t.co/F56GWOGEx7",
+  "full_text": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.\n\nWe describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.\n\nKnowing how reliably a bug can be exploited across real deployments helps defenders decide what to patch first. We use a rough equation to estimate impact: how reliably the exploit works × how many systems are exposed × how important those systems are.\n\nIf AI makes exploits faster to adapt, attackers may be able to reach more systems sooner. Defenders can use the same capabilities to test which of their systems are exposed and prioritize fixes.\n\nWe outline what the NGINX test taught us about assessing real-world risk and how we helped address the vulnerability: https://t.co/wkwXckNGVt",
   "metrics": {
     "views": 1001331,
     "likes": 4845,
@@ -41,5 +41,30 @@
     "process-diagram",
     "agents"
   ],
-  "why_it_works": "Combines a 4-stage Human-to-Model progression matrix on top with a clear branching execution flow at the bottom—makes a deeply technical concept instantly legible."
+  "why_it_works": "Combines a 4-stage Human-to-Model progression matrix on top with a clear branching execution flow at the bottom—makes a deeply technical concept instantly legible.",
+  "anatomy": {
+    "hook": "GPT-6 Cyber reliably achieved code execution on an NGINX test server under heavy load by adapting the exploit as it ran. The original script failed under the same conditions.",
+    "second_line": "We describe a new exploitation technique called dynamic weird machine programming, where a model customizes an exploit for a live target as it assesses its runtime state. This means an attacker may no longer need to create a single exploit that works across every configuration.",
+    "hook_pattern": "capability_demo",
+    "body_structure": "finding_then_implication",
+    "cta": null,
+    "cta_position": null,
+    "visual_role": "architecture_diagram",
+    "visual_description": "Architecture diagram explaining Dynamic Weird Machine Programming and how GPT-6 Cyber adapts to live feedback during execution",
+    "format": "diagram",
+    "has_visual": true,
+    "image_count": 1,
+    "word_count": 170,
+    "line_count": 9,
+    "char_count": 1047,
+    "success_signal": {
+      "basis": "x_views_400k_minimum",
+      "views": 1001331,
+      "likes": 4845,
+      "bookmarks": 1480,
+      "reposts": 455,
+      "replies": 494,
+      "bookmarks_to_likes": 0.31
+    }
+  }
 }
