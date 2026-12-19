@@ -42,6 +42,17 @@ for (const item of index.items) {
     console.error(`Invalid format_type "${item.format_type}" on ${item.id}`);
     process.exit(1);
   }
+  if (item.platform === "x") {
+    const views = item.metrics?.views ?? 0;
+    if (views < 400000) {
+      console.error(`X item ${item.id} has views=${views} < 400000 minimum`);
+      process.exit(1);
+    }
+    if ((item.handle || "").toLowerCase().includes("rubenhassid")) {
+      console.error(`X item ${item.id} violates Ruben LinkedIn-only rule`);
+      process.exit(1);
+    }
+  }
   if (!Array.isArray(item.images) || item.images.length === 0) {
     console.error(`Item ${item.id} has no images`);
     process.exit(1);
@@ -65,7 +76,9 @@ for (const item of index.items) {
 fs.mkdirSync(publicApiDir, { recursive: true });
 fs.copyFileSync(indexPath, path.join(publicApiDir, "index.json"));
 
-// Sync swipes/img/ -> site/public/swipes/img/
+// Clean and mirror swipes/img/ -> site/public/swipes/img/ so pruned images never linger
+fs.rmSync(publicImgDir, { recursive: true, force: true });
+
 function copyRecursive(src, dst) {
   fs.mkdirSync(dst, { recursive: true });
   for (const entry of fs.readdirSync(src, { withFileTypes: true })) {

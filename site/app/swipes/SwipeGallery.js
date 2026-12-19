@@ -1,469 +1,737 @@
 "use client";
-import { useEffect, useMemo, useState } from "react";
 
-const FORMAT_LABELS = {
-  all: "All formats",
-  chart: "Chart",
-  infographic: "Infographic",
-  diagram: "Diagram",
-  annotated_ui: "Annotated UI",
-  carousel_slides: "Carousel / Slides",
-};
+import { useState, useMemo, useEffect, useCallback } from "react";
+
+const FORMAT_FILTERS = [
+  { id: "all", label: "All" },
+  { id: "infographic", label: "Infographics" },
+  { id: "chart", label: "Charts" },
+  { id: "annotated_ui", label: "Annotated UI" },
+  { id: "diagram", label: "Diagrams" },
+  { id: "carousel_slides", label: "Carousels" },
+];
+
+const VIEW_MODES = [
+  { id: "all", label: "All", icon: null },
+  { id: "outliers", label: "Outliers", icon: "🚀" },
+  { id: "high_saves", label: "High Saves", icon: "💎" },
+  { id: "top", label: "Top Performers", icon: "🏆" },
+];
+
+const AVATAR_PALETTES = [
+  ["#4f46e5", "#7c3aed"],
+  ["#0f766e", "#14b8a6"],
+  ["#0369a1", "#38bdf8"],
+  ["#b45309", "#f59e0b"],
+  ["#be123c", "#f43f5e"],
+  ["#1d4ed8", "#60a5fa"],
+  ["#374151", "#6b7280"],
+];
+
+function hashStr(s) {
+  let h = 0;
+  for (let i = 0; i < (s || "").length; i++) {
+    h = (h * 31 + s.charCodeAt(i)) | 0;
+  }
+  return Math.abs(h);
+}
+
+function initials(name) {
+  const parts = (name || "?").trim().split(/\s+/);
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
 
 function fmtNum(n) {
   if (n === null || n === undefined) return "—";
-  if (n >= 1_000_000) return (n / 1_000_000).toFixed(2).replace(/\.00$/, "") + "M";
-  if (n >= 1_000) return (n / 1_000).toFixed(n >= 100_000 ? 0 : 1).replace(/\.0$/, "") + "K";
+  if (n >= 1000000) return (n / 1000000).toFixed(2).replace(/\.00$/, "") + "M";
+  if (n >= 10000) return Math.round(n / 1000) + "K";
+  if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, "") + "K";
   return String(n);
 }
 
 function fmtDate(iso) {
   if (!iso) return "";
-  return iso.slice(0, 10);
+  return new Date(iso).toLocaleDateString("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+  });
 }
 
-export default function SwipeGallery({ initialData }) {
-  const [data, setData] = useState(initialData);
-  const [format, setFormat] = useState("all");
-  const [platform, setPlatform] = useState("all");
-  const [creator, setCreator] = useState("all");
-  const [only100k, setOnly100k] = useState(false);
-  const [query, setQuery] = useState("");
-  const [sortBy, setSortBy] = useState("views");
-  const [activeItem, setActiveItem] = useState(null);
-  const [slideIdx, setSlideIdx] = useState(0);
-  const [copiedId, setCopiedId] = useState(null);
+function formatLabel(ft) {
+  switch (ft) {
+    case "infographic": return "Infographic";
+    case "chart": return "Chart";
+    case "annotated_ui": return "Annotated UI";
+    case "diagram": return "Diagram";
+    case "carousel_slides": return "Carousel";
+    default: return ft;
+  }
+}
 
-  // Live fetch fallback / refresh from /api/swipes/index.json
+function getOutlierBadge(item) {
+  const m = item.metrics || {};
+  if (item.platform === "linkedin" && typeof m.outlier_multiplier === "number") {
+    const isStrong = m.outlier_multiplier >= 1.5;
+    return {
+      text: m.outlier_multiplier.toFixed(2).replace(/0$/, "").replace(/\.$/, "") + "×",
+      title: "Verified " + m.outlier_multiplier + "× vs creator's recent median (" + m.creator_median_reactions + " reactions)",
+      tone: isStrong ? "mint" : "neutral",
+    };
+  }
+  if (item.platform === "x") {
+    const btl = m.bookmarks_to_likes_ratio ?? m.bookmarks_to_likes;
+    if (typeof btl === "number" && btl >= 0.8) {
+      return {
+        text: btl.toFixed(2) + "× saves",
+        title: fmtNum(m.bookmarks) + " bookmarks vs " + fmtNum(m.likes) + " likes (" + fmtNum(m.views) + " views)",
+        tone: "violet",
+      };
+    }
+    if (typeof m.views === "number") {
+      return {
+        text: fmtNum(m.views) + " views",
+        title: "Verified " + m.views.toLocaleString() + " impressions on X",
+        tone: m.views >= 1000000 ? "mint" : "blue",
+      };
+    }
+  }
+  return null;
+}
+
+function scoreTopPerformer(item) {
+  const m = item.metrics || {};
+  if (item.platform === "x") return (m.views || 0) / 1000;
+  return (m.outlier_multiplier || 1) * 400 + (m.reactions || 0) * 0.25;
+}
+
+function isOutlier(item) {
+  const m = item.metrics || {};
+  if (item.platform === "linkedin") return (m.outlier_multiplier || 0) >= 1.5;
+  return (m.views || 0) >= 600000;
+}
+
+function isHighSaves(item) {
+  const m = item.metrics || {};
+  if (item.platform === "x") {
+    const btl = m.bookmarks_to_likes_ratio ?? m.bookmarks_to_likes ?? 0;
+    return btl >= 0.32 || (m.bookmarks || 0) >= 1000;
+  }
+  return (m.reposts || 0) >= 50 || (m.comments || 0) >= 200;
+}
+
+export default function SwipeGallery({ items, updated, xCount, liCount, nav }) {
+  const [theme, setTheme] = useState("light");
+  const [format, setFormat] = useState("all");
+  const [viewMode, setViewMode] = useState("all");
+  const [platform, setPlatform] = useState("all");
+  const [query, setQuery] = useState("");
+  const [copiedId, setCopiedId] = useState(null);
+  const [activeItem, setActiveItem] = useState(null);
+  const [modalSlide, setModalSlide] = useState(0);
+  const [cardSlides, setCardSlides] = useState({});
+
   useEffect(() => {
-    fetch("/api/swipes/index.json")
-      .then((r) => (r.ok ? r.json() : null))
-      .then((j) => {
-        if (j && Array.isArray(j.items) && j.items.length > 0) setData(j);
-      })
-      .catch(() => {});
+    try {
+      const saved = window.localStorage.getItem("swipes-theme");
+      if (saved === "light" || saved === "dark") setTheme(saved);
+    } catch {}
   }, []);
 
-  // Close modal on Escape
+  const toggleTheme = () => {
+    const next = theme === "light" ? "dark" : "light";
+    setTheme(next);
+    try {
+      window.localStorage.setItem("swipes-theme", next);
+    } catch {}
+  };
+
+  const openModal = useCallback((item) => {
+    setActiveItem(item);
+    setModalSlide(0);
+  }, []);
+
+  const closeModal = useCallback(() => {
+    setActiveItem(null);
+  }, []);
+
   useEffect(() => {
     if (!activeItem) return;
     const onKey = (e) => {
-      if (e.key === "Escape") setActiveItem(null);
+      if (e.key === "Escape") closeModal();
       if (e.key === "ArrowRight" && activeItem.images.length > 1) {
-        setSlideIdx((i) => Math.min(activeItem.images.length - 1, i + 1));
+        setModalSlide((s) => (s + 1) % activeItem.images.length);
       }
       if (e.key === "ArrowLeft" && activeItem.images.length > 1) {
-        setSlideIdx((i) => Math.max(0, i - 1));
+        setModalSlide((s) => (s - 1 + activeItem.images.length) % activeItem.images.length);
       }
     };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [activeItem]);
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [activeItem, closeModal]);
 
-  const items = data?.items || [];
+  const copyHook = async (e, item) => {
+    if (e) e.stopPropagation();
+    try {
+      await navigator.clipboard.writeText(item.hook || "");
+      setCopiedId(item.id);
+      setTimeout(() => setCopiedId((cur) => (cur === item.id ? null : cur)), 1600);
+    } catch {}
+  };
 
-  const creators = useMemo(() => {
-    const map = new Map();
-    for (const it of items) map.set(it.handle, it.creator_name);
-    return [...map.entries()].sort((a, b) => a[1].localeCompare(b[1]));
+  const formatCounts = useMemo(() => {
+    const counts = { all: items.length };
+    for (const it of items) {
+      counts[it.format_type] = (counts[it.format_type] || 0) + 1;
+    }
+    return counts;
   }, [items]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return items
-      .filter((it) => {
-        if (format !== "all" && it.format_type !== format) return false;
-        if (platform !== "all" && it.platform !== platform) return false;
-        if (creator !== "all" && it.handle !== creator) return false;
-        if (only100k && !it.metrics?.meets_100k_views) return false;
-        if (q) {
-          const hay = [
-            it.creator_name,
-            it.handle,
-            it.hook,
-            it.full_text,
-            it.why_it_works,
-            ...(it.tags || []),
-          ]
-            .join(" ")
-            .toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
-      })
-      .sort((a, b) => {
-        if (sortBy === "views") return (b.metrics?.views ?? -1) - (a.metrics?.views ?? -1);
-        if (sortBy === "bookmarks") return (b.metrics?.bookmarks ?? -1) - (a.metrics?.bookmarks ?? -1);
-        if (sortBy === "ratio") return (b.metrics?.bookmarks_to_likes ?? -1) - (a.metrics?.bookmarks_to_likes ?? -1);
-        return String(b.published_at || "").localeCompare(String(a.published_at || ""));
+    let list = items.filter((it) => {
+      if (platform !== "all" && it.platform !== platform) return false;
+      if (format !== "all" && it.format_type !== format) return false;
+      if (viewMode === "outliers" && !isOutlier(it)) return false;
+      if (viewMode === "high_saves" && !isHighSaves(it)) return false;
+      if (q) {
+        const hay = [
+          it.creator_name,
+          it.handle,
+          it.hook,
+          it.full_text,
+          it.why_it_works,
+          it.format_type,
+          ...(it.tags || []),
+        ].join(" ").toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    if (viewMode === "top") {
+      list = [...list].sort((a, b) => scoreTopPerformer(b) - scoreTopPerformer(a));
+    } else if (viewMode === "outliers") {
+      list = [...list].sort((a, b) => {
+        const am = a.metrics?.outlier_multiplier ?? (a.metrics?.views || 0) / 400000;
+        const bm = b.metrics?.outlier_multiplier ?? (b.metrics?.views || 0) / 400000;
+        return bm - am;
       });
-  }, [items, format, platform, creator, only100k, query, sortBy]);
-
-  function openModal(item) {
-    setActiveItem(item);
-    setSlideIdx(0);
-    setCopiedId(null);
-  }
-
-  async function copyHook(item) {
-    try {
-      await navigator.clipboard.writeText(item.hook);
-      setCopiedId(item.id);
-      setTimeout(() => setCopiedId((cur) => (cur === item.id ? null : cur)), 1800);
-    } catch {}
-  }
+    } else if (viewMode === "high_saves") {
+      list = [...list].sort((a, b) => {
+        const as = a.metrics?.bookmarks ?? (a.metrics?.reposts || 0) * 10;
+        const bs = b.metrics?.bookmarks ?? (b.metrics?.reposts || 0) * 10;
+        return bs - as;
+      });
+    }
+    return list;
+  }, [items, platform, format, viewMode, query]);
 
   return (
-    <>
-      <div className="sw-head">
-        <div>
-          <h1>Visual Swipe Files</h1>
-          <p>
-            Verified high-performing infographics, diagrams, charts, annotated UI screenshots, and
-            carousels — locally archived for human reference and content agents.
-          </p>
-        </div>
-        <a className="sw-api-btn" href="/api/swipes/index.json" target="_blank" rel="noreferrer">
-          JSON Index ↗
-        </a>
-      </div>
+    <div className={"sw-shell sw-" + theme} data-theme={theme}>
+      <div className="sw-container">
+        <div className="sw-nav-wrap">{nav}</div>
 
-      <div className="sw-controls">
-        <div className="sw-pills" role="group" aria-label="Filter by format">
-          {Object.entries(FORMAT_LABELS).map(([k, label]) => (
+        <section className="sw-hero">
+          <div className="sw-hero-left">
+            <div className="sw-eyebrow">
+              <span>Visual Swipe Files</span>
+              <span className="sw-dot">·</span>
+              <span>{items.length} verified winners</span>
+              {updated && (
+                <>
+                  <span className="sw-dot">·</span>
+                  <span>Updated {updated}</span>
+                </>
+              )}
+            </div>
+            <h1>Proven visual posts that stop the scroll.</h1>
+            <p className="sw-sub">
+              Hand-screened high-craft infographics, charts, diagrams, and annotated UI
+              breakdowns — X outliers ≥ 400K views ({xCount}) &amp; LinkedIn creator winners ({liCount}).
+              Zero selfies, zero hotlinks.
+            </p>
+          </div>
+          <div className="sw-hero-actions">
+            <a href="/api/swipes/index.json" className="sw-json-pill" target="_blank" rel="noreferrer">
+              <span className="sw-json-dot" />
+              JSON API
+            </a>
             <button
-              key={k}
               type="button"
-              className={`sw-pill ${format === k ? "on" : ""}`}
-              onClick={() => setFormat(k)}
+              className="sw-theme-btn"
+              onClick={toggleTheme}
+              aria-label={"Switch to " + (theme === "light" ? "dark" : "light") + " mode"}
             >
-              {label}
+              {theme === "light" ? "🌙 Dark gallery" : "☀️ Light masonry"}
             </button>
-          ))}
-        </div>
+          </div>
+        </section>
 
-        <div className="sw-filters">
-          <input
-            type="search"
-            className="sw-input"
-            placeholder="Search hooks, topics, tags, creators..."
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            aria-label="Search swipes"
-          />
-
-          <select
-            className="sw-select"
-            value={platform}
-            onChange={(e) => setPlatform(e.target.value)}
-            aria-label="Filter by platform"
-          >
-            <option value="all">All platforms</option>
-            <option value="x">X</option>
-            <option value="linkedin">LinkedIn</option>
-          </select>
-
-          <select
-            className="sw-select"
-            value={creator}
-            onChange={(e) => setCreator(e.target.value)}
-            aria-label="Filter by creator"
-          >
-            <option value="all">All creators ({creators.length})</option>
-            {creators.map(([h, name]) => (
-              <option key={h} value={h}>
-                {name} ({h})
-              </option>
-            ))}
-          </select>
-
-          <label className="sw-toggle">
-            <input
-              type="checkbox"
-              checked={only100k}
-              onChange={(e) => setOnly100k(e.target.checked)}
-            />
-            100K+ views only
-          </label>
-
-          <select
-            className="sw-select"
-            value={sortBy}
-            onChange={(e) => setSortBy(e.target.value)}
-            aria-label="Sort swipes"
-          >
-            <option value="views">Sort: Most Views</option>
-            <option value="bookmarks">Sort: Most Bookmarks</option>
-            <option value="ratio">Sort: Bookmark / Like Ratio</option>
-            <option value="newest">Sort: Newest</option>
-          </select>
-        </div>
-      </div>
-
-      <div className="sw-summary">
-        <span>
-          Showing <strong>{filtered.length}</strong> of {items.length} verified swipes
-        </span>
-        {data?.updated_at && <span>Updated {fmtDate(data.updated_at)}</span>}
-      </div>
-
-      {filtered.length === 0 ? (
-        <div className="sw-empty">No swipes match those filters. Try clearing one above.</div>
-      ) : (
-        <div className="sw-masonry">
-          {filtered.map((item) => {
-            const cover = item.images[0];
-            const m = item.metrics || {};
-            return (
-              <article
-                key={item.id}
-                className="sw-card"
-                onClick={() => openModal(item)}
-                tabIndex={0}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter" || e.key === " ") {
-                    e.preventDefault();
-                    openModal(item);
-                  }
-                }}
+        <div className="sw-toolbar">
+          <div className="sw-pill-strip" role="tablist" aria-label="Filter by format">
+            {FORMAT_FILTERS.filter((f) => f.id === "all" || (formatCounts[f.id] || 0) > 0).map((f) => (
+              <button
+                key={f.id}
+                type="button"
+                className={"sw-pill" + (format === f.id ? " active" : "")}
+                onClick={() => setFormat(f.id)}
               >
-                <div className="sw-media">
-                  <img
-                    src={cover.public_url}
-                    alt={cover.alt || item.hook}
-                    width={cover.width}
-                    height={cover.height}
-                    loading="lazy"
-                  />
-                  {item.images.length > 1 && (
-                    <span className="sw-slide-badge">{item.images.length} slides</span>
+                <span>{f.label}</span>
+                <span className="sw-pill-count">{formatCounts[f.id] || 0}</span>
+              </button>
+            ))}
+
+            <span className="sw-divider" aria-hidden="true" />
+
+            {VIEW_MODES.filter((v) => v.id !== "all").map((v) => (
+              <button
+                key={v.id}
+                type="button"
+                className={"sw-pill sw-pill-smart" + (viewMode === v.id ? " active" : "")}
+                onClick={() => setViewMode(viewMode === v.id ? "all" : v.id)}
+              >
+                <span className="sw-pill-ico">{v.icon}</span>
+                <span>{v.label}</span>
+              </button>
+            ))}
+          </div>
+
+          <div className="sw-controls-right">
+            <div className="sw-seg" role="group" aria-label="Filter by platform">
+              {[
+                { id: "all", label: "All" },
+                { id: "linkedin", label: "LinkedIn" },
+                { id: "x", label: "X" },
+              ].map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  className={platform === p.id ? "active" : ""}
+                  onClick={() => setPlatform(p.id)}
+                >
+                  {p.label}
+                </button>
+              ))}
+            </div>
+
+            <div className="sw-search-wrap">
+              <svg className="sw-search-ico" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <circle cx="9" cy="9" r="6" stroke="currentColor" strokeWidth="1.8" />
+                <path d="M13.5 13.5L17 17" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+              </svg>
+              <input
+                type="search"
+                className="sw-search"
+                placeholder="Search hooks, creators, tags…"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                aria-label="Search swipes"
+              />
+            </div>
+          </div>
+        </div>
+
+        {(format !== "all" || viewMode !== "all" || platform !== "all" || query.trim()) && (
+          <div className="sw-status-bar">
+            <span>
+              Showing <strong>{filtered.length}</strong> of {items.length} swipes
+            </span>
+            <button
+              type="button"
+              className="sw-reset-link"
+              onClick={() => {
+                setFormat("all");
+                setViewMode("all");
+                setPlatform("all");
+                setQuery("");
+              }}
+            >
+              Clear filters
+            </button>
+          </div>
+        )}
+
+        {filtered.length === 0 ? (
+          <div className="sw-empty">
+            <p>No swipes match those filters.</p>
+            <button
+              type="button"
+              className="sw-btn-primary"
+              onClick={() => {
+                setFormat("all");
+                setViewMode("all");
+                setPlatform("all");
+                setQuery("");
+              }}
+            >
+              Reset all filters
+            </button>
+          </div>
+        ) : (
+          <div className="sw-masonry">
+            {filtered.map((item) => {
+              const badge = getOutlierBadge(item);
+              const pal = AVATAR_PALETTES[hashStr(item.creator_name) % AVATAR_PALETTES.length];
+              const slideIdx = cardSlides[item.id] || 0;
+              const img = item.images[slideIdx] || item.images[0];
+              const multi = item.images.length > 1;
+              const m = item.metrics || {};
+              const saveRatio = m.bookmarks_to_likes_ratio ?? m.bookmarks_to_likes;
+
+              return (
+                <article
+                  key={item.id}
+                  className="sw-card"
+                  onClick={() => openModal(item)}
+                >
+                  <div className="sw-card-head">
+                    <div
+                      className="sw-avatar"
+                      style={{ background: "linear-gradient(135deg, " + pal[0] + ", " + pal[1] + ")" }}
+                      aria-hidden="true"
+                    >
+                      {initials(item.creator_name)}
+                    </div>
+                    <div className="sw-author">
+                      <div className="sw-author-top">
+                        <span className="sw-creator">{item.creator_name}</span>
+                        <span
+                          className={"sw-plat-badge sw-plat-" + item.platform}
+                          title={item.platform === "linkedin" ? "LinkedIn" : "X"}
+                        >
+                          {item.platform === "linkedin" ? "in" : "𝕏"}
+                        </span>
+                      </div>
+                      <div className="sw-meta-row">
+                        <span className="sw-date">{fmtDate(item.published_at)}</span>
+                        <span className="sw-format-chip">{formatLabel(item.format_type)}</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  {badge && (
+                    <div className="sw-badge-row">
+                      <span className={"sw-outlier-pill sw-tone-" + badge.tone} title={badge.title}>
+                        {badge.text}
+                      </span>
+                      {item.platform === "linkedin" && m.creator_median_reactions && (
+                        <span className="sw-median-hint">vs {fmtNum(m.creator_median_reactions)} median</span>
+                      )}
+                      {item.platform === "x" && saveRatio >= 0.3 && (
+                        <span className="sw-median-hint">
+                          {Math.round(saveRatio * 100)}% save/like
+                        </span>
+                      )}
+                    </div>
                   )}
-                </div>
-                <div className="sw-body">
-                  <div className="sw-badges">
-                    <span className={`sw-badge plat-${item.platform}`}>
-                      {item.platform === "x" ? "X" : "LinkedIn"}
-                    </span>
-                    <span className="sw-badge">{FORMAT_LABELS[item.format_type] || item.format_type}</span>
-                    {!m.meets_100k_views && <span className="sw-badge watch">Watchlist</span>}
+
+                  <div className="sw-hook-wrap">
+                    <p className="sw-hook">
+                      {item.hook}
+                      <span className="sw-more"> …more</span>
+                    </p>
                   </div>
-                  <div className="sw-creator">
-                    {item.creator_name}
-                    <span>
-                      {item.handle} · {fmtDate(item.published_at)}
-                    </span>
-                  </div>
-                  <p className="sw-hook">{item.hook}</p>
-                  <div className="sw-metrics">
-                    {item.platform === "x" ? (
+
+                  <div className="sw-media">
+                    <img
+                      src={img.public_url}
+                      alt={img.alt || item.hook}
+                      width={img.width || undefined}
+                      height={img.height || undefined}
+                      loading="lazy"
+                    />
+                    {multi && (
                       <>
-                        <span>
-                          <b>{fmtNum(m.views)}</b> views
+                        <span className="sw-slide-badge">
+                          {slideIdx + 1} / {item.images.length}
                         </span>
-                        <span>
-                          <b>{fmtNum(m.bookmarks)}</b> saves
-                        </span>
-                        {m.bookmarks_to_likes !== null && m.bookmarks_to_likes !== undefined && (
-                          <span>
-                            <b>{m.bookmarks_to_likes}x</b> bm/like
-                          </span>
-                        )}
-                      </>
-                    ) : (
-                      <>
-                        <span>
-                          <b>{fmtNum(m.reactions)}</b> reactions
-                        </span>
-                        <span>
-                          <b>{fmtNum(m.comments)}</b> comments
-                        </span>
+                        <button
+                          type="button"
+                          className="sw-slide-btn sw-slide-prev"
+                          aria-label="Previous slide"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setCardSlides((prev) => ({
+                              ...prev,
+                              [item.id]: (slideIdx - 1 + item.images.length) % item.images.length,
+                            }));
+                          }}
+                        >
+                          ‹
+                        </button>
+                        <button
+                          type="button"
+                          className="sw-slide-btn sw-slide-next"
+                          aria-label="Next slide"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setCardSlides((prev) => ({
+                              ...prev,
+                              [item.id]: (slideIdx + 1) % item.images.length,
+                            }));
+                          }}
+                        >
+                          ›
+                        </button>
                       </>
                     )}
                   </div>
-                </div>
-              </article>
-            );
-          })}
-        </div>
-      )}
+
+                  <div className="sw-metrics">
+                    {item.platform === "linkedin" ? (
+                      <>
+                        <div className="sw-metrics-left">
+                          <span className="sw-react-icons" aria-hidden="true">👍❤️</span>
+                          <strong>{fmtNum(m.reactions)}</strong>
+                        </div>
+                        <div className="sw-metrics-right">
+                          <span>{fmtNum(m.comments)} comments</span>
+                          {m.reposts ? <span>· {fmtNum(m.reposts)} reposts</span> : null}
+                        </div>
+                      </>
+                    ) : (
+                      <>
+                        <div className="sw-metrics-left">
+                          <span>👁 {fmtNum(m.views)}</span>
+                          <span>♥ {fmtNum(m.likes)}</span>
+                        </div>
+                        <div className="sw-metrics-right">
+                          <span>🔖 {fmtNum(m.bookmarks)} saves</span>
+                        </div>
+                      </>
+                    )}
+                  </div>
+
+                  <div className="sw-actions">
+                    <button
+                      type="button"
+                      className={"sw-btn-secondary" + (copiedId === item.id ? " copied" : "")}
+                      onClick={(e) => copyHook(e, item)}
+                    >
+                      {copiedId === item.id ? "✓ Copied" : "Copy hook"}
+                    </button>
+                    <button
+                      type="button"
+                      className="sw-btn-primary"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        openModal(item);
+                      }}
+                    >
+                      Inspect
+                    </button>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        )}
+      </div>
 
       {activeItem && (
         <div
-          className="sw-backdrop"
+          className="sw-modal-backdrop"
           role="dialog"
           aria-modal="true"
-          aria-label={activeItem.hook}
-          onClick={(e) => {
-            if (e.target === e.currentTarget) setActiveItem(null);
-          }}
+          aria-label={"Swipe anatomy for " + activeItem.creator_name}
+          onClick={closeModal}
         >
-          <div className="sw-modal">
-            <div className="sw-modal-media">
-              <img
-                className="sw-full"
-                src={activeItem.images[slideIdx]?.public_url}
-                alt={activeItem.images[slideIdx]?.alt || activeItem.hook}
-              />
-              {activeItem.images.length > 1 && (
-                <>
-                  <div className="sw-carousel-nav">
+          <div className="sw-modal" onClick={(e) => e.stopPropagation()}>
+            <button
+              type="button"
+              className="sw-modal-close"
+              onClick={closeModal}
+              aria-label="Close modal"
+            >
+              ✕
+            </button>
+
+            <div className="sw-modal-grid">
+              <div className="sw-modal-media">
+                <img
+                  src={activeItem.images[modalSlide]?.public_url}
+                  alt={activeItem.images[modalSlide]?.alt || activeItem.hook}
+                />
+                {activeItem.images.length > 1 && (
+                  <div className="sw-modal-pager">
                     <button
                       type="button"
-                      disabled={slideIdx === 0}
-                      onClick={() => setSlideIdx((i) => Math.max(0, i - 1))}
+                      onClick={() =>
+                        setModalSlide(
+                          (s) => (s - 1 + activeItem.images.length) % activeItem.images.length
+                        )
+                      }
                     >
                       ← Prev
                     </button>
                     <span>
-                      Slide {slideIdx + 1} / {activeItem.images.length}
+                      Slide {modalSlide + 1} of {activeItem.images.length}
                     </span>
                     <button
                       type="button"
-                      disabled={slideIdx === activeItem.images.length - 1}
-                      onClick={() =>
-                        setSlideIdx((i) => Math.min(activeItem.images.length - 1, i + 1))
-                      }
+                      onClick={() => setModalSlide((s) => (s + 1) % activeItem.images.length)}
                     >
                       Next →
                     </button>
                   </div>
-                  <div className="sw-thumbs">
-                    {activeItem.images.map((im, idx) => (
-                      <button
-                        key={im.public_url}
-                        type="button"
-                        className={idx === slideIdx ? "on" : ""}
-                        onClick={() => setSlideIdx(idx)}
-                        aria-label={`Slide ${idx + 1}`}
-                      >
-                        <img src={im.public_url} alt={`Thumb ${idx + 1}`} />
-                      </button>
-                    ))}
-                  </div>
-                </>
-              )}
-            </div>
-
-            <div className="sw-modal-info">
-              <div className="sw-modal-top">
-                <div>
-                  <div className="sw-badges">
-                    <span className={`sw-badge plat-${activeItem.platform}`}>
-                      {activeItem.platform === "x" ? "X" : "LinkedIn"}
-                    </span>
-                    <span className="sw-badge">
-                      {FORMAT_LABELS[activeItem.format_type] || activeItem.format_type}
-                    </span>
-                  </div>
-                  <div className="sw-creator">
-                    {activeItem.creator_name}
-                    <span>
-                      {activeItem.handle} · {fmtDate(activeItem.published_at)}
-                    </span>
-                  </div>
-                </div>
-                <button
-                  type="button"
-                  className="sw-close"
-                  onClick={() => setActiveItem(null)}
-                  aria-label="Close modal"
-                >
-                  ✕
-                </button>
-              </div>
-
-              <div className="sw-stat-grid">
-                {activeItem.platform === "x" ? (
-                  <>
-                    <div className="sw-stat">
-                      <small>Views</small>
-                      <strong>{fmtNum(activeItem.metrics?.views)}</strong>
-                    </div>
-                    <div className="sw-stat">
-                      <small>Bookmarks</small>
-                      <strong>{fmtNum(activeItem.metrics?.bookmarks)}</strong>
-                    </div>
-                    <div className="sw-stat">
-                      <small>BM / Like</small>
-                      <strong>
-                        {activeItem.metrics?.bookmarks_to_likes !== null
-                          ? `${activeItem.metrics.bookmarks_to_likes}x`
-                          : "—"}
-                      </strong>
-                    </div>
-                    <div className="sw-stat">
-                      <small>Likes</small>
-                      <strong>{fmtNum(activeItem.metrics?.likes)}</strong>
-                    </div>
-                    <div className="sw-stat">
-                      <small>Reposts</small>
-                      <strong>{fmtNum(activeItem.metrics?.reposts)}</strong>
-                    </div>
-                    <div className="sw-stat">
-                      <small>Replies</small>
-                      <strong>{fmtNum(activeItem.metrics?.replies)}</strong>
-                    </div>
-                  </>
-                ) : (
-                  <>
-                    <div className="sw-stat">
-                      <small>Reactions</small>
-                      <strong>{fmtNum(activeItem.metrics?.reactions)}</strong>
-                    </div>
-                    <div className="sw-stat">
-                      <small>Comments</small>
-                      <strong>{fmtNum(activeItem.metrics?.comments)}</strong>
-                    </div>
-                    <div className="sw-stat">
-                      <small>Views</small>
-                      <strong>Not public</strong>
-                    </div>
-                  </>
                 )}
               </div>
 
-              {activeItem.metrics?.threshold_note && (
-                <div className="sw-note">{activeItem.metrics.threshold_note}</div>
-              )}
-
-              <div className="sw-why">
-                <strong>Why it works</strong>
-                {activeItem.why_it_works}
-              </div>
-
-              <div className="sw-fulltext">{activeItem.full_text}</div>
-
-              {activeItem.tags?.length > 0 && (
-                <div className="sw-tags">
-                  {activeItem.tags.map((t) => (
-                    <span key={t} className="sw-tag">
-                      #{t}
-                    </span>
-                  ))}
+              <div className="sw-modal-body">
+                <div className="sw-card-head">
+                  <div
+                    className="sw-avatar"
+                    style={{
+                      background:
+                        "linear-gradient(135deg, " +
+                        AVATAR_PALETTES[hashStr(activeItem.creator_name) % AVATAR_PALETTES.length][0] +
+                        ", " +
+                        AVATAR_PALETTES[hashStr(activeItem.creator_name) % AVATAR_PALETTES.length][1] +
+                        ")",
+                    }}
+                  >
+                    {initials(activeItem.creator_name)}
+                  </div>
+                  <div className="sw-author">
+                    <div className="sw-author-top">
+                      <span className="sw-creator">{activeItem.creator_name}</span>
+                      <span className={"sw-plat-badge sw-plat-" + activeItem.platform}>
+                        {activeItem.platform === "linkedin" ? "in" : "𝕏"}
+                      </span>
+                    </div>
+                    <div className="sw-meta-row">
+                      <span className="sw-date">{fmtDate(activeItem.published_at)}</span>
+                      <span className="sw-format-chip">{formatLabel(activeItem.format_type)}</span>
+                    </div>
+                  </div>
                 </div>
-              )}
 
-              <div className="sw-actions">
-                <button
-                  type="button"
-                  className="sw-btn primary"
-                  onClick={() => copyHook(activeItem)}
-                >
-                  {copiedId === activeItem.id ? "Copied hook!" : "Copy hook"}
-                </button>
-                <a
-                  className="sw-btn"
-                  href={activeItem.post_url}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Open original post ↗
-                </a>
+                {(() => {
+                  const b = getOutlierBadge(activeItem);
+                  return b ? (
+                    <div className="sw-badge-row" style={{ marginTop: 12 }}>
+                      <span className={"sw-outlier-pill sw-tone-" + b.tone} title={b.title}>
+                        {b.text}
+                      </span>
+                      <span className="sw-median-hint">{b.title}</span>
+                    </div>
+                  ) : null;
+                })()}
+
+                <div className="sw-modal-section sw-hook-box">
+                  <div className="sw-sec-head">
+                    <span className="sw-sec-label">Opening Hook</span>
+                    <button
+                      type="button"
+                      className="sw-mini-copy"
+                      onClick={(e) => copyHook(e, activeItem)}
+                    >
+                      {copiedId === activeItem.id ? "✓ Copied" : "Copy hook"}
+                    </button>
+                  </div>
+                  <p className="sw-hook-full">{activeItem.hook}</p>
+                </div>
+
+                <div className="sw-modal-section sw-why-box">
+                  <span className="sw-sec-label">Why it worked</span>
+                  <p>{activeItem.why_it_works}</p>
+                </div>
+
+                <div className="sw-modal-section">
+                  <span className="sw-sec-label">Verified metrics</span>
+                  <div className="sw-stat-grid">
+                    {activeItem.platform === "x" ? (
+                      <>
+                        <div className="sw-stat">
+                          <span>Views</span>
+                          <strong>{activeItem.metrics?.views?.toLocaleString() ?? "—"}</strong>
+                        </div>
+                        <div className="sw-stat">
+                          <span>Likes</span>
+                          <strong>{activeItem.metrics?.likes?.toLocaleString() ?? "—"}</strong>
+                        </div>
+                        <div className="sw-stat">
+                          <span>Bookmarks</span>
+                          <strong>{activeItem.metrics?.bookmarks?.toLocaleString() ?? "—"}</strong>
+                        </div>
+                        <div className="sw-stat">
+                          <span>Save / Like</span>
+                          <strong>
+                            {activeItem.metrics?.bookmarks_to_likes != null
+                              ? Math.round(activeItem.metrics.bookmarks_to_likes * 100) + "%"
+                              : "—"}
+                          </strong>
+                        </div>
+                      </>
+                    ) : (
+                      <>
+                        <div className="sw-stat">
+                          <span>Reactions</span>
+                          <strong>{activeItem.metrics?.reactions?.toLocaleString() ?? "—"}</strong>
+                        </div>
+                        <div className="sw-stat">
+                          <span>Comments</span>
+                          <strong>{activeItem.metrics?.comments?.toLocaleString() ?? "—"}</strong>
+                        </div>
+                        <div className="sw-stat">
+                          <span>Reposts</span>
+                          <strong>{activeItem.metrics?.reposts?.toLocaleString() ?? "—"}</strong>
+                        </div>
+                        <div className="sw-stat">
+                          <span>Outlier</span>
+                          <strong>
+                            {activeItem.metrics?.outlier_multiplier != null
+                              ? activeItem.metrics.outlier_multiplier + "×"
+                              : "—"}
+                          </strong>
+                        </div>
+                      </>
+                    )}
+                  </div>
+                  {activeItem.metrics?.threshold_note && (
+                    <p className="sw-note">{activeItem.metrics.threshold_note}</p>
+                  )}
+                </div>
+
+                <div className="sw-modal-section">
+                  <span className="sw-sec-label">Full post verbatim</span>
+                  <pre className="sw-verbatim">{activeItem.full_text}</pre>
+                </div>
+
+                {activeItem.tags?.length > 0 && (
+                  <div className="sw-tags">
+                    {activeItem.tags.map((t) => (
+                      <span key={t} className="sw-tag">
+                        #{t}
+                      </span>
+                    ))}
+                  </div>
+                )}
+
+                <div className="sw-modal-foot">
+                  <a
+                    href={activeItem.post_url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="sw-btn-primary"
+                  >
+                    Open original post ↗
+                  </a>
+                  <button type="button" className="sw-btn-secondary" onClick={closeModal}>
+                    Close
+                  </button>
+                </div>
               </div>
             </div>
           </div>
         </div>
       )}
-    </>
+    </div>
   );
 }
