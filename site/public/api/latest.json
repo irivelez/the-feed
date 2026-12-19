@@ -1,253 +1,394 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-18-1300",
+  "id": "2026-12-18-1900",
   "date": "2026-12-18",
-  "publishedAt": "2026-12-18T18:15:00Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-19T00:15:00Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "gemini-helium-launch",
-      "headline": "Google ships Gemini Helium for fast, high-volume subagent work",
-      "whyItMatters": "Matching prior intelligence with over 40% fewer output tokens cuts latency and bill size for parallel agent workflows."
+      "itemId": "openai-human-oversight-research",
+      "headline": "OpenAI study finds researchers miss half of agent design choices",
+      "whyItMatters": "Autonomous agents make silent changes faster than teams can audit without built-in disclosure."
     },
     {
-      "itemId": "gpt-live-1-2-full-duplex-video",
-      "headline": "OpenAI launches GPT-Live-1.2 with native full-duplex voice and video",
-      "whyItMatters": "Real-time camera and screen sharing in ChatGPT and the API turn voice agents into live visual assistants."
+      "itemId": "openai-etched-kernel-optimization",
+      "headline": "OpenAI models hit 97% roofline on unseen Etched AI chips",
+      "whyItMatters": "AI can now write competitive kernels for new silicon, lowering the moat of legacy GPU software."
     },
     {
-      "itemId": "hamel-lies-ai-benchmarks",
-      "headline": "Trace audits expose widespread flaws in popular AI benchmarks",
-      "whyItMatters": "Public leaderboards mislead buyers; only internal evals and raw trace checks predict production performance."
+      "itemId": "claude-self-hosted-managed-agents",
+      "headline": "Anthropic opens self-hosted Claude Managed Agents in private beta",
+      "whyItMatters": "Regulated enterprises can keep agent histories and tool sandboxes inside their own infrastructure."
     }
   ],
   "items": [
     {
-      "id": "kloss-plan-gap-review-prompt",
-      "title": "Two-step prompt stress-tests AI agent plans before execution",
-      "takeaway": "A two-part prompt asks coding agents how they could finish every task and still miss the goal, then close that gap.",
-      "soWhat": "As agents execute plans more reliably, catching a flawed plan upfront saves more rework than tweaking code later.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-18T16:38:01Z",
+      "id": "perplexity-engineering-teammates",
+      "title": "Perplexity details 12 specialized cloud-sandbox engineering agents",
+      "takeaway": "Perplexity runs 12 role-specific engineering Teammates connected to GitHub, Linear, Datadog and Sentry after passing 200K Teammates created.",
+      "soWhat": "Specialized background agents are replacing single general coding assistants across the software lifecycle.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 7,
+      "publishedAt": "2026-12-18T22:42:07.000Z",
       "source": {
-        "name": "@kloss_xyz on X",
-        "url": "https://x.com/kloss_xyz/status/2133965016714166540"
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2134056646284366129"
       },
+      "related": [
+        {
+          "name": "@AravSrinivas: 200K Teammates created",
+          "url": "https://x.com/AravSrinivas/status/2134008238320283663"
+        }
+      ],
       "image": {
-        "src": "/img/kloss-plan-gap-review-prompt.jpg",
-        "alt": "Profile image of @kloss_xyz"
+        "src": "/img/perplexity-engineering-teammates.jpg",
+        "alt": "@AravSrinivas on X: Perplexity details 12 specialized cloud-sandbox engineering agents"
       },
       "heat": {
         "score": 0,
         "level": "none",
-        "metric": "1k views"
+        "metric": "6k views"
       }
     },
     {
-      "id": "gemini-helium-launch",
-      "title": "Google launches Gemini Helium for high-volume parallel subagents",
-      "takeaway": "Gemini Helium rolls out across the API, AI Studio, and Gemini apps, using over 40% fewer output tokens than Hydrogen.",
-      "soWhat": "Lower token counts and 2x faster coding turns make multi-agent orchestration cheaper without dropping model quality.",
+      "id": "openai-etched-kernel-optimization",
+      "title": "OpenAI models optimize kernels to 97% ceiling on Etched chips",
+      "takeaway": "Working from docs alone, OpenAI models wrote a Kimi-K3 MLA kernel on Etched's custom chip in 28 hours and beat expert baselines by 14.2%.",
+      "soWhat": "Automated kernel engineering makes alternative AI accelerators viable much sooner for infrastructure buyers.",
       "lens": "broad",
-      "momentum": "building",
+      "momentum": "new",
       "importance": 9,
-      "publishedAt": "2026-12-18T16:33:45Z",
-      "source": {
-        "name": "@sundarpichai on X",
-        "url": "https://x.com/sundarpichai/status/2133963942745776573"
-      },
-      "related": [
-        {
-          "name": "@GoogleAI: Meet Gemini Helium",
-          "url": "https://x.com/GoogleAI/status/2133964671229026316"
-        },
-        {
-          "name": "@GoogleDeepMind on X",
-          "url": "https://x.com/GoogleDeepMind/status/2133963958016999919"
-        }
-      ],
-      "image": {
-        "src": "/img/gemini-helium-launch.jpg",
-        "alt": "Image from @sundarpichai on X"
-      },
-      "heat": {
-        "score": 29,
-        "level": "none",
-        "metric": "209k views"
-      }
-    },
-    {
-      "id": "gpt-live-1-2-full-duplex-video",
-      "title": "OpenAI releases GPT-Live-1.2 with native full-duplex video",
-      "takeaway": "GPT-Live-1.2 listens, speaks, and sees camera or screen feeds at once in ChatGPT, Codex, and the OpenAI API.",
-      "soWhat": "Native full-duplex audio and video unlock hands-free support and field workflows, though fast motion still trips it up.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 9,
-      "publishedAt": "2026-12-18T16:21:59Z",
+      "publishedAt": "2026-12-18T22:30:17.000Z",
       "source": {
         "name": "@OpenAI on X",
-        "url": "https://x.com/OpenAI/status/2133960979360985268"
+        "url": "https://x.com/OpenAI/status/2134053666172940345"
       },
       "related": [
         {
-          "name": "OpenAI: GPT-Live-1.2",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+          "name": "OpenAI: Faster inference with Etched",
+          "url": "https://openai.com/index/faster-inference-with-etched"
         }
       ],
       "image": {
-        "src": "/img/gpt-live-1-2-full-duplex-video.jpg",
+        "src": "/img/openai-etched-kernel-optimization.jpg",
         "alt": "Image from @OpenAI on X"
       },
       "heat": {
-        "score": 32,
+        "score": 21,
         "level": "none",
-        "metric": "464k views"
+        "metric": "159k views"
       }
     },
     {
-      "id": "qvac-grid-inference-engine",
-      "title": "QVAC releases Grid, an open-source inference engine for NVIDIA GPUs",
-      "takeaway": "QVAC reports Grid reaches 509 tok/s on 8xB300s running DeepSeek V4.1 Flash, beating SGLang and vLLM up to 64 users.",
-      "soWhat": "Faster open-source serving cuts hardware bills for self-hosted teams, though independent benchmarks are still needed.",
+      "id": "mattshumer-swarm-progress-per-token",
+      "title": "Prompt checks whether agent swarms lose progress per token",
+      "takeaway": "Matt Shumer suggests asking a swarm's lead agent whether progress per token burned is rising or falling and how to fix the root cause.",
+      "soWhat": "A one-line audit helps teams spot token-burning loops in multi-agent runs before costs spike.",
       "lens": "practical",
-      "momentum": "new",
+      "momentum": "building",
       "importance": 6,
-      "publishedAt": "2026-12-18T14:35:35Z",
+      "publishedAt": "2026-12-18T22:20:14.000Z",
       "source": {
-        "name": "@kloss_xyz on X",
-        "url": "https://x.com/kloss_xyz/status/2133934204291580115"
+        "name": "@mattshumer_ on X",
+        "url": "https://x.com/mattshumer_/status/2134051138802487372"
       },
-      "related": [
-        {
-          "name": "@qvac: Meet QVAC Grid",
-          "url": "https://x.com/qvac/status/2133925491115704425"
-        }
-      ],
       "image": {
-        "src": "/img/qvac-grid-inference-engine.jpg",
-        "alt": "Image from @kloss_xyz on X"
+        "src": "/img/mattshumer-swarm-progress-per-token.jpg",
+        "alt": "@mattshumer_ on X: Prompt checks whether agent swarms lose progress per token"
       },
       "heat": {
         "score": 0,
         "level": "none",
-        "metric": "1k views"
+        "metric": "8k views"
       }
     },
     {
-      "id": "hamel-lies-ai-benchmarks",
-      "title": "Trace audit shows why public AI benchmarks mislead model buyers",
-      "takeaway": "Hamel Husain and Antaripa Saha document broken graders, leaked answer keys, and wide run variance across top benchmarks.",
-      "soWhat": "Use public scores only to shortlist models, then inspect raw agent traces and run domain-specific evals before buying.",
+      "id": "meta-muse-glimmer-1-5",
+      "title": "Meta ships Apache-2.0 Muse Glimmer 1.5 with 1M local context",
+      "takeaway": "Meta's 30B dense multimodal open model fits over 1M tokens in 32 GB on a single consumer GPU or Mac with shorter reasoning traces.",
+      "soWhat": "Capable local coding models with long context expand what teams can run without cloud API bills.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 9,
+      "publishedAt": "2026-12-18T21:10:19.000Z",
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2134033542409601057"
+      },
+      "related": [
+        {
+          "name": "Meta AI Research: Muse Glimmer 1.5",
+          "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+        }
+      ],
+      "image": {
+        "src": "/img/meta-muse-glimmer-1-5.jpg",
+        "alt": "Image from @alexandr_wang on X"
+      },
+      "heat": {
+        "score": 28,
+        "level": "none",
+        "metric": "270k views"
+      }
+    },
+    {
+      "id": "openai-human-oversight-research",
+      "title": "OpenAI researchers missed nearly half of Codex design choices",
+      "takeaway": "Across 150,000 internal runs, Codex design decisions grew 16x while 94 researchers identified top agent actions only 51% of the time.",
+      "soWhat": "Even frontier AI teams lose visibility when agents act without mandatory decision logs.",
+      "lens": "broad",
+      "momentum": "shift",
+      "importance": 10,
+      "publishedAt": "2026-12-18T20:01:49.000Z",
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2134016302587035725"
+      },
+      "related": [
+        {
+          "name": "OpenAI: Staying in the loop",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-human-oversight-research.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 21,
+        "level": "none",
+        "metric": "200k views"
+      }
+    },
+    {
+      "id": "supersonic-humanoid-foundation-model",
+      "title": "Open-source SuperSonic pairs LLM planning with humanoid control",
+      "takeaway": "Jim Fan highlighted SuperSonic, a single RGB humanoid policy bridging Astra System 2 planning and System 0 control zero-shot in unseen buildings.",
+      "soWhat": "Connecting frontier reasoning models directly to whole-body control speeds up general-purpose robotics.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 7,
+      "publishedAt": "2026-12-18T19:38:39.000Z",
+      "source": {
+        "name": "@DrJimFan on X",
+        "url": "https://x.com/DrJimFan/status/2134010475092566277"
+      },
+      "related": [
+        {
+          "name": "@zhengyiluo: SuperSONIC announcement",
+          "url": "https://x.com/zhengyiluo/status/2133984763841241525"
+        }
+      ],
+      "image": {
+        "src": "/img/supersonic-humanoid-foundation-model.jpg",
+        "alt": "@DrJimFan on X: Open-source SuperSonic pairs LLM planning with humanoid control"
+      },
+      "heat": {
+        "score": 10,
+        "level": "none",
+        "metric": "21k views"
+      }
+    },
+    {
+      "id": "claude-self-hosted-managed-agents",
+      "title": "Anthropic launches self-hosted Claude Managed Agents beta",
+      "takeaway": "Eligible organizations can now keep Managed Agents session history on their own infrastructure and run tools inside private sandboxes.",
+      "soWhat": "Self-hosted sandboxes remove a top security blocker for enterprises deploying autonomous agents.",
       "lens": "practical",
       "momentum": "shift",
-      "importance": 8,
-      "publishedAt": "2026-12-18T08:44:07Z",
+      "importance": 9,
+      "publishedAt": "2026-12-18T19:26:24.000Z",
       "source": {
-        "name": "Hamel's Blog",
-        "url": "https://hamel.dev/blog/posts/benchmarks/"
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2134007389573517371"
       },
       "related": [
         {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50948647"
+          "name": "Claude Docs: Self-hosted Managed Agents",
+          "url": "https://platform.claude.com/docs/en/managed-agents/self-hosted"
         }
       ],
       "image": {
-        "src": "/img/hamel-lies-ai-benchmarks.jpg",
-        "alt": "Image from Hamel's Blog"
+        "src": "/img/claude-self-hosted-managed-agents.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 20,
+        "level": "none",
+        "metric": "238k views"
       }
     },
     {
-      "id": "openai-intelligent-ui-chatgpt",
-      "title": "OpenAI details how Intelligent UI generates live native interfaces",
-      "takeaway": "ChatGPT now streams JSX-like primitive components with React-style state compiled into native UIs instead of WebViews.",
-      "soWhat": "Streaming native UI components replaces rigid cards and fragile HTML, setting a new baseline for AI product interfaces.",
+      "id": "patrickc-chess-centaur-era-ai",
+      "title": "Patrick Collison warns the human-AI centaur era will soon pass",
+      "takeaway": "Using chess as an analogy, Stripe's CEO argues that domains unable to exclude computer use face steeper erosion of human meaning and motivation.",
+      "soWhat": "Leaders should prepare teams for work shifting beyond human-plus-AI oversight into full automation.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-18T18:28:59.000Z",
+      "source": {
+        "name": "@patrickc on X",
+        "url": "https://x.com/patrickc/status/2133992942901813277"
+      },
+      "image": {
+        "src": "/img/patrickc-chess-centaur-era-ai.jpg",
+        "alt": "@patrickc on X: Patrick Collison warns the human-AI centaur era will soon pass"
+      },
+      "heat": {
+        "score": 14,
+        "level": "none",
+        "metric": "71k views"
+      }
+    },
+    {
+      "id": "mengto-astra-3d-character-rigging",
+      "title": "Meng To rigs multi-part 3D web characters with Astra 6.3",
+      "takeaway": "Refining a Tripo3D and Blender workflow with Astra 6.3, Meng To rigged multi-limbed bosses running live in three.js on HTML5 canvas.",
+      "soWhat": "Frontier coding models now help solo designers build animated 3D web assets that once required studios.",
       "lens": "design",
       "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-18T08:00:00Z",
+      "importance": 6,
+      "publishedAt": "2026-12-18T18:24:29.000Z",
       "source": {
-        "name": "OpenAI Blog",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui"
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2133991809546346559"
       },
       "image": {
-        "src": "/img/openai-intelligent-ui-chatgpt.jpg",
-        "alt": "Image from OpenAI Blog"
+        "src": "/img/mengto-astra-3d-character-rigging.jpg",
+        "alt": "@MengTo on X: Meng To rigs multi-part 3D web characters with Astra 6.3"
+      },
+      "heat": {
+        "score": 1,
+        "level": "none",
+        "metric": "6k views"
       }
     },
     {
-      "id": "dive-makeup-open-source-skydive",
-      "title": "Open-source Go app offers a 30 MB alternative to OpenAI Skydive",
-      "takeaway": "Dive Makeup brings real-time voice and click-through screen annotation to macOS, Windows, and Linux with BYO models.",
-      "soWhat": "Lightweight, cross-platform open tools remove OS and plan lock-in for teams testing visual computer-use companions.",
+      "id": "anthropic-flashprove-provable-inference",
+      "title": "Anthropic speeds up FlashProve inference proofs by 30x",
+      "takeaway": "Updated FlashProve reaches 3,680 tokens/sec per H100, proves safeguards ran, supports 256k context, and hides proprietary model architecture.",
+      "soWhat": "Cryptographic inference proofs move closer to practical verification that API providers serve the promised model.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 8,
+      "publishedAt": "2026-12-18T17:59:56.000Z",
+      "source": {
+        "name": "@AnthropicAI on X",
+        "url": "https://x.com/AnthropicAI/status/2133985631860846733"
+      },
+      "related": [
+        {
+          "name": "Anthropic: Progress on FlashProve",
+          "url": "https://anthropic.com/research/progress-on-flashprove"
+        },
+        {
+          "name": "GitHub: anthropics/FlashProve",
+          "url": "https://www.github.com/anthropics/FlashProve"
+        }
+      ],
+      "image": {
+        "src": "/img/anthropic-flashprove-provable-inference.jpg",
+        "alt": "Image from @AnthropicAI on X"
+      },
+      "heat": {
+        "score": 25,
+        "level": "none",
+        "metric": "310k views"
+      }
+    },
+    {
+      "id": "anthropic-rattle-verified-language",
+      "title": "Anthropic previews Rattle, a verified Rust-like language",
+      "takeaway": "Apache-2.0 Rattle verifies programs down to executable bytes with 10x faster debug builds than Rust and includes Agent Skills for AI proofs.",
+      "soWhat": "When AI writes most code, machine-checked languages become a direct path to trustworthy software.",
       "lens": "practical",
       "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-18T05:30:04Z",
+      "importance": 8,
+      "publishedAt": "2026-12-18T16:15:01.000Z",
       "source": {
-        "name": "GitHub: divemakeup",
-        "url": "https://github.com/web-casa/divemakeup"
+        "name": "GitHub: anthropics/rattle",
+        "url": "https://github.com/anthropics/rattle"
       },
       "related": [
         {
           "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50947359"
+          "url": "https://news.ycombinator.com/item?id=50953345"
+        },
+        {
+          "name": "@poteto on Rattle",
+          "url": "https://x.com/poteto/status/2134054998640414777"
         }
       ],
       "image": {
-        "src": "/img/dive-makeup-open-source-skydive.jpg",
-        "alt": "Image from GitHub: divemakeup"
+        "src": "/img/anthropic-rattle-verified-language.jpg",
+        "alt": "Image from GitHub: anthropics/rattle"
       }
     }
   ],
   "voices": [
     {
-      "handle": "@kloss_xyz",
-      "quote": "The better AI gets at executing your plan, the more expensive it becomes to have the wrong one.",
-      "url": "https://x.com/kloss_xyz/status/2133965016714166540"
+      "handle": "@ClaudeDevs",
+      "quote": "Session history stays on your infra. Tools run in your sandboxes. Model calls go to the Claude API or your cloud provider.",
+      "url": "https://x.com/ClaudeDevs/status/2134007389573517371"
     },
     {
-      "handle": "@sundarpichai",
-      "quote": "Gemini Helium matches Hydrogen's top intelligence score while using over 40% fewer output tokens and finishing coding turns up to 2x faster.",
-      "url": "https://x.com/sundarpichai/status/2133963942745776573"
+      "handle": "@patrickc",
+      "quote": "Chess shows it is important to be able to exclude the possibility of computer use in order for an intellectual activity to be meaningful.",
+      "url": "https://x.com/patrickc/status/2133992942901813277"
     },
     {
-      "handle": "@OpenAI",
-      "quote": "GPT-Live-1.2 listens, speaks, and sees live camera or screen feeds at the same time in ChatGPT and the OpenAI API.",
-      "url": "https://x.com/OpenAI/status/2133960979360985268"
+      "handle": "@poteto",
+      "quote": "There's a lot of room for an explosion of new languages and research, it will be a great thing for building software safely with more confidence.",
+      "url": "https://x.com/poteto/status/2134054998640414777"
+    },
+    {
+      "handle": "@DrJimFan",
+      "quote": "We share our recipes for bridging System 2 (Astra) and high-frequency System 0 control.",
+      "url": "https://x.com/DrJimFan/status/2134010475092566277"
+    },
+    {
+      "handle": "@mattshumer_",
+      "quote": "Is progress per token burned increasing or decreasing over time? If decreasing, what is the root cause, and how do we fix it?",
+      "url": "https://x.com/mattshumer_/status/2134051138802487372"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/OpenAI/status/2133960979360985268",
+      "url": "https://x.com/alexandr_wang/status/2134033542409601057",
+      "handle": "@alexandr_wang",
+      "text": "Meta announces Apache-2.0 Muse Glimmer 1.5, a 30B multimodal model fitting 1M+ context in 32 GB on a single GPU or Mac.",
+      "metric": "4.6k likes",
+      "note": "Big performance jump in a locally runnable open-weight coding model."
+    },
+    {
+      "url": "https://x.com/AnthropicAI/status/2133985631860846733",
+      "handle": "@AnthropicAI",
+      "text": "Anthropic updates FlashProve for provable inference: up to 30x faster proofs, safeguard verification, and architecture hiding.",
+      "metric": "3.2k likes",
+      "note": "Makes cryptographic verification of cloud model serving far closer to practical."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2134053666172940345",
       "handle": "@OpenAI",
-      "text": "Introducing GPT-Live-1.2 with native full-duplex video, now default in ChatGPT and available in the API.",
-      "metric": "7.8k likes",
-      "note": "First default ChatGPT voice model with simultaneous live video and phone screen sharing."
+      "text": "OpenAI models built a Kimi-K3 kernel from scratch on Etched's custom chip and hit 97% of roofline in 28 hours.",
+      "metric": "1.8k likes",
+      "note": "Shows AI accelerating software bring-up for non-NVIDIA custom inference hardware."
     },
     {
-      "url": "https://x.com/sundarpichai/status/2133963942745776573",
-      "handle": "@sundarpichai",
-      "text": "Announcing Gemini Helium: built for speed, high-volume workloads, and parallel subagents with 40% fewer output tokens.",
-      "metric": "5.7k likes",
-      "note": "Faster, cheaper subagent model rolling out immediately across Gemini API, Studio, and apps."
+      "url": "https://x.com/ClaudeDevs/status/2134007389573517371",
+      "handle": "@ClaudeDevs",
+      "text": "Self-hosted Claude Managed Agents enters private beta: session history stays on your infra and tools run in your sandboxes.",
+      "metric": "1.5k likes",
+      "note": "Directly addresses enterprise data-residency and sandbox security requirements."
     },
     {
-      "url": "https://x.com/kloss_xyz/status/2133965016714166540",
-      "handle": "@kloss_xyz",
-      "text": "Ask your agent how it could finish every task in your plan and still fail the actual objective.",
-      "metric": "21 likes",
-      "note": "Simple two-part audit prompt for catching hidden plan flaws before coding agents execute."
-    },
-    {
-      "url": "https://x.com/kloss_xyz/status/2133934204291580115",
-      "handle": "@kloss_xyz",
-      "text": "QVAC released QVAC Grid, an open-source NVIDIA GPU inference engine claiming up to 2.6x speed over SGLang.",
-      "metric": "14 likes",
-      "note": "Claims major single-stream throughput gains on 8xB300 hardware for DeepSeek V4.1 Flash."
+      "url": "https://x.com/OpenAI/status/2134016302587035725",
+      "handle": "@OpenAI",
+      "text": "OpenAI's Staying in the loop study finds researchers correctly identified top Codex design choices only 51% of the time.",
+      "metric": "1.5k likes",
+      "note": "Rare internal data on how quickly human oversight degrades as agents gain autonomy."
     }
   ]
 }
