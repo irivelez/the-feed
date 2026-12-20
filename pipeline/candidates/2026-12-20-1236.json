@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-20-1236",
+  "generatedAt": "2026-12-20T17:36:53.302Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-20T10:38:51.641Z",
+    "to": "2026-12-20T17:36:53.302Z"
+  },
+  "sourceNotes": [
+    "X: public X reads. Lane searches since 2026-12-20T10:30Z (about 1 hour overlap before the previous run's 11:38Z): howTo (2 chunks), bigPicture (2 chunks), frontierCapital (1), design (1). Each lane page returned at most 11 posts and the next-page tokens returned 0 results, so no further pages. 12 query-lane searches. Then 1 get_posts_by_ids (Satya Nadella article text), 1 get_users_by_usernames, 6 get_users_posts for baselines, 5 reply searches, 1 get_posts_by_ids metrics refresh. About 30 X reads; no auth or rate-limit errors.",
+    "authorBaseline: median likes of the author's latest 21 non-reply, non-repost posts returned (about 20; 21 used so the median is a single observed value). Recorded for all six X authors of candidates.",
+    "bigPicture lane: Satya Nadella's X Article on AI and cyber defense used. a16z posted three Charts of the Week follow-ups on consumer AI spending (ChatGPT took about half of new consumer AI spending over the past year; average monthly spend per paying household by product; about 1 in 10 AI-paying households pays for more than one), continuing the consumer-ai-paid-adoption story covered on Dec 19; not repeated. DavidSacks posted two satirical 'God Emperor Dario' posts about the Declaude movement, and beffjezos continued posting against Anthropic (8 posts in window): commentary on the ongoing Anthropic safeguards dispute, not used. EMostaque posted a poll result that 2,500 of his voting followers have or will cancel Claude Ultra plans (poll-based, same dispute), not used. elonmusk: a post on what 'training on your data' means for Grok Bot, a reply agreeing with a post praising his usage-limits answer, and a 'True' reply to a Silicon Valley reboot headline; not used. AravSrinivas posted a 3D snowmobile game demo built by Perplexity Computer with a swarm of Astra 6.3 agents (posted minutes before collection); product demo, not used.",
+    "howTo lane: poteto 'shift left', mattyp '/btw' and rubenhassid '22 rules' posts used. kloss_xyz described asking his Grok Bot to critique his setup against a benchmark of guides and posts, and posted an opinion on open models versus closed labs; not used. mattshumer_ posted that 95% of founders are lying to themselves about idea durability and praised a singularity chart project; swyx 'aie is all 3' quoting a startup-ideas post; ThePrimeagen posts on ember swarms, a Timothee Chalamet SNL clip and Omarchy bug feedback; GeoffreyHuntley keyboard and timeline posts; Ronycoder sponsored ElevenLabs and CapCut posts; tibo_maker holiday traffic note: commentary, sponsored or off-topic; not used.",
+    "frontierCapital lane: nathanbenaich posted two @airstreet promos and a 'well how bout that' quote post; LynAldenContact posted about TV finales. No original views; none used. design lane: MengTo had no original posts in window.",
+    "X query lane: 7 of 12 queries returned 0 results in window. 'Claude Skills' returned skill-pack promos and explainers; 'multi-agent orchestration' returned promos and a claim by MattBusel of reducing Claude Code false completions by 82% with his Throng engine (outside the configured lanes, unverified); 'Ralph loop' returned a tip on choosing single agent, subagents or swarm per phase (Howaboua) and a hooks critique; 'loop engineering' and 'solo founder AI agents' returned low-engagement posts. None used.",
+    "bestReply: replies checked on the Satya Nadella, poteto, mattyp, rubenhassid and a16z threads; none had 5+ likes (maximum 2). No bestReply recorded.",
+    "RSS: all 13 feeds read (HTTP 200). The Verge AI published 'OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics' (Dec 20 11:59Z), reporting on the Birch and Swinnerton-Dyer claim already covered in the 06:38 run; not repeated. Simon Willison, MIT Tech Review, OpenAI blog, Lenny, Stratechery, Benedict Evans, One Useful Thing, Dwarkesh, Gary Marcus, Mitchell Hashimoto and The Atlantic have no newer relevant items. Metaplanet Google News: shareholder-meeting quorum and capital-vote news; corporate/crypto news, not used. web: config lists no web pages.",
+    "arXiv: newest cs.AI/cs.CL/cs.MA submissions are from Dec 17 (weekend, no new announcements); none used.",
+    "HN (200+ points, last 36h): new since the previous run: 'Block Anthropic traffic from your websites' (LEXUGE/robotic, 1,010 points) and George Hotz's 'It's already too late' (206 points), both used under the anthropic-safeguards-ai-research topic. Cloudflare fingerprinting, PFAS in food, rabbit-hole browser and TypeScript Content Mapper items: not AI. DeepSeek vendor page, Claudnt, BSD, Don't pay Claude API rates, dumpclaude and earlier items were covered before or rejected last run."
+  ],
+  "candidates": [
+    {
+      "id": "x-satyanadella-cyber-asymmetry-of-fire",
+      "lens": "broad",
+      "topic": "ai-cyber-defense-asymmetry",
+      "summary": "Microsoft CEO Satya Nadella published an X Article, \"The asymmetry of fire and new physics of cyber\", responding to Jamie Dimon's comparison of paying frontier AI labs for cyber defense to \"buying a fire extinguisher from the arsonists.\" Nadella argues AI is finding vulnerabilities faster than they can be fixed and proposes three steps: give defenders a head start, reduce the \"tax\" defenders pay as models improve, and move digital estates to a new operating point.",
+      "facts": [
+        "The post itself contains only a link to the X Article titled \"The asymmetry of fire and new physics of cyber\".",
+        "Nadella writes that AI models are finding vulnerabilities everywhere and that \"the floor for cyberattacks has fallen\", and that a business that once had a week to test a critical patch may now have only minutes.",
+        "He cites Michael Nielsen on the asymmetry between the cost of a match and the hundreds of billions of dollars society spends each year protecting itself from fire.",
+        "He writes that he wishes frontier labs put more effort into defensive advances, such as verification by design, rather than into finding exploits in binaries.",
+        "First proposal: give defenders a head start, including policies giving defenders trusted early access to the most advanced AI capabilities while restricting malicious use.",
+        "Second proposal: reduce the tax, including model systems that mix and match models for defense, imagining a cyber model system priced at the cost of compute rather than tokens with high margins.",
+        "Third proposal: a new operating point for digital estates that makes them less visible to attackers, less vulnerable, and faster to respond using AI without introducing new insider risk."
+      ],
+      "source": {
+        "name": "@satyanadella on X",
+        "url": "https://x.com/satyanadella/status/2134674194805731805",
+        "type": "x",
+        "handle": "satyanadella"
+      },
+      "publishedAt": "2026-12-20T15:36:03.000Z",
+      "metrics": {
+        "likes": 1994,
+        "reposts": 316,
+        "replies": 234,
+        "views": 276973,
+        "capturedAt": "2026-12-20T17:36:14.667Z",
+        "authorBaseline": 1644
+      },
+      "care": 4,
+      "proof": 4,
+      "imageHint": "https://x.com/satyanadella/status/2134674194805731805",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "hn-robotic-block-anthropic-traffic",
+      "lens": "broad",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "A Hacker News submission, \"Block Anthropic traffic from your websites\", links a GitHub repository named robotic that blocks known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare. Its README ties the project to Anthropic's December 18 announcement expanding safeguards on AI research.",
+      "facts": [
+        "The repository describes itself as: \"Block known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare.\"",
+        "The README's \"Why This Exists\" section quotes the MITNC license project and says that on December 18, 2026 Anthropic announced that starting with its next Opus model it will block public users from conducting LLM pretraining research while keeping its own internal research models uncapped.",
+        "The GitHub page showed 375 stars and 7 forks when read.",
+        "The HN submission had 1,010 points when read."
+      ],
+      "source": {
+        "name": "Hacker News: Block Anthropic traffic from your websites",
+        "url": "https://news.ycombinator.com/item?id=50976255",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "GitHub: LEXUGE/robotic",
+          "url": "https://github.com/LEXUGE/robotic"
+        }
+      ],
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "metrics": {
+        "points": 1010
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "hn-geohot-already-too-late",
+      "lens": "broad",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "George Hotz published a blog post, \"It's already too late\" (Dec 20, 2026), criticizing Anthropic's latest restrictions as \"doom propaganda\" and arguing that AI smarter than top engineers will drive the cost of digital work toward zero and end intellectual property-heavy business models. The post reached 206 points on Hacker News.",
+      "facts": [
+        "Hotz writes: \"It's funny seeing the latest round of Anthropic doom propaganda.\"",
+        "He writes that the Mythos that people were up in arms over is now surpassed by open source models.",
+        "He writes that AI smarter than him means everyone can hire software engineers as good as him for 100x less cost.",
+        "He writes that he fed his accountant's prepared tax return into ChatGPT this year and it found 5 serious mistakes.",
+        "He writes that the software side of tinygrad has to be seriously reconsidered and is \"going to 0\"."
+      ],
+      "source": {
+        "name": "George Hotz blog: It's already too late",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50978627"
+        }
+      ],
+      "publishedAt": "2026-12-20T16:41:00.000Z",
+      "metrics": {
+        "points": 206
+      },
+      "care": 3,
+      "proof": 3,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "x-poteto-shift-left-agent-corrections",
+      "lens": "practical",
+      "topic": "agent-correction-shift-left",
+      "summary": "poteto posted a one-line tip for working with coding agents: \"whenever you find yourself correcting your agent, tell it to \\\"shift left\\\"\". The post does not explain the phrase further.",
+      "facts": [
+        "Post text: \"whenever you find yourself correcting your agent, tell it to \\\"shift left\\\"\""
+      ],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2134680206749352047",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-12-20T15:59:56.000Z",
+      "metrics": {
+        "likes": 4457,
+        "reposts": 90,
+        "replies": 314,
+        "views": 174487,
+        "capturedAt": "2026-12-20T17:36:14.667Z",
+        "authorBaseline": 5065
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/poteto/status/2134680206749352047",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "x-mattyp-btw-side-question-grok-build",
+      "lens": "practical",
+      "topic": "grok-build-btw-side-question",
+      "summary": "mattyp shared a Grok Build tip: the /btw command lets you ask a side question while Grok Build keeps working. A fork of the session answers in a panel that can be closed with ESC, and the main agent never sees the side question.",
+      "facts": [
+        "Post text: \"TUI Tip: /btw Ask a side question with /btw while Grok Build keeps working A fork of the session answers in a panel - you can close it with ESC, the main agent never sees the side question\"",
+        "The post includes a 20-second video."
+      ],
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2134649568390496565",
+        "type": "x",
+        "handle": "mattyp"
+      },
+      "publishedAt": "2026-12-20T13:58:11.000Z",
+      "metrics": {
+        "likes": 288,
+        "reposts": 20,
+        "replies": 37,
+        "views": 15162,
+        "capturedAt": "2026-12-20T17:36:14.667Z",
+        "authorBaseline": 722
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/mattyp/status/2134649568390496565",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "x-rubenhassid-22-rules-claude-token-limits",
+      "lens": "practical",
+      "topic": "claude-usage-limit-rules",
+      "summary": "rubenhassid posted \"22 rules to finally stop wasting tokens and hitting your weekly limit\" in Claude, including using Medium or High effort and never Max, never changing model between turns, never returning to an old chat, planning in text before asking for a file, and in Claude Code doing one task and then /clear.",
+      "facts": [
+        "Rule 1: \"Use Medium or High effort. Never Max.\" with Low for grammar, reformatting and translations, and High as his default.",
+        "Rule 3: \"Use Opus 5.5. Every chat. Never Fable.\"",
+        "Rule 4: \"Never change model between turns.\" Rule 5: \"Never come back to an old chat.\"",
+        "Rule 7: \"Plan in text. Ask for the file last.\" Rule 16: \"Never correct Claude. Start over.\"",
+        "Rule 20: \"In Claude Code: one task, then /clear.\" Rule 18: \"Keep your instructions under 2,000 words.\"",
+        "The post links a free guide for the two sentences mentioned in Rule 10."
+      ],
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2134619829466284405",
+        "type": "x",
+        "handle": "rubenhassid"
+      },
+      "publishedAt": "2026-12-20T12:00:01.000Z",
+      "metrics": {
+        "likes": 71,
+        "reposts": 5,
+        "replies": 11,
+        "views": 5590,
+        "capturedAt": "2026-12-20T17:36:14.667Z",
+        "authorBaseline": 38
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/rubenhassid/status/2134619829466284405",
+      "firstSeen": "2026-12-20"
+    }
+  ]
+}
