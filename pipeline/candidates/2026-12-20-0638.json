@@ -1,0 +1,298 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-20-0638",
+  "generatedAt": "2026-12-20T11:38:51.641Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-19T22:30:00.000Z",
+    "to": "2026-12-20T11:38:51.641Z"
+  },
+  "sourceNotes": [
+    "X: public X reads. Lane searches since 2026-12-19T22:30Z (about 1 hour overlap before the previous run's 23:34Z): howTo (2 chunks), bigPicture (2 chunks), frontierCapital (1), design (1); further pages followed where a page returned 25 (howTo1 +1, howTo2 +3, bigPicture chunk 1 +4). 12 query-lane searches. Then 1 get_posts_by_ids for details, 4 reply searches, 1 get_users_by_usernames, 5 get_users_posts for baselines, 1 get_posts_by_ids metrics refresh. About 32 X reads; no auth or rate-limit errors.",
+    "authorBaseline: median of the last ~20 non-reply, non-repost posts returned. Omitted for sama, theo, MengTo and garrytan because the two middle values differ (sama 14,251/17,881; theo 1,719/2,036; MengTo 32/46; garrytan 507/595 with 16 posts returned). eastdakota returned 17 posts, median 244, recorded.",
+    "bigPicture lane: heavily dominated by beffjezos posts (83 of the lane's posts in window) attacking Anthropic and calling for boycotts and migration to open source; commentary on the ongoing Anthropic safeguards dispute, not used as candidates. elonmusk posts were Starship, Tesla, Neuralink and the Grok usage-limits post already covered last run. sama posted the BSD rank conjecture paper (used). garrytan 'Imagine how awesome the world could be if founders and scientists could have Model 7' (quoting an unverified third-party claim) and 'The singularity happening private is a very bad thing' (video link): views without verifiable detail, not used. AravSrinivas posts promote Perplexity for Engineering and the Dec 17 harness post, already covered on Dec 17. rauchg: Vercel Pro giveaway and a Node.js JSON.parse security patch (not AI), not used.",
+    "howTo lane: kunchenguid cheaper-model post already used last run. AlexFinn 'ChatGPT 6.3 persistent mode' video promo, gregisenberg agency-business ranking, ThePrimeagen Omarchy posts, GeoffreyHuntley GitHub predictions and 'xqc discovering prompt injection' (Skydive TTS prank clip), theo T3 Code/IBM Bob poll, rubenhassid AI-slop skills giveaway, tibo_maker holiday traffic note: hype, commentary or off-topic; not used. Most other howTo handles had no original posts in window.",
+    "frontierCapital lane: only a LynAldenContact reply and a VitalikButerin reply ('2 TPS yeehaw!'); no original views. design lane: MengTo Diablo-inspired game post used.",
+    "X query lane: 7 of 12 queries returned 0 results in window. Others returned giveaways and skill-pack promos (ayaat_coder '26 FREE Claude Skills'), a course recommendation (AIEngineering_ harness engineering course) and a long enterprise-agent checklist by an account outside the configured lanes (mardehaym); none used.",
+    "bestReply: replies checked on the sama BSD, MengTo, theo KVM and garrytan Model 7 threads; the reply search returned mostly recent low-engagement replies and none met both thresholds (5+ likes, 1,000+ followers). No bestReply recorded.",
+    "RSS: all 13 feeds read (Stratechery returned HTTP 200 this run). Nothing new relevant since the previous run: Simon Willison's newest item is a Datasette advent-calendar post (Dec 19 23:56Z); Verge, MIT Tech Review, OpenAI blog, Lenny, Stratechery, Benedict Evans, One Useful Thing, Dwarkesh, Gary Marcus, Mitchell Hashimoto and Atlantic have no newer relevant items. Metaplanet Google News: crypto asset news; not used. web: config lists no web pages.",
+    "arXiv: newest cs.AI/cs.CL/cs.MA submissions are from Dec 17 (weekend, no new announcements); none used.",
+    "HN (200+ points, last 36h): BSD rank conjecture thread, 'Don't pay Claude API rates' (posted 22:47Z Dec 19, before the previous run closed but not used then), 'Cancel Claude and Keep AI Research Open' (dumpclaude.com) and 'Claudnt' satire used. 'Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash' (440 points) is a vendor pricing page for an abliterated model; not used. Opus 5.5 biology refusals, MITNC, Anthropic safeguards, LinkedIn premium, 1Password breach and others were covered earlier or are not AI."
+  ],
+  "candidates": [
+    {
+      "id": "x-sama-bsd-rank-conjecture",
+      "lens": "broad",
+      "topic": "openai-bsd-rank-conjecture",
+      "summary": "Sam Altman posted a link titled \"The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q\". OpenAI's GitHub math repository lists December 19, 2026 manuscripts that it says prove the rank conjecture for every elliptic curve over the rationals; the repository describes its contents as produced by an unnamed internal OpenAI model.",
+      "facts": [
+        "Post text: \"The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\" followed by a link to an alphaxiv PDF.",
+        "The openai/math repository history entry for December 19, 2026 lists four manuscripts on the Birch and Swinnerton-Dyer rank conjecture and Tate-Shafarevich groups, and says they give proofs of the rank conjecture for every elliptic curve over Q, the Riemann hypothesis for these curves and their symmetric powers, and finiteness of Tate-Shafarevich groups for abelian varieties over number fields.",
+        "The same history entry says the rank result over Q leaves the leading coefficient undetermined in general.",
+        "The repository README says it contains manuscripts and proof artifacts produced by an unnamed internal OpenAI model, that results are at different stages of verification, and that some unformalized results could have issues.",
+        "A commit adding the December 19 manuscripts and Lean formalizations is timestamped 2026-12-20T00:51:35Z."
+      ],
+      "source": {
+        "name": "@sama on X",
+        "url": "https://x.com/sama/status/2134459705598894566",
+        "type": "x",
+        "handle": "sama"
+      },
+      "related": [
+        {
+          "name": "OpenAI math repository: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q (December 19, 2026)",
+          "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026"
+        },
+        {
+          "name": "OpenAI math repository history",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        },
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50972208"
+        }
+      ],
+      "publishedAt": "2026-12-20T01:23:44.000Z",
+      "metrics": {
+        "likes": 14253,
+        "reposts": 1426,
+        "replies": 987,
+        "views": 2116274,
+        "capturedAt": "2026-12-20T11:37:45.788Z"
+      },
+      "care": 5,
+      "proof": 4,
+      "imageHint": "https://x.com/sama/status/2134459705598894566",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "hn-openai-bsd-rank-conjecture",
+      "lens": "broad",
+      "topic": "openai-bsd-rank-conjecture",
+      "summary": "A Hacker News submission linking the paper \"The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q\" points to OpenAI's math repository on GitHub, where December 19, 2026 manuscripts on the conjecture were added.",
+      "facts": [
+        "The submission links to alphaxiv; its text links to a folder in the openai/math GitHub repository.",
+        "One comment says the preprint is over 800 pages long; another asks whether there has been an official announcement, saying only the commit itself is visible on GitHub.",
+        "Hacker News thread had 276 points at the time of reading."
+      ],
+      "source": {
+        "name": "Hacker News: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+        "url": "https://news.ycombinator.com/item?id=50972208",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "OpenAI math repository: On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q (December 19, 2026)",
+          "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026"
+        },
+        {
+          "name": "@sama on X",
+          "url": "https://x.com/sama/status/2134459705598894566"
+        }
+      ],
+      "publishedAt": "2026-12-20T00:59:15.000Z",
+      "metrics": {
+        "points": 276,
+        "capturedAt": "2026-12-20T11:37:50.737Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "x-eastdakota-bsd-rank-conjecture",
+      "lens": "broad",
+      "topic": "openai-bsd-rank-conjecture",
+      "summary": "Matthew Prince (eastdakota) quote-posted Sam Altman's post linking the Birch and Swinnerton-Dyer rank conjecture paper, adding only the word \"Wow.\"",
+      "facts": [
+        "Post text: \"Wow.\"",
+        "The quoted post is sama's link to \"The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q\"."
+      ],
+      "source": {
+        "name": "@eastdakota on X",
+        "url": "https://x.com/eastdakota/status/2134506371483660339",
+        "type": "x",
+        "handle": "eastdakota"
+      },
+      "related": [
+        {
+          "name": "@sama on X",
+          "url": "https://x.com/sama/status/2134459705598894566"
+        }
+      ],
+      "publishedAt": "2026-12-20T04:29:10.000Z",
+      "metrics": {
+        "likes": 244,
+        "reposts": 8,
+        "replies": 32,
+        "views": 43908,
+        "capturedAt": "2026-12-20T11:37:45.788Z",
+        "authorBaseline": 244
+      },
+      "care": 2,
+      "proof": 2,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "hn-dont-pay-claude-api-rates",
+      "lens": "practical",
+      "topic": "inference-cost",
+      "summary": "Lukas Schwab's post \"Don't Pay Claude API Rates\" (dated 2026-12-15) argues, using the Artificial Analysis Intelligence Index plotted as cost per task on a linear scale, that most Anthropic API models are beaten on both cost and intelligence by other models, and reached the Hacker News front page.",
+      "facts": [
+        "The author writes that Claude Fable 5.2 is the only Anthropic model on the cost-intelligence frontier of the Artificial Analysis Intelligence Index, and only because it has the highest index score.",
+        "The post says that beyond a budget between $0.25 and $25.00 for an Intelligence-Index-shaped task, OpenAI's models offer the most intelligence for the money, and that Claude Fable 5.2 grants +0.74 intelligence for 4.3 times the price of GPT-6.3 Astra.",
+        "The post says OpenAI and Anthropic charge the same prices per token ($40/M input, $8/M output for Fable and Astra) and attributes cost-per-task differences to Claude models using many more tokens.",
+        "The author's comparison table says that instead of Sonnet 5.5 (high) through the API, GPT-6.3 Sol (max) scores +20 intelligence and is 38% cheaper.",
+        "The author notes a different index might rank Claude more competitively, giving the Vals Index as an example, and guesses subscription plans are the real loss-leaders.",
+        "Hacker News thread had 807 points at the time of reading. One top comment questions the cost-per-task metric because it is based on benchmark questions."
+      ],
+      "source": {
+        "name": "Lukas Schwab: Don't Pay Claude API Rates",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50971112"
+        }
+      ],
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "metrics": {
+        "points": 807,
+        "capturedAt": "2026-12-20T11:37:50.737Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "hn-dumpclaude-cancel-claude-campaign",
+      "lens": "broad",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "Dump Claude, a site titled \"Cancel Claude and Keep AI Research Open\", asks people to cancel Claude subscriptions and share proof, and reached 263 points on Hacker News.",
+      "facts": [
+        "The site lists grievances including Anthropic downloading pirated books, building on open source while keeping weights private, weakening some answers without telling users, and wanting its own rules written into law.",
+        "It says \"The next Opus will block LLM pretraining work. Anthropic's internal models are exempt.\" and links Anthropic's safety policy and McCandlish on X.",
+        "It says it is independent and self-funded, with no AI lab affiliation or paid sponsorship, and that cancellations are self-reported.",
+        "Hacker News thread had 263 points at the time of reading."
+      ],
+      "source": {
+        "name": "Dump Claude: Cancel Claude and Keep AI Research Open",
+        "url": "https://dumpclaude.com/",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50970379"
+        }
+      ],
+      "publishedAt": "2026-12-19T21:29:21.000Z",
+      "metrics": {
+        "points": 263,
+        "capturedAt": "2026-12-20T11:37:50.737Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "hn-claudnt-refusal-chatbot-satire",
+      "lens": "broad",
+      "topic": "anthropic-safeguards-ai-research",
+      "summary": "\"Claudn't\", a satirical chatbot page labeled \"Research Preview\" that refuses every request, reached 319 points on Hacker News.",
+      "facts": [
+        "The page shows model options named \"Opus 4.No\", \"Sonnet 4.No\" and \"Haiku 4.No\" and the line \"Claudn't can make mistakes. Helping you would be one.\"",
+        "Hacker News thread had 319 points at the time of reading."
+      ],
+      "source": {
+        "name": "Daniel Litt: Claudn't",
+        "url": "https://www.daniellitt.com/research-preview/",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50972693"
+        }
+      ],
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "metrics": {
+        "points": 319,
+        "capturedAt": "2026-12-20T11:37:50.737Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "x-theo-usb-c-kvm-agent-macos-popups",
+      "lens": "practical",
+      "topic": "agent-remote-computer-control",
+      "summary": "Theo asked whether people would use a USB-C KVM costing about $100 that would let their agents get \"full control\" over a computer to unblock permission pop-ups in macOS remotely through T3 Code.",
+      "facts": [
+        "Post text: \"If I made a $100ish USB-C KVM that let your agents get \"full control\" over a computer to unblock permission pop-ups in MacOS remotely through T3 Code, would you use it?\"",
+        "The post is a question about a possible product; no release was announced in it.",
+        "The post had 455 bookmarks at the time of the earlier read."
+      ],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2134453103634337838",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-20T00:57:30.000Z",
+      "metrics": {
+        "likes": 2652,
+        "reposts": 16,
+        "replies": 348,
+        "views": 176599,
+        "capturedAt": "2026-12-20T11:37:45.788Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "imageHint": "https://x.com/theo/status/2134453103634337838",
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "x-mengto-diablo-game-procedural-dungeons-skills",
+      "lens": "design",
+      "topic": "mengto-astra-game-skills",
+      "summary": "Meng To posted that he made an old-school Diablo-inspired game with procedural dungeons using Astra 6.3, said Muse Video 2 to three.js largely solved combat, visual effects and boss rigging animations, and linked the skills he is open-sourcing.",
+      "facts": [
+        "Post text: \"I made an old-school Diablo-inspired game with procedural dungeons with Astra 6.3.\"",
+        "Post text: \"Muse Video 2 to three.js pretty much solved combat, vfx and boss rigging animations.\"",
+        "Post text: \"Open-sourcing the skills:\" with a link to the GitHub repository MengTo/Skills (anchor rain-hollow).",
+        "The post includes a 69-second video."
+      ],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2134596906563280927",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "related": [
+        {
+          "name": "GitHub: MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills#rain-hollow"
+        }
+      ],
+      "publishedAt": "2026-12-20T10:28:56.000Z",
+      "metrics": {
+        "likes": 93,
+        "reposts": 7,
+        "replies": 11,
+        "views": 4400,
+        "capturedAt": "2026-12-20T11:37:45.788Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "imageHint": "https://x.com/MengTo/status/2134596906563280927",
+      "firstSeen": "2026-12-20"
+    }
+  ]
+}
