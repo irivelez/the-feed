@@ -1,7 +1,107 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-20T00:20:00Z",
+  "updatedAt": "2026-12-20T18:09:17Z",
   "howtos": [
+    {
+      "id": "2026-12-20-stretch-claude-limits-22-rules",
+      "dedupeKey": "stretch-claude-limits-22-rules",
+      "title": "Follow these rules to stretch Claude usage limits",
+      "what": "Condensed rules from Ruben Hassid for spending fewer tokens in Claude chats and Claude Code.",
+      "kind": "steps",
+      "copy": [
+        "Use Medium or High effort. Never Max.",
+        "Use one model in every chat and never change model between turns.",
+        "Never come back to an old chat.",
+        "Plan in text. Ask for the file last.",
+        "Never correct Claude. Start over.",
+        "In Claude Code: one task, then /clear.",
+        "Keep your instructions under 2,000 words."
+      ],
+      "whenToUse": "When you hit Claude usage limits and want lower token spend per task.",
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2134619829466284405"
+      },
+      "author": {
+        "name": "Ruben Hassid",
+        "handle": "rubenhassid"
+      },
+      "tags": [
+        "claude",
+        "usage-limits",
+        "workflow"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-20-1300",
+        "itemId": "rubenhassid-22-rules-claude-token-limits"
+      },
+      "addedAt": "2026-12-20T18:09:17Z"
+    },
+    {
+      "id": "2026-12-20-btw-side-question-grok-build",
+      "dedupeKey": "btw-side-question-grok-build",
+      "title": "Ask a side question with /btw in Grok Build",
+      "what": "Ask a side question in a forked session while the main agent keeps working.",
+      "kind": "steps",
+      "copy": [
+        "While Grok Build is working, type /btw followed by your side question.",
+        "A fork of the session answers in a panel.",
+        "Close the panel with ESC. The main agent never sees the side question."
+      ],
+      "whenToUse": "When you need a quick answer mid-run without derailing the main agent.",
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2134649568390496565"
+      },
+      "author": {
+        "name": "Matt P",
+        "handle": "mattyp"
+      },
+      "tags": [
+        "grok-build",
+        "tui",
+        "agents"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-20-1300",
+        "itemId": "mattyp-btw-side-question-grok-build"
+      },
+      "addedAt": "2026-12-20T18:09:17Z"
+    },
+    {
+      "id": "2026-12-20-agent-correction-shift-left",
+      "dedupeKey": "agent-correction-shift-left",
+      "title": "Tell your agent to shift left after a correction",
+      "what": "One-line instruction from poteto to use whenever you correct your agent.",
+      "kind": "prompt",
+      "copy": [
+        "shift left"
+      ],
+      "whenToUse": "Right after you correct an agent; the author gives no further detail.",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2134680206749352047"
+      },
+      "author": {
+        "name": "Poteto",
+        "handle": "poteto"
+      },
+      "tags": [
+        "agents",
+        "prompts"
+      ],
+      "quality": 2,
+      "verbatim": true,
+      "briefItem": {
+        "briefId": "2026-12-20-1300",
+        "itemId": "poteto-shift-left-agent-corrections"
+      },
+      "addedAt": "2026-12-20T18:09:17Z"
+    },
     {
       "id": "2026-12-19-agent-swarm-audit-own-logs",
       "dedupeKey": "agent-swarm-audit-own-session-logs",
