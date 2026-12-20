@@ -1,271 +1,206 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-19-1900",
-  "date": "2026-12-19",
-  "publishedAt": "2026-12-20T00:15:00Z",
-  "edition": "Evening",
+  "id": "2026-12-20-0700",
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-20T12:20:00Z",
+  "edition": "Morning",
   "top3": [
     {
-      "itemId": "opus-5-5-bio-safeguard-refusals",
-      "headline": "User reports Opus 5.5 refusing biology-adjacent code",
-      "whyItMatters": "Safeguards can block legitimate work, so vendor limits belong in your risk review."
+      "itemId": "openai-bsd-rank-conjecture-manuscripts",
+      "headline": "OpenAI posts manuscripts claiming a proof of a major math conjecture",
+      "whyItMatters": "If it holds, AI is producing research-grade results; watch for independent verification."
     },
     {
-      "itemId": "grok-usage-limits-break-even-or-train",
-      "headline": "Musk: Grok limits follow break-even revenue or training consent",
-      "whyItMatters": "AI access is being priced in money or data; know which one you pay."
+      "itemId": "dont-pay-claude-api-rates",
+      "headline": "Post argues Claude API rates lose to rivals on cost per task",
+      "whyItMatters": "Model choice is now a cost decision; benchmark vendors on your own tasks."
     },
     {
-      "itemId": "stripe-atlas-31-percent-delaware",
-      "headline": "Stripe Atlas now incorporates about 31% of new Delaware firms",
-      "whyItMatters": "Starting a company is getting cheaper, which widens the pool of new competitors."
-    }
-  ],
-  "items": [
-    {
-      "id": "grok-usage-limits-break-even-or-train",
-      "title": "Musk: Grok limits follow break-even revenue or training consent",
-      "takeaway": "Musk says Grok usage limits rest on one principle: revenue at least breaks even, or the user lets Grok train on their data. No limit values were given.",
-      "soWhat": "Expect AI vendors to price access in money or data; check which one your contract spends.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-19T23:28:49Z",
-      "source": {
-        "name": "@elonmusk on X",
-        "url": "https://x.com/elonmusk/status/2134430783687499789"
-      },
-      "image": {
-        "src": "/img/grok-usage-limits-break-even-or-train.jpg",
-        "alt": "@elonmusk on X: Musk: Grok limits follow break-even revenue or training consent"
-      },
-      "heat": {
-        "score": 18,
-        "level": "none",
-        "metric": "263k views"
-      }
-    },
-    {
-      "id": "cheaper-model-saves-only-with-eval",
-      "title": "Cheaper models save money only when an eval backs the choice",
-      "takeaway": "@kunchenguid argues choosing a cheaper model by feel is often a false saving; it fits automations with predictable input and output and an eval.",
-      "soWhat": "Before downgrading a model for cost, make the team show eval results on the failure cases.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-19T22:55:50Z",
-      "source": {
-        "name": "@kunchenguid on X",
-        "url": "https://x.com/kunchenguid/status/2134422483721933279"
-      },
-      "related": [
-        {
-          "name": "Google: Introducing Gemini Helium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
-        }
-      ],
-      "image": {
-        "src": "/img/cheaper-model-saves-only-with-eval.jpg",
-        "alt": "Image from @kunchenguid on X"
-      },
-      "heat": {
-        "score": 0,
-        "level": "none",
-        "metric": "1k views"
-      }
-    },
-    {
-      "id": "ceglowski-ai-code-text-divide",
-      "title": "AI summit notes: coders are convinced, humanities skeptical",
-      "takeaway": "Maciej Ceglowski, quoted by Simon Willison, saw summit attendees who used AI for code or data become convinced; humanities and social science attendees were more dismissive.",
-      "soWhat": "Your most skeptical colleagues may simply lack hands-on work with AI; give them real tasks.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 4,
-      "publishedAt": "2026-12-19T21:53:24Z",
-      "source": {
-        "name": "Simon Willison's Weblog",
-        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
-      },
-      "image": {
-        "src": "/img/ceglowski-ai-code-text-divide.jpg",
-        "alt": "Simon Willison's Weblog: AI summit notes: coders are convinced, humanities skeptical"
-      }
-    },
-    {
-      "id": "opus-5-5-bio-safeguard-refusals",
-      "title": "User reports Opus 5.5 refusing biology-adjacent code",
-      "takeaway": "A Hacker News post says Opus 5.5 refuses a biology machine-learning codebase, citing a safeguards flag. A transcript was not shared.",
-      "soWhat": "Teams in life sciences should test Anthropic's new safeguards on real workloads before depending on them.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 8,
-      "publishedAt": "2026-12-19T18:29:30Z",
-      "source": {
-        "name": "Hacker News (Tell HN)",
-        "url": "https://news.ycombinator.com/item?id=50968353"
-      },
-      "related": [
-        {
-          "name": "Anthropic: Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-        }
-      ],
-      "image": {
-        "src": "/img/opus-5-5-bio-safeguard-refusals.jpg",
-        "alt": "Image from Hacker News (Tell HN)"
-      }
-    },
-    {
-      "id": "emostaque-swarm-audit-claude-logs-prompt",
-      "title": "Stability founder shares a prompt to audit your agent logs",
-      "takeaway": "Emad Mostaque prompts a swarm of agents to read his Claude logs, find inefficiency or ignored instructions, and suggest fixes. He says it works for Codex too.",
-      "soWhat": "Auditing agent logs on a schedule shows where your team's agents waste time.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-19T18:21:00Z",
-      "source": {
-        "name": "@EMostaque on X",
-        "url": "https://x.com/EMostaque/status/2134353525240991745"
-      },
-      "image": {
-        "src": "/img/emostaque-swarm-audit-claude-logs-prompt.jpg",
-        "alt": "@EMostaque on X: Stability founder shares a prompt to audit your agent logs"
-      },
-      "heat": {
-        "score": 8,
-        "level": "none",
-        "metric": "14k views"
-      }
-    },
-    {
-      "id": "perplexity-mac-imports-claude-code-codex",
-      "title": "Perplexity Mac app imports Claude Code and Codex sessions",
-      "takeaway": "Aravind Srinivas says the Perplexity Mac app can import Claude Code and Codex sessions, continue them, and switch to models such as Helium and Neon.",
-      "soWhat": "Session portability lowers switching costs between coding agents and strengthens your leverage with vendors.",
-      "lens": "practical",
-      "momentum": "building",
-      "importance": 5,
-      "publishedAt": "2026-12-19T18:18:03Z",
-      "source": {
-        "name": "@AravSrinivas on X",
-        "url": "https://x.com/AravSrinivas/status/2134352605853954397"
-      },
-      "image": {
-        "src": "/img/perplexity-mac-imports-claude-code-codex.jpg",
-        "alt": "@AravSrinivas on X: Perplexity Mac app imports Claude Code and Codex sessions"
-      },
-      "heat": {
-        "score": 5,
-        "level": "none",
-        "metric": "34k views"
-      }
-    },
-    {
-      "id": "sacks-anthropic-racing-safety-frame",
-      "title": "Sacks says Anthropic frames competition as a safety problem",
-      "takeaway": "David Sacks argues Anthropic's framing of racing as a safety issue turns anti-competitive moves into safety measures. It is an opinion post.",
-      "soWhat": "The safeguards debate is now political; expect policy pressure on how labs justify access limits.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 6,
-      "publishedAt": "2026-12-19T18:01:00Z",
-      "source": {
-        "name": "@DavidSacks on X",
-        "url": "https://x.com/DavidSacks/status/2134348402674766170"
-      },
-      "related": [
-        {
-          "name": "Anthropic: Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
-        }
-      ],
-      "image": {
-        "src": "/img/sacks-anthropic-racing-safety-frame.jpg",
-        "alt": "Image from @DavidSacks on X"
-      },
-      "heat": {
-        "score": 41,
-        "level": "warm",
-        "metric": "195k views",
-        "voices": 2
-      }
-    },
-    {
-      "id": "stripe-atlas-31-percent-delaware",
-      "title": "Stripe Atlas now incorporates about 31% of new Delaware firms",
-      "takeaway": "Patrick Collison says Atlas has started over 120,000 businesses in ten years and covers about 31% of new Delaware incorporations as of November. Figures are Stripe's own.",
-      "soWhat": "New-company formation is moving onto software rails, so expect more small, AI-native competitors.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 6,
-      "publishedAt": "2026-12-19T17:48:32Z",
-      "source": {
-        "name": "@patrickc on X",
-        "url": "https://x.com/patrickc/status/2134345148951916692"
-      },
-      "image": {
-        "src": "/img/stripe-atlas-31-percent-delaware.jpg",
-        "alt": "@patrickc on X: Stripe Atlas now incorporates about 31% of new Delaware firms"
-      },
-      "heat": {
-        "score": 9,
-        "level": "none",
-        "metric": "28k views"
-      }
+      "itemId": "dumpclaude-cancel-claude-campaign",
+      "headline": "Campaign urges users to cancel Claude over research limits",
+      "whyItMatters": "Safeguard policies are now a customer-relations risk for vendors you depend on."
     }
   ],
   "voices": [
     {
-      "handle": "@DavidSacks",
-      "quote": "The greatest trick Anthropic pulled was defining competition (\"racing\") as a core safety problem.",
-      "url": "https://x.com/DavidSacks/status/2134348402674766170"
+      "handle": "@sama",
+      "quote": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://x.com/sama/status/2134459705598894566"
     },
     {
-      "handle": "@elonmusk",
-      "quote": "either revenue must be at least break even or the user must allow Grok to train on the data.",
-      "url": "https://x.com/elonmusk/status/2134430783687499789"
+      "handle": "@eastdakota",
+      "quote": "Wow.",
+      "url": "https://x.com/eastdakota/status/2134506371483660339"
     },
     {
-      "handle": "@patrickc",
-      "quote": "It's so far been used to start more than 120,000 businesses, and now incorporates almost one in three new Delaware corporations.",
-      "url": "https://x.com/patrickc/status/2134345148951916692"
+      "handle": "@theo",
+      "quote": "Would you use a $100ish USB-C KVM that lets your agents get full control of a computer?",
+      "url": "https://x.com/theo/status/2134453103634337838"
     },
     {
-      "handle": "Maciej Ceglowski",
-      "quote": "It was hard to argue across this code/text divide without sounding condescending or like a cult member.",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      "handle": "@MengTo",
+      "quote": "I made an old-school Diablo-inspired game with procedural dungeons with Astra 6.3.",
+      "url": "https://x.com/MengTo/status/2134596906563280927"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/DavidSacks/status/2134348402674766170",
-      "handle": "@DavidSacks",
-      "text": "The greatest trick Anthropic pulled was defining competition (\"racing\") as a core safety problem.",
-      "metric": "8,150 likes",
-      "note": "Sharpest reaction yet to Anthropic's AI-research safeguards."
+      "url": "https://x.com/sama/status/2134459705598894566",
+      "handle": "@sama",
+      "text": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "metric": "14,253 likes",
+      "note": "Points to OpenAI manuscripts claiming a proof of a famous math conjecture."
     },
     {
-      "url": "https://x.com/elonmusk/status/2134430783687499789",
-      "handle": "@elonmusk",
-      "text": "Grok usage limits: revenue must at least break even, or the user must allow Grok to train on the data.",
-      "metric": "935 likes",
-      "note": "Users want to know how Grok limits will work."
+      "url": "https://x.com/theo/status/2134453103634337838",
+      "handle": "@theo",
+      "text": "Would you use a $100ish USB-C KVM that lets agents get full control of a computer to unblock macOS pop-ups?",
+      "metric": "2,652 likes",
+      "note": "Shows demand for agents that can operate a whole machine remotely."
     },
     {
-      "url": "https://x.com/EMostaque/status/2134353525240991745",
-      "handle": "@EMostaque",
-      "text": "Prompt: have a swarm check my Claude logs for inefficiency, blocked work and ignored instructions.",
-      "metric": "293 likes",
-      "note": "A copyable prompt for auditing agent sessions."
+      "url": "https://x.com/eastdakota/status/2134506371483660339",
+      "handle": "@eastdakota",
+      "text": "Wow.",
+      "metric": "244 likes",
+      "note": "Cloudflare's CEO reacts to OpenAI's math claim."
     },
     {
-      "url": "https://x.com/patrickc/status/2134345148951916692",
-      "handle": "@patrickc",
-      "text": "Stripe Atlas has started 120,000+ businesses and incorporates about 31% of new Delaware corporations.",
-      "metric": "293 likes",
-      "note": "A hard number on how fast new companies form."
+      "url": "https://x.com/MengTo/status/2134596906563280927",
+      "handle": "@MengTo",
+      "text": "I made an old-school Diablo-inspired game with procedural dungeons with Astra 6.3.",
+      "metric": "93 likes",
+      "note": "A designer open-sources the skills behind an AI-built game."
+    }
+  ],
+  "items": [
+    {
+      "id": "theo-usb-c-kvm-agent-macos-popups",
+      "title": "Theo floats a $100 KVM for agent computer control",
+      "takeaway": "Theo asked if people would use a USB-C KVM giving agents full control to clear macOS permission pop-ups through T3 Code. No release announced.",
+      "soWhat": "Agent permission prompts are a real bottleneck; expect hardware workarounds before vendors fix it.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-20T00:57:30Z",
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2134453103634337838"
+      },
+      "image": {
+        "src": "/img/theo-usb-c-kvm-agent-macos-popups.jpg",
+        "alt": "@theo on X: Theo floats a $100 KVM for agent computer control"
+      },
+      "heat": {
+        "score": 24,
+        "level": "none",
+        "metric": "177k views"
+      }
+    },
+    {
+      "id": "mengto-diablo-game-astra-skills",
+      "title": "Designer ships Diablo-style game and open-sources its skills",
+      "takeaway": "Meng To built a Diablo-inspired game with procedural dungeons using Astra 6.3 and published the skills on GitHub.",
+      "soWhat": "Reusable skills are becoming the shareable unit of AI-assisted design work.",
+      "lens": "design",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-20T10:28:56Z",
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2134596906563280927"
+      },
+      "related": [
+        {
+          "name": "GitHub: MengTo/Skills",
+          "url": "https://github.com/MengTo/Skills#rain-hollow"
+        }
+      ],
+      "image": {
+        "src": "/img/mengto-diablo-game-astra-skills.jpg",
+        "alt": "Image from @MengTo on X"
+      },
+      "heat": {
+        "score": 1,
+        "level": "none",
+        "metric": "4k views"
+      }
+    },
+    {
+      "id": "openai-bsd-rank-conjecture-manuscripts",
+      "title": "OpenAI posts manuscripts claiming a proof of a major conjecture",
+      "takeaway": "OpenAI's math repository lists manuscripts claiming a proof of the Birch and Swinnerton-Dyer rank conjecture, from an internal model. Verification is incomplete.",
+      "soWhat": "Treat it as a claim until independent mathematicians confirm; the pace of AI research is the signal.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 9,
+      "publishedAt": "2026-12-20T01:23:44Z",
+      "source": {
+        "name": "OpenAI math repository",
+        "url": "https://github.com/openai/math/tree/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026"
+      },
+      "related": [
+        {
+          "name": "@sama on X",
+          "url": "https://x.com/sama/status/2134459705598894566"
+        },
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50972208"
+        }
+      ],
+      "image": {
+        "src": "/img/openai-bsd-rank-conjecture-manuscripts.jpg",
+        "alt": "Image from OpenAI math repository"
+      }
+    },
+    {
+      "id": "dont-pay-claude-api-rates",
+      "title": "Post argues Claude API rates lose to rivals on cost per task",
+      "takeaway": "Lukas Schwab uses the Artificial Analysis index to argue most Anthropic API models are beaten on cost and intelligence. A top comment questions the metric.",
+      "soWhat": "Compare vendors on your own tasks; token-heavy models can cost more per result.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 7,
+      "publishedAt": "2026-12-19T22:47:07Z",
+      "source": {
+        "name": "Lukas Schwab's blog",
+        "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50971112"
+        }
+      ],
+      "image": {
+        "src": "/img/dont-pay-claude-api-rates.jpg",
+        "alt": "Lukas Schwab's blog: Post argues Claude API rates lose to rivals on cost per task"
+      }
+    },
+    {
+      "id": "dumpclaude-cancel-claude-campaign",
+      "title": "Campaign urges users to cancel Claude over research limits",
+      "takeaway": "Dump Claude asks users to cancel subscriptions over Anthropic's coming block on LLM pretraining work. Cancellations are self-reported.",
+      "soWhat": "Safeguard policy now carries customer-backlash risk; watch for churn among developers.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 6,
+      "publishedAt": "2026-12-19T21:29:21Z",
+      "source": {
+        "name": "Dump Claude",
+        "url": "https://dumpclaude.com/"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50970379"
+        }
+      ],
+      "image": {
+        "src": "/img/dumpclaude-cancel-claude-campaign.jpg",
+        "alt": "Image from Dump Claude"
+      }
     }
   ]
 }
