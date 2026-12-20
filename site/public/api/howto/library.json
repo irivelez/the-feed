@@ -1,7 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-19T18:11:00Z",
+  "updatedAt": "2026-12-20T00:20:00Z",
   "howtos": [
+    {
+      "id": "2026-12-19-agent-swarm-audit-own-logs",
+      "dedupeKey": "agent-swarm-audit-own-session-logs",
+      "title": "Audit your own agent logs with a swarm",
+      "what": "Asks a swarm of agents to read your Claude logs and report where the agent was inefficient, blocked you or ignored instructions.",
+      "kind": "prompt",
+      "copy": [
+        "Hey Neon , /swarm and check my Claude logs  Find out where it has been instructive, inefficient or blocked my AI building, ignored my instructions or done odd stuff  Suggest how these can be fixed and 10x improved to help me"
+      ],
+      "whenToUse": "After a week of heavy agent use, to find repeat failures and turn them into fixes. The author says it works for Codex too.",
+      "source": {
+        "name": "@EMostaque on X",
+        "url": "https://x.com/EMostaque/status/2134353525240991745"
+      },
+      "author": {
+        "name": "Emad Mostaque",
+        "handle": "EMostaque"
+      },
+      "tags": [
+        "agents",
+        "prompts",
+        "logs"
+      ],
+      "quality": 3,
+      "verbatim": true,
+      "briefItem": {
+        "briefId": "2026-12-19-1900",
+        "itemId": "emostaque-swarm-audit-claude-logs-prompt"
+      },
+      "addedAt": "2026-12-20T00:20:00Z"
+    },
     {
       "id": "2026-12-19-persistent-agent-unsolicited-offer-cap",
       "dedupeKey": "persistent-agent-unsolicited-offer-cap",

@@ -1,38 +1,38 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-19T18:11:00Z",
-  "runId": "2026-12-19-1236",
+  "updatedAt": "2026-12-20T00:20:00Z",
+  "runId": "2026-12-19-1900",
   "howtos": [
     {
-      "id": "2026-12-19-persistent-agent-unsolicited-offer-cap",
-      "dedupeKey": "persistent-agent-unsolicited-offer-cap",
-      "title": "Cap unsolicited offers from persistent agents",
-      "what": "Prevents background agents from spamming users by limiting unprompted check-ins and setting a cooldown.",
+      "id": "2026-12-19-agent-swarm-audit-own-logs",
+      "dedupeKey": "agent-swarm-audit-own-session-logs",
+      "title": "Audit your own agent logs with a swarm",
+      "what": "Asks a swarm of agents to read your Claude logs and report where the agent was inefficient, blocked you or ignored instructions.",
       "kind": "prompt",
       "copy": [
-        "Default to at most one unsolicited offer in any 24 hours, across all topics and playbooks. If an offer goes unanswered, wait at least seven days before any other unsolicited offer."
+        "Hey Neon , /swarm and check my Claude logs  Find out where it has been instructive, inefficient or blocked my AI building, ignored my instructions or done odd stuff  Suggest how these can be fixed and 10x improved to help me"
       ],
-      "whenToUse": "Add to the system prompt of any persistent agent running on an hourly heartbeat or watch mode.",
+      "whenToUse": "After a week of heavy agent use, to find repeat failures and turn them into fixes. The author says it works for Codex too.",
       "source": {
-        "name": "@LangChain on X",
-        "url": "https://x.com/LangChain/status/2134340459669397504"
+        "name": "@EMostaque on X",
+        "url": "https://x.com/EMostaque/status/2134353525240991745"
       },
       "author": {
-        "name": "LangChain",
-        "handle": "LangChain"
+        "name": "Emad Mostaque",
+        "handle": "EMostaque"
       },
       "tags": [
         "agents",
         "prompts",
-        "heartbeat"
+        "logs"
       ],
-      "quality": 4,
+      "quality": 3,
       "verbatim": true,
       "briefItem": {
-        "briefId": "2026-12-19-1300",
-        "itemId": "langchain-persistent-agent-patterns"
+        "briefId": "2026-12-19-1900",
+        "itemId": "emostaque-swarm-audit-claude-logs-prompt"
       },
-      "addedAt": "2026-12-19T18:11:00Z"
+      "addedAt": "2026-12-20T00:20:00Z"
     }
   ]
 }
