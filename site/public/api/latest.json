@@ -1,210 +1,271 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-19-1300",
+  "id": "2026-12-19-1900",
   "date": "2026-12-19",
-  "publishedAt": "2026-12-19T18:10:00Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-20T00:15:00Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "former-lab-staff-safety-declarations",
-      "headline": "Ex-OpenAI and Anthropic staff allege relaxed safety bars",
-      "whyItMatters": "Sworn court filings expose internal security gaps at top labs, raising vendor-risk and regulatory stakes for buyers."
+      "itemId": "opus-5-5-bio-safeguard-refusals",
+      "headline": "User reports Opus 5.5 refusing biology-adjacent code",
+      "whyItMatters": "Safeguards can block legitimate work, so vendor limits belong in your risk review."
     },
     {
-      "itemId": "langchain-persistent-agent-patterns",
-      "headline": "LangChain shares six code patterns for persistent agents",
-      "whyItMatters": "Always-on background agents need strict heartbeat caps and memory cleanup so they stay useful instead of noisy."
+      "itemId": "grok-usage-limits-break-even-or-train",
+      "headline": "Musk: Grok limits follow break-even revenue or training consent",
+      "whyItMatters": "AI access is being priced in money or data; know which one you pay."
     },
     {
-      "itemId": "mengto-alderford-arpg-skills",
-      "headline": "Meng To open-sources AI skills from 7-day 3D game build",
-      "whyItMatters": "Reusable agent skills now let a solo builder ship complex 3D assets and effects in days."
+      "itemId": "stripe-atlas-31-percent-delaware",
+      "headline": "Stripe Atlas now incorporates about 31% of new Delaware firms",
+      "whyItMatters": "Starting a company is getting cheaper, which widens the pool of new competitors."
     }
   ],
   "items": [
     {
-      "id": "a16z-consumer-ai-paid-households",
-      "title": "a16z: US households paying for AI rose 133% in a year",
-      "takeaway": "a16z reports 6% of US households now pay about $30/month for AI, with paying households up 133% since November 2025.",
-      "soWhat": "Consumer AI growth is driven by new subscribers rather than price hikes, leaving broad room for adoption.",
+      "id": "grok-usage-limits-break-even-or-train",
+      "title": "Musk: Grok limits follow break-even revenue or training consent",
+      "takeaway": "Musk says Grok usage limits rest on one principle: revenue at least breaks even, or the user lets Grok train on their data. No limit values were given.",
+      "soWhat": "Expect AI vendors to price access in money or data; check which one your contract spends.",
       "lens": "broad",
       "momentum": "new",
       "importance": 6,
-      "publishedAt": "2026-12-19T17:32:10Z",
+      "publishedAt": "2026-12-19T23:28:49Z",
       "source": {
-        "name": "@a16z on X",
-        "url": "https://x.com/a16z/status/2134341031462400099"
+        "name": "@elonmusk on X",
+        "url": "https://x.com/elonmusk/status/2134430783687499789"
       },
-      "related": [
-        {
-          "name": "@a16z on X: Charts of the Week",
-          "url": "https://x.com/a16z/status/2134324809840373869"
-        }
-      ],
       "image": {
-        "src": "/img/a16z-consumer-ai-paid-households.jpg",
-        "alt": "@a16z on X: a16z: US households paying for AI rose 133% in a year"
+        "src": "/img/grok-usage-limits-break-even-or-train.jpg",
+        "alt": "@elonmusk on X: Musk: Grok limits follow break-even revenue or training consent"
       },
       "heat": {
-        "score": 3,
+        "score": 18,
         "level": "none",
-        "metric": "3k views"
+        "metric": "263k views"
       }
     },
     {
-      "id": "langchain-persistent-agent-patterns",
-      "title": "LangChain shares six code patterns for persistent agents",
-      "takeaway": "LangChain detailed Watch mode, Goals, Skills, Heartbeat, Dreaming, and Agent swarms with code for LangSmith Managed Agents.",
-      "soWhat": "Capping unsolicited offers and cleaning memory nightly turns reactive chat tools into reliable background operators.",
+      "id": "cheaper-model-saves-only-with-eval",
+      "title": "Cheaper models save money only when an eval backs the choice",
+      "takeaway": "@kunchenguid argues choosing a cheaper model by feel is often a false saving; it fits automations with predictable input and output and an eval.",
+      "soWhat": "Before downgrading a model for cost, make the team show eval results on the failure cases.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-19T22:55:50Z",
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2134422483721933279"
+      },
+      "related": [
+        {
+          "name": "Google: Introducing Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        }
+      ],
+      "image": {
+        "src": "/img/cheaper-model-saves-only-with-eval.jpg",
+        "alt": "Image from @kunchenguid on X"
+      },
+      "heat": {
+        "score": 0,
+        "level": "none",
+        "metric": "1k views"
+      }
+    },
+    {
+      "id": "ceglowski-ai-code-text-divide",
+      "title": "AI summit notes: coders are convinced, humanities skeptical",
+      "takeaway": "Maciej Ceglowski, quoted by Simon Willison, saw summit attendees who used AI for code or data become convinced; humanities and social science attendees were more dismissive.",
+      "soWhat": "Your most skeptical colleagues may simply lack hands-on work with AI; give them real tasks.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-19T21:53:24Z",
+      "source": {
+        "name": "Simon Willison's Weblog",
+        "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+      },
+      "image": {
+        "src": "/img/ceglowski-ai-code-text-divide.jpg",
+        "alt": "Simon Willison's Weblog: AI summit notes: coders are convinced, humanities skeptical"
+      }
+    },
+    {
+      "id": "opus-5-5-bio-safeguard-refusals",
+      "title": "User reports Opus 5.5 refusing biology-adjacent code",
+      "takeaway": "A Hacker News post says Opus 5.5 refuses a biology machine-learning codebase, citing a safeguards flag. A transcript was not shared.",
+      "soWhat": "Teams in life sciences should test Anthropic's new safeguards on real workloads before depending on them.",
       "lens": "practical",
       "momentum": "building",
       "importance": 8,
-      "publishedAt": "2026-12-19T17:29:54Z",
+      "publishedAt": "2026-12-19T18:29:30Z",
       "source": {
-        "name": "@LangChain on X",
-        "url": "https://x.com/LangChain/status/2134340459669397504"
+        "name": "Hacker News (Tell HN)",
+        "url": "https://news.ycombinator.com/item?id=50968353"
       },
       "related": [
-        {
-          "name": "X article: Patterns for building persistent agents",
-          "url": "https://x.com/ndrezn/status/2134335659980521886"
-        }
-      ],
-      "image": {
-        "src": "/img/langchain-persistent-agent-patterns.jpg",
-        "alt": "@LangChain on X: LangChain shares six code patterns for persistent agents"
-      },
-      "heat": {
-        "score": 13,
-        "level": "none",
-        "metric": "958 views"
-      }
-    },
-    {
-      "id": "mitnc-no-claude-license",
-      "title": "Developers publish MITNC license excluding Anthropic",
-      "takeaway": "A GitHub project released MITNC-1.0, granting MIT rights to everyone except Anthropic after its pretraining research restrictions.",
-      "soWhat": "Backlash over asymmetric model safeguards is turning into open-source licensing blocks against frontier labs.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-19T16:14:51Z",
-      "source": {
-        "name": "GitHub: the-shop/mitnc",
-        "url": "https://github.com/the-shop/mitnc"
-      },
-      "related": [
-        {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50966598"
-        },
         {
           "name": "Anthropic: Expanding our safeguards on AI research",
           "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         }
       ],
       "image": {
-        "src": "/img/mitnc-no-claude-license.jpg",
-        "alt": "Image from GitHub: the-shop/mitnc"
+        "src": "/img/opus-5-5-bio-safeguard-refusals.jpg",
+        "alt": "Image from Hacker News (Tell HN)"
       }
     },
     {
-      "id": "mengto-alderford-arpg-skills",
-      "title": "Meng To open-sources AI skills from 7-day 3D game build",
-      "takeaway": "Meng To built an isometric ARPG in 7 days with Astra 6.3, Muse Video 2, three.js, and Tripo3D, open-sourcing three skills.",
-      "soWhat": "Packaging multi-tool creative workflows into reusable skills compresses 3D production from teams to solo builders.",
-      "lens": "design",
-      "momentum": "shift",
-      "importance": 7,
-      "publishedAt": "2026-12-19T12:03:47Z",
+      "id": "emostaque-swarm-audit-claude-logs-prompt",
+      "title": "Stability founder shares a prompt to audit your agent logs",
+      "takeaway": "Emad Mostaque prompts a swarm of agents to read his Claude logs, find inefficiency or ignored instructions, and suggest fixes. He says it works for Codex too.",
+      "soWhat": "Auditing agent logs on a schedule shows where your team's agents waste time.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-19T18:21:00Z",
       "source": {
-        "name": "@MengTo on X",
-        "url": "https://x.com/MengTo/status/2134258391199690925"
+        "name": "@EMostaque on X",
+        "url": "https://x.com/EMostaque/status/2134353525240991745"
       },
-      "related": [
-        {
-          "name": "GitHub: MengTo/Skills (Alderford game skills)",
-          "url": "https://github.com/MengTo/Skills#alderford-game-skills"
-        }
-      ],
       "image": {
-        "src": "/img/mengto-alderford-arpg-skills.jpg",
-        "alt": "Image from @MengTo on X"
+        "src": "/img/emostaque-swarm-audit-claude-logs-prompt.jpg",
+        "alt": "@EMostaque on X: Stability founder shares a prompt to audit your agent logs"
       },
       "heat": {
-        "score": 20,
+        "score": 8,
         "level": "none",
-        "metric": "66k views"
+        "metric": "14k views"
       }
     },
     {
-      "id": "former-lab-staff-safety-declarations",
-      "title": "Ex-OpenAI and Anthropic staff allege relaxed safety bars",
-      "takeaway": "Sworn declarations in a four-state lawsuit cite internal documents describing strained Opus 4 security and omitted OpenAI incident details.",
-      "soWhat": "Court-backed testimony gives enterprises and regulators hard evidence to audit lab safety claims directly.",
+      "id": "perplexity-mac-imports-claude-code-codex",
+      "title": "Perplexity Mac app imports Claude Code and Codex sessions",
+      "takeaway": "Aravind Srinivas says the Perplexity Mac app can import Claude Code and Codex sessions, continue them, and switch to models such as Helium and Neon.",
+      "soWhat": "Session portability lowers switching costs between coding agents and strengthens your leverage with vendors.",
+      "lens": "practical",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-19T18:18:03Z",
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2134352605853954397"
+      },
+      "image": {
+        "src": "/img/perplexity-mac-imports-claude-code-codex.jpg",
+        "alt": "@AravSrinivas on X: Perplexity Mac app imports Claude Code and Codex sessions"
+      },
+      "heat": {
+        "score": 5,
+        "level": "none",
+        "metric": "34k views"
+      }
+    },
+    {
+      "id": "sacks-anthropic-racing-safety-frame",
+      "title": "Sacks says Anthropic frames competition as a safety problem",
+      "takeaway": "David Sacks argues Anthropic's framing of racing as a safety issue turns anti-competitive moves into safety measures. It is an opinion post.",
+      "soWhat": "The safeguards debate is now political; expect policy pressure on how labs justify access limits.",
       "lens": "broad",
       "momentum": "building",
-      "importance": 9,
-      "publishedAt": "2026-12-19T10:00:00Z",
+      "importance": 6,
+      "publishedAt": "2026-12-19T18:01:00Z",
       "source": {
-        "name": "NPR",
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2134348402674766170"
       },
       "related": [
         {
-          "name": "Hacker News discussion",
-          "url": "https://news.ycombinator.com/item?id=50964854"
+          "name": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         }
       ],
       "image": {
-        "src": "/img/former-lab-staff-safety-declarations.jpg",
-        "alt": "Image from NPR"
+        "src": "/img/sacks-anthropic-racing-safety-frame.jpg",
+        "alt": "Image from @DavidSacks on X"
+      },
+      "heat": {
+        "score": 41,
+        "level": "warm",
+        "metric": "195k views",
+        "voices": 2
+      }
+    },
+    {
+      "id": "stripe-atlas-31-percent-delaware",
+      "title": "Stripe Atlas now incorporates about 31% of new Delaware firms",
+      "takeaway": "Patrick Collison says Atlas has started over 120,000 businesses in ten years and covers about 31% of new Delaware incorporations as of November. Figures are Stripe's own.",
+      "soWhat": "New-company formation is moving onto software rails, so expect more small, AI-native competitors.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 6,
+      "publishedAt": "2026-12-19T17:48:32Z",
+      "source": {
+        "name": "@patrickc on X",
+        "url": "https://x.com/patrickc/status/2134345148951916692"
+      },
+      "image": {
+        "src": "/img/stripe-atlas-31-percent-delaware.jpg",
+        "alt": "@patrickc on X: Stripe Atlas now incorporates about 31% of new Delaware firms"
+      },
+      "heat": {
+        "score": 9,
+        "level": "none",
+        "metric": "28k views"
       }
     }
   ],
   "voices": [
     {
-      "handle": "Jeff Wu (via NPR)",
-      "quote": "It was a companywide goal to automate our own jobs, and leadership often emphasized that 'closing the loop' was a top priority.",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+      "handle": "@DavidSacks",
+      "quote": "The greatest trick Anthropic pulled was defining competition (\"racing\") as a core safety problem.",
+      "url": "https://x.com/DavidSacks/status/2134348402674766170"
     },
     {
-      "handle": "the-shop/mitnc",
-      "quote": "Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.",
-      "url": "https://github.com/the-shop/mitnc"
+      "handle": "@elonmusk",
+      "quote": "either revenue must be at least break even or the user must allow Grok to train on the data.",
+      "url": "https://x.com/elonmusk/status/2134430783687499789"
     },
     {
-      "handle": "@LangChain",
-      "quote": "Default to at most one unsolicited offer in any 24 hours, across all topics and playbooks.",
-      "url": "https://x.com/LangChain/status/2134340459669397504"
+      "handle": "@patrickc",
+      "quote": "It's so far been used to start more than 120,000 businesses, and now incorporates almost one in three new Delaware corporations.",
+      "url": "https://x.com/patrickc/status/2134345148951916692"
     },
     {
-      "handle": "@a16z",
-      "quote": "Only 6% of US households are paying for AI. Spend per 100 households is $178 per month, up from $67 in January.",
-      "url": "https://x.com/a16z/status/2134341031462400099"
+      "handle": "Maciej Ceglowski",
+      "quote": "It was hard to argue across this code/text divide without sounding condescending or like a cult member.",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/MengTo/status/2134258391199690925",
-      "handle": "@MengTo",
-      "text": "Spent 7 days building an isometric ARPG with Astra 6.3, Muse Video 2 to three.js spells, and Tripo3D characters, open-sourcing the skills.",
-      "metric": "1,461 likes",
-      "note": "Builders are sharing concrete multi-model 3D game workflows and open skills."
+      "url": "https://x.com/DavidSacks/status/2134348402674766170",
+      "handle": "@DavidSacks",
+      "text": "The greatest trick Anthropic pulled was defining competition (\"racing\") as a core safety problem.",
+      "metric": "8,150 likes",
+      "note": "Sharpest reaction yet to Anthropic's AI-research safeguards."
     },
     {
-      "url": "https://x.com/a16z/status/2134341031462400099",
-      "handle": "@a16z",
-      "text": "Consumer AI is adding paying households faster than raising bills: paying households up 133% vs Nov 2025, spend per household up 18%.",
-      "metric": "10 likes",
-      "note": "Fresh US household data shows paid AI adoption still early at 6%."
+      "url": "https://x.com/elonmusk/status/2134430783687499789",
+      "handle": "@elonmusk",
+      "text": "Grok usage limits: revenue must at least break even, or the user must allow Grok to train on the data.",
+      "metric": "935 likes",
+      "note": "Users want to know how Grok limits will work."
     },
     {
-      "url": "https://x.com/LangChain/status/2134340459669397504",
-      "handle": "@LangChain",
-      "text": "Patterns for building persistent agents: self-tracked goals, hourly heartbeat capped at one offer a day, and nightly memory dreaming.",
-      "metric": "4 likes",
-      "note": "Offers practical code patterns for keeping background agents disciplined."
+      "url": "https://x.com/EMostaque/status/2134353525240991745",
+      "handle": "@EMostaque",
+      "text": "Prompt: have a swarm check my Claude logs for inefficiency, blocked work and ignored instructions.",
+      "metric": "293 likes",
+      "note": "A copyable prompt for auditing agent sessions."
+    },
+    {
+      "url": "https://x.com/patrickc/status/2134345148951916692",
+      "handle": "@patrickc",
+      "text": "Stripe Atlas has started 120,000+ businesses and incorporates about 31% of new Delaware corporations.",
+      "metric": "293 likes",
+      "note": "A hard number on how fast new companies form."
     }
   ]
 }
