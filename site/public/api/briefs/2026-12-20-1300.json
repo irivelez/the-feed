@@ -1,0 +1,208 @@
+{
+  "schemaVersion": "1.1",
+  "id": "2026-12-20-1300",
+  "date": "2026-12-20",
+  "publishedAt": "2026-12-20T18:08:54Z",
+  "edition": "Midday",
+  "top3": [
+    {
+      "itemId": "satyanadella-cyber-asymmetry-of-fire",
+      "headline": "Nadella: AI makes attack cheaper, defenders need a head start",
+      "whyItMatters": "Patch cycles measured in days may now need to be measured in minutes."
+    },
+    {
+      "itemId": "robotic-block-anthropic-traffic-repo",
+      "headline": "Developers publish a tool to block Anthropic traffic",
+      "whyItMatters": "A policy dispute is becoming a vendor-risk question for your stack."
+    },
+    {
+      "itemId": "rubenhassid-22-rules-claude-token-limits",
+      "headline": "22 rules to stretch Claude usage limits",
+      "whyItMatters": "Usage limits are a budget issue; defaults can cut cost fast."
+    }
+  ],
+  "voices": [
+    {
+      "handle": "@satyanadella",
+      "quote": "The floor for cyberattacks has fallen.",
+      "url": "https://x.com/satyanadella/status/2134674194805731805"
+    },
+    {
+      "handle": "@poteto",
+      "quote": "whenever you find yourself correcting your agent, tell it to \"shift left\"",
+      "url": "https://x.com/poteto/status/2134680206749352047"
+    }
+  ],
+  "hotOnX": [
+    {
+      "url": "https://x.com/poteto/status/2134680206749352047",
+      "handle": "@poteto",
+      "text": "whenever you find yourself correcting your agent, tell it to \"shift left\"",
+      "metric": "4,457 likes",
+      "note": "A one-line agent habit that resonated with builders."
+    },
+    {
+      "url": "https://x.com/satyanadella/status/2134674194805731805",
+      "handle": "@satyanadella",
+      "text": "The asymmetry of fire and new physics of cyber (X Article)",
+      "metric": "1,994 likes",
+      "note": "Microsoft's CEO frames AI as shifting the cyber balance toward attackers."
+    },
+    {
+      "url": "https://x.com/mattyp/status/2134649568390496565",
+      "handle": "@mattyp",
+      "text": "TUI Tip: /btw Ask a side question with /btw while Grok Build keeps working",
+      "metric": "288 likes",
+      "note": "Shows a practical agent workflow feature."
+    },
+    {
+      "url": "https://x.com/rubenhassid/status/2134619829466284405",
+      "handle": "@rubenhassid",
+      "text": "22 rules to stay within Claude token limits",
+      "metric": "71 likes",
+      "note": "Usage limits remain a live pain point for Claude users."
+    }
+  ],
+  "items": [
+    {
+      "id": "satyanadella-cyber-asymmetry-of-fire",
+      "title": "Nadella: AI favors attackers, so defenders need a head start",
+      "takeaway": "Nadella argues AI finds vulnerabilities faster than they are fixed. He proposes early defender access, cheaper defense models, and a new operating point for digital estates.",
+      "soWhat": "Patch windows may shrink to minutes; ask your security team how fast they can respond.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 8,
+      "publishedAt": "2026-12-20T15:36:03Z",
+      "source": {
+        "name": "@satyanadella on X",
+        "url": "https://x.com/satyanadella/status/2134674194805731805"
+      },
+      "image": {
+        "src": "/img/satyanadella-cyber-asymmetry-of-fire.jpg",
+        "alt": "@satyanadella on X: Nadella: AI favors attackers, so defenders need a head start"
+      },
+      "heat": {
+        "score": 28,
+        "level": "none",
+        "metric": "277k views"
+      }
+    },
+    {
+      "id": "poteto-shift-left-agent-corrections",
+      "title": "Tip: when you correct an agent, tell it to shift left",
+      "takeaway": "Poteto suggests that each time you correct your agent, you tell it to \"shift left\". The post gives no further detail.",
+      "soWhat": "Cheap habit to test: turn repeated corrections into earlier checks in the agent's workflow.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-20T15:59:56Z",
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2134680206749352047"
+      },
+      "image": {
+        "src": "/img/poteto-shift-left-agent-corrections.jpg",
+        "alt": "@poteto on X: Tip: when you correct an agent, tell it to shift left"
+      },
+      "heat": {
+        "score": 27,
+        "level": "none",
+        "metric": "174k views"
+      }
+    },
+    {
+      "id": "geohot-already-too-late",
+      "title": "Hotz says open models already beat the Anthropic scare",
+      "takeaway": "Hotz writes that open source models now surpass the Mythos model people feared. He says cheap AI engineering will force tinygrad's software side to be rethought.",
+      "soWhat": "One practitioner's view, not evidence; test open models against your own workloads.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 4,
+      "publishedAt": "2026-12-20T16:41:00Z",
+      "source": {
+        "name": "George Hotz blog",
+        "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50978627"
+        }
+      ],
+      "image": {
+        "src": "/img/geohot-already-too-late.jpg",
+        "alt": "George Hotz blog: Hotz says open models already beat the Anthropic scare"
+      }
+    },
+    {
+      "id": "mattyp-btw-side-question-grok-build",
+      "title": "Grok Build adds /btw for side questions mid-task",
+      "takeaway": "Matt P shows /btw in the Grok Build terminal UI. A forked session answers in a panel while the main agent keeps working and never sees it.",
+      "soWhat": "Side questions no longer interrupt long agent runs; a small but real workflow gain.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-20T13:58:11Z",
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2134649568390496565"
+      },
+      "image": {
+        "src": "/img/mattyp-btw-side-question-grok-build.jpg",
+        "alt": "@mattyp on X: Grok Build adds /btw for side questions mid-task"
+      },
+      "heat": {
+        "score": 10,
+        "level": "none",
+        "metric": "15k views"
+      }
+    },
+    {
+      "id": "robotic-block-anthropic-traffic-repo",
+      "title": "Developers publish a tool to block Anthropic traffic",
+      "takeaway": "A GitHub repo lists Anthropic networks to block with nftables or Cloudflare. Its README cites Anthropic's Dec 18 restriction on public pretraining research. It drew 1,010 points on Hacker News.",
+      "soWhat": "The safeguards dispute is now turning into infrastructure action against a vendor.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-20T12:37:23Z",
+      "source": {
+        "name": "Hacker News: robotic",
+        "url": "https://github.com/LEXUGE/robotic"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50976255"
+        }
+      ],
+      "image": {
+        "src": "/img/robotic-block-anthropic-traffic-repo.jpg",
+        "alt": "Image from Hacker News: robotic"
+      }
+    },
+    {
+      "id": "rubenhassid-22-rules-claude-token-limits",
+      "title": "Ruben Hassid shares 22 rules to stretch Claude limits",
+      "takeaway": "The rules include medium or high effort, never changing model between turns, never correcting Claude, and running /clear after each Claude Code task.",
+      "soWhat": "Usage limits are a budget issue; teams can adopt a few of these as defaults.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 3,
+      "publishedAt": "2026-12-20T12:00:01Z",
+      "source": {
+        "name": "@rubenhassid on X",
+        "url": "https://x.com/rubenhassid/status/2134619829466284405"
+      },
+      "image": {
+        "src": "/img/rubenhassid-22-rules-claude-token-limits.jpg",
+        "alt": "@rubenhassid on X: Ruben Hassid shares 22 rules to stretch Claude limits"
+      },
+      "heat": {
+        "score": 35,
+        "level": "none",
+        "metric": "6k views"
+      }
+    }
+  ]
+}
