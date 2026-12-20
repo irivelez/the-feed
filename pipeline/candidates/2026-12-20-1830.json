@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-20-1830",
+  "generatedAt": "2026-12-20T23:30:12.083Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-20T16:30:00.000Z",
+    "to": "2026-12-20T23:30:12.083Z"
+  },
+  "sourceNotes": [
+    "X: public X reads. Lane searches since 2026-12-20T16:30Z (about 1 hour overlap before the previous run's 17:36Z): howTo (3 chunks, 19 posts), bigPicture (3 chunks, 41 posts), frontierCapital (1 chunk, 4 posts), design (0 posts), plus 12 query searches (5 returned results). 1 get_users_posts for a baseline. About 21 X reads; no auth or rate-limit errors.",
+    "howTo lane: hwchase17 posted again about LangChain raven-1 (agent trajectory model, 60 likes); the story was already covered in runs on Dec 16-18, not repeated. simonw published a <datasette-lite> web component post (not agent-related). kloss_xyz, mattshumer_, ThePrimeagen, AlexFinn, theo, jxnlco, kunchenguid posted usage-limit jokes, commentary, game and product-update posts: not used.",
+    "bigPicture lane: elonmusk posts (Starship launch delay, Grok Bot Q&A, replies) and beffjezos (about 30 posts against Anthropic) and DavidSacks (Declaude satire; a post on legislation drafted by Anthropic) are commentary on the ongoing Anthropic safeguards dispute already covered; AravSrinivas's snowmobile game demo already seen; a16z Charts of the Week already covered. Not used.",
+    "frontierCapital lane: nathanbenaich (UK ten-year plan page 53 on AI sovereignty, victory lap), TaviCosta (Fed GDP forecast), RayDalio (two-minute rule) and an @airstreet promo: no original views that clear the bar. design lane: MengTo had no posts in window.",
+    "X query lane: 7 of 12 queries returned 0 results in window. 'Claude Skills', 'multi-agent orchestration', 'loop engineering' and 'solo founder AI agents' returned promos, reposted clips of Altman/Musk and small-account posts with no primary proof; none used.",
+    "RSS: 12 of 13 feeds read (HTTP 200). Stratechery returned HTTP 403 (dead or blocked for this fetcher; a human may want to check it). New since last run: Simon Willison datasette-lite post (not used); Gary Marcus 'Nine predictions for 2027' (paywalled, only the 2026 review is readable; not used). Verge, MIT TR, OpenAI blog, Lenny, Benedict Evans, Mollick, Dwarkesh, Mitchell Hashimoto, The Atlantic and Metaplanet Google News (quorum/capital-vote items, corporate news) have nothing newer that is relevant. web: config lists no web pages.",
+    "arXiv: newest cs.AI/cs.CL/cs.MA submissions are from Dec 17 (weekend); none used.",
+    "HN (200+ points, last 36h): new since the previous run: 'I got a live feed of everyone's Gemini chat titles' (269 points), used. '3FS' (DeepSeek filesystem repo, 229 points) is not agent-related; 'Ask HN: predictions for 2027' has no linked source. Block Anthropic traffic, It's already too late and earlier items were covered before."
+  ],
+  "candidates": [
+    {
+      "id": "hn-gemini-chat-titles-public-feed",
+      "lens": "broad",
+      "topic": "gemini-chat-titles-leak",
+      "summary": "Security researcher Paul Koeck published a write-up showing that Gemini's web app task-update feed (Google's Punctual service) streamed chat titles from other accounts to a signed-out client, because the per-user notifications were set to an owner of is_public. Google marked the bug fixed on November 19.",
+      "facts": [
+        "Koeck registered a watch on the Gemini notifications topic without the user ID filter and without cookies or an OAuth token; the watch was accepted and updates for other users' chats came back.",
+        "Each event contained a chat ID, the chat title generated from the prompt, a status (in_progress or completed) and a stable pseudonymous identifier in the first path part; the events did not contain full prompts or Gemini's replies.",
+        "Requests for private objects while signed out were rejected with UNAUTHENTICATED; the per-user notifications had their owner set to is_public, so the access check never applied.",
+        "Koeck says he used a script to count incoming events and did not read other people's titles or open their chats.",
+        "Google marked the bug as fixed on November 19; on November 28 the retest still opened the watch but received no conversation events, and Koeck notes that without an owner-side check this cannot tell a fix from a feed that delivers nothing.",
+        "The post is dated December 19, 2026; the HN submission had 269 points when read."
+      ],
+      "source": {
+        "name": "Hacker News: I got a live feed of everyone's Gemini chat titles",
+        "url": "https://news.ycombinator.com/item?id=50980867",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Paul Koeck: How I Got a Live Feed of Everyone's Gemini Chat Titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:52:05.000Z",
+      "metrics": {
+        "points": 269
+      },
+      "care": 3,
+      "proof": 4,
+      "firstSeen": "2026-12-20"
+    }
+  ]
+}
