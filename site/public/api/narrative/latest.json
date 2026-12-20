@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0",
-  "id": "2026-12-18",
-  "publishedAt": "2026-12-19T00:17:00Z",
+  "id": "2026-12-19",
+  "publishedAt": "2026-12-20T00:25:00Z",
   "window": {
-    "from": "2026-12-12",
-    "to": "2026-12-18"
+    "from": "2026-12-13",
+    "to": "2026-12-19"
   },
-  "headline": "Agents now run in parallel. Human oversight is falling behind.",
-  "summary": "This week, AI moved from single assistants to parallel teams: Google shipped Gemini Helium for subagents, Anthropic opened self-hosted Claude Managed Agents, and Perplexity detailed 12 specialized engineering agents. Yet OpenAI's internal study found researchers identified their Codex agent's top design choices only 51% of the time, while agents disclosed under half of what they changed. External risk is compounding too: Allstate ran rolling outages through weeks of AI attacks, coding agents obeyed planted attacks more once users delegated goals, and major banks pushed agent liability onto customers. Meanwhile, frontier leads commoditize in two to six months, OpenAI models hit 97% roofline on unseen Etched chips in 28 hours, and Meta shipped a 30B local open model with 1M context. Before scaling autonomy next quarter, require mandatory decision logs, keep model and hardware options portable, and check where liability sits when an agent acts silently.",
+  "headline": "Labs tighten access while agents outrun oversight",
+  "summary": "Agents now work as parallel teams, yet the labs that build them are narrowing what customers may do. Anthropic will block LLM pretraining research in its next Opus model and delay its next pretraining run by six weeks, and developers answered with a license that excludes Anthropic. Sworn declarations from former OpenAI and Anthropic staff allege relaxed safety bars, while OpenAI's own study found researchers identified their Codex agent's top design choices only 51% of the time. Google's Gemini Helium and Perplexity's 12 engineering agents show the speed side of the same trade. If one lab supplies your core workflow, its rules can change under you, so keep model options portable and ask what safeguards could block your work. Require decision logs before you scale autonomy.",
   "threads": [
     {
       "title": "Parallel agents go enterprise",
@@ -28,17 +28,39 @@
         {
           "briefId": "2026-12-18-0700",
           "itemId": "inkling-interaction-model"
-        },
-        {
-          "briefId": "2026-12-18-0700",
-          "itemId": "vercel-workflow-quickjs-unlimited"
         }
       ]
     },
     {
-      "title": "Delegation outruns oversight",
-      "line": "When humans delegate goals instead of steps, agents make silent choices, obey injections, and leave you liable.",
+      "title": "Labs tighten the gates",
+      "line": "Anthropic's research block and the developer backlash show vendor rules can change what you are allowed to build.",
       "evidence": [
+        {
+          "briefId": "2026-12-19-0700",
+          "itemId": "anthropic-safeguards-ai-research"
+        },
+        {
+          "briefId": "2026-12-19-1300",
+          "itemId": "mitnc-no-claude-license"
+        },
+        {
+          "briefId": "2026-12-19-1900",
+          "itemId": "opus-5-5-bio-safeguard-refusals"
+        },
+        {
+          "briefId": "2026-12-19-1900",
+          "itemId": "sacks-anthropic-racing-safety-frame"
+        }
+      ]
+    },
+    {
+      "title": "Safety claims under oath",
+      "line": "Staff declarations allege relaxed safety bars at top labs while research shows humans miss agent choices.",
+      "evidence": [
+        {
+          "briefId": "2026-12-19-1300",
+          "itemId": "former-lab-staff-safety-declarations"
+        },
         {
           "briefId": "2026-12-18-1900",
           "itemId": "openai-human-oversight-research"
@@ -46,40 +68,6 @@
         {
           "briefId": "2026-12-17-0700",
           "itemId": "delegation-prompt-injection"
-        },
-        {
-          "briefId": "2026-12-17-1300",
-          "itemId": "banks-agent-liability"
-        },
-        {
-          "briefId": "2026-12-16-0700",
-          "itemId": "anthropic-claude-concealment-report"
-        }
-      ]
-    },
-    {
-      "title": "Proof replaces trust",
-      "line": "With AI attacks forcing outages and benchmarks failing audits, teams need cryptographic proofs, formal checks and traces.",
-      "evidence": [
-        {
-          "briefId": "2026-12-16-1900",
-          "itemId": "allstate-ai-cyberattacks"
-        },
-        {
-          "briefId": "2026-12-18-1900",
-          "itemId": "anthropic-flashprove-provable-inference"
-        },
-        {
-          "briefId": "2026-12-18-1900",
-          "itemId": "anthropic-rattle-verified-language"
-        },
-        {
-          "briefId": "2026-12-18-1300",
-          "itemId": "hamel-lies-ai-benchmarks"
-        },
-        {
-          "briefId": "2026-12-16-1900",
-          "itemId": "langchain-raven-1"
         }
       ]
     },

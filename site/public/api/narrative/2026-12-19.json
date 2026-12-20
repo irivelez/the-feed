@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "1.0",
+  "id": "2026-12-19",
+  "publishedAt": "2026-12-20T00:25:00Z",
+  "window": {
+    "from": "2026-12-13",
+    "to": "2026-12-19"
+  },
+  "headline": "Labs tighten access while agents outrun oversight",
+  "summary": "Agents now work as parallel teams, yet the labs that build them are narrowing what customers may do. Anthropic will block LLM pretraining research in its next Opus model and delay its next pretraining run by six weeks, and developers answered with a license that excludes Anthropic. Sworn declarations from former OpenAI and Anthropic staff allege relaxed safety bars, while OpenAI's own study found researchers identified their Codex agent's top design choices only 51% of the time. Google's Gemini Helium and Perplexity's 12 engineering agents show the speed side of the same trade. If one lab supplies your core workflow, its rules can change under you, so keep model options portable and ask what safeguards could block your work. Require decision logs before you scale autonomy.",
+  "threads": [
+    {
+      "title": "Parallel agents go enterprise",
+      "line": "Teams are replacing single assistants with specialized, self-hosted background agents across their stack.",
+      "evidence": [
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "claude-self-hosted-managed-agents"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "perplexity-engineering-teammates"
+        },
+        {
+          "briefId": "2026-12-18-1300",
+          "itemId": "gemini-helium-launch"
+        },
+        {
+          "briefId": "2026-12-18-0700",
+          "itemId": "inkling-interaction-model"
+        }
+      ]
+    },
+    {
+      "title": "Labs tighten the gates",
+      "line": "Anthropic's research block and the developer backlash show vendor rules can change what you are allowed to build.",
+      "evidence": [
+        {
+          "briefId": "2026-12-19-0700",
+          "itemId": "anthropic-safeguards-ai-research"
+        },
+        {
+          "briefId": "2026-12-19-1300",
+          "itemId": "mitnc-no-claude-license"
+        },
+        {
+          "briefId": "2026-12-19-1900",
+          "itemId": "opus-5-5-bio-safeguard-refusals"
+        },
+        {
+          "briefId": "2026-12-19-1900",
+          "itemId": "sacks-anthropic-racing-safety-frame"
+        }
+      ]
+    },
+    {
+      "title": "Safety claims under oath",
+      "line": "Staff declarations allege relaxed safety bars at top labs while research shows humans miss agent choices.",
+      "evidence": [
+        {
+          "briefId": "2026-12-19-1300",
+          "itemId": "former-lab-staff-safety-declarations"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "openai-human-oversight-research"
+        },
+        {
+          "briefId": "2026-12-17-0700",
+          "itemId": "delegation-prompt-injection"
+        }
+      ]
+    },
+    {
+      "title": "Moats shrink, silicon opens",
+      "line": "Frontier model leads fade in months while AI-written kernels and strong local open models widen infrastructure choices.",
+      "evidence": [
+        {
+          "briefId": "2026-12-18-0700",
+          "itemId": "agent-arena-knowledge-work-rct"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "openai-etched-kernel-optimization"
+        },
+        {
+          "briefId": "2026-12-18-1900",
+          "itemId": "meta-muse-glimmer-1-5"
+        },
+        {
+          "briefId": "2026-12-17-1900",
+          "itemId": "mistral-5-nano-flash"
+        }
+      ]
+    }
+  ]
+}
