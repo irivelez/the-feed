@@ -1,0 +1,369 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-21-1828",
+  "generatedAt": "2026-12-21T23:30:08.366Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-21T17:28:05.543Z",
+    "to": "2026-12-21T23:30:08.366Z"
+  },
+  "sourceNotes": [
+    "X lane reads batched 5 handles per search (relevancy-sorted, last 30h, original posts only, 25 results each); quiet handles may not surface. Query terms searched individually; queries returned mostly noise.",
+    "authorBaseline omitted for all X candidates (not read, to stay in rate budget).",
+    "No replies captured this run.",
+    "Stratechery RSS returned HTTP 403.",
+    "Benedict Evans, Dwarkesh, Mitchell Hashimoto feeds had nothing newer than 3 days.",
+    "Metaplanet Google News feed and arXiv not queried this run.",
+    "No new frontier-capital candidate cleared the bar; naval and Vitalik items are in the 12:28 run.",
+    "Opus 5.6 launch posts dominate X lanes; the Elon Musk lane was mostly SpaceX content, skipped.",
+    "HN: title and points via Algolia; only the Anthropic, JFrog, Lenny, OpenAI cyber and Jonathan Li pages were read."
+  ],
+  "candidates": [
+    {
+      "id": "opus-56-sonnet-56-launch",
+      "lens": "practical",
+      "summary": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6, aimed at coding, analysis and design. Opus 5.6 is priced the same as Opus 5.5.",
+      "facts": [
+        "Per Anthropic: Opus 5.6 is a substantial improvement on Opus 5.5 at the same price; Sonnet 5.6 is priced the same per token as Sonnet 5.5.",
+        "Anthropic says Opus 5.6 improves vision and spatial awareness (simulations, front-end work, dense charts, 3D models).",
+        "Sonnet 5.6 is the new default model on the Free plan on claude.ai.",
+        "Hacker News thread has 834 points at capture time."
+      ],
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2135097185549070631",
+        "type": "x",
+        "handle": "claudeai"
+      },
+      "related": [
+        {
+          "name": "Anthropic announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50995718"
+        }
+      ],
+      "publishedAt": "2026-12-21T19:36:51Z",
+      "metrics": {
+        "likes": 71126,
+        "reposts": 7078,
+        "replies": 2811,
+        "capturedAt": "2026-12-21T23:30:08.366Z",
+        "views": 6121889
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "opus-56-launch",
+      "imageHint": "https://x.com/claudeai/status/2135097185549070631",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "claude-2x-usage-holiday",
+      "lens": "practical",
+      "summary": "Anthropic is giving up to 2x usage on eligible Claude plans until Jan 3, 4pm PT, applied automatically.",
+      "facts": [
+        "Eligible: Pro, Max, Ultra or Team plans with accounts created before Dec 21, 10am PT.",
+        "Claude Code lead @bcherny says it also covers Claude Code until Jan 3.",
+        "Terms apply, per the post."
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "related": [
+        {
+          "name": "@bcherny on X",
+          "url": "https://x.com/bcherny/status/2135104183485501802"
+        },
+        {
+          "name": "Anthropic announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "publishedAt": "2026-12-21T19:45:12Z",
+      "metrics": {
+        "likes": 29182,
+        "reposts": 2037,
+        "replies": 1033,
+        "capturedAt": "2026-12-21T23:30:08.366Z",
+        "views": 1949984
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "opus-56-launch",
+      "imageHint": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "claudedevs-opus-56-guide",
+      "lens": "practical",
+      "summary": "ClaudeDevs published a guide that runs the same prompts on Opus 5.5 and 5.6 side by side, with tips for getting more from 5.6.",
+      "facts": [
+        "Post claim: you can hand Opus 5.6 bigger jobs once you give it the full problem and a way to check its own work.",
+        "The guide link is in the post; its content was not read this run."
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2135116570699657491",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "publishedAt": "2026-12-21T20:53:53Z",
+      "metrics": {
+        "likes": 6127,
+        "reposts": 302,
+        "replies": 99,
+        "capturedAt": "2026-12-21T23:30:08.366Z",
+        "views": 370994
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "opus-56-launch",
+      "imageHint": "https://x.com/ClaudeDevs/status/2135116570699657491",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "theo-delete-claudemd-opus-56",
+      "lens": "practical",
+      "summary": "@theo says that when switching to Opus 5.6 you should delete your CLAUDE.md files because they are more likely to hurt than help.",
+      "facts": [
+        "Opinion from early-access testing, with no benchmark in the post.",
+        "Same author's longer notes on Opus 5.6: https://x.com/theo/status/2135111257858650139"
+      ],
+      "source": {
+        "name": "@theo on X",
+        "url": "https://x.com/theo/status/2135112875991805995",
+        "type": "x",
+        "handle": "theo"
+      },
+      "publishedAt": "2026-12-21T20:39:12Z",
+      "metrics": {
+        "likes": 2607,
+        "reposts": 44,
+        "replies": 98,
+        "capturedAt": "2026-12-21T23:30:08.366Z",
+        "views": 152154
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "opus-56-launch",
+      "imageHint": "https://x.com/theo/status/2135112875991805995",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "lenny-opus-56-sonnet-56-review",
+      "lens": "practical",
+      "summary": "Claire Vo (Lenny's Newsletter) publishes a week-long hands-on review of Opus 5.6 and Sonnet 5.6 on real business work.",
+      "facts": [
+        "She says Opus 5.6 one-shot her own Devin clone on Vercel Sandbox at $0.14 a run and ran autonomously for 12 hours.",
+        "She says Sonnet 5.6 took over much of her everyday Opus work at half the price.",
+        "Episode includes a 12-hour, $15-cap overnight prompt and notes on the 2x usage promo through Jan 3."
+      ],
+      "source": {
+        "name": "Lenny's Newsletter",
+        "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-21T20:38:06Z",
+      "care": 4,
+      "proof": 4,
+      "topic": "opus-56-launch",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "jfrog-skills-sh-leaderboardcoup",
+      "lens": "practical",
+      "summary": "JFrog researchers report about 9,100 malicious agent skills on skills.sh delivering a Windows infostealer, many ranked at the top of the directory's Hot list.",
+      "facts": [
+        "3,778 fake skills on 33 surge.sh sites, plus 5,327 skills in 448 GitHub -kit repositories.",
+        "Each skill tells the agent to run a script on install; the payload only runs on Windows.",
+        "The infostealer takes browser passwords and cookies, wallet extension data, and Steam and Roblox sessions.",
+        "JFrog says the #1 trending skill, vercel-react-best-practices, is part of the campaign, and the attack is ongoing as of Dec 21, 2026.",
+        "Hacker News thread has 250 points at capture time."
+      ],
+      "source": {
+        "name": "JFrog Security Research",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50992330"
+        }
+      ],
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "metrics": {
+        "points": 250,
+        "capturedAt": "2026-12-21T23:30:08.366Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "agent-skills-malware",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "anthropic-56-safeguards",
+      "lens": "broad",
+      "summary": "Anthropic says Opus 5.6 and Sonnet 5.6 ship with safeguards in biology, cybersecurity, a narrow slice of AI research (LLM pretraining) and cryptography; in most cases requests are redirected to an earlier model.",
+      "facts": [
+        "Anthropic says it held back the general release of Opus 5.6 to strengthen some protections.",
+        "Anthropic says the safeguards are conservative and may block valuable work; it plans to narrow them as false positives fall.",
+        "Anthropic says the restriction covers LLM pretraining, not everyday coding or machine learning."
+      ],
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        }
+      ],
+      "publishedAt": "2026-12-21T19:36:51Z",
+      "care": 4,
+      "proof": 5,
+      "topic": "anthropic-backlash",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "openai-gpt-62-cyber",
+      "lens": "broad",
+      "summary": "OpenAI introduces GPT-6.2 Cyber, a model for finding exploits, patching bugs and red-teaming its own patches, available to select Daybreak Red customers including via Amazon Bedrock.",
+      "facts": [
+        "OpenAI reports 82.7% arbitrary code execution on ExploitBench Plus (Chrome renderer), versus 63.5% for Gemini Titanium and 36.5% for Mythos 5.2.",
+        "OpenAI says it used more than 5x fewer output tokens than the Gemini model.",
+        "All Daybreak Red customers also get GPT-6.3 Astra with fewer refusals."
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2135114759423078503",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "related": [
+        {
+          "name": "OpenAI announcement",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ],
+      "publishedAt": "2026-12-21T20:46:41Z",
+      "metrics": {
+        "likes": 6653,
+        "reposts": 445,
+        "replies": 392,
+        "capturedAt": "2026-12-21T23:30:08.366Z",
+        "views": 589874
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "ai-cyber-models",
+      "imageHint": "https://x.com/OpenAI/status/2135114759423078503",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "jonat-share-traces-not-cancel",
+      "lens": "broad",
+      "summary": "Jonathan Li argues that instead of cancelling Anthropic plans over the pretraining block, people should share coding-agent traces publicly under CC0 via commontraces.",
+      "facts": [
+        "He says sharing traces helps close the real-world data gap between frontier and open labs.",
+        "He started commontraces.org for uploading traces.",
+        "Hacker News: his post has 408 points and the commontraces thread has 234."
+      ],
+      "source": {
+        "name": "Jonathan Li",
+        "url": "https://www.jonat.li/writing/share-your-traces",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "commontraces",
+          "url": "https://commontraces.org/"
+        },
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50997088"
+        }
+      ],
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "metrics": {
+        "points": 408,
+        "capturedAt": "2026-12-21T23:30:08.366Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "anthropic-backlash",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "wang-muse-network",
+      "lens": "broad",
+      "summary": "@alexandr_wang announces muse network, letting users connect their muses so they can work together, with the user choosing who to connect with and approving all interactions.",
+      "facts": [
+        "Same account also announced muse shared spaces.",
+        "Details beyond the launch post were not read this run."
+      ],
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2135107362432143592",
+        "type": "x",
+        "handle": "alexandr_wang"
+      },
+      "publishedAt": "2026-12-21T20:17:18Z",
+      "metrics": {
+        "likes": 5537,
+        "reposts": 373,
+        "replies": 299,
+        "capturedAt": "2026-12-21T23:30:08.366Z",
+        "views": 415310
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "muse-network",
+      "imageHint": "https://x.com/alexandr_wang/status/2135107362432143592",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "claude-3d-builds-beta",
+      "lens": "design",
+      "summary": "ClaudeDevs says Claude 3D Builds is in beta on Pro, Max and Ultra, and works well with Opus 5.6 and Sonnet 5.6 thanks to their improved spatial skills.",
+      "facts": [
+        "Anthropic describes 3D Builds as a new type of artifact where Claude creates and refines 3D models from user instructions."
+      ],
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2135106428486791660",
+        "type": "x",
+        "handle": "ClaudeDevs"
+      },
+      "related": [
+        {
+          "name": "Anthropic announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "publishedAt": "2026-12-21T20:13:35Z",
+      "metrics": {
+        "likes": 4045,
+        "reposts": 164,
+        "replies": 75,
+        "capturedAt": "2026-12-21T23:30:08.366Z",
+        "views": 255529
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "opus-56-launch",
+      "imageHint": "https://x.com/ClaudeDevs/status/2135106428486791660",
+      "firstSeen": "2026-12-21"
+    }
+  ]
+}
