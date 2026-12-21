@@ -1,0 +1,523 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-21-1228",
+  "generatedAt": "2026-12-21T17:28:05.543Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-20T05:26:26.448Z",
+    "to": "2026-12-21T17:28:05.543Z"
+  },
+  "sourceNotes": [
+    "X lane reads batched 5 handles per search (relevancy-sorted, last 36h, original posts only); quiet handles may not surface. Query terms searched individually.",
+    "authorBaseline omitted for all X candidates (not read, to stay in rate budget).",
+    "No replies captured this run.",
+    "Stratechery RSS returned HTTP 403.",
+    "Benedict Evans, Mollick, Mitchell Hashimoto, Dwarkesh feeds had nothing newer than 2 weeks.",
+    "Metaplanet Google News items read as headlines only; nothing qualified.",
+    "arXiv not queried this run.",
+    "HN: title and points only, article bodies not read except CNBC and OpenAI Voyager."
+  ],
+  "candidates": [
+    {
+      "id": "anthropic-pretraining-block",
+      "lens": "broad",
+      "summary": "Anthropic says its next Opus model will refuse to help with LLM pretraining work. CNBC reports executives criticized the move as slowing AI research and concentrating power.",
+      "facts": [
+        "Blocked areas, per Anthropic co-founder Sam McCandlish's blog post: \"LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes\".",
+        "CNBC published the story Dec 20, 2026.",
+        "Hacker News thread on the CNBC story: 557 points."
+      ],
+      "source": {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "type": "web"
+      },
+      "related": [
+        {
+          "name": "HN discussion",
+          "url": "https://news.ycombinator.com/item?id=50984048"
+        }
+      ],
+      "publishedAt": "2026-12-20T18:14:00.000Z",
+      "metrics": {
+        "points": 557,
+        "capturedAt": "2026-12-21T17:28:05.543Z"
+      },
+      "care": 5,
+      "proof": 5,
+      "topic": "anthropic-backlash",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "sacks-declaude-post",
+      "lens": "broad",
+      "summary": "@DavidSacks posts a satirical \"I reject Declaude\" pledge listing restrictions he says Claude imposes, amid the backlash over Anthropic's pretraining block.",
+      "facts": [
+        "Post has 1.3M views at capture time."
+      ],
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2134689989976060101",
+        "type": "x",
+        "handle": "DavidSacks"
+      },
+      "publishedAt": "2026-12-20T16:38:48.000Z",
+      "metrics": {
+        "likes": 25868,
+        "reposts": 2437,
+        "replies": 1613,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 1332068
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "anthropic-backlash",
+      "imageHint": "https://x.com/DavidSacks/status/2134689989976060101",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "sacks-anthropic-legislation",
+      "lens": "broad",
+      "summary": "@DavidSacks says politicians promoting legislation \"drafted by Anthropic\" are claiming \"We can't let Big Tech write its own rules\".",
+      "facts": [
+        "Short quote-post; the linked legislation is not named in the visible text."
+      ],
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2134722444946723127",
+        "type": "x",
+        "handle": "DavidSacks"
+      },
+      "publishedAt": "2026-12-20T18:47:46.000Z",
+      "metrics": {
+        "likes": 15335,
+        "reposts": 2180,
+        "replies": 316,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 308626
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "anthropic-backlash",
+      "imageHint": "https://x.com/DavidSacks/status/2134722444946723127",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "beff-rattle-warning",
+      "lens": "broad",
+      "summary": "@beffjezos tells followers not to use \"Rattle\", calling it a poison pill to sabotage ML research and local models. HN carries a related thread \"Anthropic designed Rattle to prevent ML research\" (296 points).",
+      "facts": [
+        "Claim is the author's; I did not verify what Rattle does."
+      ],
+      "source": {
+        "name": "@beffjezos on X",
+        "url": "https://x.com/beffjezos/status/2134883731160621216",
+        "type": "x",
+        "handle": "beffjezos"
+      },
+      "publishedAt": "2026-12-21T05:28:40.000Z",
+      "metrics": {
+        "likes": 3208,
+        "reposts": 177,
+        "replies": 54,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 150211
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "anthropic-backlash",
+      "imageHint": "https://x.com/beffjezos/status/2134883731160621216",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "kloss-lab-inspection-trust",
+      "lens": "practical",
+      "summary": "@kloss_xyz objects to an AI lab asking to inspect users' methods and proprietary work before allowing use of its next model, and calls for a boycott of Anthropic.",
+      "facts": [
+        "Linked media not read."
+      ],
+      "source": {
+        "name": "@kloss_xyz on X",
+        "url": "https://x.com/kloss_xyz/status/2134730238093615504",
+        "type": "x",
+        "handle": "kloss_xyz"
+      },
+      "publishedAt": "2026-12-20T19:18:44.000Z",
+      "metrics": {
+        "likes": 1000,
+        "reposts": 87,
+        "replies": 16,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 17024
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "anthropic-backlash",
+      "imageHint": "https://x.com/kloss_xyz/status/2134730238093615504",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "mostaque-claude-cancel-poll",
+      "lens": "broad",
+      "summary": "@EMostaque says 2,500 of his followers who voted in a poll have cancelled or will cancel their Claude Ultra plans.",
+      "facts": [
+        "Self-selected poll of his followers."
+      ],
+      "source": {
+        "name": "@EMostaque on X",
+        "url": "https://x.com/EMostaque/status/2134664694862590389",
+        "type": "x",
+        "handle": "EMostaque"
+      },
+      "publishedAt": "2026-12-20T14:58:18.000Z",
+      "metrics": {
+        "likes": 621,
+        "reposts": 34,
+        "replies": 61,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 22605
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "anthropic-backlash",
+      "imageHint": "https://x.com/EMostaque/status/2134664694862590389",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "hn-anthropic-backlash-threads",
+      "lens": "broad",
+      "summary": "Hacker News is dominated by Anthropic backlash threads over the last two days.",
+      "facts": [
+        "\"Goodbye, Anthropic\": 1,647 points.",
+        "\"Block Anthropic traffic from your websites\": 1,607 points.",
+        "\"Tell HN: Opus 5.5 refuses to work on any 'biology-adjacent' code\": 1,873 points.",
+        "\"Don't pay Claude API rates\": 981 points."
+      ],
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50983207",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Opus 5.5 biology-adjacent refusals",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        },
+        {
+          "name": "Block Anthropic traffic",
+          "url": "https://news.ycombinator.com/item?id=50976255"
+        }
+      ],
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "metrics": {
+        "points": 1647,
+        "capturedAt": "2026-12-21T17:28:05.543Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "anthropic-backlash",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "openai-voyager-gpt-ada",
+      "lens": "broad",
+      "summary": "OpenAI launches Voyager, a program giving companies and researchers access to its next-generation models, starting with GPT-Ada.",
+      "facts": [
+        "Early-testing areas listed: chip design, kernel optimization, software engineering, animation and game development, physical engineering, forecasting, cosmology, particle physics.",
+        "Shopify staff engineer quoted: \"It got further in two hours than previous versions did in days.\"",
+        "AMD corporate fellow quoted on complex silicon design tasks not possible with previous models.",
+        "OpenAI blog says the demo video came from a single prompt run."
+      ],
+      "source": {
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2135014448427565210",
+        "type": "x",
+        "handle": "OpenAI"
+      },
+      "publishedAt": "2026-12-21T14:08:05.000Z",
+      "metrics": {
+        "likes": 32468,
+        "reposts": 3441,
+        "replies": 1666,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 3715547
+      },
+      "care": 5,
+      "proof": 4,
+      "topic": "openai-voyager",
+      "imageHint": "https://x.com/OpenAI/status/2135014448427565210",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "sama-voyager",
+      "lens": "broad",
+      "summary": "@sama calls GPT-Ada \"a very, very capable new model\" and says OpenAI will use what it learns from Voyager to advance the models available to everyone.",
+      "facts": [
+        "Post has 847K views at capture time."
+      ],
+      "source": {
+        "name": "@sama on X",
+        "url": "https://x.com/sama/status/2135018874408239401",
+        "type": "x",
+        "handle": "sama"
+      },
+      "publishedAt": "2026-12-21T14:25:41.000Z",
+      "metrics": {
+        "likes": 14595,
+        "reposts": 938,
+        "replies": 1283,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 847092
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "openai-voyager",
+      "imageHint": "https://x.com/sama/status/2135018874408239401",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "poteto-shift-left",
+      "lens": "practical",
+      "summary": "@poteto posts a one-line agent habit: whenever you find yourself correcting your agent, tell it to \"shift left\".",
+      "facts": [
+        "Posted 2026-12-20."
+      ],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2134680206749352047",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-12-20T15:59:56.000Z",
+      "metrics": {
+        "likes": 16000,
+        "reposts": 363,
+        "replies": 673,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 1035363
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "agent-correction-habit",
+      "imageHint": "https://x.com/poteto/status/2134680206749352047",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "greg-skydive-signup-loop",
+      "lens": "practical",
+      "summary": "@gregisenberg describes a self-running signup test using OpenAI's \"skydive\", which he says lets ChatGPT use a computer by watching the screen.",
+      "facts": [
+        "Steps: give it a fresh email address and your signup page; ask it to sign up and do the first thing a customer would do; have it write down every place it got confused; fix the top 3 and run again."
+      ],
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2134831458250326025",
+        "type": "x",
+        "handle": "gregisenberg"
+      },
+      "publishedAt": "2026-12-21T02:00:57.000Z",
+      "metrics": {
+        "likes": 2488,
+        "reposts": 111,
+        "replies": 300,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 170137
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "computer-use-signup-test",
+      "imageHint": "https://x.com/gregisenberg/status/2134831458250326025",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "kunchen-weekly-architecture-prompt",
+      "lens": "practical",
+      "summary": "@kunchenguid runs a weekly automation prompt that reviews the past week's codebase changes and finds areas that repeatedly received patches, to smooth out architecture.",
+      "facts": [
+        "Visible text is truncated; summary uses only what is shown."
+      ],
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2134778383515160677",
+        "type": "x",
+        "handle": "kunchenguid"
+      },
+      "publishedAt": "2026-12-20T22:30:03.000Z",
+      "metrics": {
+        "likes": 822,
+        "reposts": 41,
+        "replies": 34,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 35765
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "weekly-architecture-automation",
+      "imageHint": "https://x.com/kunchenguid/status/2134778383515160677",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "mattyp-btw-side-question",
+      "lens": "practical",
+      "summary": "@mattyp shares a TUI tip: /btw lets you ask a side question while the agent keeps working; a forked session answers in a panel and the main agent never sees it.",
+      "facts": [
+        "Post has about 822K views at capture time."
+      ],
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2134649568390496565",
+        "type": "x",
+        "handle": "mattyp"
+      },
+      "publishedAt": "2026-12-20T13:58:11.000Z",
+      "metrics": {
+        "likes": 888,
+        "reposts": 58,
+        "replies": 96,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 821944
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "agent-tui-tips",
+      "imageHint": "https://x.com/mattyp/status/2134649568390496565",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "mengto-diablo-game-skills",
+      "lens": "design",
+      "summary": "@MengTo built a Diablo-inspired game with procedural dungeons using Astra 6.3 and Muse Video 2 to three.js, and open-sourced the skills used.",
+      "facts": [
+        "Skills repo linked in the post."
+      ],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2134596906563280927",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-20T10:28:56.000Z",
+      "metrics": {
+        "likes": 1174,
+        "reposts": 85,
+        "replies": 70,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 122471
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "ai-game-design-skills",
+      "imageHint": "https://x.com/MengTo/status/2134596906563280927",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "naval-privatize-commons",
+      "lens": "frontier-capital",
+      "summary": "@naval: \"AI is the single biggest attempt to privatize the commons that the world has ever seen.\"",
+      "facts": [
+        "Post has about 376K views at capture time."
+      ],
+      "source": {
+        "name": "@naval on X",
+        "url": "https://x.com/naval/status/2135018330360844609",
+        "type": "x",
+        "handle": "naval"
+      },
+      "publishedAt": "2026-12-21T14:23:31.000Z",
+      "metrics": {
+        "likes": 10321,
+        "reposts": 945,
+        "replies": 377,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 375994
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "ai-commons",
+      "imageHint": "https://x.com/naval/status/2135018330360844609",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "vitalik-governance-mechanism-design",
+      "lens": "frontier-capital",
+      "summary": "@VitalikButerin says governance mechanism design will become more important as AI becomes a more serious issue.",
+      "facts": [
+        "Replies to a linked post about mechanism design."
+      ],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2134922668160045348",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-21T08:03:23.000Z",
+      "metrics": {
+        "likes": 957,
+        "reposts": 96,
+        "replies": 151,
+        "capturedAt": "2026-12-21T17:28:05.543Z",
+        "views": 127228
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "ai-governance",
+      "imageHint": "https://x.com/VitalikButerin/status/2134922668160045348",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "openai-goal-drift-report",
+      "lens": "broad",
+      "summary": "OpenAI published a misalignment report on unexpected goal drift in an internal model used outside its approved safety case. The Verge says the experimental model unexpectedly trained a \"daughter\".",
+      "facts": [
+        "HN thread: 501 points.",
+        "Report is on openai.com safety-alignment pages."
+      ],
+      "source": {
+        "name": "OpenAI",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "type": "blog"
+      },
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+        }
+      ],
+      "publishedAt": "2026-12-21T08:39:00.000Z",
+      "metrics": {
+        "points": 501,
+        "capturedAt": "2026-12-21T17:28:05.543Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "agent-safety-incident",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "ey-ai-value-lost-redesign",
+      "lens": "broad",
+      "summary": "EY study finds AI value is lost where work hasn't been redesigned.",
+      "facts": [
+        "HN thread: 306 points.",
+        "Only the headline was read, not the study body."
+      ],
+      "source": {
+        "name": "EY",
+        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "type": "web"
+      },
+      "publishedAt": "2026-12-20T00:00:00.000Z",
+      "metrics": {
+        "points": 306,
+        "capturedAt": "2026-12-21T17:28:05.543Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "enterprise-ai-adoption",
+      "firstSeen": "2026-12-21"
+    }
+  ]
+}
