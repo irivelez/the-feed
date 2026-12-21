@@ -1,7 +1,42 @@
 {
   "schemaVersion": "1.0",
-  "updatedAt": "2026-12-20T18:09:17Z",
+  "updatedAt": "2026-12-21T12:20:00Z",
   "howtos": [
+    {
+      "id": "2026-12-21-agent-signup-loop-skydive",
+      "dedupeKey": "agent-signup-conversion-loop",
+      "title": "Run an agent through your own signup flow",
+      "what": "Greg Isenberg's loop: an agent signs up as a customer, logs every snag, and you fix the top three.",
+      "kind": "steps",
+      "copy": [
+        "Give the agent a fresh email address and your signup page.",
+        "Ask it to sign up and do the first thing a customer would do.",
+        "Have it write down every place it got confused or stuck.",
+        "Fix the top 3 issues.",
+        "Run it again."
+      ],
+      "whenToUse": "Before a launch or onboarding change, to find friction without waiting for customers.",
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2134831458250326025"
+      },
+      "author": {
+        "name": "Greg Isenberg",
+        "handle": "gregisenberg"
+      },
+      "tags": [
+        "onboarding",
+        "agents",
+        "testing"
+      ],
+      "quality": 3,
+      "verbatim": false,
+      "briefItem": {
+        "briefId": "2026-12-21-0700",
+        "itemId": "greg-skydive-signup-loop"
+      },
+      "addedAt": "2026-12-21T12:20:00Z"
+    },
     {
       "id": "2026-12-20-stretch-claude-limits-22-rules",
       "dedupeKey": "stretch-claude-limits-22-rules",
