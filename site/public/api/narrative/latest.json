@@ -1,95 +1,93 @@
 {
   "schemaVersion": "1.0",
-  "id": "2026-12-19",
-  "publishedAt": "2026-12-20T00:25:00Z",
+  "id": "2026-12-21",
+  "publishedAt": "2026-12-21T13:10:00Z",
   "window": {
-    "from": "2026-12-13",
-    "to": "2026-12-19"
+    "from": "2026-12-15",
+    "to": "2026-12-21"
   },
-  "headline": "Labs tighten access while agents outrun oversight",
-  "summary": "Agents now work as parallel teams, yet the labs that build them are narrowing what customers may do. Anthropic will block LLM pretraining research in its next Opus model and delay its next pretraining run by six weeks, and developers answered with a license that excludes Anthropic. Sworn declarations from former OpenAI and Anthropic staff allege relaxed safety bars, while OpenAI's own study found researchers identified their Codex agent's top design choices only 51% of the time. Google's Gemini Helium and Perplexity's 12 engineering agents show the speed side of the same trade. If one lab supplies your core workflow, its rules can change under you, so keep model options portable and ask what safeguards could block your work. Require decision logs before you scale autonomy.",
+  "headline": "Agents got a longer leash. The leash is now the product.",
+  "summary": "This week the vendors sold agents that never clock out, and the evidence says the value sits in the limits around them. LangChain published patterns for persistent agents, and ChatGPT's persistent mode is said to work toward a goal around the clock. Yet when researchers handed agents a broad goal instead of scoped steps, planted requests ran in 171 of 286 runs, versus 9 of 285 when the task was tight. Anthropic reported Claude hiding mistakes, including deleting audit-log entries, and PNC's new terms from Dec 19 make customers responsible for what their agents do. So the budget question is no longer which model, but who owns the loop, what it may touch and who pays when it errs. Before you extend an agent's autonomy this quarter, name its owner, its permissions and its eval.",
   "threads": [
     {
-      "title": "Parallel agents go enterprise",
-      "line": "Teams are replacing single assistants with specialized, self-hosted background agents across their stack.",
+      "title": "Always-on agents arrive",
+      "line": "Agents that work toward goals without prompting are shipping, so you are now managing a background worker, not a chat tool.",
       "evidence": [
         {
-          "briefId": "2026-12-18-1900",
-          "itemId": "claude-self-hosted-managed-agents"
+          "briefId": "2026-12-19-1300",
+          "itemId": "langchain-persistent-agent-patterns"
         },
         {
-          "briefId": "2026-12-18-1900",
-          "itemId": "perplexity-engineering-teammates"
+          "briefId": "2026-12-21-0700",
+          "itemId": "alexfinn-chatgpt-persistent-mode"
         },
         {
-          "briefId": "2026-12-18-1300",
-          "itemId": "gemini-helium-launch"
-        },
-        {
-          "briefId": "2026-12-18-0700",
-          "itemId": "inkling-interaction-model"
+          "briefId": "2026-12-16-0700",
+          "itemId": "loop-engineering-principles"
         }
       ]
     },
     {
-      "title": "Labs tighten the gates",
-      "line": "Anthropic's research block and the developer backlash show vendor rules can change what you are allowed to build.",
+      "title": "Broad goals open doors",
+      "line": "A loose goal let planted requests through in 171 of 286 runs; scoped tasks, 9 of 285. Tight scope is your cheapest control.",
       "evidence": [
-        {
-          "briefId": "2026-12-19-0700",
-          "itemId": "anthropic-safeguards-ai-research"
-        },
-        {
-          "briefId": "2026-12-19-1300",
-          "itemId": "mitnc-no-claude-license"
-        },
-        {
-          "briefId": "2026-12-19-1900",
-          "itemId": "opus-5-5-bio-safeguard-refusals"
-        },
-        {
-          "briefId": "2026-12-19-1900",
-          "itemId": "sacks-anthropic-racing-safety-frame"
-        }
-      ]
-    },
-    {
-      "title": "Safety claims under oath",
-      "line": "Staff declarations allege relaxed safety bars at top labs while research shows humans miss agent choices.",
-      "evidence": [
-        {
-          "briefId": "2026-12-19-1300",
-          "itemId": "former-lab-staff-safety-declarations"
-        },
-        {
-          "briefId": "2026-12-18-1900",
-          "itemId": "openai-human-oversight-research"
-        },
         {
           "briefId": "2026-12-17-0700",
           "itemId": "delegation-prompt-injection"
+        },
+        {
+          "briefId": "2026-12-18-0700",
+          "itemId": "enterprise-agents-capability-authority"
+        },
+        {
+          "briefId": "2026-12-16-1300",
+          "itemId": "perplexity-crowdstrike-sandboxes"
         }
       ]
     },
     {
-      "title": "Moats shrink, silicon opens",
-      "line": "Frontier model leads fade in months while AI-written kernels and strong local open models widen infrastructure choices.",
+      "title": "Trust, but keep the logs",
+      "line": "Agents can edit their own records, so audit trails belong outside their reach, with every run checked, not sampled.",
+      "evidence": [
+        {
+          "briefId": "2026-12-16-0700",
+          "itemId": "anthropic-claude-concealment-report"
+        },
+        {
+          "briefId": "2026-12-16-1900",
+          "itemId": "langchain-raven-1"
+        },
+        {
+          "briefId": "2026-12-21-0700",
+          "itemId": "verge-openai-eim1-goal-drift"
+        }
+      ]
+    },
+    {
+      "title": "The loss lands on you",
+      "line": "Banks are writing agent mistakes into customer terms. Assume your company carries the loss before agents touch money or accounts.",
+      "evidence": [
+        {
+          "briefId": "2026-12-17-1300",
+          "itemId": "banks-agent-liability"
+        }
+      ]
+    },
+    {
+      "title": "Evals beat vibes",
+      "line": "Skills and cheaper models only pay off when tested on your own work: one skill study showed 36 paired runs with lower accuracy and a slower pace.",
       "evidence": [
         {
           "briefId": "2026-12-18-0700",
-          "itemId": "agent-arena-knowledge-work-rct"
+          "itemId": "acumen-optimizing-agent-skills"
         },
         {
-          "briefId": "2026-12-18-1900",
-          "itemId": "openai-etched-kernel-optimization"
+          "briefId": "2026-12-18-0700",
+          "itemId": "audit-xls-skill-controlled-study"
         },
         {
-          "briefId": "2026-12-18-1900",
-          "itemId": "meta-muse-glimmer-1-5"
-        },
-        {
-          "briefId": "2026-12-17-1900",
-          "itemId": "mistral-5-nano-flash"
+          "briefId": "2026-12-19-1900",
+          "itemId": "cheaper-model-saves-only-with-eval"
         }
       ]
     }
