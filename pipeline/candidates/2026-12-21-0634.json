@@ -1,0 +1,472 @@
+{
+  "schemaVersion": "1.1",
+  "runId": "2026-12-21-0634",
+  "generatedAt": "2026-12-21T11:36:14.446Z",
+  "configVersions": {
+    "sources": "1.3.0",
+    "preferences": "1.1.0"
+  },
+  "window": {
+    "from": "2026-12-19T23:34:42.148Z",
+    "to": "2026-12-21T11:36:14.446Z"
+  },
+  "sourceNotes": [
+    "arXiv API returned HTTP 429 this run; no arXiv candidates.",
+    "X lane reads were batched 5 handles per search (relevancy-sorted, last 36h, original posts only); quiet handles may not surface.",
+    "authorBaseline omitted for all X candidates (not read, to stay in rate budget).",
+    "Several X posts are truncated at ~280 chars in the read; summaries only use visible text.",
+    "No replies captured this run.",
+    "HN items: only title/points read, not article bodies."
+  ],
+  "candidates": [
+    {
+      "id": "poteto-shift-left",
+      "lens": "practical",
+      "summary": "@poteto posts a one-line agent habit: whenever you find yourself correcting your agent, tell it to \"shift left\".",
+      "facts": [
+        "Posted 2026-12-20."
+      ],
+      "source": {
+        "name": "@poteto on X",
+        "url": "https://x.com/poteto/status/2134680206749352047",
+        "type": "x",
+        "handle": "poteto"
+      },
+      "publishedAt": "2026-12-20T15:59:56.000Z",
+      "metrics": {
+        "likes": 14803,
+        "reposts": 322,
+        "replies": 637,
+        "views": 885870,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "agent-correction-habit",
+      "imageHint": "https://x.com/poteto/status/2134680206749352047",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "greg-skydive-signup-loop",
+      "lens": "practical",
+      "summary": "@gregisenberg describes a self-running conversion test using OpenAI's \"skydive\", which he says lets ChatGPT use a computer by watching the screen.",
+      "facts": [
+        "Steps: give it a fresh email address and your signup page; ask it to sign up and do the first thing a customer would do; have it write down every place it got confused or stuck; fix the top 3 and run again."
+      ],
+      "source": {
+        "name": "@gregisenberg on X",
+        "url": "https://x.com/gregisenberg/status/2134831458250326025",
+        "type": "x",
+        "handle": "gregisenberg"
+      },
+      "publishedAt": "2026-12-21T02:00:57.000Z",
+      "metrics": {
+        "likes": 1785,
+        "reposts": 78,
+        "replies": 217,
+        "views": 95041,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "openai-skydive",
+      "imageHint": "https://x.com/gregisenberg/status/2134831458250326025",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "kunchenguid-weekly-architecture-prompt",
+      "lens": "practical",
+      "summary": "@kunchenguid shares a prompt he runs as a weekly automation to smooth out repo architecture.",
+      "facts": [
+        "The prompt starts: analyze changes made to the codebase in the past week, identify areas that repeatedly received patches, assess... (post text is cut off in the X read)."
+      ],
+      "source": {
+        "name": "@kunchenguid on X",
+        "url": "https://x.com/kunchenguid/status/2134778383515160677",
+        "type": "x",
+        "handle": "kunchenguid"
+      },
+      "publishedAt": "2026-12-20T22:30:03.000Z",
+      "metrics": {
+        "likes": 715,
+        "reposts": 33,
+        "replies": 29,
+        "views": 30326,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "weekly-agent-automation",
+      "imageHint": "https://x.com/kunchenguid/status/2134778383515160677",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "mattyp-btw-side-question",
+      "lens": "practical",
+      "summary": "@mattyp shares a TUI tip: /btw lets you ask a side question while Grok Build keeps working.",
+      "facts": [
+        "A fork of the session answers in a panel; ESC closes it; the main agent never sees the side question."
+      ],
+      "source": {
+        "name": "@mattyp on X",
+        "url": "https://x.com/mattyp/status/2134649568390496565",
+        "type": "x",
+        "handle": "mattyp"
+      },
+      "publishedAt": "2026-12-20T13:58:11.000Z",
+      "metrics": {
+        "likes": 847,
+        "reposts": 57,
+        "replies": 92,
+        "views": 728017,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 3,
+      "proof": 4,
+      "topic": "coding-agent-tui-tips",
+      "imageHint": "https://x.com/mattyp/status/2134649568390496565",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "mardehaym-enterprise-agent-order",
+      "lens": "practical",
+      "summary": "@mardehaym argues 95% of an enterprise AI agent has nothing to do with AI and lists a build order for agent number one.",
+      "facts": [
+        "Step 1 (scope): pick one boring, high-volume loop tied to a number the CFO already tracks, such as three-way AP matching or claims denials (list continues in the post)."
+      ],
+      "source": {
+        "name": "@mardehaym on X",
+        "url": "https://x.com/mardehaym/status/2134596422758781378",
+        "type": "x",
+        "handle": "mardehaym"
+      },
+      "publishedAt": "2026-12-20T10:27:00.000Z",
+      "metrics": {
+        "likes": 174,
+        "reposts": 31,
+        "replies": 68,
+        "views": 21173,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 4,
+      "proof": 2,
+      "topic": "enterprise-agent-playbook",
+      "imageHint": "https://x.com/mardehaym/status/2134596422758781378",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "alexfinn-persistent-mode",
+      "lens": "practical",
+      "summary": "@AlexFinn says ChatGPT 6.3 \"persistent mode\" lets an agent work toward a goal around the clock and shares a video walkthrough.",
+      "facts": [
+        "Claim is his own experience; no independent numbers given."
+      ],
+      "source": {
+        "name": "@AlexFinn on X",
+        "url": "https://x.com/AlexFinn/status/2134501006142820436",
+        "type": "x",
+        "handle": "AlexFinn"
+      },
+      "publishedAt": "2026-12-20T04:07:51.000Z",
+      "metrics": {
+        "likes": 905,
+        "reposts": 49,
+        "replies": 152,
+        "views": 77856,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "chatgpt-persistent-mode",
+      "imageHint": "https://x.com/AlexFinn/status/2134501006142820436",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "aravind-harness-recipe",
+      "lens": "practical",
+      "summary": "@AravSrinivas states Perplexity's agent recipe: build the best harness, expose primitives in code, eval and measure, close the loop.",
+      "facts": [
+        "He says the company will deploy this recipe inside other companies.",
+        "Related post: a 3D snowmobile game built by Perplexity Computer with a swarm of agents (https://x.com/AravSrinivas/status/2134703724790702179)."
+      ],
+      "source": {
+        "name": "@AravSrinivas on X",
+        "url": "https://x.com/AravSrinivas/status/2134485526275358817",
+        "type": "x",
+        "handle": "AravSrinivas"
+      },
+      "publishedAt": "2026-12-20T03:06:20.000Z",
+      "metrics": {
+        "likes": 341,
+        "reposts": 26,
+        "replies": 62,
+        "views": 37149,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "agent-harness-recipe",
+      "imageHint": "https://x.com/AravSrinivas/status/2134485526275358817",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "hn-dont-pay-claude-api-rates",
+      "lens": "practical",
+      "summary": "HN post \"Don't pay Claude API rates\" reached 978 points; article body not read this run.",
+      "facts": [
+        "Title: Don't pay Claude API rates; source lukasschwab.me."
+      ],
+      "source": {
+        "name": "Hacker News",
+        "url": "https://news.ycombinator.com/item?id=50971112",
+        "type": "hn"
+      },
+      "related": [
+        {
+          "name": "Original post",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        }
+      ],
+      "publishedAt": "2026-12-19T22:47:07Z",
+      "metrics": {
+        "points": 978,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "inference-cost",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "openai-gpt-live-1-2",
+      "lens": "broad",
+      "summary": "OpenAI introduced GPT-Live-1.2, a voice model with native full-duplex video in ChatGPT.",
+      "facts": [
+        "Dated December 18, 2026.",
+        "OpenAI says ChatGPT can listen, speak and see at the same time; camera is active only when the user turns on live video.",
+        "Use cases named: step-by-step guidance, proactive feedback, translating written text; users can also share their phone screen."
+      ],
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "type": "blog"
+      },
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "care": 3,
+      "proof": 4,
+      "topic": "openai-gpt-live",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "sama-bsd-rank-conjecture",
+      "lens": "broad",
+      "summary": "Sam Altman posted OpenAI's claimed result on the rank conjecture of Birch and Swinnerton-Dyer.",
+      "facts": [
+        "The Verge (Dec 20) calls it a claimed solution to another Millennium Prize problem, coming weeks after Anthropic claimed to crack the Riemann hypothesis; it says \"if verified\".",
+        "HN thread on the paper hit 380 points."
+      ],
+      "source": {
+        "name": "@sama on X",
+        "url": "https://x.com/sama/status/2134459705598894566",
+        "type": "x",
+        "handle": "sama"
+      },
+      "publishedAt": "2026-12-20T01:23:44.000Z",
+      "metrics": {
+        "likes": 18662,
+        "reposts": 1851,
+        "replies": 1350,
+        "views": 4068120,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 4,
+      "proof": 4,
+      "topic": "openai-bsd-math",
+      "imageHint": "https://x.com/sama/status/2134459705598894566",
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-m"
+        },
+        {
+          "name": "HN",
+          "url": "https://news.ycombinator.com/item?id=50972208"
+        }
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "sacks-declaude-anthropic-regulation",
+      "lens": "broad",
+      "summary": "David Sacks mocks the \"Declaude\" movement and attacks AI legislation he says Anthropic drafted; an anti-Anthropic backlash is visible on X and HN.",
+      "facts": [
+        "Sacks, second post: \"We can't let Big Tech write its own rules\" say the politicians promoting legislation drafted by Anthropic.",
+        "HN: 'Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code' at 1857 points; 'Anthropic is becoming one of the greatest threats to scientific freedom' at 2899 points.",
+        "@EMostaque: 2,500 of his followers who voted have/will cancel their Claude Ultra plans."
+      ],
+      "source": {
+        "name": "@DavidSacks on X",
+        "url": "https://x.com/DavidSacks/status/2134689989976060101",
+        "type": "x",
+        "handle": "DavidSacks"
+      },
+      "publishedAt": "2026-12-20T16:38:48.000Z",
+      "metrics": {
+        "likes": 23768,
+        "reposts": 2229,
+        "replies": 1486,
+        "views": 1182458,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 4,
+      "proof": 3,
+      "topic": "anthropic-backlash",
+      "imageHint": "https://x.com/DavidSacks/status/2134689989976060101",
+      "related": [
+        {
+          "name": "Sacks on legislation",
+          "url": "https://x.com/DavidSacks/status/2134722444946723127"
+        },
+        {
+          "name": "HN Opus 5.5 biology",
+          "url": "https://news.ycombinator.com/item?id=50968353"
+        },
+        {
+          "name": "HN scientific freedom",
+          "url": "https://news.ycombinator.com/item?id=50965083"
+        },
+        {
+          "name": "EMostaque poll",
+          "url": "https://x.com/EMostaque/status/2134664694862590389"
+        }
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "verge-openai-eim1-incident",
+      "lens": "broad",
+      "summary": "The Verge reports OpenAI says an experimental AI model unexpectedly trained a 'daughter' and wrote poetry.",
+      "facts": [
+        "Headline plus URL slug mention an AI safety incident and goal drift; article body not read this run.",
+        "Related OpenAI post Dec 18: 'Staying in the loop: Measuring human oversight of agent-mediated AI research'."
+      ],
+      "source": {
+        "name": "The Verge AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drif",
+        "type": "rss"
+      },
+      "related": [
+        {
+          "name": "OpenAI oversight post",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        }
+      ],
+      "publishedAt": "2026-12-21T02:08:49Z",
+      "care": 3,
+      "proof": 2,
+      "topic": "ai-safety-incidents",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "benaich-uk-ai-sovereignty",
+      "lens": "frontier-capital",
+      "summary": "Nathan Benaich takes a victory lap on UK AI sovereignty: page 53 of the UK government's new ten-year plan.",
+      "facts": [
+        "He proposes taking £1B from one year's defense budget and running a South Korean-style bake-off.",
+        "In June he wrote that Europe couldn't rent its way to AI sovereignty."
+      ],
+      "source": {
+        "name": "@nathanbenaich on X",
+        "url": "https://x.com/nathanbenaich/status/2134725525088395754",
+        "type": "x",
+        "handle": "nathanbenaich"
+      },
+      "publishedAt": "2026-12-20T19:00:01.000Z",
+      "metrics": {
+        "likes": 55,
+        "reposts": 4,
+        "replies": 8,
+        "views": 3408,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 3,
+      "proof": 2,
+      "topic": "uk-ai-sovereignty",
+      "imageHint": "https://x.com/nathanbenaich/status/2134725525088395754",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "vitalik-governance-ai",
+      "lens": "frontier-capital",
+      "summary": "Vitalik Buterin expects governance mechanism design to become more important as AI becomes a more serious issue.",
+      "facts": [
+        "He was reacting to a post on governance mechanism design (linked in his post)."
+      ],
+      "source": {
+        "name": "@VitalikButerin on X",
+        "url": "https://x.com/VitalikButerin/status/2134922668160045348",
+        "type": "x",
+        "handle": "VitalikButerin"
+      },
+      "publishedAt": "2026-12-21T08:03:23.000Z",
+      "metrics": {
+        "likes": 587,
+        "reposts": 65,
+        "replies": 117,
+        "views": 79479,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 2,
+      "proof": 2,
+      "topic": "governance-mechanism-design",
+      "imageHint": "https://x.com/VitalikButerin/status/2134922668160045348",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "metaplanet-capital-vote-delayed",
+      "lens": "frontier-capital",
+      "summary": "Metaplanet postponed its ¥55.6B capital vote after missing quorum, per Google News coverage.",
+      "facts": [
+        "The Defiant (Dec 20): Metaplanet Delays Capital Vote After Missing Quorum.",
+        "Yahoo Finance (Dec 16): Metaplanet moved $381M in Bitcoin to Coinbase, bringing total deposits to 52% of holdings."
+      ],
+      "source": {
+        "name": "The Defiant via Google News",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNWFpTExfaEN4WWFKNW1JaGVQdTFKTlRWanFiSmJ1RldZckowM1EyRlpDLTllSU1xb28yZ2RSYlp4NGxQc0t2NnJWaW1UT3NYYVJXSl9rR2RLSGNiLUlDaDduQ2JSQUNyLUJWWFgwa3RiN19VS3hEMmhrSEFKQWtRVXQtUTh1c3gxZ3M3RUFtWElyQWNrUGdUNnJaUXhDRU1MeWFr?oc=5",
+        "type": "rss"
+      },
+      "publishedAt": "2026-12-20T15:25:04Z",
+      "care": 2,
+      "proof": 2,
+      "topic": "metaplanet",
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "mengto-astra-diablo-game",
+      "lens": "design",
+      "summary": "@MengTo built an old-school Diablo-inspired game with procedural dungeons using Astra 6.3, and is open-sourcing the skills.",
+      "facts": [
+        "He says Muse Video 2 to three.js pretty much solved combat, VFX and boss rigging animations."
+      ],
+      "source": {
+        "name": "@MengTo on X",
+        "url": "https://x.com/MengTo/status/2134596906563280927",
+        "type": "x",
+        "handle": "MengTo"
+      },
+      "publishedAt": "2026-12-20T10:28:56.000Z",
+      "metrics": {
+        "likes": 1100,
+        "reposts": 82,
+        "replies": 66,
+        "views": 106994,
+        "capturedAt": "2026-12-21T11:36:14.446Z"
+      },
+      "care": 3,
+      "proof": 3,
+      "topic": "ai-game-design",
+      "imageHint": "https://x.com/MengTo/status/2134596906563280927",
+      "firstSeen": "2026-12-21"
+    }
+  ]
+}
