@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
-  "updated_at": "2026-12-19T17:51:23.150Z",
+  "updated_at": "2026-12-21T14:39:41.000Z",
   "source_repo": "irivelez/the-feed",
-  "total_items": 16,
+  "total_items": 20,
   "criteria": {
     "x_min_views": 100000,
     "x_priority": ">= 500,000 views or high bookmarks-to-likes ratio",
@@ -1132,6 +1132,207 @@
           "outlier_multiplier": 1.73,
           "views": null,
           "views_note": "LinkedIn does not expose public view counts"
+        }
+      }
+    },
+    {
+      "id": "x-a16z-2134687275862925564",
+      "creator_name": "a16z",
+      "handle": "@a16z",
+      "platform": "x",
+      "published_at": "2026-12-20T16:28:01.000Z",
+      "collected_at": "2026-12-21T14:45:00.000Z",
+      "post_url": "https://x.com/a16z/status/2134687275862925564",
+      "format_type": "chart",
+      "hook": "Same AI boom, different price points",
+      "full_text": "Same AI boom, different price points\n\nAverage monthly spend per paying household:\n- Grok: $54\n- Claude: $45\n- ChatGPT: $23\n- Google One/Gemini: $20\n\nChatGPT has kept spend per payer steady all year while adding the most paying households\n\nCharts of the Week: https://t.co/ac8J9ewemu",
+      "metrics": {
+        "views": 1163040,
+        "likes": 1002,
+        "bookmarks": 302,
+        "reposts": 91,
+        "replies": 201,
+        "comments": null,
+        "reactions": null,
+        "bookmarks_to_likes": 0.3,
+        "meets_100k_views": true,
+        "threshold_note": null,
+        "meets_400k_views": true,
+        "bookmarks_to_likes_ratio": 0.3,
+        "views_tier": "1M+",
+        "outlier_label": "1.16M views"
+      },
+      "images": [
+        {
+          "local_path": "swipes/img/x/a16z/2026-12-20_2134687275862925564_0.jpg",
+          "public_url": "/swipes/img/x/a16z/2026-12-20_2134687275862925564_0.jpg",
+          "width": 1200,
+          "height": 958,
+          "bytes": 83067,
+          "alt": "Line chart of mean monthly spend per paying household by AI vendor (Grok, Claude, ChatGPT, Google One/Gemini), Nov 2025–Nov 2026, source PNC Economics"
+        }
+      ],
+      "tags": [
+        "ai-spend",
+        "line-chart",
+        "consumer-ai",
+        "data"
+      ],
+      "why_it_works": "Counterintuitive stat-led hook ('Same AI boom, different price points') with the numbers listed right in the copy. The chart is built to be read in two seconds: direct end-of-line labels instead of a legend, one colour per vendor, headline title that states the finding.",
+      "anatomy": {
+        "hook": "Same AI boom, different price points",
+        "second_line": "Average monthly spend per paying household:",
+        "hook_pattern": "data_shock",
+        "body_structure": "stat_then_report_link",
+        "cta": "Charts of the Week: https://t.co/ac8J9ewemu",
+        "cta_position": "closing",
+        "visual_role": "proof_chart",
+        "visual_description": "Line chart of mean monthly spend per paying household by AI vendor (Grok, Claude, ChatGPT, Google One/Gemini), Nov 2025–Nov 2026, source PNC Economics",
+        "success_signal": {
+          "basis": "x_views_400k_minimum",
+          "views": 1163040,
+          "likes": 1002,
+          "bookmarks": 302,
+          "reposts": 91,
+          "replies": 201,
+          "bookmarks_to_likes": 0.3
+        }
+      }
+    },
+    {
+      "id": "x-GoogleDeepMind-2133231054593167371",
+      "creator_name": "Google DeepMind",
+      "handle": "@GoogleDeepMind",
+      "platform": "x",
+      "published_at": "2026-12-16T16:01:31.000Z",
+      "collected_at": "2026-12-21T14:45:00.000Z",
+      "post_url": "https://x.com/GoogleDeepMind/status/2133231054593167371",
+      "format_type": "chart",
+      "hook": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.",
+      "full_text": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.\n\nIt achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. https://t.co/z1HuKxakms",
+      "metrics": {
+        "views": 1178249,
+        "likes": 12095,
+        "bookmarks": 1811,
+        "reposts": 1081,
+        "replies": 533,
+        "comments": null,
+        "reactions": null,
+        "bookmarks_to_likes": 0.15,
+        "meets_100k_views": true,
+        "threshold_note": null,
+        "meets_400k_views": true,
+        "bookmarks_to_likes_ratio": 0.15,
+        "views_tier": "1M+",
+        "outlier_label": "1.18M views"
+      },
+      "images": [
+        {
+          "local_path": "swipes/img/x/GoogleDeepMind/2026-12-16_2133231054593167371_0.png",
+          "public_url": "/swipes/img/x/GoogleDeepMind/2026-12-16_2133231054593167371_0.png",
+          "width": 1200,
+          "height": 627,
+          "bytes": 55844,
+          "alt": "Benchmark table comparing Gemini Titanium with Gemini 4 Neon, GPT Astra and Claude Fable/Mythos across eight security benchmarks"
+        }
+      ],
+      "tags": [
+        "benchmarks",
+        "comparison-table",
+        "cybersecurity",
+        "launch"
+      ],
+      "why_it_works": "Names the product and the claim in line one ('frontier cybersecurity model built to outpace automated attacks'). The table highlights the hero column in a saturated blue band so the winning numbers read at a glance, with the benchmark task and metric labelled under each row.",
+      "anatomy": {
+        "hook": "Gemini Titanium is our frontier cybersecurity model built to outpace automated attacks.",
+        "second_line": "It achieves state-of-the-art performance across external benchmarks – including CWE-Bench v2 for patching code vulnerabilities and WebExploitBench v1.2 for penetration testing. https://t.co/z1HuKxakms",
+        "hook_pattern": "capability_claim",
+        "body_structure": "finding_then_implication",
+        "cta": null,
+        "cta_position": null,
+        "visual_role": "benchmark_table",
+        "visual_description": "Benchmark table comparing Gemini Titanium with Gemini 4 Neon, GPT Astra and Claude Fable/Mythos across eight security benchmarks",
+        "success_signal": {
+          "basis": "x_views_400k_minimum",
+          "views": 1178249,
+          "likes": 12095,
+          "bookmarks": 1811,
+          "reposts": 1081,
+          "replies": 533,
+          "bookmarks_to_likes": 0.15
+        }
+      }
+    },
+    {
+      "id": "x-deepseek_ai-2132452693746864478",
+      "creator_name": "DeepSeek",
+      "handle": "@deepseek_ai",
+      "platform": "x",
+      "published_at": "2026-12-14T12:28:35.000Z",
+      "collected_at": "2026-12-21T14:45:00.000Z",
+      "post_url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "format_type": "chart",
+      "hook": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.",
+      "full_text": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.\n\nNow live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.\n\nV4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically reduces end-to-end task time through parallel tool calls at comparable output lengths. On benchmarks, it now rivals open-source models several times its size in overall performance, though a gap remains with leading proprietary models.\n\n1/5",
+      "metrics": {
+        "views": 6408283,
+        "likes": 50272,
+        "bookmarks": 7661,
+        "reposts": 5385,
+        "replies": 2615,
+        "comments": null,
+        "reactions": null,
+        "bookmarks_to_likes": 0.15,
+        "meets_100k_views": true,
+        "threshold_note": null,
+        "meets_400k_views": true,
+        "bookmarks_to_likes_ratio": 0.15,
+        "views_tier": "1M+",
+        "outlier_label": "6.41M views"
+      },
+      "images": [
+        {
+          "local_path": "swipes/img/x/deepseek_ai/2026-12-14_2132452693746864478_0.png",
+          "public_url": "/swipes/img/x/deepseek_ai/2026-12-14_2132452693746864478_0.png",
+          "width": 1200,
+          "height": 509,
+          "bytes": 179034,
+          "alt": "Benchmark table: DeepSeek V4.1-Flash-1214 vs previous version, MiniMax, K3.1 Pro, GPT 6.2 Sol and Claude Opus 5.5"
+        },
+        {
+          "local_path": "swipes/img/x/deepseek_ai/2026-12-14_2132452693746864478_1.jpg",
+          "public_url": "/swipes/img/x/deepseek_ai/2026-12-14_2132452693746864478_1.jpg",
+          "width": 1200,
+          "height": 505,
+          "bytes": 52108,
+          "alt": "Two scatter charts of Pass@1 vs end-to-end wall-clock time for DeepSeek V4.1-Flash-1214 and 1017 on DeepSWE v1.1 and Terminal-Bench 4.1"
+        }
+      ],
+      "tags": [
+        "benchmarks",
+        "comparison-table",
+        "scatter-chart",
+        "open-models",
+        "launch"
+      ],
+      "why_it_works": "Emoji launch line plus a benefit pair ('More autonomy. Less effort.') is easy to repeat. Visuals back it with a highlighted-column table and speed-vs-accuracy charts where the new model sits up and to the left.",
+      "anatomy": {
+        "hook": "🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort.",
+        "second_line": "Now live across Web, App & API, with stronger agentic capabilities and faster task completion. API calls remain unchanged.",
+        "hook_pattern": "benefit_pair_launch",
+        "body_structure": "numbered_thread_launch",
+        "cta": null,
+        "cta_position": null,
+        "visual_role": "benchmark_table",
+        "visual_description": "Benchmark table: DeepSeek V4.1-Flash-1214 vs previous version, MiniMax, K3.1 Pro, GPT 6.2 Sol and Claude Opus 5.5",
+        "success_signal": {
+          "basis": "x_views_400k_minimum",
+          "views": 6408283,
+          "likes": 50272,
+          "bookmarks": 7661,
+          "reposts": 5385,
+          "replies": 2615,
+          "bookmarks_to_likes": 0.15
         }
       }
     }
