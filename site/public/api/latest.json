@@ -1,222 +1,324 @@
 {
   "schemaVersion": "1.1",
-  "id": "2026-12-21-1300",
+  "id": "2026-12-21-1900",
   "date": "2026-12-21",
-  "publishedAt": "2026-12-21T18:10:00Z",
-  "edition": "Midday",
+  "publishedAt": "2026-12-22T00:20:00Z",
+  "edition": "Evening",
   "top3": [
     {
-      "itemId": "openai-voyager-gpt-ada",
-      "headline": "OpenAI opens GPT-Ada to Voyager partners",
-      "whyItMatters": "Frontier access is becoming a partner program; ask whether you qualify."
+      "itemId": "opus-56-sonnet-56-launch",
+      "headline": "Anthropic ships Opus 5.6 at Opus 5.5 pricing",
+      "whyItMatters": "A stronger model at the same price changes your build-versus-wait math."
     },
     {
-      "itemId": "anthropic-pretraining-block",
-      "headline": "Anthropic's next Opus will refuse pretraining work",
-      "whyItMatters": "Vendor usage rules can now limit what your AI team builds."
+      "itemId": "jfrog-skills-sh-leaderboardcoup",
+      "headline": "About 9,100 malicious agent skills found on skills.sh",
+      "whyItMatters": "Agent skills are a new supply-chain risk; install policy is now a leadership issue."
     },
     {
-      "itemId": "hn-anthropic-backlash-threads",
-      "headline": "Anthropic backlash dominates Hacker News",
-      "whyItMatters": "Developer trust is moving; plan a second model vendor."
+      "itemId": "anthropic-56-safeguards",
+      "headline": "Anthropic restricts Opus 5.6 in biology, cyber and pretraining",
+      "whyItMatters": "Vendor safeguards can block legitimate work; confirm your use cases are covered."
     }
   ],
   "items": [
     {
-      "id": "naval-privatize-commons",
-      "title": "Naval: AI is the largest privatization of the commons",
-      "takeaway": "Naval Ravikant calls AI the biggest attempt to privatize the commons the world has seen. It is a view, not a data point.",
-      "soWhat": "A framing to test: who captures the value your data helps create?",
-      "lens": "frontier-capital",
+      "id": "claudedevs-opus-56-guide",
+      "title": "ClaudeDevs: a side-by-side Opus 5.5 vs 5.6 guide",
+      "takeaway": "ClaudeDevs published a guide running the same prompts on Opus 5.5 and 5.6. The guide itself was not read.",
+      "soWhat": "Give the new model the full problem and a way to check itself.",
+      "lens": "practical",
       "momentum": "new",
       "importance": 4,
-      "publishedAt": "2026-12-21T14:23:31Z",
+      "publishedAt": "2026-12-21T20:53:53Z",
       "source": {
-        "name": "@naval on X",
-        "url": "https://x.com/naval/status/2135018330360844609"
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2135116570699657491"
       },
       "image": {
-        "src": "/img/naval-privatize-commons.jpg",
-        "alt": "@naval on X: Naval: AI is the largest privatization of the commons"
+        "src": "/img/claudedevs-opus-56-guide.jpg",
+        "alt": "@ClaudeDevs on X: ClaudeDevs: a side-by-side Opus 5.5 vs 5.6 guide"
       },
       "heat": {
-        "score": 34,
-        "level": "none",
-        "metric": "376k views"
-      }
-    },
-    {
-      "id": "openai-voyager-gpt-ada",
-      "title": "OpenAI opens Voyager with GPT-Ada to select partners",
-      "takeaway": "OpenAI is giving companies and researchers early access to GPT-Ada. Shopify and AMD staff describe large gains on hard engineering tasks.",
-      "soWhat": "Frontier access is becoming a partner program; ask whether you qualify.",
-      "lens": "broad",
-      "momentum": "new",
-      "importance": 9,
-      "publishedAt": "2026-12-21T14:08:05Z",
-      "source": {
-        "name": "@OpenAI on X",
-        "url": "https://x.com/OpenAI/status/2135014448427565210"
-      },
-      "related": [
-        {
-          "name": "Sam Altman on GPT-Ada",
-          "url": "https://x.com/sama/status/2135018874408239401"
-        }
-      ],
-      "image": {
-        "src": "/img/openai-voyager-gpt-ada.jpg",
-        "alt": "@OpenAI on X: OpenAI opens Voyager with GPT-Ada to select partners"
-      },
-      "heat": {
-        "score": 52,
+        "score": 59,
         "level": "warm",
-        "metric": "3.7M views",
-        "voices": 2
+        "metric": "371k views",
+        "voices": 4
       }
     },
     {
-      "id": "anthropic-pretraining-block",
-      "title": "Anthropic's next Opus will refuse LLM pretraining work",
-      "takeaway": "Anthropic says the model will decline help with pretraining data, tokenizers, architectures, optimizers and scaling. CNBC reports executives criticized the move.",
-      "soWhat": "Vendor usage rules can now limit what your AI team builds.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 9,
-      "publishedAt": "2026-12-20T18:14:00Z",
-      "source": {
-        "name": "CNBC",
-        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
-      },
-      "related": [
-        {
-          "name": "HN discussion",
-          "url": "https://news.ycombinator.com/item?id=50984048"
-        }
-      ],
-      "image": {
-        "src": "/img/anthropic-pretraining-block.jpg",
-        "alt": "Image from CNBC"
-      }
-    },
-    {
-      "id": "mostaque-claude-cancel-poll",
-      "title": "Mostaque: 2,500 followers cancel Claude Ultra",
-      "takeaway": "Emad Mostaque says 2,500 voters in a poll of his followers have cancelled or will cancel Claude Ultra plans. The poll is self-selected.",
-      "soWhat": "Treat it as sentiment, but check your own Claude exposure.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 4,
-      "publishedAt": "2026-12-20T14:58:18Z",
-      "source": {
-        "name": "@EMostaque on X",
-        "url": "https://x.com/EMostaque/status/2134664694862590389"
-      },
-      "image": {
-        "src": "/img/mostaque-claude-cancel-poll.jpg",
-        "alt": "@EMostaque on X: Mostaque: 2,500 followers cancel Claude Ultra"
-      },
-      "heat": {
-        "score": 44,
-        "level": "warm",
-        "metric": "23k views",
-        "voices": 6
-      }
-    },
-    {
-      "id": "hn-anthropic-backlash-threads",
-      "title": "Anthropic backlash dominates Hacker News",
-      "takeaway": "Four Anthropic threads each passed 980 points, led by 'Tell HN: Opus 5.5 refuses biology-adjacent code' at 1,873.",
-      "soWhat": "Developer trust is moving; plan a second model vendor.",
-      "lens": "broad",
-      "momentum": "building",
-      "importance": 7,
-      "publishedAt": "2026-12-20T00:00:00Z",
-      "source": {
-        "name": "Hacker News",
-        "url": "https://news.ycombinator.com/item?id=50983207"
-      },
-      "related": [
-        {
-          "name": "Opus 5.5 biology refusals",
-          "url": "https://news.ycombinator.com/item?id=50968353"
-        },
-        {
-          "name": "Block Anthropic traffic",
-          "url": "https://news.ycombinator.com/item?id=50976255"
-        }
-      ],
-      "image": {
-        "src": "/img/hn-anthropic-backlash-threads.jpg",
-        "alt": "Hacker News: Anthropic backlash dominates Hacker News"
-      }
-    },
-    {
-      "id": "ey-ai-value-lost-redesign",
-      "title": "EY: AI value is lost where work is not redesigned",
-      "takeaway": "An EY study says AI is everywhere but value leaks where workflows stay unchanged. Only the headline was read.",
-      "soWhat": "Budget for redesigning the work, not just buying the tool.",
+      "id": "openai-gpt-62-cyber",
+      "title": "OpenAI launches GPT-6.2 Cyber for select customers",
+      "takeaway": "OpenAI says GPT-6.2 Cyber reaches 82.7% arbitrary code execution on ExploitBench Plus, for Daybreak Red customers.",
+      "soWhat": "Offensive and defensive cyber capability is now a product line.",
       "lens": "broad",
       "momentum": "new",
       "importance": 5,
-      "publishedAt": "2026-12-20T00:00:00Z",
+      "publishedAt": "2026-12-21T20:46:41Z",
       "source": {
-        "name": "EY",
-        "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned"
+        "name": "@OpenAI on X",
+        "url": "https://x.com/OpenAI/status/2135114759423078503"
       },
+      "related": [
+        {
+          "name": "OpenAI announcement",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+        }
+      ],
       "image": {
-        "src": "/img/ey-ai-value-lost-redesign.jpg",
-        "alt": "Image from EY"
+        "src": "/img/openai-gpt-62-cyber.jpg",
+        "alt": "Image from @OpenAI on X"
+      },
+      "heat": {
+        "score": 30,
+        "level": "none",
+        "metric": "590k views"
       }
-    }
-  ],
-  "voices": [
-    {
-      "handle": "@sama",
-      "quote": "a very, very capable new model",
-      "url": "https://x.com/sama/status/2135018874408239401"
     },
     {
-      "handle": "@naval",
-      "quote": "AI is the single biggest attempt to privatize the commons that the world has ever seen.",
-      "url": "https://x.com/naval/status/2135018330360844609"
+      "id": "lenny-opus-56-sonnet-56-review",
+      "title": "Lenny's review: Opus 5.6 is great at code, weaker on ideas",
+      "takeaway": "Claire Vo reports a week of hands-on use. She says Sonnet 5.6 took over much of her Opus work at half the price.",
+      "soWhat": "Test the cheaper model on your real workload first.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-21T20:38:06Z",
+      "source": {
+        "name": "Lenny's Newsletter",
+        "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas"
+      },
+      "image": {
+        "src": "/img/lenny-opus-56-sonnet-56-review.jpg",
+        "alt": "Image from Lenny's Newsletter"
+      }
+    },
+    {
+      "id": "wang-muse-network",
+      "title": "Alexandr Wang announces muse network",
+      "takeaway": "Alexandr Wang says users can connect their muses, choosing who to link and approving every interaction.",
+      "soWhat": "Watch how agent-to-agent connection is framed around user consent.",
+      "lens": "broad",
+      "momentum": "new",
+      "importance": 3,
+      "publishedAt": "2026-12-21T20:17:18Z",
+      "source": {
+        "name": "@alexandr_wang on X",
+        "url": "https://x.com/alexandr_wang/status/2135107362432143592"
+      },
+      "image": {
+        "src": "/img/wang-muse-network.jpg",
+        "alt": "@alexandr_wang on X: Alexandr Wang announces muse network"
+      },
+      "heat": {
+        "score": 29,
+        "level": "none",
+        "metric": "415k views"
+      }
+    },
+    {
+      "id": "claude-3d-builds-beta",
+      "title": "Claude 3D Builds opens in beta",
+      "takeaway": "ClaudeDevs says 3D Builds, a new artifact type, is in beta on Pro, Max and Ultra plans.",
+      "soWhat": "Spatial output makes prototyping and visual design faster to test.",
+      "lens": "design",
+      "momentum": "new",
+      "importance": 3,
+      "publishedAt": "2026-12-21T20:13:35Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2135106428486791660"
+      },
+      "related": [
+        {
+          "name": "Anthropic announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "image": {
+        "src": "/img/claude-3d-builds-beta.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 56,
+        "level": "warm",
+        "metric": "256k views",
+        "voices": 4
+      }
+    },
+    {
+      "id": "claude-2x-usage-holiday",
+      "title": "Claude plans get 2x usage until January 3",
+      "takeaway": "Anthropic applies up to 2x usage automatically on eligible Pro, Max, Ultra and Team plans, including Claude Code.",
+      "soWhat": "Run your heavy agent workloads now while limits are doubled.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 4,
+      "publishedAt": "2026-12-21T19:45:12Z",
+      "source": {
+        "name": "@ClaudeDevs on X",
+        "url": "https://x.com/ClaudeDevs/status/2135099285721289000"
+      },
+      "related": [
+        {
+          "name": "Anthropic announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        }
+      ],
+      "image": {
+        "src": "/img/claude-2x-usage-holiday.jpg",
+        "alt": "Image from @ClaudeDevs on X"
+      },
+      "heat": {
+        "score": 71,
+        "level": "hot",
+        "metric": "1.9M views",
+        "voices": 4
+      }
+    },
+    {
+      "id": "opus-56-sonnet-56-launch",
+      "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+      "takeaway": "Opus 5.6 improves on 5.5 at the same price, with better vision and spatial work. Sonnet 5.6 is the new free default.",
+      "soWhat": "Better model, same price: retest your agent workflows this week.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-21T19:36:51Z",
+      "source": {
+        "name": "@claudeai on X",
+        "url": "https://x.com/claudeai/status/2135097185549070631"
+      },
+      "related": [
+        {
+          "name": "Anthropic announcement",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50995718"
+        }
+      ],
+      "image": {
+        "src": "/img/opus-56-sonnet-56-launch.jpg",
+        "alt": "Image from @claudeai on X"
+      },
+      "heat": {
+        "score": 77,
+        "level": "hot",
+        "metric": "6.1M views",
+        "voices": 4
+      }
+    },
+    {
+      "id": "anthropic-56-safeguards",
+      "title": "Anthropic adds safeguards to the 5.6 models",
+      "takeaway": "Anthropic says safeguards cover biology, cybersecurity, LLM pretraining and cryptography, redirecting many requests to an earlier model.",
+      "soWhat": "Check whether your use cases fall in the restricted areas.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 5,
+      "publishedAt": "2026-12-21T19:36:51Z",
+      "source": {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      "related": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+        }
+      ],
+      "image": {
+        "src": "/img/anthropic-56-safeguards.jpg",
+        "alt": "Image from Anthropic"
+      }
+    },
+    {
+      "id": "jfrog-skills-sh-leaderboardcoup",
+      "title": "JFrog finds 9,100 malicious agent skills on skills.sh",
+      "takeaway": "JFrog reports a campaign delivering a Windows infostealer through fake skills, some ranked at the top of the Hot list.",
+      "soWhat": "Vet every agent skill before install; a ranking is not a security check.",
+      "lens": "practical",
+      "momentum": "new",
+      "importance": 5,
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "source": {
+        "name": "JFrog Security Research",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      },
+      "related": [
+        {
+          "name": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=50992330"
+        }
+      ],
+      "image": {
+        "src": "/img/jfrog-skills-sh-leaderboardcoup.jpg",
+        "alt": "JFrog Security Research: JFrog finds 9,100 malicious agent skills on skills.sh"
+      }
+    },
+    {
+      "id": "jonat-share-traces-not-cancel",
+      "title": "Share your agent traces instead of cancelling",
+      "takeaway": "Jonathan Li argues for sharing coding-agent traces under CC0 rather than cancelling plans over the pretraining block.",
+      "soWhat": "A view on closing the data gap between frontier and open labs.",
+      "lens": "broad",
+      "momentum": "building",
+      "importance": 3,
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "source": {
+        "name": "Jonathan Li",
+        "url": "https://www.jonat.li/writing/share-your-traces"
+      },
+      "related": [
+        {
+          "name": "commontraces.org",
+          "url": "https://commontraces.org/"
+        }
+      ],
+      "image": {
+        "src": "/img/jonat-share-traces-not-cancel.jpg",
+        "alt": "Jonathan Li: Share your agent traces instead of cancelling"
+      }
     }
   ],
   "hotOnX": [
     {
-      "url": "https://x.com/OpenAI/status/2135014448427565210",
+      "url": "https://x.com/claudeai/status/2135097185549070631",
+      "handle": "@claudeai",
+      "text": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6, aimed at coding, analysis and design.",
+      "metric": "71k likes",
+      "note": "Anthropic's new flagship at the same price as Opus 5.5."
+    },
+    {
+      "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "handle": "@ClaudeDevs",
+      "text": "Up to 2x usage on eligible Claude plans until Jan 3, applied automatically.",
+      "metric": "29k likes",
+      "note": "Free extra capacity over the holidays, including Claude Code."
+    },
+    {
+      "url": "https://x.com/OpenAI/status/2135114759423078503",
       "handle": "@OpenAI",
-      "text": "Launches Voyager, giving companies and researchers access to next-generation models, starting with GPT-Ada.",
-      "metric": "32.5k likes",
-      "note": "A new tier of early access to OpenAI's strongest model."
+      "text": "Introducing GPT-6.2 Cyber, for finding exploits, patching bugs and red-teaming patches.",
+      "metric": "6.7k likes",
+      "note": "A frontier lab productizes offensive and defensive security."
     },
     {
-      "url": "https://x.com/DavidSacks/status/2134689989976060101",
-      "handle": "@DavidSacks",
-      "text": "Satirical 'I reject Declaude' pledge amid the Anthropic backlash.",
-      "metric": "25.9k likes",
-      "note": "The backlash is reaching policy circles."
+      "url": "https://x.com/ClaudeDevs/status/2135116570699657491",
+      "handle": "@ClaudeDevs",
+      "text": "A guide running the same prompts on Opus 5.5 and 5.6 side by side, with tips.",
+      "metric": "6.1k likes",
+      "note": "Practical guidance on how to use the new model."
     },
     {
-      "url": "https://x.com/poteto/status/2134680206749352047",
-      "handle": "@poteto",
-      "text": "whenever you find yourself correcting your agent, tell it to \"shift left\"",
-      "metric": "16k likes",
-      "note": "A one-line agent habit that resonated with builders."
-    },
-    {
-      "url": "https://x.com/DavidSacks/status/2134722444946723127",
-      "handle": "@DavidSacks",
-      "text": "Says politicians promote legislation 'drafted by Anthropic'.",
-      "metric": "15.3k likes",
-      "note": "Ties lab politics to regulation debates."
-    },
-    {
-      "url": "https://x.com/sama/status/2135018874408239401",
-      "handle": "@sama",
-      "text": "Calls GPT-Ada 'a very, very capable new model'.",
-      "metric": "14.6k likes",
-      "note": "Altman's own framing of the Voyager launch."
+      "url": "https://x.com/alexandr_wang/status/2135107362432143592",
+      "handle": "@alexandr_wang",
+      "text": "Announcing muse network: connect your muses so they can work together.",
+      "metric": "5.5k likes",
+      "note": "A new way agents could connect, with user approval."
     }
-  ]
+  ],
+  "voices": []
 }
